@@ -1,0 +1,5 @@
+name: "linkedin_humanizer"
+title: "Linkedin Humanizer"
+description: "Audits and rewrites LinkedIn drafts to remove machine-sounding patterns: tiered tell catalogue, emoji-pattern scoring, rule explanations, and a voice fingerprint built from the author's own posts Use when this method fits the requested task."
+category: "tools"
+include_in_prompt: false

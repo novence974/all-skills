@@ -1,0 +1,20 @@
+# شرح مهارة: llm-application-dev-prompt-optimize
+
+## الاسم والعنوان
+- مجلد المهارة: `skills/llm-application-dev-prompt-optimize/`
+- العنوان: Prompt Optimization
+- الترتيب في الفهرس العام: 2499 من 4628
+
+## وش تسوي هذه المهارة؟
+Improve LLM prompts using task-specific evaluation, structured instructions, and regression checks.
+
+## الشرح الكامل بالتفصيل
+الشرح التفصيلي الكامل، ومتى تُستخدم المهارة، وخطواتها، وقواعدها، موجود في ملف `SKILL.md` داخل هذا المجلد نفسه، وهو الملف الأساسي الذي يقرأه الوكيل عند تفعيل المهارة. ملف `skill.yaml` (إن وجد) فيه بيانات التسجيل والاكتشاف.
+
+## ملفات هذه المهارة (3 ملف)
+- `LICENSE`
+- `SKILL.md`
+- `resources/implementation-playbook.md`
+
+## ملاحظة أمان
+السكربتات المرفقة (إن وجدت) منسوخة كما هي ولم تُشغَّل أثناء بناء هذه الحزمة. لا تشغّل أي سكربت إلا بعد مراجعته.

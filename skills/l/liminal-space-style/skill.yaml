@@ -1,0 +1,5 @@
+name: liminal-space-style
+description: "Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

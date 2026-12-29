@@ -1,0 +1,5 @@
+name: "legal_meeting_briefing"
+title: "Legal Meeting Briefing"
+description: "Builds a legal meeting briefing from a meeting file, lists every unfilled section as a preparation gap with the fix, and tracks action items with overdue and stale follow-up checks Use when this method fits the requested task."
+category: "legal"
+include_in_prompt: false

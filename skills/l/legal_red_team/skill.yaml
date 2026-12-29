@@ -1,0 +1,5 @@
+name: "legal_red_team"
+title: "Legal Red Team"
+description: "Pattern-screens AI-generated legal text for out-of-range article numbers, guidance stated as law, outdated instruments, speculation and missing disclaimers, and gates distribution at 4/5 Use when this method fits the requested task."
+category: "legal"
+include_in_prompt: false

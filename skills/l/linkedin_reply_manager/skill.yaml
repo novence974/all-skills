@@ -1,0 +1,5 @@
+name: "linkedin_reply_manager"
+title: "Linkedin Reply Manager"
+description: "Triages a pasted LinkedIn comment section and drafts replies: which comments to answer, in what order, which to ignore Use when this method fits the requested task."
+category: "tools"
+include_in_prompt: false

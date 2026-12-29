@@ -1,0 +1,5 @@
+name: "linkedin_comment_writer"
+title: "Linkedin Comment Writer"
+description: "Drafts comments on other people's LinkedIn posts that add a specific the post lacked, then gates them offline Use when this method fits the requested task."
+category: "tools"
+include_in_prompt: false

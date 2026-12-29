@@ -1,0 +1,5 @@
+name: "linkedin_thread_tracker"
+title: "Linkedin Thread Tracker"
+description: "Keeps a local log of LinkedIn comments you left, records who replied, and reports follow-ups due, overdue, or dead Use when this method fits the requested task."
+category: "tools"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "linkedin_post_writer"
+title: "Linkedin Post Writer"
+description: "Drafts LinkedIn posts from a brief: picks an angle and opening pattern the author's real material supports, structures the body, and gates the draft before it is pasted Use when this method fits the requested task."
+category: "tools"
+include_in_prompt: false

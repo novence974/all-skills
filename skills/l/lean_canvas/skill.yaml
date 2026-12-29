@@ -1,0 +1,5 @@
+name: "lean_canvas"
+title: "Lean Canvas"
+description: "Sketches a one-page startup model as testable hypotheses: problem, early adopters, value proposition, unfair advantage, riskiest assumptions Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

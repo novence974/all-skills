@@ -1,0 +1,5 @@
+name: "legal_canned_responses"
+title: "Legal Canned Responses"
+description: "Draft templated replies to recurring legal inquiries (DSRs, litigation holds, NDAs, vendor, privacy, subpoena, insurance) and screen the inquiry text for escalation triggers first Use when this method fits the requested task."
+category: "legal"
+include_in_prompt: false

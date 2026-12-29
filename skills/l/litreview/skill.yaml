@@ -1,0 +1,5 @@
+name: "litreview"
+title: "Litreview"
+description: "Literature review for academic and R&D research: search strategy, source assessment, synthesis, and citation management Use when this method fits the requested task."
+category: "research"
+include_in_prompt: false

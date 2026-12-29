@@ -1,0 +1,5 @@
+name: "llm_cost_optimizer"
+title: "Llm Cost Optimizer"
+description: "Estimates LLM token counts and per-request cost from your own price file, flags wasteful prompt text with the rewritten line, and models prompt-cache break-even Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "llamaindex_document_agents"
+title: "LlamaIndex Document Agents"
+description: "Build document agents and RAG pipelines with LlamaIndex over PDFs, Word, Notion and Confluence sources. Use when this specific workflow fits the requested task."
+category: "AI"
+include_in_prompt: false
