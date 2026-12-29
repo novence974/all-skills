@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1016">
+  <meta name="description" content="معاينة محلية لشجرة مهارات All Skills، مبنية من فهرس المستودع العام وملفاته الحقيقية.">
+  <title>شجرة المهارات — All Skills</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23131d29'/%3E%3Cpath d='M20 7v10M20 17H10v9M20 17h10v9M10 26v7M30 26v7' fill='none' stroke='%2374b5ff' stroke-width='2'/%3E%3Ccircle cx='20' cy='7' r='3' fill='%2374b5ff'/%3E%3Ccircle cx='10' cy='26' r='3' fill='%2374b5ff'/%3E%3Ccircle cx='30' cy='26' r='3' fill='%2374b5ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./assets/skills-explorer.css">
+  <script src="./assets/skills-explorer.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">انتقل إلى محتوى الشجرة</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="All Skills — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span class="brand-name">ALL <b>SKILLS</b></span>
+    </a>
+    <div class="topbar-center"><span class="live-dot" aria-hidden="true"></span> معاينة محلية · غير منشورة</div>
+    <a class="source-link" href="https://github.com/novence974/all-skills" target="_blank" rel="noreferrer">مستودع المصدر <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main-content" class="page-shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> مستكشف المستودع العام</p>
+        <h1 id="page-title">شجرة المهارات</h1>
+        <p class="hero-text">كل فرع ومهارة وملف من بنية المستودع الفعلية، مع بحث سريع وتصفح متدرّج.</p>
+      </div>
+      <div class="stats" aria-label="إحصاءات المستودع">
+        <div class="stat"><strong id="stat-skills">—</strong><span>مهارة</span></div>
+        <div class="stat"><strong id="stat-branches">—</strong><span>فرعًا</span></div>
+        <div class="stat"><strong id="stat-files">—</strong><span>ملفًا فعليًا</span></div>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="مستكشف شجرة المهارات">
+      <aside class="sidebar panel" aria-label="فروع المهارات">
+        <div class="sidebar-heading">
+          <div>
+            <p class="section-kicker">المستودع</p>
+            <h2>كل الفروع <span class="count-pill" id="branch-total">—</span></h2>
+          </div>
+          <span class="folder-glyph" aria-hidden="true">▱</span>
+        </div>
+        <label class="search-wrap" for="skill-search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="skill-search" type="search" autocomplete="off" placeholder="ابحث عن مهارة أو ملف…" aria-describedby="search-help">
+          <kbd aria-hidden="true">Ctrl K</kbd>
+        </label>
+        <p class="sr-only" id="search-help">البحث في اسم المهارة وعنوانها ووصفها وأسماء ملفاتها.</p>
+        <p class="search-result" id="search-result" aria-live="polite">جارٍ تحميل بيانات المستودع…</p>
+        <div class="tree-toolbar">
+          <span class="tree-label">skills/</span>
+          <button class="text-button" id="collapse-branches" type="button">طي الفروع</button>
+        </div>
+        <nav class="branch-tree" id="branch-tree" aria-label="شجرة المهارات حسب الفرع">
+          <div class="loading-state">جارٍ تجهيز الفروع…</div>
+        </nav>
+      </aside>
+
+      <section class="detail panel" aria-labelledby="detail-title">
+        <div class="detail-toolbar">
+          <div class="breadcrumb" id="breadcrumb"><span class="breadcrumb-root">skills</span><span aria-hidden="true">/</span><span>—</span></div>
+          <div class="zoom-tools" aria-label="تكبير شجرة الملفات">
+            <span class="zoom-label">تكبير</span>
+            <button type="button" class="icon-button" id="zoom-out" aria-label="تصغير شجرة الملفات" title="تصغير">−</button>
+            <output id="zoom-value" aria-live="polite">100%</output>
+            <button type="button" class="icon-button" id="zoom-in" aria-label="تكبير شجرة الملفات" title="تكبير">+</button>
+            <button type="button" class="fit-button" id="zoom-reset" aria-label="إعادة حجم الشجرة إلى 100%">إعادة</button>
+          </div>
+        </div>
+
+        <div class="detail-content" id="detail-content" aria-live="polite">
+          <div class="empty-state">
+            <span class="empty-glyph" aria-hidden="true">⌘</span>
+            <h2 id="detail-title">اختر مهارة</h2>
+            <p>اختر اسمًا من الشجرة لعرض ملفات المهارة الموجودة فعلًا في المستودع.</p>
+          </div>
+        </div>
+        <footer class="detail-footer">
+          <span><span class="footer-dot" aria-hidden="true"></span> البيانات من <code>INDEX.md</code> والملفات الموجودة على القرص</span>
+          <span id="source-note">—</span>
+        </footer>
+      </section>
+    </section>
+    <p class="page-note">الخلفية نمط تقني خفيف صُمّم للمعاينة؛ لا توجد صور خارجية أو بيانات مهارات تجريبية.</p>
+  </main>
+</body>
+</html>
