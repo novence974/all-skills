@@ -1,0 +1,5 @@
+name: "obra_writing_plans"
+title: "Step-by-Step Software Planning"
+description: "Structured breakdown of complex software tasks into verifiable, bite-sized checkpoints before writing code. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

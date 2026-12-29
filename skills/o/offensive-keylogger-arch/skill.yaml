@@ -1,0 +1,5 @@
+name: offensive-keylogger-arch
+description: "keylogger-arch security assessment checklist (authorized use only)."
+include_in_prompt: false
+source: SnailSploit/claude-red
+license: MIT

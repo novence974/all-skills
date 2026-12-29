@@ -1,0 +1,5 @@
+name: offensive-netexec
+description: ">"
+include_in_prompt: false
+source: SnailSploit/claude-red
+license: MIT
