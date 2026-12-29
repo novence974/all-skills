@@ -1,5 +1,0 @@
-name: "infrastructure_compliance_auditor"
-title: "Infrastructure Compliance Auditor"
-description: "Audits a JSON description of your infrastructure (169 controls, 11 domains, 10 frameworks), your identity and access setup (55 controls plus MFA coverage and service-account checks) and a domain's DNS records (SPF, DKIM, DMARC, DNSSEC, C... Use when this method fits the requested task."
-category: "ra-qm-team"
-include_in_prompt: false

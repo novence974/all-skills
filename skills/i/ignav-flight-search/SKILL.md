@@ -3,19 +3,16 @@ name: ignav-flight-search
 description: "Search live flight fares, 31-day cheapest-date calendars, IATA airports, and airline booking links via the Ignav REST API or hosted MCP server, or migrate retired Amadeus Self-Service calls."
 category: travel
 risk: critical
-source: gusgordon/ignav-skill/tree/4428b9e50b95e1553edea0f1dda5857c91fb94c2
+source: https://github.com/gusgordon/ignav-skill/tree/4428b9e50b95e1553edea0f1dda5857c91fb94c2
 source_repo: gusgordon/ignav-skill
 source_type: community
 license: MIT
-license_source: gusgordon/ignav-skill/blob/4428b9e50b95e1553edea0f1dda5857c91fb94c2/LICENSE
+license_source: https://github.com/gusgordon/ignav-skill/blob/4428b9e50b95e1553edea0f1dda5857c91fb94c2/LICENSE
 date_added: "2026-12-20"
 author: gusgordon
 tags: [flights, travel, airfare, iata, mcp, api, amadeus-migration, booking-links]
 tools: [claude, cursor, gemini, codex]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Ignav Flight Search
 
@@ -131,7 +128,7 @@ Expected illustrative sequence:
 
 ## Sources and related skills
 
-- Pinned upstream skill source (MIT): gusgordon/ignav-skill/tree/4428b9e50b95e1553edea0f1dda5857c91fb94c2 (see retained [LICENSE](LICENSE))
+- Pinned upstream skill source (MIT): https://github.com/gusgordon/ignav-skill/tree/4428b9e50b95e1553edea0f1dda5857c91fb94c2 (see retained [LICENSE](LICENSE))
 - OpenAPI 3.1 contract: https://ignav.com/openapi.json
 - MCP reference: https://ignav.com/docs/mcp
 - Cheapest-dates reference: https://ignav.com/docs/cheapest-dates

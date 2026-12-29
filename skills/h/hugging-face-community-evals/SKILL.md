@@ -2,16 +2,13 @@
 name: hugging-face-community-evals
 description: "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate."
 risk: critical
-source: huggingface/skills/tree/main/skills/huggingface-community-evals
+source: https://github.com/huggingface/skills/tree/main/skills/huggingface-community-evals
 source_repo: huggingface/skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: huggingface/skills/blob/main/LICENSE
+license_source: https://github.com/huggingface/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Overview
 ## When to Use

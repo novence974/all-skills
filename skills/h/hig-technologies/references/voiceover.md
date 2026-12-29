@@ -14,7 +14,7 @@ VoiceOver is a screen reader that lets people experience your app’s interface 
 
 By supporting VoiceOver, you help people who are blind or have low vision access information in your app and navigate its interface and content when they can’t see the display.
 
-VoiceOver is supported in apps and games built for Apple platforms. It’s also supported in apps and games developed in Unity using Apple’s Unity plug-ins. For related guidance, see [Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility).
+VoiceOver is supported in apps and games built for Apple platforms. It’s also supported in apps and games developed in Unity using [Apple’s Unity plug-ins](https://github.com/apple/unityplugins). For related guidance, see [Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility).
 
 ## [Descriptions](https://developer.apple.com/design/human-interface-guidelines/voiceover#Descriptions)
 

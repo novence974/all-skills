@@ -11,11 +11,8 @@ author: Intelligent Internet
 tags: [research, arxiv, pubmed, pmc, policy, retrieval, cli, codex]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: "Apache-2.0"
-license_source: "Intelligent-Internet/II-Commons-Skills/blob/main/LICENSE"
+license_source: "https://github.com/Intelligent-Internet/II-Commons-Skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # II-Commons
 
@@ -99,7 +96,7 @@ ii-commons cutoff
 To install the full upstream agent skill, install the `skills/ii-commons/` folder from:
 
 ```text
-Intelligent-Internet/II-Commons-Skills
+https://github.com/Intelligent-Internet/II-Commons-Skills
 ```
 
 ## Best Practices

@@ -79,11 +79,11 @@ keywords:
 maintainers:
   - name: DevOps Team
     email: devops@example.com
-    url: example/my-app
+    url: https://github.com/example/my-app
 
 # Source code repository
 sources:
-  - example/my-app
+  - https://github.com/example/my-app
 
 # Homepage
 home: https://example.com

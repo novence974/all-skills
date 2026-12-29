@@ -6,12 +6,9 @@ risk: critical
 source: community
 date_added: "2026-03-06"
 license: MIT
-license_source: "huifer/wellally-health/blob/27c2603b4973980ee46a435ff3f242966d9f205e/LICENSE"
+license_source: "https://github.com/huifer/wellally-health/blob/27c2603b4973980ee46a435ff3f242966d9f205e/LICENSE"
 license_attribution: "Adapted for AAS from huifer/wellally-health (.claude/skills/health-trend-analyzer/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # 健康趋势分析器
 
@@ -474,14 +471,3 @@ examples.md 未随本技能提供；本文报告数字仅是合成格式示例�
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/diet` — runtime or user-project path, created during use.
-- `data/health-reports` — runtime or user-project path, created during use.
-- `data/medical_records` — runtime or user-project path, created during use.
-- `data/medication-logs` — runtime or user-project path, created during use.
-- `data/mood` — runtime or user-project path, created during use.
-- `data/symptoms` — runtime or user-project path, created during use.

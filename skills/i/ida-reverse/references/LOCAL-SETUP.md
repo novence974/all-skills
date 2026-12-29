@@ -22,7 +22,7 @@
 setx IDADIR "<你的 IDA 安装目录>"
 
 # 必须用 mrexodia/ida-pro-mcp，不要装 PyPI 的 ida-mcp
-python -m pip install "git+mrexodia/ida-pro-mcp.git"
+python -m pip install "git+https://github.com/mrexodia/ida-pro-mcp.git"
 
 # 激活 idalib（路径按本机 IDA 调整）
 python "<IDADIR>\idalib\python\py-activate-idalib.py" -d "<IDADIR>"

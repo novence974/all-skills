@@ -1,15 +1,12 @@
 ---
-source: "huggingface/skills/tree/main/skills/huggingface-jobs"
+source: "https://github.com/huggingface/skills/tree/main/skills/huggingface-jobs"
 date_added: "2026-01-30"
 name: hugging-face-jobs
 description: Run workloads on Hugging Face Jobs with managed CPUs, GPUs, TPUs, secrets, and Hub persistence.
 risk: critical
 license: Apache-2.0
-license_source: huggingface/skills/blob/main/LICENSE
+license_source: https://github.com/huggingface/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 
 # Running Workloads on Hugging Face Jobs
@@ -75,9 +72,3 @@ Persist required artifacts to an explicitly approved private Hub repository, vol
 ## Limitations
 
 Hardware availability, pricing and SDK signatures change. Model size alone does not prove fit; aggregate multi-GPU VRAM is not automatically one pool, and parallelism needs explicit application support. Helpers do not establish dataset licensing, privacy, model correctness, complete processing or scientific representativeness. Local static/offline tests do not certify a cloud job, paid workflow or Hub publication.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/cards/data` — executable script not bundled in this catalog entry.

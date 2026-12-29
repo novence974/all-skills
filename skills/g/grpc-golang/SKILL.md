@@ -5,12 +5,9 @@ risk: safe
 source: self
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/3e0c2fc3f28289943f8086358d1526a6f8d6511b/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/3e0c2fc3f28289943f8086358d1526a6f8d6511b/LICENSE"
 license_attribution: "Original guide by HuynhNhatKhanh in PR #135 under the MIT terms in effect on acceptance. Retain LICENSE. Later AAS prose and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # gRPC Golang (gRPC-Go)
 
@@ -50,7 +47,7 @@ Refer to `resources/implementation-playbook.md` for detailed patterns, code exam
 ```proto
 syntax = "proto3";
 package api.v1;
-option go_package = "org/repo/gen/api/v1;apiv1";
+option go_package = "github.com/org/repo/gen/api/v1;apiv1";
 
 service UserService {
   rpc GetUser(GetUserRequest) returns (GetUserResponse);

@@ -6,12 +6,9 @@ source: community
 author: zebbern
 date_added: "2026-02-27"
 license: MIT
-license_source: "zebbern/claude-code-guide/blob/2e18e72e9c159c8df2ae3846e271618d5e7db9c8/LICENSE"
+license_source: "https://github.com/zebbern/claude-code-guide/blob/2e18e72e9c159c8df2ae3846e271618d5e7db9c8/LICENSE"
 license_attribution: "Adapted for AAS from zebbern/claude-code-guide (skills/idor-testing/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
@@ -471,9 +468,3 @@ def download_receipt(request, receipt_id):
 This skill is applicable to execute the workflow or actions described in the overview.
 
 Use known objects belonging to two authorized test accounts; enumeration ranges are lab illustrations, not permission to scan arbitrary records. Set request budgets and stop conditions before testing; do not rotate IPs or continue through throttling without that scope. GET requests can still have side effects. UUID randomness does not replace authorization and brute-force UUID discovery is generally infeasible. Response length, timing and status are leads, not impact proof. Django examples omit authentication/method/CSRF handling and input validation; define validated fields and handle missing objects before use. Prove only minimum necessary access with synthetic canary data and restore authorized test changes.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/action` — runtime or user-project path, created during use.

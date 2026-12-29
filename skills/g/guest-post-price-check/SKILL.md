@@ -10,12 +10,9 @@ date_added: "2026-11-29"
 author: WeCookFlow
 tags: [seo, backlinks, guest-posts, link-building, pricing, marketplaces, mcp]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/1667e5720766bbec005086cf6442ed7e3e3ffea0/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1667e5720766bbec005086cf6442ed7e3e3ffea0/LICENSE-CONTENT"
 license_attribution: "Original guide by WeCookHub in PR #2612, integrated in PR #2636. Applies to AAS prose. External services and software have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Guest Post Price Check
 
@@ -117,5 +114,5 @@ sites rather than padding the list with invented sites.
 ## Sources and related skills
 
 - Setup and per-client instructions: https://wecookflow.com/mcp-setup — privacy: https://wecookflow.com/privacy
-- Server listing, plugin and registry metadata: WeCookFlow/mcp (MIT)
+- Server listing, plugin and registry metadata: https://github.com/WeCookFlow/mcp (MIT)
 - Related skills: `guest-posting-opportunity-finder` (find publications and pitch angles), `backlink-idea-generator` (link ideas), `seo-directory-backlinks` (citation tracking). Use them before this one when the list does not exist yet.

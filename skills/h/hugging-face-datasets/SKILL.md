@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-06"
 license: Apache-2.0
-license_source: "huggingface/skills/blob/5d88e21bff0495d5a900b2fbc5a36958366ee3e0/LICENSE"
+license_source: "https://github.com/huggingface/skills/blob/5d88e21bff0495d5a900b2fbc5a36958366ee3e0/LICENSE"
 license_attribution: "Adapted for AAS from huggingface/skills (skills/hugging-face-datasets/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Overview
 This skill provides tools to manage datasets on the Hugging Face Hub with a focus on creation, configuration, content management, and SQL-based data manipulation. It is designed to complement the existing Hugging Face MCP server by providing dataset editing and querying capabilities.
@@ -60,7 +57,7 @@ If the repository already exists, inspect ownership, privacy and contents before
 
 ## Sources
 
-- Hub upload guide
+- [Hub upload guide](https://github.com/huggingface/huggingface_hub/blob/main/docs/source/en/guides/upload.md)
 - [DuckDB indexing](https://duckdb.org/docs/lts/sql/dialect/indexing)
 - [Hub DuckDB integration](https://huggingface.co/docs/hub/main/datasets-duckdb)
 
@@ -68,9 +65,3 @@ If the repository already exists, inspect ownership, privacy and contents before
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/train.parquet` — binary/example asset not bundled in this catalog entry.

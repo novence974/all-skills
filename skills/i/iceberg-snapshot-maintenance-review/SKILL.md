@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [apache-iceberg, snapshot-retention, lakehouse, metadata-audit, governance]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/bca86196a5ec9820b91bce43391c89c20050f779/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/bca86196a5ec9820b91bce43391c89c20050f779/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2669. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Iceberg Snapshot Maintenance Review
 
@@ -107,10 +104,4 @@ Expected result: Analyzer tracks per-reference protection separately from the re
 
 - [Apache Iceberg Table Specification — Snapshot References & Expiration Properties](https://iceberg.apache.org/spec/)
 - [Apache Iceberg Maintenance — Expiring Snapshots](https://iceberg.apache.org/docs/latest/maintenance/#expire-snapshots)
-- Related skills: duckdb-analytics, data-engineering-data-pipeline, data-engineer.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/manifest` — runtime or user-project path, created during use.
+- Related skills: [duckdb-analytics](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/duckdb-analytics/SKILL.md), [data-engineering-data-pipeline](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/data-engineering-data-pipeline/SKILL.md), [data-engineer](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/data-engineer/SKILL.md).

@@ -1,7 +1,0 @@
-name: "img2threejs"
-title: "img2threejs"
-description: "Reconstruct an editable procedural Three.js model from one image; also generate textured GLBs with Blender cleanup and host-model likeness review."
-category: "3D / Three.js"
-include_in_prompt: false
-source: "img2threejs/img2threejs/tree/d4a67955a83f4b8c9a2a4da02fe9443f13c560e4"
-license: "Apache-2.0"

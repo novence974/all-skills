@@ -2,16 +2,13 @@
 name: hyperexecute-skill
 description: "Operates HyperExecute end-to-end for TestMu AI/LambdaTest cloud test execution: analyze projects, create YAML, validate locally, run CLI jobs, debug failures, and wire CI."
 risk: critical
-source: LambdaTest/agent-skills/tree/main/hyperexecute-skill
+source: https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill
 source_repo: LambdaTest/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: LambdaTest/agent-skills/blob/main/LICENSE
+license_source: https://github.com/LambdaTest/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -63,12 +60,12 @@ Use when configuring a HyperExecute test run for TestMu AI or LambdaTest. Confir
 
 ## References
 
-- CLI usage and flags: reference/cli.md
-- YAML patterns: reference/yaml-patterns.md
-- Framework recipes: reference/frameworks.md
-- CI/CD integration: reference/ci-cd.md
-- Security rules: reference/security.md
-- Troubleshooting: reference/troubleshooting.md
+- CLI usage and flags: [reference/cli.md](https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill/reference/cli.md)
+- YAML patterns: [reference/yaml-patterns.md](https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill/reference/yaml-patterns.md)
+- Framework recipes: [reference/frameworks.md](https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill/reference/frameworks.md)
+- CI/CD integration: [reference/ci-cd.md](https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill/reference/ci-cd.md)
+- Security rules: [reference/security.md](https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill/reference/security.md)
+- Troubleshooting: [reference/troubleshooting.md](https://github.com/LambdaTest/agent-skills/tree/main/hyperexecute-skill/reference/troubleshooting.md)
 
 ## Example
 

@@ -3,7 +3,7 @@ name: grok-build
 description: "Delegate well-specified implementation tasks to xAI's Grok Build CLI running headlessly while the orchestrating agent plans, writes task specs, reviews every diff, and owns the result."
 category: agent-orchestration
 risk: critical
-source: sanjay3290/ai-skills/tree/main/skills/grok-build
+source: https://github.com/sanjay3290/ai-skills/tree/main/skills/grok-build
 source_repo: sanjay3290/ai-skills
 source_type: community
 date_added: "2026-07-09"
@@ -11,11 +11,8 @@ author: sanjay3290
 tags: [grok, delegation, code-generation, xai]
 tools: [claude, cursor, gemini]
 license: "Apache-2.0"
-license_source: "sanjay3290/ai-skills/blob/main/LICENSE"
+license_source: "https://github.com/sanjay3290/ai-skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Grok Build Orchestration
 

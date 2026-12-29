@@ -53,11 +53,11 @@ keywords:                         # Search keywords
   - backend
 home: https://example.com         # Project home page
 sources:                          # Source code URLs
-  - example/my-app
+  - https://github.com/example/my-app
 maintainers:                      # Maintainer list
   - name: John Doe
     email: john@example.com
-    url: johndoe
+    url: https://github.com/johndoe
 icon: https://example.com/icon.png  # Chart icon URL
 kubeVersion: ">=1.24.0"          # Compatible Kubernetes versions
 deprecated: false                 # Mark chart as deprecated

@@ -21,7 +21,7 @@ class ReleaseMetadataTests(unittest.TestCase):
         )
         (directory / "CHANGELOG.md").write_text(
             "# Changelog\n\nIntro.\n\n## [1.4.1] — 2026-07-26\n\n- Existing.\n\n"
-            "[1.4.1]: img2threejs/img2threejs/releases/tag/v1.4.1\n",
+            "[1.4.1]: https://github.com/img2threejs/img2threejs/releases/tag/v1.4.1\n",
             encoding="utf-8",
         )
         commits = directory / "commits.txt"
@@ -41,7 +41,7 @@ class ReleaseMetadataTests(unittest.TestCase):
                 "--date",
                 "2026-07-26",
                 "--repository-url",
-                "img2threejs/img2threejs",
+                "https://github.com/img2threejs/img2threejs",
             ]
         if dry_run:
             command.append("--dry-run")
@@ -65,7 +65,7 @@ class ReleaseMetadataTests(unittest.TestCase):
             self.assertIn("version-1.5.0-green.svg", (project / "README.md").read_text(encoding="utf-8"))
             changelog = (project / "CHANGELOG.md").read_text(encoding="utf-8")
             self.assertIn("## [1.5.0] — 2026-07-26", changelog)
-            self.assertIn("[1.5.0]: img2threejs/img2threejs/compare/v1.4.1...v1.5.0", changelog)
+            self.assertIn("[1.5.0]: https://github.com/img2threejs/img2threejs/compare/v1.4.1...v1.5.0", changelog)
 
     def test_non_releasable_commits_leave_metadata_unchanged(self) -> None:
         with tempfile.TemporaryDirectory() as temporary_directory:

@@ -3,21 +3,18 @@ name: hunt-tls-network
 description: Hunt TLS/SSL and DNS misconfigurations
 category: security
 risk: offensive
-source: elementalsouls/Claude-BugHunter
+source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: elementalsouls/Claude-BugHunter/blob/main/LICENSE
+license_source: https://github.com/elementalsouls/Claude-BugHunter/blob/main/LICENSE
 compatibility: Requires explicit written authorization for a target scope plus the
   relevant testing tools for this technique. Docs-only; helper scripts and commands
   not bundled.
 report_count: 6
 sources: portswigger_research, ssl_labs_research, hstspreload_org
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -399,15 +396,8 @@ Each finding ships only with the proof listed — never the `dig`/header output 
 cat scope.txt  # target list from the authorized engagement brief
 ```
 
-> Adapted from elementalsouls/Claude-BugHunter (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
+> Adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
 
 ## Probe and reporting boundaries
 
 Keep the existing authorization gate. DNS/certificate discoveries do not expand scope, and third-party scanner APIs disclose the target hostname and may initiate their own scans; use them only when authorized. Pin/review scanner dependencies, isolate installation, validate the target as an approved hostname, quote shell variables and use private unique report paths with bounded request timeouts. Do not use live memory dumps, real victim sessions, unsolicited spoofed mail, CA social engineering or resource registration as implicit proof steps. Spoof tests need an owner-approved sender identity, controlled relay and consenting recipient; a passing DMARC result is not proof of a spoof and visible From must be set explicitly, distinct from SMTP envelope sender. Check inherited/organizational DMARC policy and receiver behavior before claiming absence. AXFR may reveal only public zone data; error/timeout and empty command output do not prove a missing header or protection. HSTS includeSubDomains/preload changes need whole-domain readiness review and can break dependent sites; missing preload is not itself exploitation. Local OpenSSL disabled algorithms can cause handshake failure before a server test, and unavailable flags/tool versions need validation. Severity and eligibility tables are illustrative rather than payout guarantees; preserve uncertainty and report minimum necessary evidence.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/action` — runtime or user-project path, created during use.
-- `data/an` — runtime or user-project path, created during use.

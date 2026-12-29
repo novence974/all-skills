@@ -180,7 +180,7 @@
     {
       "id": "gltf.2",
       "title": "glTF 2.0 specification - Khronos Group",
-      "url": "KhronosGroup/glTF/tree/main/specification/2.0",
+      "url": "https://github.com/KhronosGroup/glTF/tree/main/specification/2.0",
       "notebookSourceId": "fef339d2-4fcd-4663-a423-bb8ad19195bd",
       "authority": "official"
     },
@@ -194,21 +194,21 @@
     {
       "id": "khronos.sheen",
       "title": "KHR_materials_sheen - Khronos Group",
-      "url": "KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_sheen/README.md",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_sheen/README.md",
       "notebookSourceId": "a46c7f93-f19e-4a0b-b273-03ffb90018d8",
       "authority": "official"
     },
     {
       "id": "khronos.transmission",
       "title": "KHR_materials_transmission - Khronos Group",
-      "url": "KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_transmission/README.md",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_transmission/README.md",
       "notebookSourceId": "8a316973-8bb0-44a7-a8e3-ccfc23074c65",
       "authority": "official"
     },
     {
       "id": "khronos.volume",
       "title": "KHR_materials_volume - Khronos Group",
-      "url": "KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_volume/README.md",
+      "url": "https://github.com/KhronosGroup/glTF/blob/main/extensions/2.0/Khronos/KHR_materials_volume/README.md",
       "notebookSourceId": "5a4ce5ed-1ace-4707-a562-1df5577f5ab3",
       "authority": "official"
     },
@@ -243,7 +243,7 @@
     {
       "id": "nvidia.faceworks",
       "title": "FaceWorks skin and eye rendering - NVIDIA GameWorks",
-      "url": "NVIDIAGameWorks/FaceWorks",
+      "url": "https://github.com/NVIDIAGameWorks/FaceWorks",
       "notebookSourceId": "dc940b82-dfaf-4857-925e-0b1828df3a64",
       "authority": "reference-implementation"
     },

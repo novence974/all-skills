@@ -3,18 +3,15 @@ name: gridpin-offline-geocoding
 description: "Geocode or reverse-geocode addresses locally with the gridpin CLI: no API key, addresses stay on the machine. Use for one address or a CSV in a covered country."
 category: data
 risk: critical
-source: gridpin/gridpin/blob/490fc5822f40cf68dd5b48a3a5047132658b7903/integrations/skills/gridpin/SKILL.md
+source: https://github.com/gridpin/gridpin/blob/490fc5822f40cf68dd5b48a3a5047132658b7903/integrations/skills/gridpin/SKILL.md
 source_repo: gridpin/gridpin
 source_type: official
 date_added: "2026-11-25"
 author: gridpin
 tags: [geocoding, reverse-geocoding, addresses, offline, privacy, csv]
 license: Apache-2.0
-license_source: gridpin/gridpin/blob/490fc5822f40cf68dd5b48a3a5047132658b7903/LICENSE
+license_source: https://github.com/gridpin/gridpin/blob/490fc5822f40cf68dd5b48a3a5047132658b7903/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Offline geocoding with gridpin
 
@@ -113,6 +110,6 @@ Illustrative report: 1,000 rows: 910 house, 40 near, 25 street, 25 without an an
 
 ## Sources and related skills
 
-- Source skill: gridpin/gridpin/blob/490fc5822f40cf68dd5b48a3a5047132658b7903/integrations/skills/gridpin/SKILL.md (Apache-2.0, `LICENSE` retained in this folder).
+- Source skill: https://github.com/gridpin/gridpin/blob/490fc5822f40cf68dd5b48a3a5047132658b7903/integrations/skills/gridpin/SKILL.md (Apache-2.0, `LICENSE` retained in this folder).
 - Documentation: https://gridpin.dev/docs
 - Related: `azure-maps-search-dotnet`.

@@ -3,7 +3,7 @@ name: imagera-media
 description: "Generate or edit images, video clips, voiceovers and music through the hosted Imagera MCP server, quoting the credit cost and getting approval before each paid call."
 category: media
 risk: critical
-source: "alexadams6ix/imagera-skills/blob/481a928012739ddc1fe382d09fcdcc3e839e016f/skills/imagera-media/SKILL.md"
+source: "https://github.com/alexadams6ix/imagera-skills/blob/481a928012739ddc1fe382d09fcdcc3e839e016f/skills/imagera-media/SKILL.md"
 source_repo: alexadams6ix/imagera-skills
 source_type: official
 date_added: "2026-11-08"
@@ -11,11 +11,8 @@ author: imagera
 tags: [image-generation, video-generation, text-to-speech, music-generation, mcp, media]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "alexadams6ix/imagera-skills/blob/481a928012739ddc1fe382d09fcdcc3e839e016f/LICENSE"
+license_source: "https://github.com/alexadams6ix/imagera-skills/blob/481a928012739ddc1fe382d09fcdcc3e839e016f/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Imagera Media
 
@@ -91,4 +88,4 @@ pass the ID sheet as the reference, so the mascot looks the same in all three.
 
 ## Source
 
-Adapted from the official imagera-media skill (MIT); the license is retained in `LICENSE`. Submitted by the Imagera team.
+Adapted from the official [imagera-media skill](https://github.com/alexadams6ix/imagera-skills/blob/481a928012739ddc1fe382d09fcdcc3e839e016f/skills/imagera-media/SKILL.md) (MIT); the license is retained in `LICENSE`. Submitted by the Imagera team.

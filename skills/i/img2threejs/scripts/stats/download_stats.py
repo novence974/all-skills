@@ -41,7 +41,7 @@ DAILY = ["npm_downloads", "clones", "clone_uniques", "views", "view_uniques"]
 SNAPSHOT = ["release_asset_downloads", "stars", "forks"]
 
 NPM_API = os.environ.get("NPM_API", "https://api.npmjs.org")
-GITHUB_API = os.environ.get("GITHUB_API_URL", "")
+GITHUB_API = os.environ.get("GITHUB_API_URL", "https://api.github.com")
 NPM_MAX_RANGE_DAYS = 365  # the npm range endpoint caps a single request at 18 months
 
 

@@ -8,12 +8,9 @@ source: huggingface
 date_added: '2026-09-21'
 risk: critical
 license: Apache-2.0
-license_source: "huggingface/skills/blob/abc20ae526d8b4c0e4dff89f904adce28a4a0eb6/LICENSE"
+license_source: "https://github.com/huggingface/skills/blob/abc20ae526d8b4c0e4dff89f904adce28a4a0eb6/LICENSE"
 license_attribution: "Adapted for AAS from huggingface/skills (skills/hf-cli/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 - Choose this when the task needs terminal commands for Hub files, repositories or authentication. For row-level dataset queries, see huggingface-datasets.
 
@@ -242,9 +239,9 @@ Check account/namespace, repository type, target revision and intended visibilit
 
 ## Mounting repos as local filesystems
 
-To mount Hub repositories or buckets as local filesystems — no download, no copy, no waiting — use `hf-mount`. Files are fetched on demand. GitHub: huggingface/hf-mount
+To mount Hub repositories or buckets as local filesystems — no download, no copy, no waiting — use `hf-mount`. Files are fetched on demand. GitHub: https://github.com/huggingface/hf-mount
 
-Install: `brew install hf-mount`, or download a binary from huggingface/hf-mount/releases
+Install: `brew install hf-mount`, or download a binary from https://github.com/huggingface/hf-mount/releases
 
 Some command examples:
 - `hf-mount start repo openai-community/gpt2 /tmp/gpt2` — mount a repo (read-only)

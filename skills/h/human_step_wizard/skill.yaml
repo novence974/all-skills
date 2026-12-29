@@ -1,5 +1,0 @@
-name: "human_step_wizard"
-title: "Human Step Wizard"
-description: "Generate an interactive, resumable bash wizard that walks a person through steps only a human can do, and validate the JSON spec first Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

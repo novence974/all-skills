@@ -177,7 +177,7 @@ share a key; list such pairs instead of deleting the check.
 
 ## References
 
-- `references/buffering-and-accessibility.md`: read when tuning buffer windows, choosing button
+- [`references/buffering-and-accessibility.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/input-systems/references/buffering-and-accessibility.md): read when tuning buffer windows, choosing button
   glyphs per controller family (SDL3 positions, Steam Input), building touch controls, or
   reviewing an accessibility checklist for controls.
 
@@ -195,5 +195,5 @@ Last verified: 2026-11-11.
 - Godot 4.7: `Input.is_action_just_pressed` is true on the frame or physics tick of the press;
   `InputEvent.is_match(event, exact_match = true)`; `get_joy_info()` fills `raw_name`,
   `vendor_id` and `product_id` on Windows, Linux, macOS and iOS, and `steam_input_index` on
-  desktop only (godotengine/godot/blob/4.7-stable/doc/classes/Input.xml).
+  desktop only (https://github.com/godotengine/godot/blob/4.7-stable/doc/classes/Input.xml).
 - The binding audit and action buffer above were run on Godot 4.7.2 headless.

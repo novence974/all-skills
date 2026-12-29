@@ -7,7 +7,7 @@ Detailed guidance for installing CUDA-dependent packages on ZeroGPU. SKILL.md es
 
 Common workarounds, in preference order:
 
-1. **Pre-built wheel via direct URL.** For `flash-attn`, the upstream project ships a fairly complete matrix at Dao-AILab/flash-attention/releases — check there first and pin the matching wheel URL.
+1. **Pre-built wheel via direct URL.** For `flash-attn`, the upstream project ships a fairly complete matrix at https://github.com/Dao-AILab/flash-attention/releases — check there first and pin the matching wheel URL.
 2. **Build the wheel yourself and host it** (e.g. on a public HF Hub repo) when no upstream wheel matches the Space environment.
 3. **Use a kernels-community kernel** (see below) — handles ABI matching for you, still review and pin the supported kernel revision/runtime where available.
 
@@ -60,7 +60,7 @@ After any `uv add <torch-side-car>` or `uv lock --upgrade`, verify the resolved 
      | python3 -c "import json,sys,re; rd=json.load(sys.stdin)['info'].get('requires_dist') or []; print('\n'.join(x for x in rd if re.match(r'^torch(?![a-z])', x)) or '(no torch constraint declared)')"
    ```
    If a `torch==X.Y.Z` line appears and matches the pinned torch, good. If it appears and does NOT match, the side-car is wrong — pin it down explicitly.
-2. If the query prints `(no torch constraint declared)`, PyPI metadata is silent and cannot be trusted. Fall back to the project's own compatibility table (GitHub README / docs site) — torchcodec, for example, maintains one at pytorch/torchcodec. Pick the side-car version the table maps to the pinned torch major.minor, and pin it explicitly.
+2. If the query prints `(no torch constraint declared)`, PyPI metadata is silent and cannot be trusted. Fall back to the project's own compatibility table (GitHub README / docs site) — torchcodec, for example, maintains one at https://github.com/pytorch/torchcodec. Pick the side-car version the table maps to the pinned torch major.minor, and pin it explicitly.
 
 ### Preventive pin
 

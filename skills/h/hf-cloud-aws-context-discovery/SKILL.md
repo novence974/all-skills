@@ -2,19 +2,16 @@
 name: hf-cloud-aws-context-discovery
 description: "Discover the effective local AWS profile, region, account, and caller identity before any AWS task without exposing credentials."
 risk: safe
-source: huggingface/skills/tree/main/skills/hf-cloud-aws-context-discovery
+source: https://github.com/huggingface/skills/tree/main/skills/hf-cloud-aws-context-discovery
 source_repo: huggingface/skills
 source_type: official
 date_added: "2026-07-21"
 author: Hugging Face
 license: Apache-2.0
-license_source: huggingface/skills/blob/main/LICENSE
+license_source: https://github.com/huggingface/skills/blob/main/LICENSE
 tags: [hugging-face, aws, credentials, discovery, cloud]
 tools: [claude, codex, cursor]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AWS Context Discovery
 

@@ -122,7 +122,7 @@ ResearchKit offers a profile screen you can use to let participants manage perso
 
 [Protecting user privacy](https://developer.apple.com/documentation/HealthKit/protecting-user-privacy) — HealthKit
 
-ResearchKit GitHub project
+[ResearchKit GitHub project](https://github.com/ResearchKit/ResearchKit)
 
 #### [Videos](https://developer.apple.com/design/human-interface-guidelines/researchkit#Videos)
 

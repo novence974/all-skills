@@ -7,17 +7,14 @@ source_repo: adelaidasofia/ai-brain-starter
 source_type: community
 date_added: "2026-05-09"
 license: MIT
-license_source: "adelaidasofia/ai-brain-starter/blob/main/LICENSE"
-upstream: "adelaidasofia/ai-brain-starter/tree/main/skills/ingest-youtube"
+license_source: "https://github.com/adelaidasofia/ai-brain-starter/blob/main/LICENSE"
+upstream: "https://github.com/adelaidasofia/ai-brain-starter/tree/main/skills/ingest-youtube"
 plugin:
   setup:
     type: manual
     summary: "Install yt-dlp locally before running ingest.py; the script only accepts http(s) YouTube video URLs and writes markdown into the selected vault."
     docs: "SKILL.md"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ingest-youtube — YouTube-to-vault connector
 
@@ -132,4 +129,4 @@ This is a proposed test plan, not execution evidence.
 
 ## Source
 
-Bundled in adelaidasofia/ai-brain-starter, a verification harness around an AI agent so memory compounds instead of corrupts. The skill is part of the ingest-* family of vault connectors.
+Bundled in [adelaidasofia/ai-brain-starter](https://github.com/adelaidasofia/ai-brain-starter), a verification harness around an AI agent so memory compounds instead of corrupts. The skill is part of the ingest-* family of vault connectors.

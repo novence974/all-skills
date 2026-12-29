@@ -131,7 +131,7 @@ class PluginTableTests(unittest.TestCase):
         self.assertEqual(self._run("--check"), 0)
         t = self._text()
         self.assertTrue(t.startswith("intro\n") and t.endswith("outro\n"))
-        self.assertIn("a", t)
+        self.assertIn("[a](https://github.com/org/plugin-a)", t)
         self.assertIn("`img2 add b --yes`", t)
         self.assertIn("**Private", t)
         self.assertLess(t.index("[a]"), t.index("[b]"))

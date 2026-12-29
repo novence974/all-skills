@@ -3,7 +3,7 @@ name: hand-painted-style
 description: Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -21,7 +21,3 @@ Brushwork in albedo. Geometry supports paint, not microdetail.
 3. Soft bevels for paint catch
 4. Atlas-friendly for kits
 5. Avoid photoreal photo-bashed noise
-
-
----
-Source: arjun988/blender-skills (skill `hand-painted-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

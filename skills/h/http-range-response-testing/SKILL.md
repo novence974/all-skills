@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [http, rfc9110, range-requests, partial-content, testing, api]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d2558336b90da2eee88ffda932a2b12de5195da8/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d2558336b90da2eee88ffda932a2b12de5195da8/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2683. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # HTTP Range Response Testing
 
@@ -85,4 +82,4 @@ Expected result: All inclusive, open-ended, suffix, If-Range (match=206, stale=2
 ## Sources and related skills
 
 - [RFC 9110 — HTTP Semantics: Range Requests (§14) & If-Range (§13.1.5)](https://www.rfc-editor.org/rfc/rfc9110.html)
-- Related skills: weather-model-data-fetching, http-status-code-tester, api-contract-testing.
+- Related skills: [weather-model-data-fetching](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/weather-model-data-fetching/SKILL.md), [http-status-code-tester](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/http-status-code-tester/SKILL.md), [api-contract-testing](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/api-contract-testing/SKILL.md).

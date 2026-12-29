@@ -3,14 +3,7 @@ name: img2threejs
 description: Reconstruct an editable procedural Three.js model from one image with the single-image procedural entry. Also generate textured GLBs with Blender cleanup and host-model likeness review; Jev is optional.
 license: Apache-2.0
 version: 2.5.0
-source: "img2threejs/img2threejs/blob/d4a67955a83f4b8c9a2a4da02fe9443f13c560e4/SKILL.md"
-source_repo: "img2threejs/img2threejs"
-source_type: "community"
-date_added: "2026-12-25"
-license_source: "img2threejs/img2threejs/blob/d4a67955a83f4b8c9a2a4da02fe9443f13c560e4/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Ask the user before downloading toolchains or installing software, before any paid generation call, and before running any bundled script. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
 
 # img2threejs — Editable procedural models and textured GLBs
 
@@ -465,7 +458,7 @@ A blocked requested domain is not a generic run.
 
 ### The img2 harness
 
-The separate `img2` harness (img2threejs/img2) installs and
+The separate `img2` harness ([img2threejs/img2](https://github.com/img2threejs/img2)) installs and
 manages plugins. This skill names and vendors no domain logic and never writes a substitute for it.
 
 ```bash

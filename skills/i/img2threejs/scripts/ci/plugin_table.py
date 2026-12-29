@@ -47,7 +47,7 @@ def render(plugins):
         if p["access"] != "public":
             access = f"**{access} — authorized Git access required**"
         rows.append(
-            f"| [{cell(p['id'])}]({p['source']}) | {cell(p['description'])} "
+            f"| [{cell(p['id'])}](https://github.com/{p['source']}) | {cell(p['description'])} "
             f"| {access} | `img2 add {p['id']} --yes` |"
         )
     return "\n".join(rows)

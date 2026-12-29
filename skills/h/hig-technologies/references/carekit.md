@@ -151,7 +151,7 @@ In CareKit 2.0, CareKit UI provides three chart styles: bar, scatter, and line. 
 
 **If necessary, offset data to keep charts proportional.** It’s easy for very small data points to get lost or become unreadable in a chart that also contains very large data points. If the difference between data points is significant, find ways to offset or restructure the data so all data points are readable.
 
-For developer guidance, see [CareKit > Chart Interfaces](https://carekit-apple.github.io/CareKit/documentation/carekit/chart-interfaces). To learn about ResearchKit charts, see the ResearchKit GitHub project.
+For developer guidance, see [CareKit > Chart Interfaces](https://carekit-apple.github.io/CareKit/documentation/carekit/chart-interfaces). To learn about ResearchKit charts, see the [ResearchKit GitHub project](https://github.com/ResearchKit/ResearchKit).
 
 ### [Contact views](https://developer.apple.com/design/human-interface-guidelines/carekit#Contact-views)
 
@@ -214,7 +214,7 @@ Using SF Symbols in your app gives you:
 
 [HealthKit](https://developer.apple.com/documentation/HealthKit)
 
-ResearchKit GitHub project
+[ResearchKit GitHub project](https://github.com/ResearchKit/ResearchKit)
 
 #### [Videos](https://developer.apple.com/design/human-interface-guidelines/carekit#Videos)
 

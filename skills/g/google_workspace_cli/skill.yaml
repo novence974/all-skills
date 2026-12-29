@@ -1,5 +1,0 @@
-name: "google_workspace_cli"
-title: "Google Workspace Cli"
-description: "Offline audit of an exported Google Workspace config: 2SV, passwords, sharing, apps, admins, email DNS. Writes API auth setup guides Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

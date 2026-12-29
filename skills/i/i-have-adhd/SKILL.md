@@ -4,12 +4,12 @@ description: 'Shape output for ADHD readers: next action first, numbered steps, 
   state, no tangents, time estimates, visible wins. Toggle with /i-have-adhd.'
 category: productivity
 risk: safe
-source: ayghri/i-have-adhd
+source: https://github.com/ayghri/i-have-adhd
 source_repo: ayghri/i-have-adhd
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: ayghri/i-have-adhd/blob/main/LICENSE
+license_source: https://github.com/ayghri/i-have-adhd/blob/main/LICENSE
 compatibility: Portable output-style skill; no CLI, MCP server, or network access
   required.
 disable-model-invocation: true
@@ -17,9 +17,6 @@ metadata:
   tags: ADHD, Output Style, Productivity, Formatting
   category: productivity
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # i-have-adhd
 
@@ -170,4 +167,4 @@ If yes, send.
 /i-have-adhd Summarize the plan as numbered next actions with time estimates.
 ```
 
-> Adapted from ayghri/i-have-adhd (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.
+> Adapted from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.

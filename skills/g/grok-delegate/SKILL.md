@@ -4,12 +4,12 @@ description: Delegate coding tasks to the Grok Build CLI only when the user expl
   requests it, while the orchestrator retains review and landing responsibility.
 risk: critical
 category: agent-orchestration
-source: amElnagdy/delegate-skills
+source: https://github.com/amElnagdy/delegate-skills
 source_repo: amElnagdy/delegate-skills
 source_type: community
 date_added: '2026-08-26'
 license: MIT
-license_source: amElnagdy/delegate-skills/blob/master/LICENSE
+license_source: https://github.com/amElnagdy/delegate-skills/blob/master/LICENSE
 compatibility: Requires the `grok` CLI (Grok Build) installed and authenticated (`grok
   login`, or `XAI_API_KEY`; beta access needs an eligible xAI subscription), Node
   18+, and git. The orchestrating agent must be able to run shell commands and read
@@ -17,9 +17,6 @@ compatibility: Requires the `grok` CLI (Grok Build) installed and authenticated 
 metadata:
   version: 0.5.0
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Grok Delegate
 
 ## When to Use
@@ -176,10 +173,4 @@ is in [references/review-and-land.md](references/review-and-land.md).
 - Docs-only import — executable `scripts/relay.mjs` not included; see upstream for full runtime. Requires `grok` CLI, Node 18+, git.
 - Relay never commits — it only returns structured result JSON; you review and land the commit.
 
-> Adapted from amElnagdy/delegate-skills (MIT) — docs-only, runtime not bundled.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/relay.mjs` — executable script not bundled in this catalog entry.
+> Adapted from [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) (MIT) — docs-only, runtime not bundled.

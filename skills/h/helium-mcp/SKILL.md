@@ -10,12 +10,9 @@ author: connerlambden
 tags: [mcp, news, media-bias, stocks, options, finance, research]
 tools: [claude, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/68b3b4a8bbc6f56bd6c3fe34b06f2e4094302d65/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/68b3b4a8bbc6f56bd6c3fe34b06f2e4094302d65/LICENSE-CONTENT"
 license_attribution: "Guide submitted by connerlambden in PR #512. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Helium MCP
 
@@ -173,7 +170,7 @@ The assistant will call `get_bias_from_url` to return source-level and article-l
 ## Additional Resources
 
 - [Helium MCP Page](https://heliumtrades.com/mcp-page/)
-- GitHub Repository
+- [GitHub Repository](https://github.com/connerlambden/helium-mcp)
 - [MCP Protocol Specification](https://modelcontextprotocol.io/)
 
 ## Limitations

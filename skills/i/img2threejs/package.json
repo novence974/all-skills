@@ -38,10 +38,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+img2threejs/img2threejs.git"
+    "url": "git+https://github.com/img2threejs/img2threejs.git"
   },
   "bugs": {
-    "url": "img2threejs/img2threejs/issues"
+    "url": "https://github.com/img2threejs/img2threejs/issues"
   },
-  "homepage": "img2threejs/img2threejs#readme"
+  "homepage": "https://github.com/img2threejs/img2threejs#readme"
 }

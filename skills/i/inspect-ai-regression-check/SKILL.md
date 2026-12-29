@@ -3,18 +3,15 @@ name: inspect-ai-regression-check
 description: "Compare two saved Inspect AI evaluation logs against a planned roster. Find regressions hidden by unchanged accuracy, account for missing scores and optionally make a replay for review."
 category: development
 risk: safe
-source: hermes-labs-ai/eval-coverage-check
+source: https://github.com/hermes-labs-ai/eval-coverage-check
 source_repo: hermes-labs-ai/eval-coverage-check
 source_type: community
 license: MIT
-license_source: hermes-labs-ai/eval-coverage-check/blob/87d13e40a43172bef7fdd0d0f0c1fabad12dd151/LICENSE
+license_source: https://github.com/hermes-labs-ai/eval-coverage-check/blob/87d13e40a43172bef7fdd0d0f0c1fabad12dd151/LICENSE
 date_added: "2026-12-15"
 author: Hermes Labs
 tags: [inspect-ai, evaluation, regression-testing, missing-scores, model-comparison]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Inspect AI regression check
 
@@ -127,6 +124,6 @@ needed by the viewer.
 
 ## Sources and related skills
 
-Adapted from the MIT-licensed paired example
-and checker documentation.
+Adapted from the MIT-licensed [paired example](https://github.com/hermes-labs-ai/eval-coverage-check/blob/87d13e40a43172bef7fdd0d0f0c1fabad12dd151/examples/inspect.md)
+and [checker documentation](https://github.com/hermes-labs-ai/eval-coverage-check/blob/87d13e40a43172bef7fdd0d0f0c1fabad12dd151/README.md).
 See `agent-evaluation-reporting` for a broader evaluation report.

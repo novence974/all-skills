@@ -1,15 +1,7 @@
 ---
-name: "grpo-rlvr-training"
-description: "Train reasoning and verifiable-task behavior with GRPO and reinforcement learning from verifiable rewards (RLVR). Use when task success is algorithmically checkable (math, code, tool calls, structured output), when designing GRPO reward functions, or when a GRPO run diverges or reward-hacks."
+name: grpo-rlvr-training
+description: Train reasoning and verifiable-task behavior with GRPO and reinforcement learning from verifiable rewards (RLVR). Use when task success is algorithmically checkable (math, code, tool calls, structured output), when designing GRPO reward functions, or when a GRPO run diverges or reward-hacks.
 ---
-
-# Grpo Rlvr Training
-
-## Purpose
-
-Train reasoning and verifiable-task behavior with GRPO and reinforcement learning from verifiable rewards (RLVR). Use when task success is algorithmically checkable (math, code, tool calls, structured output), when designing GRPO reward functions, or when a GRPO run diverges or reward-hacks.
-
-## Method
 
 # GRPO & RLVR Training
 
@@ -211,13 +203,3 @@ code-checkable. On DGX Spark, defer to the
 `dgx-spark-ops` plugin's skills, when installed,
 for the memory/thermal remediation ladder this
 skill's memory table doesn't cover.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `grpo-rlvr-training` in plugin `llm-finetuning` of wshobson/agents (`plugins/llm-finetuning/skills/grpo-rlvr-training/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

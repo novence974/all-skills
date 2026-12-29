@@ -3,18 +3,15 @@ name: improve-ui
 description: Audit an existing interface against its own design evidence and write implementation plans for verified problems without editing product source.
 category: development
 risk: critical
-source: ibelick/skills/tree/aa3806d9817883d1c9d7a0a31d14d22d2da06571/skills/improve-ui
+source: https://github.com/ibelick/skills/tree/aa3806d9817883d1c9d7a0a31d14d22d2da06571/skills/improve-ui
 source_repo: ibelick/skills
 source_type: community
 license: MIT
-license_source: ibelick/skills/blob/aa3806d9817883d1c9d7a0a31d14d22d2da06571/LICENSE
+license_source: https://github.com/ibelick/skills/blob/aa3806d9817883d1c9d7a0a31d14d22d2da06571/LICENSE
 author: ibelick
 upstream_commit: aa3806d9817883d1c9d7a0a31d14d22d2da06571
 date_added: '2026-12-06'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Improve UI
 

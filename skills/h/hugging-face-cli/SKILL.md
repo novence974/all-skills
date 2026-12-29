@@ -2,16 +2,13 @@
 name: hugging-face-cli
 description: "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub."
 risk: critical
-source: huggingface/skills/tree/main/skills/hf-cli
+source: https://github.com/huggingface/skills/tree/main/skills/hf-cli
 source_repo: huggingface/skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: huggingface/skills/blob/main/LICENSE
+license_source: https://github.com/huggingface/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use
 
@@ -228,7 +225,7 @@ This generated command inventory describes a specific upstream version, not the 
 
 ## Mounting repos as local filesystems
 
-To mount Hub repositories or buckets as local filesystems — no download, no copy, no waiting — use `hf-mount`. Files are fetched on demand. GitHub: huggingface/hf-mount
+To mount Hub repositories or buckets as local filesystems — no download, no copy, no waiting — use `hf-mount`. Files are fetched on demand. GitHub: https://github.com/huggingface/hf-mount
 
 Install by downloading the installer script first, reviewing it, and then running it locally:
 `tmpdir="$(mktemp -d)" && curl -fsSL https://raw.githubusercontent.com/huggingface/hf-mount/main/install.sh -o "$tmpdir/hf-mount-install.sh" && less "$tmpdir/hf-mount-install.sh"`
@@ -260,9 +257,3 @@ Some command examples:
 - Do not treat generated examples as a substitute for environment-specific tests, security review, or user approval for destructive or costly actions.
 
 <!-- AAS adaptation: clarified the selection guidance for this skill. -->
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/code` — runtime or user-project path, created during use.

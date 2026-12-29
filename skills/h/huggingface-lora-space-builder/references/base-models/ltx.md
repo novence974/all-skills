@@ -10,7 +10,7 @@ Diffusers support varies across versions:
 |---------------------------|------------------------------------------|-----------------------------|
 | `Lightricks/LTX-Video` (0.9.x) | Yes — `LTXPipeline`, `LTXImageToVideoPipeline`, `LTXConditionPipeline` | Yes |
 | `Lightricks/LTX-2`        | Yes — `LTX2Pipeline` from `diffusers.pipelines.ltx2` | Yes (recent diffusers) |
-| `Lightricks/LTX-2.3`      | Partial — diffusers support is still limited overall, so the original `Lightricks/LTX-2.3` repo can still be used via the native path. Diffusers-converted variants exist at `dg845/LTX-2.3-Diffusers` and `dg845/LTX-2.3-Distilled-Diffusers`, supporting regular LoRAs via the standard pipelines, IC LoRAs via `LTX2InContextPipeline`, and HDR IC-LoRAs via `LTX2HDRPipeline` (PR #13572, merged 2026-05-15; needs `git+huggingface/diffusers`) | Yes on the diffusers variants — standard `load_lora_weights` + `set_adapters`. Native path still required for some configurations. |
+| `Lightricks/LTX-2.3`      | Partial — diffusers support is still limited overall, so the original `Lightricks/LTX-2.3` repo can still be used via the native path. Diffusers-converted variants exist at `dg845/LTX-2.3-Diffusers` and `dg845/LTX-2.3-Distilled-Diffusers`, supporting regular LoRAs via the standard pipelines, IC LoRAs via `LTX2InContextPipeline`, and HDR IC-LoRAs via `LTX2HDRPipeline` (PR #13572, merged 2026-05-15; needs `git+https://github.com/huggingface/diffusers`) | Yes on the diffusers variants — standard `load_lora_weights` + `set_adapters`. Native path still required for some configurations. |
 
 When in doubt about LTX-2.3, check the LoRA's model card for an example snippet. If it imports from `ltx_video` or a native module rather than `diffusers`, use the native path.
 
@@ -40,13 +40,13 @@ LTX pipelines need extras beyond the standard diffusers/transformers/peft set, b
 For LTX-2 and LTX-2.3, the latest diffusers from git is often required since pipeline classes (`LTX2Pipeline`, conditioning APIs) land before pip releases:
 
 ```
-git+huggingface/diffusers@<reviewed-full-commit-sha>
+git+https://github.com/huggingface/diffusers@<reviewed-full-commit-sha>
 ```
 
 For LTX-2.3 native path:
 
 ```
-git+Lightricks/LTX-Video.git@<reviewed-full-commit-sha>
+git+https://github.com/Lightricks/LTX-Video.git@<reviewed-full-commit-sha>
 ```
 
 If `from_pretrained` fails with class-not-found errors for a recent LTX variant, switch to git diffusers.
@@ -133,14 +133,14 @@ The native repo is a fallback when the diffusers path doesn't work, or for speci
 
 | Base model | Native repo | Package(s) / import | Pipeline classes |
 |---|---|---|---|
-| `LTX-Video` (0.9.x) | `Lightricks/LTX-Video` | `ltx_video` | `from ltx_video.pipelines import LTXPipeline` |
-| `LTX-2`, `LTX-2.3` | `Lightricks/LTX-2` | `ltx-core` + `ltx-pipelines` (editable) | `ltx_pipelines.ic_lora.ICLoraPipeline`, `TI2VidOneStagePipeline`, … |
+| `LTX-Video` (0.9.x) | `github.com/Lightricks/LTX-Video` | `ltx_video` | `from ltx_video.pipelines import LTXPipeline` |
+| `LTX-2`, `LTX-2.3` | `github.com/Lightricks/LTX-2` | `ltx-core` + `ltx-pipelines` (editable) | `ltx_pipelines.ic_lora.ICLoraPipeline`, `TI2VidOneStagePipeline`, … |
 
 For the 0.9.x series the pattern looks like:
 
 ```bash
 # in requirements.txt
-git+Lightricks/LTX-Video.git@<reviewed-full-commit-sha>
+git+https://github.com/Lightricks/LTX-Video.git@<reviewed-full-commit-sha>
 ```
 
 ```python
@@ -201,8 +201,8 @@ Set `@spaces.GPU(duration=...)` to comfortably exceed expected generation time.
 
 ## Things to watch
 
-- **Latest pipelines often need git diffusers.** Pin to `git+huggingface/diffusers` in `requirements.txt` for any LTX variant released in the last few weeks.
-- **`git+diffusers` is a moving target — verify LTX2 output quality.** Bare `@main` inherits whatever's there. The LTX2 text connector carried a token-reversal regression (PR #13564) that scrambled prompt tokens/registers — degrading prompt adherence and fine detail (e.g. garbled on-screen text), worst on short prompts — until **PR #13931 (merged 2026-06-19)** fixed it. If LTX2 output looks weak or garbled, confirm the installed diffusers commit is **at or past #13931**, and prefer pinning to a known-good commit (`git+huggingface/diffusers@<sha>`) over bare `@main` for reproducibility.
+- **Latest pipelines often need git diffusers.** Pin to `git+https://github.com/huggingface/diffusers` in `requirements.txt` for any LTX variant released in the last few weeks.
+- **`git+diffusers` is a moving target — verify LTX2 output quality.** Bare `@main` inherits whatever's there. The LTX2 text connector carried a token-reversal regression (PR #13564) that scrambled prompt tokens/registers — degrading prompt adherence and fine detail (e.g. garbled on-screen text), worst on short prompts — until **PR #13931 (merged 2026-06-19)** fixed it. If LTX2 output looks weak or garbled, confirm the installed diffusers commit is **at or past #13931**, and prefer pinning to a known-good commit (`git+https://github.com/huggingface/diffusers@<sha>`) over bare `@main` for reproducibility.
 - **Don't `torch.compile`.** LTX is fast enough on ZeroGPU without it; compile is incompatible anyway.
 - **`enable_vae_tiling()` for higher resolutions.** LTX VAE memory grows with resolution; enable tiling for outputs above 768px on either axis.
 - **Negative prompts matter more than for image models.** Don't ship with an empty negative_prompt unless the LoRA's model card says so.

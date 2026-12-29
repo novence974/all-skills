@@ -1,10 +1,10 @@
 # Upstream helpers for hyperexecute-skill
 
-The files listed below were recovered from LambdaTest/agent-skills at commit `992638bccbc311f42c0bd8b2b3387a0d1ce6288d`. The repository ID is `1159911288`.
+The files listed below were recovered from [LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) at commit `992638bccbc311f42c0bd8b2b3387a0d1ce6288d`. The repository ID is `1159911288`.
 
 They retain the upstream **MIT** license reproduced in [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt). This notice applies to the listed support files; it does not replace the license metadata of other catalog files. Preserve the upstream license and this attribution when redistributing them.
 
-License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: LambdaTest/agent-skills/blob/992638bccbc311f42c0bd8b2b3387a0d1ce6288d/LICENSE
+License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: https://github.com/LambdaTest/agent-skills/blob/992638bccbc311f42c0bd8b2b3387a0d1ce6288d/LICENSE
 
 | Local file | Original upstream path | Original Git blob SHA | Import changes |
 | --- | --- | --- | --- |

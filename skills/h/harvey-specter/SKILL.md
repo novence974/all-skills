@@ -3,7 +3,7 @@ name: harvey-specter
 description: "Prepare negotiations, difficult conversations, and leadership replies with evidence, clear boundaries, relationship-aware tone, and Harvey Specter-inspired composure."
 category: business
 risk: none
-source: YannisKiefer/harvey-specter/tree/372bac9104d7511d8cf64a9bd10d9e7de461af0e/skills/harvey-specter
+source: https://github.com/YannisKiefer/harvey-specter/tree/372bac9104d7511d8cf64a9bd10d9e7de461af0e/skills/harvey-specter
 source_repo: YannisKiefer/harvey-specter
 source_type: community
 license: MIT
@@ -12,9 +12,6 @@ date_added: "2026-10-29"
 author: YannisKiefer
 tags: [negotiation, communication, leadership, decision-making]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SPECTER
 
@@ -86,7 +83,7 @@ For legal, financial, medical, or safety-critical decisions, verify current fact
 
 Before delivering, check: Is it true? Does it advance the actual goal? Does the firmness fit the person? Are the numbers right? Can the user act on it? Remove any line whose only job is to sound powerful.
 
-See [playbook.md](references/playbook.md) for worked original examples when a situation needs more detail. The skill works without running code. The separate upstream RL experiment evaluates structured move selection, not writing quality; it is optional and not bundled here.
+See [playbook.md](references/playbook.md) for worked original examples when a situation needs more detail. The skill works without running code. The separate [upstream RL experiment](https://github.com/YannisKiefer/harvey-specter/tree/372bac9104d7511d8cf64a9bd10d9e7de461af0e) evaluates structured move selection, not writing quality; it is optional and not bundled here.
 
 ## Examples
 
@@ -118,6 +115,6 @@ Default behavior is text reasoning and drafting from supplied facts. Treat priva
 
 ## Sources and related skills
 
-Adapted from YannisKiefer/harvey-specter at 372bac9104d7511d8cf64a9bd10d9e7de461af0e. The original MIT notice is retained in [LICENSE](LICENSE). This copy adds repository-required metadata, explicit triggers, an entrypoint example, limitations, and these source boundaries; the two original references are retained unchanged. The project author is submitting their own work with AI assistance. This is independent of Suits and its rights holders.
+Adapted from [YannisKiefer/harvey-specter at 372bac9104d7511d8cf64a9bd10d9e7de461af0e](https://github.com/YannisKiefer/harvey-specter/tree/372bac9104d7511d8cf64a9bd10d9e7de461af0e/skills/harvey-specter). The original MIT notice is retained in [LICENSE](LICENSE). This copy adds repository-required metadata, explicit triggers, an entrypoint example, limitations, and these source boundaries; the two original references are retained unchanged. The project author is submitting their own work with AI assistance. This is independent of Suits and its rights holders.
 
-Related catalog skills: sales-enablement creates sales collateral; internal-communication and mentorship-program concern structured operational records. This skill instead selects and drafts the immediate conversational move.
+Related catalog skills: [sales-enablement](https://github.com/sickn33/agentic-awesome-skills/blob/753c5f7bb64650b7d3ac0ab84d9b24892d7aed8b/skills/sales-enablement/SKILL.md) creates sales collateral; [internal-communication](https://github.com/sickn33/agentic-awesome-skills/blob/753c5f7bb64650b7d3ac0ab84d9b24892d7aed8b/skills/internal-communication/SKILL.md) and [mentorship-program](https://github.com/sickn33/agentic-awesome-skills/blob/753c5f7bb64650b7d3ac0ab84d9b24892d7aed8b/skills/mentorship-program/SKILL.md) concern structured operational records. This skill instead selects and drafts the immediate conversational move.

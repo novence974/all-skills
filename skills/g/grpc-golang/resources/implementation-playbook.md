@@ -16,7 +16,7 @@ This file contains detailed patterns, checklists, and code samples referenced by
 ```proto
 syntax = "proto3";
 package api.v1;
-option go_package = "org/repo/gen/api/v1;apiv1";
+option go_package = "github.com/org/repo/gen/api/v1;apiv1";
 
 import "google/protobuf/timestamp.proto";
 
@@ -72,7 +72,7 @@ message UserEvent {
 
 - **Toolchain**: Use `google.golang.org/protobuf/cmd/protoc-gen-go` and `protoc-gen-go-grpc`.
 - **Management**: Use `buf.gen.yaml` to manage plugin versions and generation parameters.
-- **Compatibility**: Ensure plugins use Protobuf Go v2 API (`google.golang.org/protobuf`). Do not mix with the deprecated v1 API (`golang/protobuf`).
+- **Compatibility**: Ensure plugins use Protobuf Go v2 API (`google.golang.org/protobuf`). Do not mix with the deprecated v1 API (`github.com/golang/protobuf`).
 
 ### buf.gen.yaml Example
 
@@ -113,7 +113,7 @@ import (
 	healthpb "google.golang.org/grpc/health/grpc_health_v1"
 	"google.golang.org/grpc/keepalive"
 
-	apiv1 "org/repo/gen/api/v1"
+	apiv1 "github.com/org/repo/gen/api/v1"
 )
 
 func main() {
@@ -278,7 +278,7 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials"
 
-	apiv1 "org/repo/gen/api/v1"
+	apiv1 "github.com/org/repo/gen/api/v1"
 )
 
 // Initialize once at startup; reuse across the application lifetime.
@@ -385,7 +385,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/test/bufconn"
 
-	apiv1 "org/repo/gen/api/v1"
+	apiv1 "github.com/org/repo/gen/api/v1"
 )
 
 func TestListUsers(t *testing.T) {

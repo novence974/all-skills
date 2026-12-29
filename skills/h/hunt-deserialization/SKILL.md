@@ -3,21 +3,18 @@ name: hunt-deserialization
 description: Hunt Insecure Deserialization
 category: security
 risk: offensive
-source: elementalsouls/Claude-BugHunter
+source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: elementalsouls/Claude-BugHunter/blob/main/LICENSE
+license_source: https://github.com/elementalsouls/Claude-BugHunter/blob/main/LICENSE
 compatibility: Requires explicit written authorization for a target scope plus the
   relevant testing tools for this technique. Docs-only; helper scripts and commands
   not bundled.
 sources: hackerone_public
 report_count: 22
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -193,7 +190,7 @@ grep -r "Marshal.load\|Marshal.restore" --include="*.rb" .
 interactsh-client -v -n 5
 
 # JNDI exploit kit
-git clone pimps/JNDI-Exploit-Kit
+git clone https://github.com/pimps/JNDI-Exploit-Kit
 ```
 
 ---
@@ -223,6 +220,6 @@ git clone pimps/JNDI-Exploit-Kit
 cat scope.txt  # target list from the authorized engagement brief
 ```
 
-> Adapted from elementalsouls/Claude-BugHunter (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
+> Adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
 
 The direct binary-body example sends serialized bytes; base64 is only correct when the target explicitly decodes it. The Python example prints base64 but does not create `payload.pkl`; do not send a nonexistent/different artifact. JNDI lookup is not automatically class loading/RCE on patched JVMs. Keep tests bounded, use a unique controlled callback, do not read secrets/escalate privileges/write persistent files, and stop at the authorized proof. Review/pin any external kit before use. See [PHP implemented metadata change](https://wiki.php.net/rfc/phar_stop_autoloading_metadata).

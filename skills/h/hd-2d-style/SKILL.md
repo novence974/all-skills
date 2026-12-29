@@ -3,7 +3,7 @@ name: hd-2d-style
 description: HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -21,7 +21,3 @@ Pixel actors. 3D stage. Tilted theatrical camera. Creamy DoF.
 3. Strong DoF / god rays
 4. Ortho-leaning perspective
 5. Warm theatrical keys
-
-
----
-Source: arjun988/blender-skills (skill `hd-2d-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

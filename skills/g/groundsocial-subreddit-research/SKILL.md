@@ -11,12 +11,9 @@ author: shivanshmehendiratta
 tags: [reddit, subreddit, market-research, community, pain-points, social-listening, api]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: "shivanshmehendiratta/groundsocial-skills/blob/1c677afe23eaf1c2413cce02ca83bda5c74457ff/LICENSE"
-upstream: "shivanshmehendiratta/groundsocial-skills/tree/1c677afe23eaf1c2413cce02ca83bda5c74457ff/skills/subreddit-research"
+license_source: "https://github.com/shivanshmehendiratta/groundsocial-skills/blob/1c677afe23eaf1c2413cce02ca83bda5c74457ff/LICENSE"
+upstream: "https://github.com/shivanshmehendiratta/groundsocial-skills/tree/1c677afe23eaf1c2413cce02ca83bda5c74457ff/skills/subreddit-research"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Groundsocial Subreddit Research
 
@@ -109,6 +106,6 @@ Read-only. Query text goes to Groundsocial, which fetches public Reddit pages. T
 
 ## Sources and related skills
 
-- Upstream: shivanshmehendiratta/groundsocial-skills (MIT), pinned at `1c677afe`
+- Upstream: https://github.com/shivanshmehendiratta/groundsocial-skills (MIT), pinned at `1c677afe`
 - API reference: https://groundsocial.dev/docs/api/reddit-search-subreddits
 - Related: `apify-reddit-scraper`, `reddit-serp`, `reddit-automation`

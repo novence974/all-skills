@@ -1,5 +1,0 @@
-name: "guidelines-advisor"
-title: "Secure Contract Guidelines Advisor"
-description: "Apply chain-specific secure-development guidelines while writing or reviewing smart contracts."
-category: "Security"
-include_in_prompt: false

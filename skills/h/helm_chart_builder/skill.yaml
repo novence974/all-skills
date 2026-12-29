@@ -1,5 +1,0 @@
-name: "helm_chart_builder"
-title: "Helm Chart Builder"
-description: "Review an existing Helm chart and its values files: metadata, structure, dependency pinning, resources, security context, image tags, probes and plaintext secrets Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

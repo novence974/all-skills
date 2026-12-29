@@ -3,19 +3,16 @@ name: ikea-style-manual
 description: "Create a printable IKEA-style visual booklet from an approved how-to using offline HTML, inline SVG, large step numbers and paired correct and incorrect examples."
 category: design
 risk: safe
-source: Vic-Chen-160/ikea-style-manual/blob/975c91e8048922bd18248663080a806722f44d23/skills/ikea-style-manual/SKILL.md
+source: https://github.com/Vic-Chen-160/ikea-style-manual/blob/975c91e8048922bd18248663080a806722f44d23/skills/ikea-style-manual/SKILL.md
 source_repo: Vic-Chen-160/ikea-style-manual
 source_type: community
 upstream_commit: 975c91e8048922bd18248663080a806722f44d23
 author: Vic-Chen-160
 license: MIT
-license_source: Vic-Chen-160/ikea-style-manual/blob/975c91e8048922bd18248663080a806722f44d23/LICENSE
+license_source: https://github.com/Vic-Chen-160/ikea-style-manual/blob/975c91e8048922bd18248663080a806722f44d23/LICENSE
 date_added: "2026-12-20"
 tags: [illustration, html, svg, manuals]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # IKEA-Style Manual
 
@@ -154,9 +151,3 @@ This bundle includes the template and screenshot helper. The separate examples a
 > Turn an approved three-step printer setup into an offline illustrated booklet for a new colleague.
 
 Show the printer and cable inventory, then one action per panel. Include a close-up of the correct port and a final test page. Check that the port and plug remain distinguishable on a phone and on paper.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `prompts/commands` — runtime or user-project path, created during use.

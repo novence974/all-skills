@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [icalendar, ics, rfc5545, recurrence, rrule, timezone, dst, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/f786543b13a991e341b33f7a2b7361bcd122f4df/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/f786543b13a991e341b33f7a2b7361bcd122f4df/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2673. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # iCalendar Recurrence Audit
 
@@ -93,4 +90,4 @@ Expected result: Spring-forward shifts UTC from 14:00:00Z (EST -05:00) to 13:00:
 
 - [RFC 5545 — Internet Calendaring and Scheduling Core Object Specification (iCalendar)](https://www.rfc-editor.org/rfc/rfc5545.html)
 - [recurring-ical-events documentation](https://recurring-ical-events.readthedocs.io/)
-- Related skills: outlook-calendar-automation, google-calendar-automation, team-calendar.
+- Related skills: [outlook-calendar-automation](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/outlook-calendar-automation/SKILL.md), [google-calendar-automation](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/google-calendar-automation/SKILL.md), [team-calendar](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/team-calendar/SKILL.md).

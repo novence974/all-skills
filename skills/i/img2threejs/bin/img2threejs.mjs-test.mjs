@@ -35,7 +35,7 @@ for (const version of ['1.5.2', '2.0.0-beta.2', '2.0.0-beta.10', '2.0.0', '2.1.0
 const tools = path.join(root, 'tools')
 fs.mkdirSync(tools)
 // Only redirect the remote URL; fetch, checkout, SHA and status use the real Git binary.
-fs.writeFileSync(path.join(tools, 'git'), `#!${process.execPath}\nimport { spawnSync } from 'node:child_process';\nconst args = process.argv.slice(2).map(a => a === 'img2threejs/img2threejs.git' ? process.env.FIXTURE_REPO : a);\nconst result = spawnSync(process.env.REAL_GIT, args, {stdio:'inherit'});\nprocess.exit(result.status ?? 1);\n`, { mode: 0o755 })
+fs.writeFileSync(path.join(tools, 'git'), `#!${process.execPath}\nimport { spawnSync } from 'node:child_process';\nconst args = process.argv.slice(2).map(a => a === 'https://github.com/img2threejs/img2threejs.git' ? process.env.FIXTURE_REPO : a);\nconst result = spawnSync(process.env.REAL_GIT, args, {stdio:'inherit'});\nprocess.exit(result.status ?? 1);\n`, { mode: 0o755 })
 // Extensionless executables default to CommonJS outside a package.
 fs.writeFileSync(path.join(tools, 'package.json'), '{"type":"module"}')
 // The release server runs in its own process because the CLI is run with spawnSync.
@@ -50,7 +50,7 @@ const server = http.createServer((req, res) => {
   if (kind === 'status') res.writeHead(Number(value))
   else if (kind === 'none') res.writeHead(302)
   else if (kind === 'malformed') res.writeHead(302, { location: 'http://[bad' })
-  else res.writeHead(Number(code || 302), { location: 'img2threejs/img2threejs/releases/tag/' + value })
+  else res.writeHead(Number(code || 302), { location: 'https://github.com/img2threejs/img2threejs/releases/tag/' + value })
   res.end()
 })
 server.listen(0, '127.0.0.1', () => console.log(server.address().port))
@@ -211,7 +211,7 @@ test('an unmanaged link to a skill checkout names both ways forward', () => {
   const checkout = path.join(dir, 'workspace-checkout')
   fs.mkdirSync(checkout)
   execFileSync(realGit, ['init', '--quiet', checkout], { env: gitEnv })
-  execFileSync(realGit, ['-C', checkout, 'remote', 'add', 'origin', 'img2threejs/img2threejs.git'], { env: gitEnv })
+  execFileSync(realGit, ['-C', checkout, 'remote', 'add', 'origin', 'git@github.com:img2threejs/img2threejs.git'], { env: gitEnv })
   fs.mkdirSync(skills(dir), { recursive: true })
   const link = path.join(skills(dir), 'img2threejs')
   fs.symlinkSync(checkout, link)

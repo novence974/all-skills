@@ -2,16 +2,13 @@
 name: hugging-face-papers
 description: "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page."
 risk: critical
-source: huggingface/skills/tree/main/skills/huggingface-papers
+source: https://github.com/huggingface/skills/tree/main/skills/huggingface-papers
 source_repo: huggingface/skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: huggingface/skills/blob/main/LICENSE
+license_source: https://github.com/huggingface/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Hugging Face Paper Pages
 
@@ -216,7 +213,7 @@ curl "https://huggingface.co/api/papers/{PAPER_OBJECT_ID}/links" \
   --header "Authorization: Bearer $HF_TOKEN" \
   --data '{
     "projectPage": "https://example.com",
-    "githubRepo": "org/repo",
+    "githubRepo": "https://github.com/org/repo",
     "organizationId": "{ORGANIZATION_ID}"
   }'
 ```

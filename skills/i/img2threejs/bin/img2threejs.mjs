@@ -8,11 +8,11 @@ import os from 'node:os'
 import path from 'node:path'
 
 const SKILL_REPO = 'img2threejs/img2threejs'
-const SKILL_URL = `${SKILL_REPO}.git`
+const SKILL_URL = `https://github.com/${SKILL_REPO}.git`
 // Without --ref, install the latest GitHub Release: it exists only after the governed tag
 // workflow passes, unlike a raw tag. The env override is a test hook.
 const RELEASES_LATEST = process.env.IMG2THREEJS_RELEASES_LATEST_URL ||
-  `${SKILL_REPO}/releases/latest`
+  `https://github.com/${SKILL_REPO}/releases/latest`
 const STABLE_TAG_RE = /^v(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/
 
 const HOSTS = {
@@ -125,7 +125,7 @@ async function resolveLatestRelease() {
     res = await fetch(RELEASES_LATEST, { method: 'HEAD', redirect: 'manual', signal: AbortSignal.timeout(30_000) })
   } catch (err) {
     die(EXIT.FAIL, `cannot resolve the latest release from ${RELEASES_LATEST}: ${err.cause?.message || err.message}`,
-      'check network access to ; behind HTTPS_PROXY this lookup cannot pass the proxy, so pass --ref <tag>')
+      'check network access to github.com; behind HTTPS_PROXY this lookup cannot pass the proxy, so pass --ref <tag>')
   }
   const location = res.headers.get('location')
   let tag

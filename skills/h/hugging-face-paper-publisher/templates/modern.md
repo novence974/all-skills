@@ -253,7 +253,7 @@ Our results demonstrate [key finding], opening new directions for [future work].
 
 ### Code & Data
 
-- **Code**: [username/repo](#)
+- **Code**: [github.com/username/repo](#)
 - **Models**: [huggingface.co/username/model](#)
 - **Datasets**: [huggingface.co/datasets/username/dataset](#)
 - **Demo**: [huggingface.co/spaces/username/demo](#)

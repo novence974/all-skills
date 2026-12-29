@@ -2,15 +2,12 @@
 name: hierarchical-agent-memory
 description: "Scoped CLAUDE.md memory system that reduces context token spend. Creates directory-level context files, tracks savings via dashboard, and routes agents to the right sub-context."
 risk: safe
-source: "kromahlusenii-ops/ham"
+source: "https://github.com/kromahlusenii-ops/ham"
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/cf154a555031e4a3e851afb731ff30899b45a334/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/cf154a555031e4a3e851afb731ff30899b45a334/LICENSE"
 license_attribution: "Guide submitted by kromahlusenii-ops in PR #160. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Hierarchical Agent Memory (HAM)
 

@@ -1,14 +1,14 @@
 # Installing and using plugins
 
 Domain knowledge does not live in this checkout. It lives in **plugins**, installed and managed by
-the `img2` harness. This page is the pipeline-facing view:
+the [`img2` harness](https://github.com/img2threejs/img2). This page is the pipeline-facing view:
 what a run sees, how a plugin's declarations reach this pipeline's checklist, and what to check when
 a profile you expect is missing.
 
 The normative rules for plugins themselves are the harness repo's
-`docs/PLUGIN_CONTRACT.md` —
+[`docs/PLUGIN_CONTRACT.md`](https://github.com/img2threejs/img2/blob/main/docs/PLUGIN_CONTRACT.md) —
 where anything here disagrees with it, that file wins. To *write* a plugin, start from its
-`docs/WRITING_A_PLUGIN.md`.
+[`docs/WRITING_A_PLUGIN.md`](https://github.com/img2threejs/img2/blob/main/docs/WRITING_A_PLUGIN.md).
 
 ## Three layers, and why they do not couple
 

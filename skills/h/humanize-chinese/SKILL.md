@@ -13,12 +13,9 @@ tags:
   - style-transfer
 date_added: "2026-04-03"
 license: MIT
-license_source: "yukinotech/humanize-chinese/blob/efdefaa0ead85cfde3fe36450a06cbe995792bda/README.md"
+license_source: "https://github.com/yukinotech/humanize-chinese/blob/efdefaa0ead85cfde3fe36450a06cbe995792bda/README.md"
 license_attribution: "The original guide credits the voidborne-d/humanize-chinese CLI workflow. The linked fork preserves its MIT declaration. AAS explanatory text and external tools have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Humanize Chinese
 
@@ -156,12 +153,3 @@ Adapted from the `voidborne-d/humanize-chinese` project and its CLI/script workf
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/academic_cn.py` — executable script not bundled in this catalog entry.
-- `scripts/compare_cn.py` — executable script not bundled in this catalog entry.
-- `scripts/detect_cn.py` — executable script not bundled in this catalog entry.
-- `scripts/style_cn.py` — executable script not bundled in this catalog entry.

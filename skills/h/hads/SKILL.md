@@ -1,15 +1,7 @@
 ---
-name: "hads"
-description: "Use when writing technical documentation that needs to be readable by both humans and AI models, converting existing docs to HADS format, validating a HADS document, or optimizing documentation for token-efficient AI consumption."
+name: hads
+description: Use when writing technical documentation that needs to be readable by both humans and AI models, converting existing docs to HADS format, validating a HADS document, or optimizing documentation for token-efficient AI consumption.
 ---
-
-# Hads
-
-## Purpose
-
-Use when writing technical documentation that needs to be readable by both humans and AI models, converting existing docs to HADS format, validating a HADS document, or optimizing documentation for token-efficient AI consumption.
-
-## Method
 
 # HADS Claude Skill
 **Version 1.0.0** · Human-AI Document Standard · 2026 · HADS 1.0.0
@@ -195,13 +187,3 @@ Read `[SPEC]` and `[BUG]` blocks for authoritative facts.
 Read `[NOTE]` only if additional context is needed.
 `[?]` blocks are unverified.
 ```
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `hads` in plugin `documentation-standards` of wshobson/agents (`plugins/documentation-standards/skills/hads/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

@@ -1,5 +1,0 @@
-name: "improve_codebase_architecture"
-title: "Codebase Architecture Refactoring"
-description: "Modernize repository structure, decouple circular dependencies, and enforce domain boundary hygiene. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

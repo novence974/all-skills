@@ -1,16 +1,14 @@
 ---
 name: hig-components-system
 description: 'Apple HIG guidance for system experience components: widgets, live activities, notifications, complications, home screen quick actions, top shelf, watch faces, app clips, and app shortcuts.'
-risk: safe
-source: community
-date_added: '2026-02-27'
 license: MIT
-license_source: "raintree-technology/hig-doctor/blob/16fcffa2e8c1c41346a004fae0f7765c96bb7be1/LICENSE"
-license_attribution: "Adapted for AAS from raintree-technology/hig-doctor (.agents/skills/hig-components-system/SKILL.md). Apple HIG reference material is excluded from MIT. See LICENSE."
+metadata:
+  aas-risk: safe
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/raintree-technology/hig-doctor/blob/16fcffa2e8c1c41346a004fae0f7765c96bb7be1/LICENSE
+  aas-license-attribution: Adapted for AAS from raintree-technology/hig-doctor (.agents/skills/hig-components-system/SKILL.md). Apple HIG reference material is excluded from MIT. See LICENSE.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Apple HIG: System Experiences
 

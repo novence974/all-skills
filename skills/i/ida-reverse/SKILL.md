@@ -2,16 +2,13 @@
 name: ida-reverse
 description: "Reverse engineer binaries with IDA Pro: decompilation, disassembly, data-flow tracking, cross-references, and IDA MCP automation for deep static analysis of PE/ELF/Mach-O targets."
 risk: critical
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -374,7 +371,7 @@ idapro_rename(batch={"func": [{"addr": "函数地址", "name": "有意义的名�
 setx IDADIR "<你的IDA安装目录>"
 
 # 2. 从 GitHub 安装 ida-pro-mcp（PyPI 上的 ida-mcp 是另一个项目，不要装错！）
-pip install git+mrexodia/ida-pro-mcp.git
+pip install git+https://github.com/mrexodia/ida-pro-mcp.git
 
 # 3. 安装 IDA 插件（选择 Streamable HTTP + Global + 全选客户端）
 ida-pro-mcp --install
@@ -418,11 +415,4 @@ ida-pro-mcp --config
 - Commercial license required; MCP automation adds setup overhead.
 - Heavily obfuscated targets still demand manual deobfuscation work.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/install-autostart.ps1` — executable script not bundled in this catalog entry.
-- `scripts/start.ps1` — executable script not bundled in this catalog entry.
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).

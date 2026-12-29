@@ -9,12 +9,9 @@ date_added: "2026-11-16"
 author: josselinlbe
 tags: [mcp, media, video, audio, metadata, async-jobs]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/15bd773b039243443808eb295eaa7ae6ba2e0215/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/15bd773b039243443808eb295eaa7ae6ba2e0215/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2365. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # HuntAPI MCP
 
@@ -53,7 +50,7 @@ with Streamable HTTP, and the user's API key in an `x-api-key` header. Keys are
 issued in the [HuntAPI dashboard](https://app.huntapi.com). The same server is
 also published as the `@huntapi/mcp` npm package for stdio; it reads the key
 from the `HUNTAPI_API_KEY` environment variable. See the
-server README for client examples.
+[server README](https://github.com/huntapi/huntapi-mcp) for client examples.
 
 Client configuration formats differ. Get the user's approval before you change
 their agent configuration. Reference the key through the host's environment or
@@ -193,5 +190,5 @@ workflow does not run downloaded content or change local files.
 ## Additional Resources
 
 - [HuntAPI](https://www.huntapi.com)
-- HuntAPI MCP server source
+- [HuntAPI MCP server source](https://github.com/huntapi/huntapi-mcp)
 - [`@huntapi/mcp` on npm](https://www.npmjs.com/package/@huntapi/mcp)

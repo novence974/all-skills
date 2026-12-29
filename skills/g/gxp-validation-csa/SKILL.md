@@ -3,18 +3,15 @@ name: gxp-validation-csa
 description: Plan risk-based FDA Computer Software Assurance (CSA), GAMP 5 (2nd Ed.), 21 CFR Part 11, and EU GMP Annex 11 validation strategies with traceable testing requirements and audit-ready checklists.
 category: general
 risk: safe
-source: opvia/gxp-agent-skills
+source: https://github.com/opvia/gxp-agent-skills
 source_repo: opvia/gxp-agent-skills
 source_type: official
 license: MIT
-license_source: opvia/gxp-agent-skills/blob/92235558ad64555d774d2fc77086982229d83c8e/LICENSE
+license_source: https://github.com/opvia/gxp-agent-skills/blob/92235558ad64555d774d2fc77086982229d83c8e/LICENSE
 date_added: '2026-12-10'
 author: opvia
 tags: [fda-csa, gamp-5, part-11, annex-11, csv, gxp, validation, pharma]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # GxP Computer Software Assurance (CSA) & Part 11 Validation
 
@@ -64,7 +61,7 @@ Expected result: Separates the high-risk potency calculation formula and out-of-
 ## Limitations
 
 - Provides validation planning structure and public regulatory clause lookup only; it cannot execute formal IQ/OQ/PQ test runs, sign electronic validation approvals, or audit proprietary vendor source code.
-- Live clause and template lookups depend on read-only access to `https://seal.run/api/mcp` or offline CC0 clause copies in `opvia/fda-gxp-datasets`. If offline, state that live lookups were not run.
+- Live clause and template lookups depend on read-only access to `https://seal.run/api/mcp` or offline CC0 clause copies in `https://github.com/opvia/fda-gxp-datasets`. If offline, state that live lookups were not run.
 
 ## Safety and side effects
 
@@ -73,11 +70,11 @@ Expected result: Separates the high-risk potency calculation formula and out-of-
 
 ## Sources and related skills
 
-- Upstream skill repository (pinned commit `92235558ad64555d774d2fc77086982229d83c8e`, MIT): opvia/gxp-agent-skills
+- Upstream skill repository (pinned commit `92235558ad64555d774d2fc77086982229d83c8e`, MIT): https://github.com/opvia/gxp-agent-skills
 - Interactive FDA CSA Risk & Test Plan Generator: https://seal.run/tools/csa
 - 21 CFR Part 11 & EU Annex 11 Readiness Checklist: https://seal.run/tools/part-11-readiness
 - GAMP 5 (2nd Ed.) Software Category Classifier: https://seal.run/tools/gamp-category
 - Free GxP Validation & Quality Templates: https://seal.run/tools/templates
 - Paperless Validation, CSA Comparison & Working Records: https://seal.run/validation · https://seal.run/kneat-replacement · https://seal.run/records
-- Seal GxP zero-auth MCP server (`io.github.opvia/seal-gxp`): https://seal.run/agents · opvia/seal-gxp-mcp
-- Open CC0 Regulatory Datasets: opvia/fda-gxp-datasets
+- Seal GxP zero-auth MCP server (`io.github.opvia/seal-gxp`): https://seal.run/agents · https://github.com/opvia/seal-gxp-mcp
+- Open CC0 Regulatory Datasets: https://github.com/opvia/fda-gxp-datasets

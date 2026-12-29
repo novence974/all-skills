@@ -3,24 +3,21 @@ name: hermes-rubric-assessment-gate
 description: Gate saved Hermes Rubric 1.2.3 assessments offline on evidence coverage and a caller-defined score threshold, with JUnit output for CI.
 category: development
 risk: safe
-source: hermes-labs-ai/hermes-rubric
+source: https://github.com/hermes-labs-ai/hermes-rubric
 source_repo: hermes-labs-ai/hermes-rubric
 source_type: community
 license: Apache-2.0
-license_source: hermes-labs-ai/hermes-rubric/blob/7e76838657e4bafe0d5b35928eb7ae85e3c0abc7/LICENSE
+license_source: https://github.com/hermes-labs-ai/hermes-rubric/blob/7e76838657e4bafe0d5b35928eb7ae85e3c0abc7/LICENSE
 date_added: '2026-12-11'
 author: Hermes Labs
 tags: [agent-evaluation, evidence-coverage, junit, ci]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Hermes Rubric assessment gate
 
 ## Overview
 
-Use an existing Hermes Rubric 1.2.3 assessment JSON to decide whether a CI check should pass, fail on score, hold for wider inspection, or report an input error. The synthetic partial assessment scores 9/10 after inspecting 29 of 77 bytes. At the example minimum of 8, the gate holds that result for wider inspection.
+Use an existing Hermes Rubric 1.2.3 assessment JSON to decide whether a CI check should pass, fail on score, hold for wider inspection, or report an input error. The [synthetic partial assessment](https://github.com/hermes-labs-ai/hermes-rubric/blob/87254a798a7fe7737b2094952509cfe7ad1cc716/examples/junit/examples/partial.md) scores 9/10 after inspecting 29 of 77 bytes. At the example minimum of 8, the gate holds that result for wider inspection.
 
 ## When to Use
 
@@ -29,7 +26,7 @@ Use an existing Hermes Rubric 1.2.3 assessment JSON to decide whether a CI check
 
 ## Prerequisites
 
-Use Python 3.10 or later and a reviewed copy of the pinned source in a temporary directory. Obtain approval before downloading if you need a copy. The replay uses only Python's standard library. It reads saved JSON and writes JUnit XML without network access, model calls, or provider credentials. The pinned exporter and action require assessment schema `1.0`, receipt schema `1.1` and `receipt.tool_version` of `hermes-rubric 1.2.3`. Other producer versions, including 1.3.0, produce an input error. Keep the original receipt intact.
+Use Python 3.10 or later and a reviewed copy of the [pinned source](https://github.com/hermes-labs-ai/hermes-rubric/tree/87254a798a7fe7737b2094952509cfe7ad1cc716/examples/junit) in a temporary directory. Obtain approval before downloading if you need a copy. The replay uses only Python's standard library. It reads saved JSON and writes JUnit XML without network access, model calls, or provider credentials. The pinned exporter and action require assessment schema `1.0`, receipt schema `1.1` and `receipt.tool_version` of `hermes-rubric 1.2.3`. Other producer versions, including 1.3.0, produce an input error. Keep the original receipt intact.
 
 ## How It Works
 
@@ -88,12 +85,6 @@ The replay reads regular assessment files and writes XML in a fresh scratch dire
 
 ## Sources and related skills
 
-Adapted from the released Hermes Rubric v1.3.0 skill under Apache-2.0. This adaptation brings the v1.3.0 skill’s caller-policy guidance to the pinned replay for 1.2.3 assessment files. The full license is retained in [LICENSE](LICENSE).
+Adapted from the [released Hermes Rubric v1.3.0 skill](https://github.com/hermes-labs-ai/hermes-rubric/blob/7e76838657e4bafe0d5b35928eb7ae85e3c0abc7/skills/hermes-rubric/SKILL.md) under Apache-2.0. This adaptation brings the v1.3.0 skill’s caller-policy guidance to the pinned replay for 1.2.3 assessment files. The full license is retained in [LICENSE](LICENSE).
 
-See the pinned exporter and policy and the consumer workflow for the four-case hosted replay.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/junit` — runtime or user-project path, created during use.
+See the [pinned exporter and policy](https://github.com/hermes-labs-ai/hermes-rubric/blob/87254a798a7fe7737b2094952509cfe7ad1cc716/examples/junit/README.md) and the [consumer workflow](https://github.com/roli-lpci/awesome-evals/blob/926f204f75fbc424044f7cb72f2333eda9884433/.github/workflows/verify-coverage-action.yml) for the four-case hosted replay.

@@ -56,7 +56,7 @@ area. Make one correction, recheck at the same fixed camera, and keep or revert 
 editable source and label the unknowns.
 
 The [construction studies](studies/README.md) illustrate the controls. The public EOS M6 example
-(optional provenance)
+([optional provenance](https://github.com/img2threejs/img2threejs-showcase/blob/8f79d4fe6bfe1af02e44bff94e25b62f629b6111/src/eos-m6-lens-studio/README.md))
 combines measured surfaces and procedural machining; learn its datums, layered optics and light-safe
 markings, not its assets. This guide is complete without it: you never need its code, meshes, data
 or a network connection. It is not evidence that one image alone recovers that camera.

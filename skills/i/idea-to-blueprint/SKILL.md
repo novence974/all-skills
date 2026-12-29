@@ -11,11 +11,8 @@ author: iniesohidham
 tags: [prd, specification, product-planning, user-stories, acceptance-criteria, tech-stack, agentic-engineering]
 tools: [claude, codex]
 license: "MIT"
-license_source: "iniesohidham/idea-to-blueprint/blob/main/LICENSE"
+license_source: "https://github.com/iniesohidham/idea-to-blueprint/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Idea to Blueprint
 
@@ -25,7 +22,7 @@ Turn a raw idea into a single markdown document that is complete enough for a co
 
 The skill runs intake questions, web research and competitor benchmarking, then writes one Markdown blueprint: architecture drivers and style, a version-pinned stack with evidence tags, a quality gate, personas, flows, UX copy, edge cases, and epics broken into stories with Given/When/Then acceptance criteria, tests and a Definition of Done. The blueprint embeds a session protocol so Claude Code or Codex builds it one epic per fresh session.
 
-This is the author's own skill, published at iniesohidham/idea-to-blueprint under the MIT license (see `LICENSE`). The bundled files derive from upstream, with catalog maintenance corrections to safety, examples and validation; this `SKILL.md` adds the catalog sections (Overview, When to Use, Examples, Limitations, safety notes) around the upstream instructions.
+This is the author's own skill, published at [iniesohidham/idea-to-blueprint](https://github.com/iniesohidham/idea-to-blueprint) under the MIT license (see `LICENSE`). The bundled files derive from upstream, with catalog maintenance corrections to safety, examples and validation; this `SKILL.md` adds the catalog sections (Overview, When to Use, Examples, Limitations, safety notes) around the upstream instructions.
 
 ## When to Use This Skill
 
@@ -260,4 +257,4 @@ Exit code 0 means no errors (warnings may remain); add `--strict` to fail on war
 
 ## Additional Resources
 
-- idea-to-blueprint on GitHub
+- [idea-to-blueprint on GitHub](https://github.com/iniesohidham/idea-to-blueprint)

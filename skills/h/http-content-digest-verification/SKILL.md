@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [http, integrity, digest]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/c7c3940582eff1288064b16db952ec9e1d709139/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c7c3940582eff1288064b16db952ec9e1d709139/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2782. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # HTTP Content Digest Verification
 
@@ -63,5 +60,5 @@ Keep saved bytes local. The harness neither fetches content nor runs an archive 
 
 - [RFC 9530 Content-Digest and Repr-Digest](https://www.rfc-editor.org/rfc/rfc9530)
 - [RFC 8941 byte sequences](https://www.rfc-editor.org/rfc/rfc8941#section-3.3.5)
-- http-range-response-testing
-- api-contract-testing
+- [http-range-response-testing](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/http-range-response-testing/SKILL.md)
+- [api-contract-testing](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/api-contract-testing/SKILL.md)

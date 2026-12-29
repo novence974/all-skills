@@ -10,9 +10,6 @@ author: xnachiket
 tags: [testing, email, humanless]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Diagnose intermittent Humanless email waits
 
 ## Overview
@@ -98,4 +95,4 @@ Related skill: `email-testing` covers HTML rendering across clients.
 Wait semantics come from the Humanless API reference at revision
 `0048feced79922d6000d7197bf9d21270b5ded92` in `usehumanless/skills`.
 
-usehumanless/skills/blob/0048feced79922d6000d7197bf9d21270b5ded92/skills/humanless-verification/references/api.md
+https://github.com/usehumanless/skills/blob/0048feced79922d6000d7197bf9d21270b5ded92/skills/humanless-verification/references/api.md

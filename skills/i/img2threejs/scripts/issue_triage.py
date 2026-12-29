@@ -13,7 +13,7 @@ from dataclasses import asdict, dataclass
 from typing import Final, Protocol
 
 
-API_ROOT: Final = ""
+API_ROOT: Final = "https://api.github.com"
 NOTICE_MARKER: Final = "<!-- img2threejs-triage-notice:v1 -->"
 QUEUE_LABEL: Final = "triage: needs-review"
 TRIAGE_BOT_LOGIN: Final = "github-actions[bot]"

@@ -1,5 +1,0 @@
-name: "harness-writing"
-title: "Fuzz Harness Writing"
-description: "Write effective fuzz harnesses: fast, deterministic, in-process, state-reset."
-category: "Development"
-include_in_prompt: false

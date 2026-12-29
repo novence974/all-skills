@@ -1,15 +1,7 @@
 ---
-name: "grounded-vault"
-description: "Use when maintaining a durable Markdown knowledge store that agents compile from sources, when every number or quote in a wiki page must trace back to an immutable source, or when compiled pages need cheap drift detection against the code they describe. Teaches the raw/wiki/archive layout, per-claim"
+name: grounded-vault
+description: Use when maintaining a durable Markdown knowledge store that agents compile from sources, when every number or quote in a wiki page must trace back to an immutable source, or when compiled pages need cheap drift detection against the code they describe. Teaches the raw/wiki/archive layout, per-claim provenance links, and git fingerprints for zero-token staleness checks.
 ---
-
-# Grounded Vault
-
-## Purpose
-
-Use when maintaining a durable Markdown knowledge store that agents compile from sources, when every number or quote in a wiki page must trace back to an immutable source, or when compiled pages need cheap drift detection against the code they describe. Teaches the raw/wiki/archive layout, per-claim
-
-## Method
 
 # Grounded Vault
 
@@ -49,13 +41,13 @@ Every `wiki/` page opens with a header block:
 ```markdown
 # Authentication architecture
 
-> Raw: `raw/notes/auth-v1.md`, `raw/adr/0007-jwt.md`
+> Raw: [raw/notes/auth-v1.md](../raw/notes/auth-v1.md), [raw/adr/0007-jwt.md](../raw/adr/0007-jwt.md)
 > Fingerprint: git:5b237fa
 > Monitored: src/auth/jwt.ts, src/auth/session.ts, package.json
 > Status: Current
 ```
 
-- `Raw:` lists every source the page was compiled from. Inline claims link to their specific source as well: `Tokens expire after 15 minutes (`raw/adr/0007-jwt.md`).`
+- `Raw:` lists every source the page was compiled from. Inline claims link to their specific source as well: `Tokens expire after 15 minutes ([raw/adr/0007-jwt.md](../raw/adr/0007-jwt.md)).`
 - `Fingerprint:` is the short commit hash the page was compiled against.
 - `Monitored:` lists the code paths the page describes. A change to any of them after the fingerprint means the page may be stale.
 - `Status:` is `Current`, `Outdated` (monitored code moved on), or `Disputed` (a newer source contradicts the page).
@@ -110,19 +102,3 @@ python3 scripts/check_vault.py --strict   # exits 1 on any grounding miss or dri
 `references/details.md` covers: the vault check script, batching the drift check across pages,
 templates for `index.md` and `log.md`, renamed or deleted monitored files, sources that are
 binary or live at external URLs, and the reference implementation.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `grounded-vault` in plugin `documentation-standards` of wshobson/agents (`plugins/documentation-standards/skills/grounded-vault/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/check_vault.py` — executable script not bundled in this catalog entry.

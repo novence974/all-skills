@@ -3,18 +3,15 @@ name: hermes-blind
 description: "Recover the original user request from a selected local Claude Code or Codex session log using Hermes Blind."
 category: productivity
 risk: critical
-source: "hermes-labs-ai/hermes-blind/tree/95dacbdc8a2135c6c0554f889d1a5c581451854c/skills/hermes-blind"
+source: "https://github.com/hermes-labs-ai/hermes-blind/tree/95dacbdc8a2135c6c0554f889d1a5c581451854c/skills/hermes-blind"
 source_repo: hermes-labs-ai/hermes-blind
 source_type: official
 license: Apache-2.0
-license_source: "hermes-labs-ai/hermes-blind/blob/95dacbdc8a2135c6c0554f889d1a5c581451854c/LICENSE"
+license_source: "https://github.com/hermes-labs-ai/hermes-blind/blob/95dacbdc8a2135c6c0554f889d1a5c581451854c/LICENSE"
 date_added: "2026-12-10"
 author: hermes-labs-ai
 tags: [session-recovery, context-management, codex, claude-code]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 <!-- AAS modified the scope and authorization guidance on 2026-12-12. -->
 
@@ -61,4 +58,4 @@ Logs and output may contain private text. Keep them local and do not publish the
 
 ## Sources and related skills
 
-Adapted from the released upstream skill at 95dacbd; this version changes the workflow to select an explicit session, use stdout, and verify the source and later instructions. The runner is pinned separately to v0.4.1 at f5225c9. Apache-2.0 license retained in this directory. Related: `session-handoff`, `deja-handoff`, and `memory-handoff`.
+Adapted from the [released upstream skill at 95dacbd](https://github.com/hermes-labs-ai/hermes-blind/tree/95dacbdc8a2135c6c0554f889d1a5c581451854c/skills/hermes-blind); this version changes the workflow to select an explicit session, use stdout, and verify the source and later instructions. The runner is pinned separately to [v0.4.1 at f5225c9](https://github.com/hermes-labs-ai/hermes-blind/tree/f5225c9d4645e6d51ae90d54667fcaf04646ada6). Apache-2.0 license retained in this directory. Related: `session-handoff`, `deja-handoff`, and `memory-handoff`.

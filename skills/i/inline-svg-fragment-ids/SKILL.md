@@ -9,12 +9,9 @@ date_added: "2026-12-05"
 author: ShianMike
 tags: [svg, frontend, design-system, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Inline SVG Fragment IDs
 
@@ -67,4 +64,4 @@ The fixture renders synthetic geometric shapes in a temporary local browser prof
 - [SVG 2 URL reference processing](https://www.w3.org/TR/SVG2/linking.html#processingURL)
 - [SVG ID requirements](https://www.w3.org/TR/SVG2/struct.html#IDAttribute)
 - [React useId and server rendering](https://react.dev/reference/react/useId#using-the-same-id-prefix-on-the-client-and-the-server)
-- Frontend design covers broader visual design decisions.
+- [Frontend design](https://github.com/sickn33/agentic-awesome-skills/blob/6c7b341823618ce04329bd675b5059e80235691e/skills/frontend-design/SKILL.md) covers broader visual design decisions.

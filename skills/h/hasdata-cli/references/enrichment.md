@@ -55,7 +55,7 @@ hasdata google-serp --q '"Jane Doe" "Acme Corp"' --num 10 --raw \
 
 # Other social profiles
 hasdata google-serp --q '"Jane Doe" site:twitter.com OR site:x.com' --num 3 --raw
-hasdata google-serp --q '"Jane Doe" site:' --num 3 --raw
+hasdata google-serp --q '"Jane Doe" site:github.com' --num 3 --raw
 
 # Past employers / bio paragraphs
 hasdata google-serp --q '"Jane Doe" bio OR background OR experience' --num 5 --raw \
@@ -223,7 +223,7 @@ Only scrape the domain (`web-scraping --url "https://example.com"`) when you spe
 ## Tips for reliable enrichment
 
 - **Quote names to narrow text matches** — an exact phrase does not uniquely identify a person.
-- **Use `site:` aggressively** — `site:linkedin.com/in/`, `site:linkedin.com/company/`, `site:`, `site:crunchbase.com`. Google's `site:` is the cheapest way to scope an enrichment search.
+- **Use `site:` aggressively** — `site:linkedin.com/in/`, `site:linkedin.com/company/`, `site:github.com`, `site:crunchbase.com`. Google's `site:` is the cheapest way to scope an enrichment search.
 - **Read the `.knowledge_graph`** before doing anything else for a company. If it's populated, you're often done.
 - **AI-extract over CSS selectors** when you do need to scrape — LinkedIn / Crunchbase / About-page markup changes constantly; AI extraction with field names + descriptions survives layout churn.
 - **Cross-source verify** — never enrich from a single source. If LinkedIn's title says "Acme Corp" and a `--q '"Jane Doe" "Acme Corp"'` SERP corroborates with multiple results, the results may still repeat the same underlying source; independently verify identity and recency.

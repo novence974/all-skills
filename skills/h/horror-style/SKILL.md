@@ -3,7 +3,7 @@ name: horror-style
 description: Psychological horror art direction for Blender assets inspired by Silent Hill, Resident Evil, Chilla's Art, Fear to Fathom, and Iron Lung. Use for sparse industrial environments, analog aesthetics, and tension-driven lighting.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -143,7 +143,3 @@ Horror benefits from lowpoly-style efficiency:
 - `liminal-space-style`, `folk-horror-style`, `mascot-puppet-horror`, `dream-weirdcore-style`
 - `indie-horror-aesthetics`
 
-
-
----
-Source: arjun988/blender-skills (skill `horror-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

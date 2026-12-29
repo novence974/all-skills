@@ -1,5 +1,0 @@
-name: "hunt-regressions"
-title: "Hunt Regressions"
-description: "Find regressions across PRs/commits using discovery, reproduction and replay."
-category: "Development"
-include_in_prompt: false

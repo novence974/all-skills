@@ -1,16 +1,14 @@
 ---
 name: hugging-face-evaluation
 description: Add and manage evaluation results in Hugging Face model cards. Supports extracting eval tables from README content, importing scores from Artificial Analysis API, and running custom model evaluations with vLLM/lighteval. Works with the model-index metadata format.
-risk: critical
-source: community
-date_added: "2026-03-06"
 license: Apache-2.0
-license_source: "huggingface/skills/blob/5d88e21bff0495d5a900b2fbc5a36958366ee3e0/LICENSE"
-license_attribution: "Adapted for AAS from huggingface/skills (skills/hugging-face-evaluation/SKILL.md)."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-03-06'
+  aas-license-source: https://github.com/huggingface/skills/blob/5d88e21bff0495d5a900b2fbc5a36958366ee3e0/LICENSE
+  aas-license-attribution: Adapted for AAS from huggingface/skills (skills/hugging-face-evaluation/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Overview
 This skill provides tools to add structured evaluation results to Hugging Face model cards. It supports multiple methods for adding evaluation data:

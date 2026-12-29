@@ -1,5 +1,0 @@
-name: "grill_me"
-title: "Interactive Architecture Griller"
-description: "Interrogate the developer with tough architectural questions to uncover blind spots before coding. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

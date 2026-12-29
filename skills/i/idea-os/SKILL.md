@@ -11,11 +11,8 @@ author: Slashworks-biz
 tags: [product-management, prd, market-research, mvp, idea-validation, jtbd, swot, competitor-analysis, founder, non-technical]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "Slashworks-biz/idea-os/blob/main/LICENSE"
+license_source: "https://github.com/Slashworks-biz/idea-os/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # idea-os
 
@@ -25,7 +22,7 @@ An operating system for turning a raw idea into a build-ready plan. Takes a roug
 
 idea-os is a 5-phase sequential pipeline where each phase's output feeds the next — research shapes the PRD, PRD shapes the plan, plan's kill criteria tie back to research insights. Unlike single-command PRD generators, idea-os refuses to write a PRD until research is done, and refuses to write a plan until the PRD is stable. Depth and vocabulary adapt to a two-axis classification (complexity × builder sophistication) so a first-time builder isn't drowning in jargon and a founder gets full rigor.
 
-Source: Slashworks-biz/idea-os — full skill, 11 reference files, 4 asset templates, and a 590-line worked example.
+Source: https://github.com/Slashworks-biz/idea-os — full skill, 11 reference files, 4 asset templates, and a 590-line worked example.
 
 ## When to Use
 
@@ -90,4 +87,4 @@ idea-os classifies T3 · S3, writes 18 questions including procurement-cycle spe
 
 ## Full source
 
-Full 11-reference skill, 4 asset templates, worked example, and MIT license at Slashworks-biz/idea-os. This antigravity entry is a reference copy — the upstream repo is where ongoing development lives.
+Full 11-reference skill, 4 asset templates, worked example, and MIT license at https://github.com/Slashworks-biz/idea-os. This antigravity entry is a reference copy — the upstream repo is where ongoing development lives.

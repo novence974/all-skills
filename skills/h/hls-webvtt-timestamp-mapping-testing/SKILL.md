@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [hls, webvtt, timing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/736812037e93f0671ac89af596f2ddd47f710065/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/736812037e93f0671ac89af596f2ddd47f710065/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2833. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # HLS WebVTT Timestamp Mapping Testing
 
@@ -63,5 +60,5 @@ Use saved local metadata. No media fetch, codec execution or player connection i
 
 - [RFC 8216 section 3.5](https://www.rfc-editor.org/rfc/rfc8216#section-3.5)
 - [W3C WebVTT Candidate Recommendation Draft 20 May 2026](https://www.w3.org/TR/2026/CRD-webvtt1-20260520/)
-- ingest-youtube
-- remotion-captions
+- [ingest-youtube](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/ingest-youtube/SKILL.md)
+- [remotion-captions](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/remotion-captions/SKILL.md)

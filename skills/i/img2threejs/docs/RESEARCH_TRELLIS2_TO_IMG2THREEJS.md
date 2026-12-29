@@ -588,9 +588,9 @@ from this image" before it is given sharper instruments to say it more confident
 
 ## Sources
 
-- microsoft/TRELLIS.2
+- [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2)
 - [TRELLIS.2 project page](https://microsoft.github.io/TRELLIS.2/)
 - [Native and Compact Structured Latents for 3D Generation (arXiv 2512.14692)](https://huggingface.co/papers/2512.14692)
 - [microsoft/TRELLIS.2-4B on Hugging Face](https://huggingface.co/microsoft/TRELLIS.2-4B)
-- img2threejs — plus this local checkout, which is the
+- [img2threejs](https://github.com/img2threejs/img2threejs) — plus this local checkout, which is the
   authority for the file paths and schema line numbers cited above.

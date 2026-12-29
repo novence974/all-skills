@@ -339,7 +339,7 @@ Sources:
 - [Expressive Body Capture: SMPL-X / SMPLify-X (arXiv 1904.05866)](https://arxiv.org/pdf/1904.05866)
 - [SMPLify-X overview (EmergentMind)](https://www.emergentmind.com/topics/smplify-x)
 - [Playing with Texture Projection in Three.js (Codrops)](https://tympanus.net/codrops/2020/01/07/playing-with-texture-projection-in-three-js/)
-- three-projected-material (GitHub)
+- [three-projected-material (GitHub)](https://github.com/marcofugaro/three-projected-material)
 - [three.js morph targets - face example](https://threejs.org/examples/webgl_morphtargets_face.html)
 - [TexDreamer: high-fidelity 3D human texture (arXiv 2403.12906)](https://arxiv.org/pdf/2403.12906)
 - [Delight AI - Adobe Substance 3D Sampler](https://helpx.adobe.com/substance-3d-sampler/filters/tools/delight-ai-powered.html)

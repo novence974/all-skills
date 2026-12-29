@@ -10,7 +10,7 @@ source_type: "official"
 date_added: "2026-06-19"
 author: "DAIR.AI"
 license: "MIT"
-license_source: "dair-ai/dair-academy-plugins/blob/main/README.md#license"
+license_source: "https://github.com/dair-ai/dair-academy-plugins/blob/main/README.md#license"
 tags:
   - dair-academy
   - ai
@@ -20,9 +20,6 @@ tools:
   - codex-cli
   - cursor
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Image Generator
 
@@ -37,7 +34,7 @@ Read [the detailed guide](references/detailed-guide.md) before executing this sk
 Use when this workflow matches the user request: Generate and edit images using Gemini's Nano Banana Pro model (gemini-3-pro-image-preview). Use this skill when the user asks you to generate images, create visuals, edit photos, create logos, generate product mockups, or perform any image generation/editing task.
 
 
-_Source: dair-ai/dair-academy-plugins (MIT)._
+_Source: [dair-ai/dair-academy-plugins](https://github.com/dair-ai/dair-academy-plugins) (MIT)._
 
 This skill generates and edits images using Google's Gemini Nano Banana Pro model (`gemini-3-pro-image-preview`).
 

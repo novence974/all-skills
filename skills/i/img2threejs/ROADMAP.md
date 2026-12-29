@@ -6,7 +6,7 @@ Use a single reference photo to plan the visible parts of an object, build edita
 Three.js geometry and inspect the result from several angles. See the
 [v2.5 workflow](#v25--editable-procedural-details).
 
-GitHub release v2.4 shipped on 2026-12-14.
+[GitHub release v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4) shipped on 2026-12-14.
 It adds a [textured GLB workflow](docs/TEXTURED.md), host-model review with optional Jev,
 runtime selection and browser mesh exports for geometry checks.
 
@@ -24,7 +24,7 @@ from the revision you want to use.
 Automatic release lookup requires a three-part tag (`vX.Y.Z`). The installer rejects
 the two-part tag `v2.4` during lookup and when passed as `--ref v2.4`.
 For v2.4, pin the release commit
-`fe2b55080d5413cfd7adfa46168e8afca69e493a`.
+[`fe2b55080d5413cfd7adfa46168e8afca69e493a`](https://github.com/img2threejs/img2threejs/commit/fe2b55080d5413cfd7adfa46168e8afca69e493a).
 
 ### Installation integration
 
@@ -207,7 +207,7 @@ The `img2` harness for installing, diagnosing and resolving plugins is documente
 
 ### v2.4 — GitHub release
 
-*Published 2026-12-14 as the latest GitHub release.*
+*Published 2026-12-14 as the latest [GitHub release](https://github.com/img2threejs/img2threejs/releases/tag/v2.4).*
 
 v2.4 adds a textured GLB build path beside the procedural pipeline, as documented in
 [docs/TEXTURED.md](docs/TEXTURED.md).

@@ -29,7 +29,7 @@ Qwen-Image and Qwen-Image-Edit pipelines need extras beyond the standard diffuse
 The 2511 variant in particular often requires the latest `diffusers` from git, since `QwenImageEditPlusPipeline` and 2511-specific fixes land before pip releases:
 
 ```
-git+huggingface/diffusers@<reviewed-full-commit-sha>
+git+https://github.com/huggingface/diffusers@<reviewed-full-commit-sha>
 ```
 
 If `from_pretrained("Qwen/Qwen-Image-Edit-2511", ...)` fails with a class-not-found or attribute error, switch the requirement to git.

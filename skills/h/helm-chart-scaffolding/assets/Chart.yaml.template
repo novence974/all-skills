@@ -9,15 +9,15 @@ keywords:
   - <keyword1>
   - <keyword2>
 
-home: <org>/<repo>
+home: https://github.com/<org>/<repo>
 
 sources:
-  - <org>/<repo>
+  - https://github.com/<org>/<repo>
 
 maintainers:
   - name: <Maintainer Name>
     email: <maintainer@example.com>
-    url: <username>
+    url: https://github.com/<username>
 
 icon: https://example.com/icon.png
 

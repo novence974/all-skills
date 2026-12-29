@@ -11,12 +11,9 @@ author: AssetFeed
 tags: [ocr, images, api]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2626"
-license_attribution: "Author declaration in PR #2626. AAS adaptation of the guide from assetfeed/claude-plugins. See LICENSE from assetfeed/claude-plugins/blob/23f793b09cf98bba390faf19388e2e9a7b0e3cc7/LICENSE."
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2626"
+license_attribution: "Author declaration in PR #2626. AAS adaptation of the guide from assetfeed/claude-plugins. See LICENSE from https://github.com/assetfeed/claude-plugins/blob/23f793b09cf98bba390faf19388e2e9a7b0e3cc7/LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Image OCR
 

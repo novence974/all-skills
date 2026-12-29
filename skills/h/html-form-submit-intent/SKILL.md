@@ -9,12 +9,9 @@ date_added: "2026-12-05"
 author: ShianMike
 tags: [html, forms, accessibility, playwright]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Preserve HTML Form Submit Intent
 
@@ -60,5 +57,5 @@ Use synthetic records and intercept the submit event or route it to an isolated 
 - [HTML form submission methods](https://html.spec.whatwg.org/multipage/forms.html#dom-form-requestsubmit)
 - [HTML implicit submission](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#implicit-submission)
 - [FormData constructor](https://xhr.spec.whatwg.org/#dom-formdata)
-- Better Accessibility covers labels, focus, and validation feedback.
-- Frontend Data Contracts covers the application and API boundary.
+- [Better Accessibility](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/better-accessibility/SKILL.md) covers labels, focus, and validation feedback.
+- [Frontend Data Contracts](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-data-contracts/SKILL.md) covers the application and API boundary.

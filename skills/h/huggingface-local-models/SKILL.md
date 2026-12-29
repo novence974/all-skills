@@ -2,16 +2,13 @@
 name: huggingface-local-models
 description: Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving.
 risk: critical
-source: huggingface/skills/tree/main/skills/huggingface-local-models
+source: https://github.com/huggingface/skills/tree/main/skills/huggingface-local-models
 source_repo: huggingface/skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: huggingface/skills/blob/main/LICENSE
+license_source: https://github.com/huggingface/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Hugging Face Local Models
 ## When to Use
@@ -45,7 +42,7 @@ winget install llama.cpp
 ```
 
 ```bash
-git clone --no-checkout ggml-org/llama.cpp
+git clone --no-checkout https://github.com/ggml-org/llama.cpp
 cd llama.cpp
 git checkout --detach <reviewed-full-commit-sha>
 cmake -B build -DCMAKE_BUILD_TYPE=Release
@@ -129,7 +126,7 @@ Serve on loopback by default. This endpoint example has no authentication and mu
 
 ## Resources
 
-- llama.cpp: `ggml-org/llama.cpp`
+- llama.cpp: `https://github.com/ggml-org/llama.cpp`
 - Hugging Face GGUF + llama.cpp docs: `https://huggingface.co/docs/hub/gguf-llamacpp`
 - Hugging Face Local Apps docs: `https://huggingface.co/docs/hub/main/local-apps`
 - Hugging Face Local Agents docs: `https://huggingface.co/docs/hub/agents-local`
