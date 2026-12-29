@@ -1,0 +1,5 @@
+name: "stitch_react_components"
+title: "Stitch to React Components"
+description: "Convert Stitch designs into maintainable React components. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

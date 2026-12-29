@@ -1,0 +1,5 @@
+name: "springboot_security"
+title: "Spring Boot Security Architecture"
+description: "Enterprise authentication and authorization with Spring Security, JWT, OAuth2, and RBAC filters. Use when this method fits the requested task."
+category: "Privacy"
+include_in_prompt: false

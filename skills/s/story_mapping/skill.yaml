@@ -1,0 +1,5 @@
+name: "story_mapping"
+title: "Story Mapping"
+description: "Builds a user story map (journey backbone, ranked tasks, release lines) to agree an MVP and release order Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

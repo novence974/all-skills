@@ -1,0 +1,5 @@
+name: "stitch_design_md"
+title: "Stitch DESIGN.md"
+description: "Create and manage DESIGN.md files that capture design tokens, components and rationale for agents. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "stitch_enhance_prompt"
+title: "Stitch Prompt Enhancement"
+description: "Improve UI generation prompts with precise design specs and UI/UX vocabulary. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

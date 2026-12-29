@@ -1,0 +1,5 @@
+name: "statistical_analyst"
+title: "Statistical Analyst"
+description: "Applied statistics for business and product questions — test selection, assumption checks, power planning, effect sizes with intervals, multiplicity correction Use when this method fits the requested task."
+category: "data-analytics"
+include_in_prompt: false

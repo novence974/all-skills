@@ -1,0 +1,5 @@
+name: "stitch_shadcn_ui"
+title: "shadcn/ui Component Building"
+description: "Build accessible UI components with shadcn/ui and Tailwind conventions. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

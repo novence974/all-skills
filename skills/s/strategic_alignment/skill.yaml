@@ -1,0 +1,5 @@
+name: "strategic_alignment"
+title: "Strategic Alignment"
+description: "Checks whether company strategy cascades into team OKRs: finds orphan goals, coverage gaps and likely cross-team conflicts, builds a balanced-scorecard strategy map, and scores alignment from five 1-10 self-ratings Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

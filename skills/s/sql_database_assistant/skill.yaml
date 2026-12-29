@@ -1,0 +1,5 @@
+name: "sql_database_assistant"
+title: "Sql Database Assistant"
+description: "Review SQL queries for index and scan problems, document schemas from DDL, and generate migrations with rollback and destructive-change flags Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false
