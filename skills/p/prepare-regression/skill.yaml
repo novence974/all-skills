@@ -1,0 +1,5 @@
+name: "prepare-regression"
+title: "Prepare Regression Hunt"
+description: "Set up evidence and test harness before hunting a regression."
+category: "Development"
+include_in_prompt: false

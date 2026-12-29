@@ -1,0 +1,5 @@
+name: "productboard_expert"
+title: "Productboard Expert"
+description: "Sets up Productboard workspaces, insight triage, driver scoring, releases and roadmaps, and writes v2 REST API calls Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

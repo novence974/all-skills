@@ -1,0 +1,5 @@
+name: "prisma_patterns"
+title: "Prisma ORM Database Patterns"
+description: "Idiomatic schema design, migration strategies, and type-safe relational queries using Prisma ORM. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

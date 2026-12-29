@@ -1,0 +1,5 @@
+name: "plugin-eval-eval"
+title: "Plugin Eval Eval"
+description: "Evaluate a plugin or skill for quality"
+category: "Agents"
+include_in_prompt: false

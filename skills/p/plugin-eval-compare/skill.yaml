@@ -1,0 +1,5 @@
+name: "plugin-eval-compare"
+title: "Plugin Eval Compare"
+description: "Compare two skills head-to-head"
+category: "Agents"
+include_in_prompt: false

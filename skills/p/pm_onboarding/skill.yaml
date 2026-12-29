@@ -1,0 +1,5 @@
+name: "pm_onboarding"
+title: "Pm Onboarding"
+description: "Builds a new PM's 30-60-90 day plan from a situation diagnosis: stakeholder map, 1:1 questions, early wins and a first PRD Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

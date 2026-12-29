@@ -1,0 +1,5 @@
+name: "product_research"
+title: "Product Research"
+description: "Continuous product discovery research operations: picks the method that fits the question, validates a recruiting screener, and scores insight confidence from evidence Use when this method fits the requested task."
+category: "research-ops"
+include_in_prompt: false

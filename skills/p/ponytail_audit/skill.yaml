@@ -1,0 +1,5 @@
+name: "ponytail_audit"
+title: "Full-Repo Engineering & Security Audit"
+description: "Senior-engineer repository audit ranking correctness, security vulnerabilities, real load bottlenecks, missing tests, and dead code to delete. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

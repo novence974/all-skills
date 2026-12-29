@@ -1,0 +1,5 @@
+name: "post_mortem"
+title: "Post Mortem"
+description: "Run a blameless review with a timeline, contributing causes and owned action items Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

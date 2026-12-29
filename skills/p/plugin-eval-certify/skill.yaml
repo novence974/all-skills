@@ -1,0 +1,5 @@
+name: "plugin-eval-certify"
+title: "Plugin Eval Certify"
+description: "Full quality certification with badge"
+category: "Agents"
+include_in_prompt: false

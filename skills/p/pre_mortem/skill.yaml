@@ -1,0 +1,5 @@
+name: "pre_mortem"
+title: "Pre Mortem"
+description: "Runs a pre-mortem that sorts launch risks into evidenced tigers, paper tigers and unspoken elephants, each with an owner Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "product_analytics"
+title: "Product Analytics"
+description: "Product analytics checks for metric trees, event taxonomies and retention cohorts Use when this method fits the requested task."
+category: "product-team"
+include_in_prompt: false

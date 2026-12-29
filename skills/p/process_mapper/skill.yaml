@@ -1,0 +1,5 @@
+name: "process_mapper"
+title: "Process Mapper"
+description: "Map, measure and improve business processes — SIPOC and swimlane capture, cycle-time and bottleneck analysis, handoff diagnosis, and a payback-ranked improvement backlog Use when this method fits the requested task."
+category: "business-operations"
+include_in_prompt: false
