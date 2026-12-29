@@ -1,0 +1,5 @@
+name: "uxui_principles_evaluation"
+title: "UX/UI Principles Evaluation"
+description: "Evaluate interfaces against research-backed UX/UI principles and prioritize fixes. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

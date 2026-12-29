@@ -1,0 +1,5 @@
+name: "vendor_management"
+title: "Vendor Management"
+description: "Vendor lifecycle: weighted selection scorecards, risk tiering, renewal and notice-deadline tracking, spend concentration, and SLA credits, run on your own JSON Use when this method fits the requested task."
+category: "business-operations"
+include_in_prompt: false

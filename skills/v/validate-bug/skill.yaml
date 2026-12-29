@@ -1,0 +1,5 @@
+name: "validate-bug"
+title: "Validate a Bug Report"
+description: "Decide whether a reported bug is real, in scope and worth fixing."
+category: "Development"
+include_in_prompt: false

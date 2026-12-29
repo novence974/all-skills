@@ -1,0 +1,5 @@
+name: "using_git_worktrees"
+title: "Git Worktrees Multi-Tasking"
+description: "Manage concurrent branches in separate working directories without clobbering stashes or context switching. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

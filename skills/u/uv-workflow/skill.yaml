@@ -1,0 +1,5 @@
+name: uv-workflow
+description: "Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

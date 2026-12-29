@@ -1,0 +1,5 @@
+name: "unslop_ui"
+title: "Unslop UI"
+description: "Remove AI tells from UI copy, charts and dashboards and report what was cut. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false
