@@ -1,5 +1,5 @@
 ---
-name: fda-consultant-specialist
+name: fda_consultant_specialist
 description: >
   FDA regulatory consultant for medical device companies: 510(k)/PMA/De Novo
   pathway choice, QSR/QMSR (21 CFR 820) documentation gaps, HIPAA safeguards and

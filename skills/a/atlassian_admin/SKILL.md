@@ -1,5 +1,5 @@
 ---
-name: atlassian-admin
+name: atlassian_admin
 description: >
   Plans and audits Atlassian Cloud or Data Center administration: users, SSO,
   permissions, licences and instance health. Use when onboarding or offboarding users,

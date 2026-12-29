@@ -1,5 +1,5 @@
 ---
-name: analytics-tracking
+name: analytics_tracking
 description: >
   Analytics implementation for web and SaaS (GA4, Google Tag Manager, event
   taxonomy, conversion tracking, UTM strategy) with three checkers: UTM links,

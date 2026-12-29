@@ -1,5 +1,5 @@
 ---
-name: agent-designer
+name: agent_designer
 description: >
   Designs multi-agent system architectures with orchestration patterns, tool
   schemas, and performance evaluation. Use when building AI agent systems,

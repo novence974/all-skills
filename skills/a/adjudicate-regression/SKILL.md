@@ -10,7 +10,7 @@ description: Use when deciding whether source and live reproduction evidence est
 Input: candidate, frozen sources, available reproduction/replay packages and
 registry assignment. Use a fresh context distinct from the reproducer
 and replayer. Early exclusions may lack experiments.
-Follow [project guidance](../../references/evidence.md#project-guidance) before target work.
+Follow [project guidance](references/evidence.md#project-guidance) before target work.
 
 ## When NOT to Use
 
@@ -18,9 +18,9 @@ Producing missing evidence; return the gap to the caller.
 
 ## Decide
 
-1. Read the [standard](../../docs/regression-definition.md),
-   [labels](../../docs/report-definitions.md) and
-   [file contract](../../references/evidence.md). Verify seals. Inspect source,
+1. Read the [standard](references/regression-definition.md),
+   [labels](references/report-definitions.md) and
+   [file contract](references/evidence.md). Verify seals. Inspect source,
    setup, PoC, actual logs and security assumptions, not only summaries.
 2. Identify the claimed defect and assess whether the change introduced it. Rule out
    incomplete fixes, latent/pre-existing bugs, intentional changes, unsupported expectations

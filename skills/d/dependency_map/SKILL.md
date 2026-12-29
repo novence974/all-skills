@@ -1,5 +1,5 @@
 ---
-name: dependency-map
+name: dependency_map
 description: >
   Track cross-team dependencies in one JSON file and get a risk-ranked blocker
   list, the longest hand-off chain and a Mermaid graph. Use when several teams

@@ -1,5 +1,5 @@
 ---
-name: api-test-suite-builder
+name: api_test_suite_builder
 description: >
   Generates API test skeletons from an OpenAPI spec, measures which endpoints tests really assert
   on, and checks response samples against the spec. Use when adding API tests, auditing API test

@@ -1,5 +1,5 @@
 ---
-name: dependency-auditor
+name: dependency_auditor
 description: >
   Inventories project dependencies, flags license conflicts and unresolved licenses, and phases
   upgrades across Python, Node.js, Go, Rust and Ruby; its vulnerability table is a small offline

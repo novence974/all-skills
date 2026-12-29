@@ -1,5 +1,5 @@
 ---
-name: doc-drift-detector
+name: doc_drift_detector
 description: >
   Finds documentation that no longer matches the code: git-history drift, a heuristic staleness
   score, Python API docs checked against the AST, and broken links/anchors, each finding quoted with

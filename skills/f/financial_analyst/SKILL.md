@@ -1,5 +1,5 @@
 ---
-name: financial-analyst
+name: financial_analyst
 description: >
   Computes financial ratios, a DCF valuation, budget-vs-actual variances and a scenario forecast with a
   13-week cash projection from JSON you supply, then flags what is off and how much to change to fix it.

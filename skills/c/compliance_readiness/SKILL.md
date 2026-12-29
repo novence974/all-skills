@@ -1,5 +1,5 @@
 ---
-name: compliance-readiness
+name: compliance_readiness
 description: >
   Cross-framework compliance readiness: scores readiness from a controls YAML you
   fill in, finds shared evidence across frameworks, and builds a sequenced roadmap

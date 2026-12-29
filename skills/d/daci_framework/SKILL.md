@@ -1,5 +1,5 @@
 ---
-name: daci-framework
+name: daci_framework
 description: >
   Assign Driver, Approver, Contributor and Informed roles for the decisions
   that keep stalling, then roll the chart out. Use when decisions thrash,

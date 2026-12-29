@@ -1,5 +1,5 @@
 ---
-name: delivery-manager
+name: delivery_manager
 description: >
   Plans releases, picks deployment strategies, runs incidents and tracks DORA metrics
   and error budgets. Use when preparing a Go/No-Go, choosing canary or blue-green,

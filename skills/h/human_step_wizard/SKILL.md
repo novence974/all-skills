@@ -1,5 +1,5 @@
 ---
-name: human-step-wizard
+name: human_step_wizard
 description: >
   Generate an interactive, resumable bash wizard that walks a person through
   steps only a human can do, and validate the JSON spec first. Use when a task

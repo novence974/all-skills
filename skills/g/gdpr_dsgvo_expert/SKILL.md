@@ -1,5 +1,5 @@
 ---
-name: gdpr-dsgvo-expert
+name: gdpr_dsgvo_expert
 description: >
   GDPR and German DSGVO/BDSG compliance toolkit. Use when scanning a codebase for
   privacy findings (hardcoded personal data, secrets, logging of PII, tracking

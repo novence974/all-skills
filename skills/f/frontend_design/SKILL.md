@@ -1,5 +1,5 @@
 ---
-name: frontend-design
+name: frontend_design
 description: Design and implement a distinctive frontend within the product’s existing brand, accessibility, performance and framework constraints.
 license: Apache-2.0
 metadata:

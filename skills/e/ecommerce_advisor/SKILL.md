@@ -1,5 +1,5 @@
 ---
-name: ecommerce-advisor
+name: ecommerce_advisor
 description: >
   Strategic advisory for e-commerce founders on unit economics, fulfillment models,
   payments, and channel strategy, with a calculator that returns contribution margin,

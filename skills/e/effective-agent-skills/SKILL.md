@@ -332,3 +332,9 @@ Before publishing a skill:
 
 - Adapted from `davidondrej/skills`; verify local paths, tools, credentials, and agent features before acting.
 - For commands, remote access, scheduling, browser automation, or file-changing workflows, get explicit user approval and confirm the target environment first.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/validate.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

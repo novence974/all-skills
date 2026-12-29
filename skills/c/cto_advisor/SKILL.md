@@ -1,5 +1,5 @@
 ---
-name: cto-advisor
+name: cto_advisor
 description: >
   Technical leadership guidance for engineering teams, architecture decisions,
   and technology strategy. Use when assessing technical debt, scaling engineering

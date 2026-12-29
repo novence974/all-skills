@@ -1,5 +1,5 @@
 ---
-name: api-and-interface-design
+name: api_and_interface_design
 description: Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.
 risk: none
 source: https://github.com/addyosmani/agent-skills/tree/main/skills/api-and-interface-design

@@ -1,5 +1,5 @@
 ---
-name: cro-advisor
+name: cro_advisor
 description: >
   Revenue leadership for B2B SaaS: forecasting, sales model design, pricing, and
   net revenue retention, plus three scripts that check an ARR waterfall, a pipeline

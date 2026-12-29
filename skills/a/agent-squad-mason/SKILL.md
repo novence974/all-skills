@@ -1,5 +1,5 @@
 ---
-name: mason
+name: agent-squad-mason
 description: "Produces clean, functional code that matches the architecture and checklists."
 risk: safe
 source: community

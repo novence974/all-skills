@@ -1,5 +1,5 @@
 ---
-name: computer-use-automation
+name: computer_use_automation
 description: >
   Decides when a GUI-driving (computer-use) agent beats an API and lints planned screen actions
   for missing confirmation, verification and grounding. Use when deciding whether a task needs a

@@ -1,5 +1,5 @@
 ---
-name: code-tour
+name: code_tour
 description: >
   Build ordered, annotated tours of an unfamiliar codebase and keep the anchors from
   rotting: proposes stops, audits notes for why-not-what, validates anchors against the
@@ -265,3 +265,9 @@ wild are broken within a month of being written.
 - The why-ratio audit looks for word count and causal language. A note can pass and still be wrong about the reason a design exists.
 - Validation shows that an anchor still resolves or that its body changed. It cannot show that the note is still accurate, so drifted stops need a human re-read.
 - Scans stop at the default `--max-files` caps (4000 for proposals, 3000 for relocation search), so very large repositories may be only partly covered.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/tour_export.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

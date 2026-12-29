@@ -1,5 +1,5 @@
 ---
-name: confluence-expert
+name: confluence_expert
 description: >
   Designs and audits Confluence spaces: page trees, labels, permissions, page ownership
   and stale content. Use when setting up or restructuring a space, a wiki has gone stale

@@ -1,5 +1,5 @@
 ---
-name: ai-content-disclosure
+name: ai_content_disclosure
 description: >
   Check AI-generated marketing content and reviews for required disclosures under
   the EU AI Act, FTC rules and platform AI-label policies. Use when you have a

@@ -1,5 +1,5 @@
 ---
-name: ai-feature-prd
+name: ai_feature_prd
 description: >
   Extends a PRD with model choice, eval and safety plan, guardrails, cost model and
   rollout gates for an AI or ML feature. Use when specifying any LLM, RAG, agent or ML

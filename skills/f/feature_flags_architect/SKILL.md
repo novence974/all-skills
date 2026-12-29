@@ -1,5 +1,5 @@
 ---
-name: feature-flags-architect
+name: feature_flags_architect
 description: >
   Feature flag strategy, lifecycle, and operations, with three scripts: audit flag debt against a
   control-plane export, simulate a rollout ramp, generate a kill-switch runbook. Use when designing

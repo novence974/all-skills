@@ -1,5 +1,5 @@
 ---
-name: calendar-prep
+name: calendar_prep
 description: >
   Render a one-page meeting briefing from structured JSON (attendees, prior
   context, decisions needed) and check it for gaps: vague goal, attendees with

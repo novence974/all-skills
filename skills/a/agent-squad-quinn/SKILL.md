@@ -1,5 +1,5 @@
 ---
-name: quinn
+name: agent-squad-quinn
 description: "Verifies specified behavior through appropriate tests and truthful coverage reports."
 risk: safe
 source: community

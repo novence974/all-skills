@@ -1,5 +1,5 @@
 ---
-name: codebase-onboarding
+name: codebase_onboarding
 description: >
   Gathers facts about a codebase (stack, layers, entry points, setup gaps) and turns them into
   onboarding docs: architecture overview, file map, setup guide, debugging guide. Use when

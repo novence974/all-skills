@@ -1,5 +1,5 @@
 ---
-name: "blender-director"
+name: blender-director-blender-skills
 description: "Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art."
 risk: "safe"
 source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-director/SKILL.md"

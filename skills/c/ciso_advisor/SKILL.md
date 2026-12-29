@@ -1,5 +1,5 @@
 ---
-name: ciso-advisor
+name: ciso_advisor
 description: >
   Security leadership for growth-stage companies. Use when building security
   programs, selecting compliance frameworks (SOC 2, ISO 27001, HIPAA, GDPR),

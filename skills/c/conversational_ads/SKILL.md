@@ -1,5 +1,5 @@
 ---
-name: conversational-ads
+name: conversational_ads
 description: >
   Plan, write and measure ads inside AI assistants and AI search (ChatGPT Ads,
   Google AI Overviews and AI Mode, Microsoft Copilot). Use when testing ChatGPT

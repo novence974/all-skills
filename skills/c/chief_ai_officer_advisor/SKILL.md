@@ -1,5 +1,5 @@
 ---
-name: chief-ai-officer-advisor
+name: chief_ai_officer_advisor
 description: >
   AI leadership advisor on AI strategy, governance, risk, investment, and org
   design, with three scripts that read your JSON (maturity score, budget

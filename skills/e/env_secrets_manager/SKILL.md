@@ -1,5 +1,5 @@
 ---
-name: env-secrets-manager
+name: env_secrets_manager
 description: >
   Scans source for hardcoded secrets, validates .env files against .env.example, and checks key
   drift between staging and production, with rotation playbooks for Vault, AWS SSM, 1Password and

@@ -1,5 +1,5 @@
 ---
-name: cloud-security
+name: cloud_security
 description: >
   Audits exported AWS, Azure and GCP inventories and IAM exports for public
   exposure, open ports, missing encryption and logging, wildcard grants and

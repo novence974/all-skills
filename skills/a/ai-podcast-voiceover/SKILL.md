@@ -291,3 +291,11 @@ Beatra Console under Agents.
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Listen to the complete output and compare against the approved script for omissions, pronunciation, speaker rights and timing before claiming a publishable episode. An MP3 download does not authorize publishing it.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/authorize.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/mcp_client.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/uninstall.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.

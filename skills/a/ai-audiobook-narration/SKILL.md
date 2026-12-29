@@ -295,3 +295,11 @@ Agents.
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Listen to the sample chapter and every delivered chapter against the approved manuscript for omissions, order, names, pronunciation and pacing before claiming a finished audiobook. A narrator cloned from a sample requires the speaker's consent and input rights; publication is a separate authorized action.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/authorize.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/mcp_client.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/uninstall.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.

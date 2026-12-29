@@ -1,5 +1,5 @@
 ---
-name: customer-success-manager
+name: customer_success_manager
 description: >
   Scores customer health, flags churn warning signals and ranks expansion
   opportunities from a JSON export of your accounts, quoting each input value

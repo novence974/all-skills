@@ -1,5 +1,5 @@
 ---
-name: database-schema-designer
+name: database_schema_designer
 description: >
   Design a new relational schema from product requirements: tables, ORM models, RLS,
   indexes, migrations and an ERD, then check the DDL with a validator, migration differ and ERD generator.

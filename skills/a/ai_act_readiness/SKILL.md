@@ -1,5 +1,5 @@
 ---
-name: ai-act-readiness
+name: ai_act_readiness
 description: >
   Checks a declared EU AI Act readiness file article by article (high-risk Arts. 4, 9-17, 72-73) and
   GPAI provider obligations (Arts. 53, 55), with a fix per gap and an exit code. Use when preparing

@@ -1,5 +1,5 @@
 ---
-name: eu-ai-act-specialist
+name: eu_ai_act_specialist
 description: >
   EU AI Act (Regulation EU 2024/1689) compliance specialist with three offline
   tools: risk classifier, provider/deployer gap checker, and dataset bias

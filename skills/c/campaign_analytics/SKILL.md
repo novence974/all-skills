@@ -1,5 +1,5 @@
 ---
-name: campaign-analytics
+name: campaign_analytics
 description: >
   Attribution, funnel and ROI analysis from your own campaign data. Use when
   you need to split conversion credit across channels, find the funnel step

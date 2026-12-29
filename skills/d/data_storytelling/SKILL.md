@@ -1,5 +1,5 @@
 ---
-name: data-storytelling
+name: data_storytelling
 description: >
   Check that an analysis write-up says what the data says: figures traced to the results file,
   headline and caveats, chart choices. Use when reviewing a report, dashboard narrative or

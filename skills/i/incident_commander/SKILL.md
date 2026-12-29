@@ -1,5 +1,5 @@
 ---
-name: incident-commander
+name: incident_commander
 description: >
   Runs production incident response and writes the review: classifies severity from impact data,
   rebuilds timelines with gap checks, and drafts postmortems and PIRs with findings that name each

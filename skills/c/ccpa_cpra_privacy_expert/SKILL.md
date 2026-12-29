@@ -1,5 +1,5 @@
 ---
-name: ccpa-cpra-privacy-expert
+name: ccpa_cpra_privacy_expert
 description: >
   Checks a self-reported CCPA/CPRA compliance profile and maps a personal
   information inventory, with a quoted finding and a fix for every gap. Use

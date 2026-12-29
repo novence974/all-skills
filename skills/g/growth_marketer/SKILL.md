@@ -1,5 +1,5 @@
 ---
-name: growth-marketer
+name: growth_marketer
 description: >
   Growth marketing: experiment prioritization (ICE/RICE), K-factor from referral
   counts, viral/PLG/content loop forecasts, AARRR funnel diagnosis. Use when ranking

@@ -1,5 +1,5 @@
 ---
-name: general-counsel-advisor
+name: general_counsel_advisor
 description: >
   Legal leadership advisor on legal strategy, risk, contract governance, and
   regulatory tracking, with three scripts that check your own risk, contract and

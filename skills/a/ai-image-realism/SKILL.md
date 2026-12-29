@@ -294,3 +294,11 @@ Agents.
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Compare the result with the source at full size for identity, text, logo geometry, product shape and any new artifact before claiming the defect is fixed, and report visible drift instead of hiding it.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/authorize.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/mcp_client.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/uninstall.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.

@@ -1,5 +1,5 @@
 ---
-name: commercial-policy
+name: commercial_policy
 description: >
   Writes and audits commercial policy: the rules for what discounts, payment terms,
   liability caps and special terms sales can offer without approval. Use when

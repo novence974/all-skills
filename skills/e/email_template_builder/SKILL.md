@@ -1,5 +1,5 @@
 ---
-name: email-template-builder
+name: email_template_builder
 description: >
   Build email template systems with React Email or MJML (responsive layouts,
   dark mode, multi-provider sending) and check rendered HTML for spam risk,

@@ -1,5 +1,5 @@
 ---
-name: content-creator
+name: content_creator
 description: >
   Create and check marketing content: an SEO checker that reads the real title and
   meta description (HTML or markdown front matter) and writes corrected tags, a

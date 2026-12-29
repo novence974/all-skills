@@ -1,5 +1,5 @@
 ---
-name: customer-feedback-triage
+name: customer_feedback_triage
 description: >
   Cluster, score and route inbound feature requests from support, sales, NPS
   and exec asks, and draft honest replies. Use when a feedback queue needs

@@ -1,5 +1,5 @@
 ---
-name: domain-modeling
+name: domain_modeling
 description: >
   Lint a GLOSSARY.md, scan docs and code for banned synonyms, extract candidate
   domain terms from transcripts, and lint numbered decision records (ADRs).

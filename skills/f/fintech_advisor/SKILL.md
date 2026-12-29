@@ -1,5 +1,5 @@
 ---
-name: fintech-advisor
+name: fintech_advisor
 description: >
   Strategic advisory for fintech founders on US/EU regulatory triggers,
   license-vs-partner, KYC/AML, and embedded finance. Use when scoping a fintech idea

@@ -1,5 +1,5 @@
 ---
-name: executive-mentor
+name: executive_mentor
 description: >
   Adversarial thinking partner that stress-tests plans, prepares board meetings,
   and surfaces blind spots. Use when you need plan validation, board prep,

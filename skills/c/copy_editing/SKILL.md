@@ -1,5 +1,5 @@
 ---
-name: copy-editing
+name: copy_editing
 description: >
   Systematic copy editing through focused passes (the Seven Sweeps Framework)
   covering clarity, voice, proof, specificity, and friction removal. Use when

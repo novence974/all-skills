@@ -1,5 +1,5 @@
 ---
-name: founder-coach
+name: founder_coach
 description: >
   Personal leadership development for founders and first-time CEOs, with three
   offline tools: a growth-ceiling assessor, a burnout screen and a milestone

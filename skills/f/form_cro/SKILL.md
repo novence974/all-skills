@@ -1,5 +1,5 @@
 ---
-name: form-cro
+name: form_cro
 description: >
   Audits a form config for conversion friction (required-field count, high-friction
   and enrichable fields, generic CTA, mobile, trust, validation), estimates the

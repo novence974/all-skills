@@ -1,5 +1,5 @@
 ---
-name: deep-research
+name: deep_research
 description: "Run autonomous research tasks that plan, search, read, and synthesize information into comprehensive reports."
 risk: critical
 source: "https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research"

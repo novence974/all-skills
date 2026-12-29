@@ -1,5 +1,5 @@
 ---
-name: analytics-engineer
+name: analytics_engineer
 description: >
   Analytics engineering across data modeling, dbt, transformation, and semantic
   layers, with tools that check a dbt manifest/catalog (model quality, downstream

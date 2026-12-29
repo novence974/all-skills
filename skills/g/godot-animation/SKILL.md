@@ -55,3 +55,9 @@ headless test. Targets **Godot 4.7**; check `config/features` in `project.godot`
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Patterns · Gotchas · References
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `assets/test_animation_states.gd`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

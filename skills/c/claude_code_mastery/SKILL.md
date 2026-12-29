@@ -1,5 +1,5 @@
 ---
-name: claude-code-mastery
+name: claude_code_mastery
 description: >
   Optimizes CLAUDE.md files, scaffolds skills and subagents, wires hooks and measures context
   budget for Claude Code. Use when writing or trimming a CLAUDE.md, creating a skill, subagent
@@ -133,14 +133,14 @@ Load the reference that matches the task — keep this file lean and pull detail
 - Analyzing and managing context window token budgets across a codebase
 
 **This skill does NOT cover:**
-- Writing application source code or implementing business logic (see [senior-fullstack](../senior-fullstack/SKILL.md), [senior-backend](../senior-backend/SKILL.md))
-- MCP server development or custom transport protocols (see [mcp-server-builder](../../engineering/mcp-server-builder/SKILL.md))
-- Advanced prompt engineering techniques for LLM applications (see [senior-prompt-engineer](../senior-prompt-engineer/SKILL.md))
-- CI/CD pipeline configuration or deployment automation (see [senior-devops](../senior-devops/SKILL.md), [ci-cd-pipeline-builder](../../engineering/ci-cd-pipeline-builder/SKILL.md))
+- Writing application source code or implementing business logic (see [senior-fullstack](references/SKILL.md), [senior-backend](references/SKILL.md))
+- MCP server development or custom transport protocols (see [mcp-server-builder](references/SKILL.md))
+- Advanced prompt engineering techniques for LLM applications (see [senior-prompt-engineer](references/SKILL.md))
+- CI/CD pipeline configuration or deployment automation (see [senior-devops](references/SKILL.md), [ci-cd-pipeline-builder](references/SKILL.md))
 
 ## See Also
 
-- [context-engine](../context-engine/SKILL.md) — compression and prioritisation once you know the budget.
-- [doc-drift-detector](../doc-drift-detector/SKILL.md) — find where CLAUDE.md no longer matches the code.
+- [context-engine](references/SKILL.md) — compression and prioritisation once you know the budget.
+- [doc-drift-detector](references/SKILL.md) — find where CLAUDE.md no longer matches the code.
 - [code-reviewer](../code-reviewer/SKILL.md) — review logic for a code-review subagent.
-- [senior-prompt-engineer](../senior-prompt-engineer/SKILL.md) — wording for skill descriptions and agent prompts.
+- [senior-prompt-engineer](references/SKILL.md) — wording for skill descriptions and agent prompts.

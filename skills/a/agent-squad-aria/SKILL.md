@@ -1,5 +1,5 @@
 ---
-name: aria
+name: agent-squad-aria
 description: "Designs the data model, API contracts, and structural foundation of the system."
 risk: safe
 source: community

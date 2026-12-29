@@ -1,5 +1,5 @@
 ---
-name: design-auditor
+name: design_auditor
 description: >
   Grade a UI (Design, AI-slop and Accessibility, A-F) and gate it in CI: batch WCAG
   contrast, token compliance, slop detection. Use when asked to audit, score or gate a UI;

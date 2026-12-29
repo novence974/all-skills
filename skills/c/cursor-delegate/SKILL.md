@@ -173,3 +173,9 @@ expanding the mandate). See [references/review-and-land.md](references/review-an
 - Relay never commits — it only returns structured result JSON; you review and land the commit.
 
 > Adapted from [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) (MIT) — docs-only, runtime not bundled.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/relay.mjs`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.

@@ -1,5 +1,5 @@
 ---
-name: email-sequence
+name: email_sequence
 description: >
   Design, check and diagnose lifecycle email sequences (welcome/onboarding,
   nurture, re-engagement, trial expiration, post-purchase) for SaaS and B2B:

@@ -1,5 +1,5 @@
 ---
-name: helm-chart-builder
+name: helm_chart_builder
 description: >
   Review an existing Helm chart and its values files: metadata, structure,
   dependency pinning, resources, security context, image tags, probes and plaintext

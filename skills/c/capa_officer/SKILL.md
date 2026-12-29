@@ -1,5 +1,5 @@
 ---
-name: capa-officer
+name: capa_officer
 description: >
   CAPA system management for medical device QMS: root cause analysis,
   corrective action planning, effectiveness verification, and a CAPA-log checker

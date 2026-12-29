@@ -1,5 +1,5 @@
 ---
-name: data-analyst
+name: data_analyst
 description: >
   Profiles CSV/JSON exports for data-quality problems (with the fix per column),
   checks SQL for correctness traps and slow patterns, and builds a paste-ready

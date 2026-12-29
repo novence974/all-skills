@@ -1,5 +1,5 @@
 ---
-name: chaos-engineering
+name: chaos_engineering
 description: >
   Designs hypothesis-driven fault-injection experiments, checks their blast radius against
   maturity-level caps and plans gamedays that fit the day. Use when designing a chaos experiment, planning a gameday, choosing what to inject,

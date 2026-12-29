@@ -1,5 +1,5 @@
 ---
-name: ideal-customer-profile
+name: ideal_customer_profile
 description: >
   Defines which accounts to sell to across eight dimensions with explicit
   exclusions, audits the definition for gaps, and scores real accounts 0-3 per

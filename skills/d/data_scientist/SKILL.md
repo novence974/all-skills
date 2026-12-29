@@ -1,5 +1,5 @@
 ---
-name: data-scientist
+name: data_scientist
 description: >
   Experiment design and A/B readouts (sample size, sample-ratio and contamination
   checks, tests with intervals), feature screening for leakage, model evaluation

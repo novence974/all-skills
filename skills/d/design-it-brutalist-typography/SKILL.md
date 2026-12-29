@@ -1,5 +1,5 @@
 ---
-name: brutalist-typography
+name: design-it-brutalist-typography
 description: Web and App implementation guide for Brutalist Typography. Trigger when user wants huge fonts, raw presentation, and aggressive layout decisions.
 date_added: "2026-06-17"
 risk: safe

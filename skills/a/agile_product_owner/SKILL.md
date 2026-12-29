@@ -1,5 +1,5 @@
 ---
-name: agile-product-owner
+name: agile_product_owner
 description: >
   Agile product ownership for backlog management and sprint execution. Use when
   you have an epic to turn into INVEST-checked user stories with acceptance

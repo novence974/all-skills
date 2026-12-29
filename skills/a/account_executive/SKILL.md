@@ -1,5 +1,5 @@
 ---
-name: account-executive
+name: account_executive
 description: >
   Sales execution across pipeline, discovery, demos, negotiation, and closing, plus
   three offline scripts that score deals (MEDDPICC/BANT), check pipeline coverage and

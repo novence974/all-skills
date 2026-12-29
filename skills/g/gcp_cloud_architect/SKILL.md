@@ -1,5 +1,5 @@
 ---
-name: gcp-cloud-architect
+name: gcp_cloud_architect
 description: >
   Design, review, and validate Google Cloud (GCP) architectures: score a workload spec
   against the Cloud Architecture Framework, scan a spec or Terraform for anti-patterns, and

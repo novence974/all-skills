@@ -1,5 +1,5 @@
 ---
-name: domain-name-brainstormer
+name: domain_name_brainstormer
 description: >
   Generate and score candidate brand, product, and domain names for
   memorability and pronounceability from seed words, and filter out names that

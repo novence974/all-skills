@@ -1,5 +1,5 @@
 ---
-name: beta-program
+name: beta_program
 description: >
   Plan and run a closed beta: cohorts, exit gates agreed before recruiting,
   weekly cadence and a Greenlight/Extend/Pivot/Kill memo. Use when running a

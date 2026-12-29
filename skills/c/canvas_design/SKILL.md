@@ -1,5 +1,5 @@
 ---
-name: canvas-design
+name: canvas_design
 description: These are instructions for creating design philosophies - aesthetic movements that are then EXPRESSED VISUALLY. Output only .md files, .pdf files, and .png files.
 license: Apache-2.0
 metadata:

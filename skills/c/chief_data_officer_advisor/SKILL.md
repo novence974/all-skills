@@ -1,5 +1,5 @@
 ---
-name: chief-data-officer-advisor
+name: chief_data_officer_advisor
 description: >
   Data leadership advisor on data strategy, governance, quality, and platform
   decisions. Use when defining a data strategy, scoring data maturity from a

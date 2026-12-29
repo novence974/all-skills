@@ -152,3 +152,9 @@ for (const m of result.matches) console.log(m.photo_id, m.score);
 - Documentation: https://sightradar.com/docs and https://sightradar.com/llms.txt
 - Related SightRadar skills in the source repository: `face-batch-indexing`, `face-data-deletion`, `face-compare`, `face-detect`.
 - Related here: `reverse-image-search`, `computer-vision-expert`.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/find_person.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

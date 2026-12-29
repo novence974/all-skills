@@ -1,5 +1,5 @@
 ---
-name: content-production
+name: content_production
 description: >
   Content production pipeline from blank page to publish-ready piece, with scripts
   that build a brief from a keyword, check headlines against length/weak-word/keyword

@@ -1,5 +1,5 @@
 ---
-name: cold-email
+name: cold_email
 description: >
   Write, audit and fix B2B cold email: checks subject lines (unrendered merge tags, nonsense,
   generic wording, mobile length, spam phrases, caps), audits a full email or raw .eml against

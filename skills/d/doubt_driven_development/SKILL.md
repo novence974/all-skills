@@ -1,5 +1,5 @@
 ---
-name: doubt-driven-development
+name: doubt_driven_development
 description: "Subjects every non-trivial decision to a fresh-context adversarial review before it stands."
 risk: critical
 source: https://github.com/addyosmani/agent-skills/tree/main/skills/doubt-driven-development

@@ -1,5 +1,5 @@
 ---
-name: agent-harness
+name: agent_harness
 description: >
   Test and evaluation harness for AI agents — scenario suites, deterministic
   replay, regression diffing, cost and latency budgets. Scores recorded

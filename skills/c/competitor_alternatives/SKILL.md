@@ -1,5 +1,5 @@
 ---
-name: competitor-alternatives
+name: competitor_alternatives
 description: >
   Plan, write and check competitor comparison and alternative pages for SEO
   and sales enablement; includes a page planner, a profile freshness tracker

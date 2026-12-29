@@ -1,5 +1,5 @@
 ---
-name: devops-workflow-engineer
+name: devops_workflow_engineer
 description: >
   Generate GitHub Actions workflows, audit existing workflow files, and plan blue-green, canary or
   rolling rollouts. Use when you must write a CI/CD workflow, check a .github/workflows file for

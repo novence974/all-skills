@@ -147,3 +147,10 @@ export function ApiGatewayCard({ rps, p99, status }: ApiGatewayCardProps) {
 - Retained MIT License: [LICENSE](LICENSE)
 - Proposal context: https://github.com/sickn33/agentic-awesome-skills/discussions/2436
 - Related catalog skills: `anti-slop-design`, `design-taste-frontend`, `baseline-ui`, `design-orchestration`
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/check-ui.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.
+- `scripts/detect-env.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

@@ -1,5 +1,5 @@
 ---
-name: batch-api-orchestrator
+name: batch_api_orchestrator
 description: >
   Decides batch vs realtime for bulk LLM work, prices both, and plans chunking, idempotency keys
   and partial-failure retries. Use when running evals, backfills, embeddings or bulk extraction

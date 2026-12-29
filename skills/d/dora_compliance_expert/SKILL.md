@@ -1,5 +1,5 @@
 ---
-name: dora-compliance-expert
+name: dora_compliance_expert
 description: >
   DORA (EU 2022/2554) digital operational resilience compliance for financial
   entities, covering all 5 pillars. Use when a financial entity needs a DORA

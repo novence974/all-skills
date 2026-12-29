@@ -1,5 +1,5 @@
 ---
-name: brainstorm-experiments
+name: brainstorm_experiments
 description: >
   Checks a hypothesis for a pre-set pass bar (at least X% of Y will do Z within T), flags
   what is missing with a rewrite, and picks the method. Use when validating an idea before building, testing willingness to

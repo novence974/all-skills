@@ -1,5 +1,5 @@
 ---
-name: rex
+name: agent-squad-rex
 description: "Translates user intent into a precise, unambiguous specification and requirements."
 risk: safe
 source: community

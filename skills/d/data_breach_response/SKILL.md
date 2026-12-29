@@ -1,5 +1,5 @@
 ---
-name: data-breach-response
+name: data_breach_response
 description: >
   Scores a personal data breach with the ENISA severity formula, lists the
   notification duties for the regimes you name, and tracks GDPR/NIS2/PCI deadlines

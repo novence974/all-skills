@@ -1,5 +1,5 @@
 ---
-name: constraint-driven-development
+name: constraint_driven_development
 description: 'Write the project quality bar as enforced CONSTRAINTS.md so agents stop
   quietly lowering it: coverage, performance, accessibility thresholds watched on
   every diff.'

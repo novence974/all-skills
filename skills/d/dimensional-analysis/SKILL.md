@@ -10,11 +10,11 @@ The same workflow applies in Claude Code and Codex. Legacy `allowed-tools` front
 
 Requires native agent dispatch and a writable, explicitly scoped target. In Claude Code, use these registered namespaced plugin agent identifiers listed below as the dispatch type. In Codex, create workers with the full body of the linked role prompt and that phase's input/output contract. The role files are packaged instructions, not automatically registered Codex agents:
 
-- `dimensional-analysis:arithmetic-scanner` — [Scanner prompt](../../agents/arithmetic-scanner.md)
-- `dimensional-analysis:dimension-discoverer` — [Discoverer prompt](../../agents/dimension-discoverer.md)
-- `dimensional-analysis:dimension-annotator` — [Annotator prompt](../../agents/dimension-annotator.md)
-- `dimensional-analysis:dimension-propagator` — [Propagator prompt](../../agents/dimension-propagator.md)
-- `dimensional-analysis:dimension-validator` — [Validator prompt](../../agents/dimension-validator.md)
+- `dimensional-analysis:arithmetic-scanner` — [Scanner prompt](references/arithmetic-scanner.md)
+- `dimensional-analysis:dimension-discoverer` — [Discoverer prompt](references/dimension-discoverer.md)
+- `dimensional-analysis:dimension-annotator` — [Annotator prompt](references/dimension-annotator.md)
+- `dimensional-analysis:dimension-propagator` — [Propagator prompt](references/dimension-propagator.md)
+- `dimensional-analysis:dimension-validator` — [Validator prompt](references/dimension-validator.md)
 
 Every downstream "spawn" uses this adapter. Respect available concurrency; wait for category/phase barriers and prevent overlapping writes. In Codex, use the host's plan or a workspace status file; Claude Code may use its existing `TodoWrite` tool. If dispatch, target access or an input artifact is unavailable, stop the affected stage, preserve outputs and report BLOCKED; do not mark work validated. Resume from the persisted full scope manifest and vocabulary, reconciling each file's actual completed phase. Invoking this skill authorizes dimensional comments and workspace analysis artifacts, not unrelated code fixes. Keep pre-existing edits; do not commit or publish the target. Runtime policy and explicit user constraints take priority over the default full-auto behavior.
 

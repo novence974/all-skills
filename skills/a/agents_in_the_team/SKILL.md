@@ -1,5 +1,5 @@
 ---
-name: agents-in-the-team
+name: agents_in_the_team
 description: >
   Score backlog tickets for AI-agent eligibility, check planned agent work against
   review capacity, and compare agent vs human delivery metrics. Use when setting

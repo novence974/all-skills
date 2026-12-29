@@ -1,5 +1,5 @@
 ---
-name: luna
+name: agent-squad-luna
 description: "Reviews code for objective correctness, security, and reliability."
 risk: safe
 source: community

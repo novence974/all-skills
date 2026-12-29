@@ -1,5 +1,5 @@
 ---
-name: ab-test-setup
+name: ab_test_setup
 description: >
   Calculates A/B test sample size and duration, writes a reviewable test plan,
   and analyzes conversion results (z-test, confidence interval, sample ratio

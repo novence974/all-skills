@@ -1,5 +1,5 @@
 ---
-name: decision-logger
+name: decision_logger
 description: >
   Two-layer memory for executive decisions, separating raw deliberation from
   approved decisions to prevent hallucinated consensus. Use when logging

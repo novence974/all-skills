@@ -1,5 +1,5 @@
 ---
-name: feature-flag-strategy
+name: feature_flag_strategy
 description: >
   Plan a flag-gated rollout: classify the flag, pick a rollout shape, set
   kill-switch thresholds and retire the flag. Use when planning a phased

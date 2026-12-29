@@ -322,3 +322,9 @@ Apply the edit, then make it stick: save a gold case to `./brand/gold/<this skil
 one to three yes/no checks to `./brand/checks.md`, and confirm in one line. Before handing
 over any work, answer the checks the context block loaded, silently, and fix every no.
 How: `${CLAUDE_SKILL_DIR}/../boring-marketing-start-here/references/taste-loop.md`.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/generate_pages.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

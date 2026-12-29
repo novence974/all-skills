@@ -1,5 +1,5 @@
 ---
-name: aims-audit
+name: aims_audit
 description: >
   ISO 42001 AI Management System (AIMS) audit-prep playbook with two checkers: a controls-YAML
   readiness check and an AI Impact Assessment completeness check. Use when an ISO 42001

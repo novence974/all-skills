@@ -1,5 +1,5 @@
 ---
-name: free-tool-strategy
+name: free_tool_strategy
 description: >
   Evaluates and plans free marketing tools (calculators, generators, checkers,
   graders): scores and ranks tool ideas, models ROI and break-even from your

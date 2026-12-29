@@ -1,5 +1,5 @@
 ---
-name: composition-patterns
+name: composition_patterns
 description: "Use when working with composition-patterns tasks or workflows"
 risk: safe
 source: "https://github.com/vercel-labs/agent-skills"

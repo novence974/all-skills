@@ -1,5 +1,5 @@
 ---
-name: churn-prevention
+name: churn_prevention
 description: >
   SaaS churn reduction: cancel flow design, dynamic save offers, exit survey
   analysis, dunning sequences, payment recovery, win-back campaigns and churn

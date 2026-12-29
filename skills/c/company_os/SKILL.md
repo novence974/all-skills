@@ -1,5 +1,5 @@
 ---
-name: company-os
+name: company_os
 description: >
   Meta-framework for how a company runs -- the connective tissue between C-suite
   roles (EOS, Scaling Up, OKR-native). Use when setting up company operations,

@@ -1,5 +1,5 @@
 ---
-name: cycle-time-analyzer
+name: cycle_time_analyzer
 description: >
   Compute lead time, cycle time, throughput, WIP, aging WIP and a cumulative
   flow diagram from an exported issue status history, flag aging in-flight items

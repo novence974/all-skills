@@ -1,5 +1,5 @@
 ---
-name: brand-strategist
+name: brand_strategist
 description: >
   Brand strategy covering positioning, identity, brand architecture, messaging
   frameworks, and governance, with three offline checkers that read your own data:

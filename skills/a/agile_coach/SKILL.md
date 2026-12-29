@@ -1,5 +1,5 @@
 ---
-name: agile-coach
+name: agile_coach
 description: >
   Expert agile coaching: framework selection, maturity assessment, retrospective
   facilitation, transformation roadmaps, plus evidence-checking tools for maturity

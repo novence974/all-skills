@@ -1,5 +1,5 @@
 ---
-name: competitive-teardown
+name: competitive_teardown
 description: >
   Systematic competitor analysis: 12-dimension evidence-backed scoring, feature
   comparison matrices, sales battle cards, SWOT, pricing deconstruction and UX

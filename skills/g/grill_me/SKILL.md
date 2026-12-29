@@ -1,5 +1,5 @@
 ---
-name: grill-me
+name: grill_me
 description: A relentless interview to sharpen a plan or design.
 disable-model-invocation: true
 category: "productivity"

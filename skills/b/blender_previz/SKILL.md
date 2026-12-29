@@ -1,5 +1,5 @@
 ---
-name: blender-previz
+name: blender_previz
 description: "Yuval's Blender-to-AI-video pipeline, end to end, from nothing but a topic and a description. Claude builds a block-out 3D scene in Yuval's running Blender through the Blender MCP (simple painted shapes, jointed dummies that walk and act, readable signs, animated cameras with cuts), renders a previz video of up to 30 seconds, sends it to Yuval for approval or corrections, and only then goes to Higgsfield: reference stills when needed (with Yuval's likeness photos when he is in the scene), then the video with the previz as the video reference. Seedance 2.5 draft first, the high-quality final after he approves, or MAGI-2. Also makes alternate camera cuts of the same scene and previz-versus-AI split-screens. Use this skill whenever Yuval mentions Blender in any way: 'create in Blender', 'use Blender', 'make a video in Blender', 'build a scene in Blender', 'previz', 'צור בבלנדר', 'תשתמש בבלנדר', 'צור סרטון בבלנדר', 'סצנה בבלנדר', 'בלנדר', 'פריוויז'. Use it too when he wants an AI video that must follow a 3D scene, a planned camera move or exact blocking, even if he never says Blender and only gives a topic."
 ---
 
@@ -83,7 +83,7 @@ Render stills with the kit and read them. This is where most problems show.
 
 ```python
 ns = bpy.app.driver_namespace["PVZ"]
-result = {"frames": ns["test_frames"](r"<scratchpad>\test")}      # four stills per shot, half size
+result = {"frames": ns["test_frames")}      # four stills per shot, half size
 ```
 
 Tile them with `scripts/sheet.sh <out.jpg> <columns> <cell_px> <images...>` (4 columns gives one row per shot) and open the sheet. Check each shot for: the subject in frame and large enough, signs readable and inside the safe area, nothing blocking the lens, a shadow falling across the important prop, a prop visible before its moment, two shots in a row from nearly the same angle.
@@ -94,7 +94,7 @@ Fix the script, rebuild, look again. Three rounds is normal.
 
 ## Step 4: render, and send it to Yuval (decision 1)
 
-Save the scene with `ns["save_blend"](r"...\previz\<slug>_previz.blend")`, then render outside the open Blender (name the output by its length: `_30s`, `_12s`):
+Save the scene with `ns["save_blend")`, then render outside the open Blender (name the output by its length: `_30s`, `_12s`):
 
 ```bash
 bash ~/.claude/skills/blender-previz/scripts/render_previz.sh previz/<slug>_previz.blend <Scene_Name> <slug>_previz_30s

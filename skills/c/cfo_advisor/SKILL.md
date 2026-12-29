@@ -1,5 +1,5 @@
 ---
-name: cfo-advisor
+name: cfo_advisor
 description: >
   Financial leadership advisor with three calculators: SaaS health scorecard,
   burn and runway analysis, multi-scenario projections. Use when building a

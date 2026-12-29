@@ -1,5 +1,5 @@
 ---
-name: chief-of-staff
+name: chief_of_staff
 description: >
   C-suite orchestration that routes founder questions to the right advisor
   role(s), merges their answers into one decision frame and checks which roles

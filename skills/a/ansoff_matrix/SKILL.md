@@ -1,5 +1,5 @@
 ---
-name: ansoff-matrix
+name: ansoff_matrix
 description: >
   Classifies growth bets into the four Ansoff quadrants and checks the
   investment mix against the company's stage. Use when prioritising growth

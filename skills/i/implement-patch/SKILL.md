@@ -8,8 +8,8 @@ description: Use when a confirmed local bug needs an invariant-level fix, varian
 ## When to Use
 
 Use after independent validation confirms one claim. Read the
-[record contract](../../references/records.md).
-Before target commands, follow its [project guidance](../../references/records.md#project-guidance).
+[record contract](references/records.md).
+Before target commands, follow its [project guidance](references/records.md#project-guidance).
 
 ## When NOT to Use
 
@@ -19,7 +19,7 @@ cannot be exercised by the local compiler or runtime.
 ## Procedure
 
 1. Before editing, run `uv run --no-project <script> check --before-repair <run-dir>`
-   with the [record validator](../../scripts/records.py). If this check fails,
+   with the [record validator). If this check fails,
    stop and return its errors for an INCONCLUSIVE report. The gate requires
    `finding.repair_scope` with a usable case plan and a consistent attempt count.
    Use the declared scope as the repair brief. Identify the broken
@@ -39,9 +39,9 @@ cannot be exercised by the local compiler or runtime.
    record `patch_commit: null` and return it as failed. Manifest the entire attempt
    directory, including both patch files and the record, using
    `uv run --no-project <script> manifest <patch-attempt-dir>`. Check it with the
-   [record validator](../../scripts/records.py).
+   [record validator).
 
-   [Patch record schema](../../schemas/patch.schema.json):
+   [Patch record schema):
 ```json
 {
   "schema_version": 1,

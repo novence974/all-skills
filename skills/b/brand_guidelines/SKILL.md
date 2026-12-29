@@ -1,5 +1,5 @@
 ---
-name: brand-guidelines
+name: brand_guidelines
 description: >
   Build and enforce brand identity systems: visual identity, voice and tone,
   typography, color, and cross-channel consistency. Includes scripts that score

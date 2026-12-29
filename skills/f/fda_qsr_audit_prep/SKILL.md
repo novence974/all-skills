@@ -1,5 +1,5 @@
 ---
-name: fda-qsr-audit-prep
+name: fda_qsr_audit_prep
 description: >
   FDA Quality System Regulation (21 CFR 820 / QMSR) audit-prep playbook for medical
   devices, with a per-subpart readiness scorer and a DHF completeness checker. Use when

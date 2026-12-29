@@ -1,5 +1,5 @@
 ---
-name: a11y-audit
+name: a11y_audit
 description: >
   Static WCAG scan of HTML files (alt text, headings, labels, ARIA, lang, landmarks) and colour
   contrast checks for colour pairs or CSS. Use when auditing templates for accessibility,

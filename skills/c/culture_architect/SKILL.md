@@ -1,5 +1,5 @@
 ---
-name: culture-architect
+name: culture_architect
 description: >
   Build, measure, and evolve company culture as operational behavior, not wall
   posters. Use when building company values, scoring a culture survey, comparing

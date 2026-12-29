@@ -1,5 +1,5 @@
 ---
-name: ai-prototyping
+name: ai_prototyping
 description: >
   Idea to AI-generated prototype to customer validation to engineering
   handoff, with a planner that checks each hypothesis is testable and a

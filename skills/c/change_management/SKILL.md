@@ -1,5 +1,5 @@
 ---
-name: change-management
+name: change_management
 description: >
   Framework and three offline tools for rolling out organizational changes using ADKAR
   adapted for startups: readiness scoring, adoption-vs-compliance tracking and a dated

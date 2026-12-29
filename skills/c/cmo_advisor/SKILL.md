@@ -1,5 +1,5 @@
 ---
-name: cmo-advisor
+name: cmo_advisor
 description: >
   Fractional-CMO advisor with three offline tools: per-channel ROI/CAC/MER from
   your channel data, budget reallocation across channels, and brand-health

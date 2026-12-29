@@ -1,5 +1,5 @@
 ---
-name: deal-desk
+name: deal_desk
 description: >
   Deal desk: reviews, approves, and structures non-standard sales deals. Use when
   you need the required approvers for a specific deal, a deal-review packet built

@@ -1,5 +1,5 @@
 ---
-name: agent-protocol
+name: agent_protocol
 description: >
   Design AI agent communication protocols: MCP tool schemas, A2A, function calling, and inter-
   agent messaging. Use when building multi-agent systems, defining tool interfaces, or

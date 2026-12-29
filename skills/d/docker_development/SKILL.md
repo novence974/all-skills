@@ -1,5 +1,5 @@
 ---
-name: docker-development
+name: docker_development
 description: >
   Analyse Dockerfiles and Compose files for security, image size, cache and config problems,
   with CI-ready exit codes. Use when reviewing or optimising a Dockerfile, validating

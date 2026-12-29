@@ -1,5 +1,5 @@
 ---
-name: business-intelligence
+name: business_intelligence
 description: >
   Score KPIs against targets, validate metric definitions, lay out dashboards and
   review a finished dashboard spec for overload, chart misuse and conflicting

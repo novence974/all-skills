@@ -1,5 +1,5 @@
 ---
-name: chro-advisor
+name: chro_advisor
 description: >
   People leadership for scaling companies: hiring, compensation, org structure,
   performance, and retention. Runs three offline tools on your JSON: retention

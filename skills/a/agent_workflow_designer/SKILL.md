@@ -1,5 +1,5 @@
 ---
-name: agent-workflow-designer
+name: agent_workflow_designer
 description: >
   Designs multi-agent workflow DAGs (routing, hand-offs, state, retries) and validates, draws and
   prices them before build. Use when planning a pipeline of specialised agents, fan-out/fan-in or

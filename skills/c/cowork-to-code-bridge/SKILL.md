@@ -250,3 +250,9 @@ state unknown; inspect the target before retrying.
   side effects that already occurred.
 - This skill does not install, upgrade, uninstall, or automatically repair the
   bridge.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/run_claude.sh`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

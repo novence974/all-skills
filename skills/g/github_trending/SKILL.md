@@ -1,5 +1,5 @@
 ---
-name: github-trending
+name: github_trending
 description: Fetch and display GitHub trending repositories and developers. Use when building dashboards showing trending repos, discovering popular projects, or tracking GitHub trends. Triggers on GitHub trending, trending repos, popular repositories, GitHub discover.
 ---
 

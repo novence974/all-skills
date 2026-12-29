@@ -1,5 +1,5 @@
 ---
-name: clinical-research
+name: clinical_research
 description: >
   Clinical study operations: computes sample size and power for simple parallel
   designs, audits a protocol outline against ICH E6 sections, and tests whether

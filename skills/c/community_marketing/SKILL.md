@@ -1,5 +1,5 @@
 ---
-name: community-marketing
+name: community_marketing
 description: >
   Post in Reddit, Discord, Slack and forum communities without removal: check a
   draft against the community's pasted rules and audit your promotion share and cadence.

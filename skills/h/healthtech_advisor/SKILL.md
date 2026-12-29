@@ -1,5 +1,5 @@
 ---
-name: healthtech-advisor
+name: healthtech_advisor
 description: >
   Strategic advisory for digital health founders on HIPAA scope, FDA SaMD
   classification, EHR integration, and payor/provider GTM. Use when scoping a

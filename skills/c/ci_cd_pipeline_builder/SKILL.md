@@ -1,5 +1,5 @@
 ---
-name: ci-cd-pipeline-builder
+name: ci_cd_pipeline_builder
 description: >
   Generates GitHub Actions or GitLab CI pipelines from a repo's stack, lints pipelines for
   security and reliability gaps, and finds missing caches. Use when bootstrapping CI, reviewing a

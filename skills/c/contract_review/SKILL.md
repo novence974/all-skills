@@ -1,5 +1,5 @@
 ---
-name: contract-review
+name: contract_review
 description: >
   Scans a contract text file for risky clauses (uncapped liability, one-sided indemnity,
   broad IP assignment, perpetual term, no breach notice) and missing standard clauses, quotes

@@ -1,5 +1,5 @@
 ---
-name: cpo-advisor
+name: cpo_advisor
 description: >
   Strategic product leadership for scaling companies: product vision, portfolio
   strategy, and PMF measurement. Use when setting product vision, managing a

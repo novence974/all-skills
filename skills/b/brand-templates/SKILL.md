@@ -313,3 +313,9 @@ with template/asset-pixels, and a one-word 40-character headline too wide for it
 - Adapted from `skills/brand-templates/SKILL.md` and `example.tsx` in [hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements) at commit `e56a41d63b91b315049d138a573aeef2f79749cd`, the `@hyper-elements/react` 0.5.2 release (MIT, LICENSE retained in this folder). Changes: reorganised into this repository's template; `example.tsx` inlined as the first example, and a Canvas template example added; prerequisites, pinned installs, the Canvas engines and the lint-on-Canvas limit added; diagnostic fields, render outputs and the values-file behaviour checked against the CLI; limitations and side effects added.
 - Documentation: https://hyperelements.dev/docs/templates
 - Related: `email-testing`, `brand-guidelines`, `canva-automation`, `design-system`.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `templates/newsletter.tsx`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

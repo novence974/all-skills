@@ -1,5 +1,5 @@
 ---
-name: coo-advisor
+name: coo_advisor
 description: >
   Operations leadership advisor with three checkers: KPIs against your targets,
   process bottlenecks and automation candidates, and quarterly headcount capacity.

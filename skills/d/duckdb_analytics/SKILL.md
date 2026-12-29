@@ -1,5 +1,5 @@
 ---
-name: duckdb-analytics
+name: duckdb_analytics
 description: "Query, aggregate, and transform Parquet, Arrow, and Polars datasets with DuckDB. Verify Hive partition pruning, tune memory spill limits, and isolate worker cursors."
 category: data
 risk: safe

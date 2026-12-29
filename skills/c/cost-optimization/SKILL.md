@@ -309,3 +309,9 @@ resource "aws_cloudwatch_metric_alarm" "cpu_high" {
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `assets/cost-analysis-template.xlsx`: binary or sample asset from upstream, not bundled; supply your own file at this path when the skill asks for it.

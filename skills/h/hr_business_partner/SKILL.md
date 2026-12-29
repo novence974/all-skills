@@ -1,5 +1,5 @@
 ---
-name: hr-business-partner
+name: hr_business_partner
 description: >
   HR business partnership across talent strategy, org development, and employee
   relations, with scripts that check department health metrics, pay bands and

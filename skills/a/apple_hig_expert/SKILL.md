@@ -1,5 +1,5 @@
 ---
-name: apple-hig-expert
+name: apple_hig_expert
 description: >
   Apple Human Interface Guidelines expert across iOS, iPadOS, macOS, watchOS,
   tvOS, and visionOS. Use when designing or reviewing an Apple-platform app,

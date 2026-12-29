@@ -1,5 +1,5 @@
 ---
-name: content-humanizer
+name: content_humanizer
 description: >
   Transform AI-generated content into human-sounding writing via AI pattern
   detection, rhythm restoration, and authenticity scoring. Use when content

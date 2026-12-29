@@ -1,5 +1,5 @@
 ---
-name: chief-customer-officer-advisor
+name: chief_customer_officer_advisor
 description: >
   Scores CX maturity, ranks at-risk accounts with matched save actions, and
   assesses a voice-of-customer program from JSON you supply, with a 12-month

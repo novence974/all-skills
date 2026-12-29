@@ -1,5 +1,5 @@
 ---
-name: case-study-writer
+name: case_study_writer
 description: >
   Turn customer interview notes and a metrics file into a case-study scaffold, and check a draft so every number traces to evidence. Use when writing a customer story, checking a case study before publishing, or verifying quotes and results.
 license: MIT

@@ -39,9 +39,9 @@ Two scopes stay separate for the whole run:
 ## Phase 1 — Resolve paths
 
 Resolve this plugin's directory from this SKILL.md's installed location to an absolute
-`plugin_root`: it holds [`workflows/c-review.js`](../../workflows/c-review.js),
-[`agents/c-review-worker.md`](../../agents/c-review-worker.md), and
-[`scripts/assemble_findings.py`](../../scripts/assemble_findings.py). Print that path; stop if
+`plugin_root`: it holds [`workflows/c-review.js`),
+[`agents/c-review-worker.md`](references/c-review-worker.md), and
+[`scripts/assemble_findings.py`). Print that path; stop if
 any is missing. Do not search caches or the audited repository for another plugin copy.
 
 ```bash
@@ -188,4 +188,10 @@ Finally list the artifacts: `findings.json`, `REPORT.md`, `REPORT.sarif`, `units
   the class catalogue is a bounded completeness sweep on top. Do not add one.
 
 Design rationale, the coverage gate's threat model and its known limitations are in
-[AGENTS.md](../../AGENTS.md). Read it before changing a prompt or a gate rule.
+[AGENTS.md](references/AGENTS.md). Read it before changing a prompt or a gate rule.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/assemble_findings.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

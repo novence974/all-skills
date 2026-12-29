@@ -1,5 +1,5 @@
 ---
-name: ai-seo
+name: ai_seo
 description: >
   Optimize content to rank in AI search engines (AI Overviews, Perplexity,
   ChatGPT) via generative engine optimization (GEO), citability audits, and

@@ -1,5 +1,5 @@
 ---
-name: codex-cli-specialist
+name: codex_cli_specialist
 description: >
   Converts Claude Code skills to OpenAI Codex format (agents/openai.yaml), checks dual-platform
   compatibility and builds a skills index. Use when porting or syncing skills to Codex, checking
@@ -143,13 +143,13 @@ Load the reference that matches the task — keep this file lean and pull detail
 - Building skill registry manifests (`skills-index.json`) for discovery and distribution
 
 **This skill does NOT cover:**
-- Writing the actual domain logic inside Python tool scripts (see [senior-fullstack](../senior-fullstack/SKILL.md), [code-reviewer](../code-reviewer/SKILL.md), or the relevant domain skill)
-- Cursor, Windsurf, Cline, or Aider platform-specific configuration (see [standards/](../../standards/) and root-level dotfiles like `.cursorrules`, `.windsurfrules`)
+- Writing the actual domain logic inside Python tool scripts (see [senior-fullstack](references/SKILL.md), [code-reviewer](../code-reviewer/SKILL.md), or the relevant domain skill)
+- Cursor, Windsurf, Cline, or Aider platform-specific configuration (see [standards/) and root-level dotfiles like `.cursorrules`, `.windsurfrules`)
 - OpenAI API key management, billing, or rate-limit troubleshooting (out of scope -- refer to OpenAI documentation)
-- Automated testing or CI/CD pipeline authoring beyond skill validation (see [senior-devops](../senior-devops/SKILL.md) and [templates/](../../templates/))
+- Automated testing or CI/CD pipeline authoring beyond skill validation (see [senior-devops](references/SKILL.md) and [templates/))
 
 ## See Also
 
 - [code-reviewer](../code-reviewer/SKILL.md) — a multi-script skill that makes a good first conversion test.
-- [claude-code-mastery](../claude-code-mastery/SKILL.md) — authoring the Claude Code side of a skill.
-- [senior-devops](../senior-devops/SKILL.md) — wiring validation and index builds into CI.
+- [claude-code-mastery](references/SKILL.md) — authoring the Claude Code side of a skill.
+- [senior-devops](references/SKILL.md) — wiring validation and index builds into CI.

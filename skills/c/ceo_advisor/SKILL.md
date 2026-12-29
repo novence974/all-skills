@@ -1,5 +1,5 @@
 ---
-name: ceo-advisor
+name: ceo_advisor
 description: >
   Executive leadership guidance for strategic decisions, org development, and
   stakeholder management. Use when planning strategy, preparing board

@@ -1,5 +1,5 @@
 ---
-name: content-strategy
+name: content_strategy
 description: >
   Plan content strategy: content pillars, audience research, topic clustering,
   funnel mapping, and content audits; includes a calendar planner, headline

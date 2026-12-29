@@ -1,5 +1,5 @@
 ---
-name: activation-funnel
+name: activation_funnel
 description: >
   Designs and analyzes activation funnels from a JSON of stage counts: conversion, drop-off,
   bottlenecks, grounded findings with fixes. Use when a funnel leaks, signups grow but
