@@ -1,0 +1,5 @@
+name: collision-proxy
+description: "Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple collider meshes in Blender via MCP."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

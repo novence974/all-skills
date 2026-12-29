@@ -1,0 +1,5 @@
+name: "code_tour"
+title: "Code Tour"
+description: "Build ordered, annotated tours of an unfamiliar codebase and keep the anchors from Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

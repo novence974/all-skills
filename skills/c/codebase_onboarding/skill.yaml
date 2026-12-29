@@ -1,0 +1,5 @@
+name: "codebase_onboarding"
+title: "Codebase Onboarding"
+description: "Gathers facts about a codebase (stack, layers, entry points, setup gaps) and turns them into onboarding docs: architecture overview, file map, setup guide, debugging guide Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

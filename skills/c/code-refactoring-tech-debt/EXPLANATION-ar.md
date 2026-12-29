@@ -1,0 +1,19 @@
+# شرح مهارة: code-refactoring-tech-debt
+
+## الاسم والعنوان
+- مجلد المهارة: `skills/code-refactoring-tech-debt/`
+- العنوان: Technical Debt Analysis and Remediation
+- الترتيب في الفهرس العام: 989 من 4628
+
+## وش تسوي هذه المهارة؟
+Identify technical debt from actual code and change history, estimate its impact, and prioritize bounded improvements with explicit assumptions.
+
+## الشرح الكامل بالتفصيل
+الشرح التفصيلي الكامل، ومتى تُستخدم المهارة، وخطواتها، وقواعدها، موجود في ملف `SKILL.md` داخل هذا المجلد نفسه، وهو الملف الأساسي الذي يقرأه الوكيل عند تفعيل المهارة. ملف `skill.yaml` (إن وجد) فيه بيانات التسجيل والاكتشاف.
+
+## ملفات هذه المهارة (2 ملف)
+- `LICENSE`
+- `SKILL.md`
+
+## ملاحظة أمان
+السكربتات المرفقة (إن وجدت) منسوخة كما هي ولم تُشغَّل أثناء بناء هذه الحزمة. لا تشغّل أي سكربت إلا بعد مراجعته.

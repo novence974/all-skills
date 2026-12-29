@@ -1,0 +1,5 @@
+name: "company_os"
+title: "Company Os"
+description: "Meta-framework for how a company runs -- the connective tissue between C-suite roles (EOS, Scaling Up, OKR-native) Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

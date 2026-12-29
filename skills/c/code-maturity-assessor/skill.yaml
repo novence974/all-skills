@@ -1,0 +1,5 @@
+name: "code-maturity-assessor"
+title: "Code Maturity Assessment"
+description: "Score a codebase's security maturity across testing, documentation, access control and operational readiness."
+category: "Security"
+include_in_prompt: false

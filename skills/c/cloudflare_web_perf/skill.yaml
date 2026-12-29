@@ -1,0 +1,5 @@
+name: "cloudflare_web_perf"
+title: "Cloudflare Web Performance Audit"
+description: "Audit Core Web Vitals and render-blocking resources for web performance. Use when this specific workflow fits the requested task."
+category: "Performance"
+include_in_prompt: false

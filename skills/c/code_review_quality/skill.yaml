@@ -1,0 +1,5 @@
+name: "code_review_quality"
+title: "Code Review & Architectural Quality"
+description: "Review code for idiomatic patterns, architectural hygiene, security boundaries, and documentation completeness. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

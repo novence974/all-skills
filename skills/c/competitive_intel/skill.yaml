@@ -1,0 +1,5 @@
+name: "competitive_intel"
+title: "Competitive Intel"
+description: "Systematic competitor tracking that feeds positioning, battlecards, and roadmap decisions, with three offline scripts that read your JSON: landscape tiers and gaps, snapshot-to-snapshot movement alerts, and SWOT ranking Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

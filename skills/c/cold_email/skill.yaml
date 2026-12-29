@@ -1,0 +1,5 @@
+name: "cold_email"
+title: "Cold Email"
+description: "Write, audit and fix B2B cold email: checks subject lines (unrendered merge tags, nonsense, generic wording, mobile length, spam phrases, caps), audits a full email or raw .eml against CAN-SPAM and the 2024 Gmail/Yahoo bulk-sender rules,... Use when this method fits the requested task."
+category: "marketing"
+include_in_prompt: false

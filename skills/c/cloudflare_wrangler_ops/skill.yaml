@@ -1,0 +1,5 @@
+name: "cloudflare_wrangler_ops"
+title: "Cloudflare Wrangler Operations"
+description: "Deploy and manage Workers, KV, R2, D1, Vectorize, Queues and Workflows with Wrangler. Use when this specific workflow fits the requested task."
+category: "Cloud"
+include_in_prompt: false

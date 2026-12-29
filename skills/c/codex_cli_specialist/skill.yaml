@@ -1,0 +1,5 @@
+name: "codex_cli_specialist"
+title: "Codex Cli Specialist"
+description: "Converts Claude Code skills to OpenAI Codex format (agents/openai.yaml), checks dual-platform compatibility and builds a skills index Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

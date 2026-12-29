@@ -1,0 +1,5 @@
+name: "clickhouse_best_practices"
+title: "ClickHouse Best Practices"
+description: "Work with ClickHouse analytics tables, ingestion and query optimization. Use when this specific workflow fits the requested task."
+category: "Data"
+include_in_prompt: false

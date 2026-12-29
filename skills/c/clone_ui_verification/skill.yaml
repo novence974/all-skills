@@ -1,0 +1,5 @@
+name: "clone_ui_verification"
+title: "Clone UI Verification"
+description: "Recreate UI pixel-faithfully from URL, screenshot or Figma with anti-hallucination verification. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

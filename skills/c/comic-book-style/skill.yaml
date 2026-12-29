@@ -1,0 +1,5 @@
+name: comic-book-style
+description: "Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT
