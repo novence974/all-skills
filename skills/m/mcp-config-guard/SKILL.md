@@ -3,7 +3,7 @@ name: mcp-config-guard
 description: "Statically audit MCP client configs and AI agent rule files for hardcoded secrets, unpinned packages, insecure HTTP endpoints, missing timeouts, and prompt injection."
 category: security
 risk: safe
-source: "CraftCamp1/mcp-config-guard"
+source: "https://github.com/CraftCamp1/mcp-config-guard"
 source_repo: CraftCamp1/mcp-config-guard
 source_type: community
 date_added: "2026-12-05"
@@ -11,11 +11,8 @@ author: CraftCamp1
 tags: [mcp, ai-security, secrets, supply-chain, devsecops, sarif]
 tools: [claude, cursor, gemini, codex, windsurf]
 license: MIT
-license_source: "CraftCamp1/mcp-config-guard/blob/b6780c9937c03cb5474fcf143fba3348a9140179/LICENSE"
+license_source: "https://github.com/CraftCamp1/mcp-config-guard/blob/b6780c9937c03cb5474fcf143fba3348a9140179/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MCP Config Guard
 
@@ -54,7 +51,7 @@ Fetch the immutable `v1.1.0` commit SHA into a fresh temporary directory inside 
   GUARD_DIR="$(mktemp -d)" && \
   trap 'rm -rf -- "$GUARD_DIR"' EXIT && \
   git init -q "$GUARD_DIR" && \
-  git -C "$GUARD_DIR" fetch --depth 1 CraftCamp1/mcp-config-guard.git b6780c9937c03cb5474fcf143fba3348a9140179 && \
+  git -C "$GUARD_DIR" fetch --depth 1 https://github.com/CraftCamp1/mcp-config-guard.git b6780c9937c03cb5474fcf143fba3348a9140179 && \
   git -C "$GUARD_DIR" checkout -q FETCH_HEAD && \
   node "$GUARD_DIR/dist/cli.js" . --format text
 )
@@ -75,7 +72,7 @@ Summarize every finding by file path, rule ID (`MCP001`-`MCP016`), severity (`er
   GUARD_DIR="$(mktemp -d)" && \
   trap 'rm -rf -- "$GUARD_DIR"' EXIT && \
   git init -q "$GUARD_DIR" && \
-  git -C "$GUARD_DIR" fetch --depth 1 CraftCamp1/mcp-config-guard.git b6780c9937c03cb5474fcf143fba3348a9140179 && \
+  git -C "$GUARD_DIR" fetch --depth 1 https://github.com/CraftCamp1/mcp-config-guard.git b6780c9937c03cb5474fcf143fba3348a9140179 && \
   git -C "$GUARD_DIR" checkout -q FETCH_HEAD && \
   node "$GUARD_DIR/dist/cli.js" . --fix
 )
@@ -132,5 +129,5 @@ Expected result:
 
 ## Sources and related skills
 
-- Upstream repository (MIT): CraftCamp1/mcp-config-guard (pinned at commit `b6780c9937c03cb5474fcf143fba3348a9140179`, release `v1.1.0`, license retained in `LICENSE`).
+- Upstream repository (MIT): https://github.com/CraftCamp1/mcp-config-guard (pinned at commit `b6780c9937c03cb5474fcf143fba3348a9140179`, release `v1.1.0`, license retained in `LICENSE`).
 - Related skills in this catalog: `mcp-dependency-drift-audit`, `mcp-server-security`, `protect-mcp-governance`, `mcp-registry-lint`.

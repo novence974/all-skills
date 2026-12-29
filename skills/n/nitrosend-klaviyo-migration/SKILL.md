@@ -3,18 +3,15 @@ name: nitrosend-klaviyo-migration
 description: "Move email marketing from Klaviyo to Nitrosend: bring suppressed profiles across first, import subscribed profiles by list, then rebuild flows as inactive drafts."
 category: marketing
 risk: critical
-source: nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/klaviyo-migration
+source: https://github.com/nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/klaviyo-migration
 source_repo: nitrosend/claude
 source_type: official
 license: MIT
-license_source: nitrosend/claude/blob/644249d0f6362e146dd1e5c310caea5520d97ecb/LICENSE
+license_source: https://github.com/nitrosend/claude/blob/644249d0f6362e146dd1e5c310caea5520d97ecb/LICENSE
 date_added: "2026-11-24"
 author: Nitrosend
 tags: [email-marketing, migration, klaviyo, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Nitrosend Klaviyo Migration
 
@@ -85,6 +82,6 @@ Expected result (illustrative): opt-out files uploaded by the user and spot-chec
 
 ## Sources and related skills
 
-- Upstream skill: nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/klaviyo-migration (MIT).
+- Upstream skill: https://github.com/nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/klaviyo-migration (MIT).
 - Migration FAQ: https://docs.nitrosend.com/faq#contacts-and-migration
 - Related: `nitrosend-email-platform-migration`, `nitrosend-shopify-email-marketing`, `klaviyo-automation`, `email-marketing-bible`.

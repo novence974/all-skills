@@ -3,7 +3,7 @@ name: markstream-vue2-cli
 description: "Integrate markstream-vue2 into Vue CLI or Webpack 4 with export-map-safe CSS, CDN worker fallbacks, and conservative code-block defaults."
 category: frontend
 risk: critical
-source: Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-cli
+source: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-cli
 source_repo: Simon-He95/markstream-vue
 source_type: official
 date_added: "2026-07-21"
@@ -11,11 +11,8 @@ author: Simon-He95
 tags: [vue2, vue-cli, webpack4, markdown, workers]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: Simon-He95/markstream-vue/blob/main/license
+license_source: https://github.com/Simon-He95/markstream-vue/blob/main/license
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Markstream Vue 2 CLI
 

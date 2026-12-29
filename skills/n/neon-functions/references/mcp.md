@@ -8,7 +8,7 @@ MCP's **streamable HTTP transport** is a plain `POST`/`GET` on a single endpoint
 
 This is a non-deployable integration sketch until authentication and per-user row authorization are implemented. A JWT check alone does not scope the demonstrated create/delete tools; enforce tenant filters in every database operation and validate token audience/resource/scope.
 
-Two packages do the work: the official `@modelcontextprotocol/sdk` (defines the server and its tools) and `@hono/mcp` (bridges MCP's streamable HTTP transport to a Hono route). Tools query Postgres through Drizzle on a module-scope `pg` pool, exactly like any other function (see [Connecting to Postgres](../SKILL.md#connecting-to-postgres)).
+Two packages do the work: the official [`@modelcontextprotocol/sdk`](https://github.com/modelcontextprotocol/typescript-sdk) (defines the server and its tools) and [`@hono/mcp`](https://github.com/honojs/middleware/tree/main/packages/mcp) (bridges MCP's streamable HTTP transport to a Hono route). Tools query Postgres through Drizzle on a module-scope `pg` pool, exactly like any other function (see [Connecting to Postgres](../SKILL.md#connecting-to-postgres)).
 
 ```typescript
 // src/index.ts
@@ -138,4 +138,4 @@ This keeps the secret server-side, has account-dependent operating costs, and is
 
 ## Testing
 
-Drive the server with any MCP client. `mcporter` is a quick CLI for it — `mcporter list <url>/mcp --schema` lists the tools and `mcporter call "<url>/mcp.<tool>" key=value` invokes one (`--allow-http` for a local `neon dev` URL). To wire it into a client interactively, `npx add-mcp <url>/mcp -a <agent>` writes the client config for you.
+Drive the server with any MCP client. [`mcporter`](https://github.com/instructa/mcporter) is a quick CLI for it — `mcporter list <url>/mcp --schema` lists the tools and `mcporter call "<url>/mcp.<tool>" key=value` invokes one (`--allow-http` for a local `neon dev` URL). To wire it into a client interactively, `npx add-mcp <url>/mcp -a <agent>` writes the client config for you.

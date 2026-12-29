@@ -2,17 +2,14 @@
 name: n8n-code-tool
 description: Write and debug JavaScript or Python for the AI-callable n8n Custom Code Tool, including schemas, sandbox limits, and return formats.
 risk: critical
-source: czlonkowski/n8n-skills/tree/main/skills/n8n-code-tool
+source: https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-code-tool
 source_repo: czlonkowski/n8n-skills
 source_type: community
 date_added: "2026-07-21"
 author: Romuald Czlonkowski
 license: MIT
-license_source: czlonkowski/n8n-skills/blob/main/LICENSE
+license_source: https://github.com/czlonkowski/n8n-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # n8n Custom Code Tool
 
@@ -351,7 +348,7 @@ Before deploying a Code Tool:
 
 ### Official sources
 - [n8n Custom Code Tool docs](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.toolcode/)
-- ToolCode source — the sandbox contract
+- [ToolCode source](https://github.com/n8n-io/n8n/blob/master/packages/%40n8n/nodes-langchain/nodes/tools/ToolCode/ToolCode.node.ts) — the sandbox contract
 - [LangChain tool docs](https://js.langchain.com/docs/modules/agents/tools/) — DynamicTool / DynamicStructuredTool
 
 ---

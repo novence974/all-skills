@@ -77,7 +77,7 @@ class SkillEnvironment:
         """Install Google Chrome for Patchright (explicit browser consent)."""
         # Install Chrome for Patchright (not Chromium!)
         # Using real Chrome ensures cross-platform reliability and consistent browser fingerprinting
-        # See: Kaliiiiiiiiii-Vinyzu/patchright-python#anti-detection
+        # See: https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python#anti-detection
         print("🌐 Installing Google Chrome for Patchright...")
         try:
             subprocess.run(

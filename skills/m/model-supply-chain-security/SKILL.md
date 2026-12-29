@@ -4,12 +4,12 @@ description: Secure the AI model supply chain with artifact signing, provenance 
   SBOM workflows, dependency controls, and trusted model promotion.
 category: security
 risk: critical
-source: BagelHole/DevOps-Security-Agent-Skills
+source: https://github.com/BagelHole/DevOps-Security-Agent-Skills
 source_repo: BagelHole/DevOps-Security-Agent-Skills
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: BagelHole/DevOps-Security-Agent-Skills/blob/main/LICENSE
+license_source: https://github.com/BagelHole/DevOps-Security-Agent-Skills/blob/main/LICENSE
 compatibility: Requires the relevant security tooling (scanners, vault CLIs) and an
   authorized scope for any active assessment. Docs-only; helper scripts and templates
   not bundled.
@@ -17,9 +17,6 @@ metadata:
   author: devops-skills
   version: '1.0'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Model Supply Chain Security
 
@@ -179,7 +176,7 @@ provenance:
     hash: "sha256:abc123..."
     data_card_ref: "https://internal.acme.com/data-cards/sentiment-v3"
   training_config:
-    source: "git://acme/ml-models@abc123"
+    source: "git://github.com/acme/ml-models@abc123"
     hyperparameters:
       learning_rate: 0.00005
       epochs: 10
@@ -425,6 +422,6 @@ spec:
 which <tool> && <tool> --help | head -n 20
 ```
 
-> Adapted from BagelHole/DevOps-Security-Agent-Skills (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: helper scripts and templates not bundled.
+> Adapted from [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: helper scripts and templates not bundled.
 
 All artifacts, identities and scores are fictional examples. Resolve mutable tags to a digest once and verify, scan and promote that exact digest; otherwise checks can inspect different artifacts. Signatures prove signer/integrity, not safe weights or training data. Attestation existence is insufficient: decode and validate predicate schema, subject digest, builder/source/dependency policy, and substantive model-card contents. A generic custom attestation is not proof of a model card, and YAML is not automatically the JSON predicate required by a tool. The training workflow needs reviewed tool installation, registry login, actual push outputs and jobs-level reusable provenance wiring; the Kubernetes manifest is a partial fragment lacking selector/template labels. SLSA requirements depend on the spec version and track; two-person review is not a universal Build L3 requirement. Directory SBOM scans do not inventory every installed training dependency. Pin reviewed tools/actions and bound scanner/network/resource use.

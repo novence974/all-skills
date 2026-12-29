@@ -3,18 +3,15 @@ name: nitrosend-shopify-email-marketing
 description: "Run Shopify email marketing in Nitrosend: connect the store with customer consent kept, segment on orders and store activity, and draft the core store flows."
 category: marketing
 risk: critical
-source: nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/shopify-email-marketing
+source: https://github.com/nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/shopify-email-marketing
 source_repo: nitrosend/claude
 source_type: official
 license: MIT
-license_source: nitrosend/claude/blob/644249d0f6362e146dd1e5c310caea5520d97ecb/LICENSE
+license_source: https://github.com/nitrosend/claude/blob/644249d0f6362e146dd1e5c310caea5520d97ecb/LICENSE
 date_added: "2026-11-24"
 author: Nitrosend
 tags: [email-marketing, shopify, ecommerce, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Nitrosend Shopify Email Marketing
 
@@ -76,7 +73,7 @@ Expected result (illustrative): customers imported with their Shopify marketing 
 
 ## Sources and related skills
 
-- Upstream skill: nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/shopify-email-marketing (MIT).
+- Upstream skill: https://github.com/nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/shopify-email-marketing (MIT).
 - Shopify integration: https://docs.nitrosend.com/integrations/shopify
 - Shopify email marketing guide: https://nitrosend.com/shopify-email-marketing
 - Related: `nitrosend-klaviyo-migration`, `nitrosend-email-platform-migration`, `shopify-automation`, `email-marketing-bible`.

@@ -3,7 +3,7 @@ name: markstream-vue2-vite
 description: "Integrate markstream-vue2 into Vue 2 plus Vite with bundled worker imports, CSS ordering, Composition API compatibility, and safe streaming defaults."
 category: frontend
 risk: critical
-source: Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-vite
+source: https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-vue2-vite
 source_repo: Simon-He95/markstream-vue
 source_type: official
 date_added: "2026-07-21"
@@ -11,11 +11,8 @@ author: Simon-He95
 tags: [vue2, vite, markdown, workers, streaming]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: Simon-He95/markstream-vue/blob/main/license
+license_source: https://github.com/Simon-He95/markstream-vue/blob/main/license
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Markstream Vue 2 Vite
 

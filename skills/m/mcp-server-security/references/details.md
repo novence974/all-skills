@@ -150,7 +150,7 @@ Prevent MCP tools from reaching internal services (SSRF mitigation):
 import { URL } from "url";
 
 const ALLOWED_DOMAINS = [
-  "",
+  "api.github.com",
   "registry.npmjs.org",
 ];
 
@@ -645,7 +645,7 @@ describe("Outbound URL Validation", () => {
   }
 
   it("should allow requests to explicitly allowed domains", () => {
-    expect(validateOutboundUrl("repos").allowed).toBe(true);
+    expect(validateOutboundUrl("https://api.github.com/repos").allowed).toBe(true);
     expect(validateOutboundUrl("https://registry.npmjs.org/express").allowed).toBe(true);
   });
 });

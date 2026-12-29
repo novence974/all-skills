@@ -3,7 +3,7 @@ name: mimikflow-hot-leads-rundown
 description: "Morning sales brief from a MimikFlow account over its MCP server: hot leads and their dated signals, who to call, drafts to approve, replies waiting, meetings. Read-only."
 category: business
 risk: safe
-source: mohamedalani/mimikflow-mcp/tree/584bbbd7ca2ddf79cd0917f0af5f2f83f9ce5a10/skills/hot-leads-daily-rundown
+source: https://github.com/mohamedalani/mimikflow-mcp/tree/584bbbd7ca2ddf79cd0917f0af5f2f83f9ce5a10/skills/hot-leads-daily-rundown
 source_repo: mohamedalani/mimikflow-mcp
 source_type: official
 date_added: "2026-12-04"
@@ -11,15 +11,12 @@ author: mohamedalani
 tags: [sales, lead-generation, hot-leads, buying-signals, mcp, crm]
 tools: [claude, codex, cursor]
 license: MIT
-license_source: mohamedalani/mimikflow-mcp/blob/584bbbd7ca2ddf79cd0917f0af5f2f83f9ce5a10/LICENSE
+license_source: https://github.com/mohamedalani/mimikflow-mcp/blob/584bbbd7ca2ddf79cd0917f0af5f2f83f9ce5a10/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MimikFlow hot leads rundown
 
-> Imported from the official MimikFlow `hot-leads-daily-rundown` skill (source, MIT, pinned at commit `584bbbd`). The Steps, Output format and Rules are the upstream text; Overview, When to Use This Skill, Prerequisites, Examples and Limitations were written for this catalog. Contributed by the MimikFlow founder.
+> Imported from the official MimikFlow `hot-leads-daily-rundown` skill ([source](https://github.com/mohamedalani/mimikflow-mcp/blob/584bbbd7ca2ddf79cd0917f0af5f2f83f9ce5a10/skills/hot-leads-daily-rundown/SKILL.md), MIT, pinned at commit `584bbbd`). The Steps, Output format and Rules are the upstream text; Overview, When to Use This Skill, Prerequisites, Examples and Limitations were written for this catalog. Contributed by the MimikFlow founder.
 
 ## Overview
 
@@ -98,6 +95,6 @@ Read-only (`risk: safe`): the skill calls MimikFlow read tools over OAuth with t
 
 ## Sources and related skills
 
-- Upstream skill and plugin: mohamedalani/mimikflow-mcp
+- Upstream skill and plugin: https://github.com/mohamedalani/mimikflow-mcp
 - MimikFlow MCP documentation: https://mimikflow.com/features/mcp
 - Related: `lead-signals`, `hubspot-integration`

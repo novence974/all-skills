@@ -11,11 +11,8 @@ author: lliu56
 tags: [ai-video, short-film, storyboard, video-generation, seedance, kling, paid-api, minicut]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "lliu56/minicut-skills/blob/6cb1a054b2cc5a8b66c47c02b802be9b6e4b5bbc/LICENSE"
+license_source: "https://github.com/lliu56/minicut-skills/blob/6cb1a054b2cc5a8b66c47c02b802be9b6e4b5bbc/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MiniCut Film Studio
 
@@ -41,7 +38,7 @@ analytics and crash reports unless opted out, and edits agent settings. Read
 | Pinned identity | Value |
 | --- | --- |
 | Skill | `minicut-film-studio` |
-| Source commit | `lliu56/minicut-skills@6cb1a05` (full SHA `6cb1a054b2cc5a8b66c47c02b802be9b6e4b5bbc`) |
+| Source commit | [`lliu56/minicut-skills@6cb1a05`](https://github.com/lliu56/minicut-skills/tree/6cb1a054b2cc5a8b66c47c02b802be9b6e4b5bbc/skills/minicut-film-studio) (full SHA `6cb1a054b2cc5a8b66c47c02b802be9b6e4b5bbc`) |
 | Skill tree | `5cef0f6048c893edd66e144e0cd38dbf823b7f87` (Git tree ID of `skills/minicut-film-studio` at that commit) |
 | Files | `SKILL.md` only (mode `100644`, blob `970843591a43b48557e61862eb9d3f6b5155dfde`) |
 | License | MIT for the skill file. The MiniCut CLI it installs is proprietary. |
@@ -60,14 +57,14 @@ analytics and crash reports unless opted out, and edits agent settings. Read
 
 ### Step 1: Fetch the pinned skill into a review directory
 
-Explain that this fetches a file from ``, then ask for approval. Only after approval:
+Explain that this fetches a file from `github.com`, then ask for approval. Only after approval:
 
 ```bash
 set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout lliu56/minicut-skills.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/lliu56/minicut-skills.git src
 git -C src checkout --quiet 6cb1a054b2cc5a8b66c47c02b802be9b6e4b5bbc -- skills/minicut-film-studio
 test "$(git -C src rev-parse '6cb1a054b2cc5a8b66c47c02b802be9b6e4b5bbc:skills/minicut-film-studio')" = '5cef0f6048c893edd66e144e0cd38dbf823b7f87' && echo TREE-OK
 ```
@@ -242,5 +239,5 @@ Disclosure: this entry is written by the MiniCut team. MiniCut is a paid service
 
 ## Additional Resources
 
-- Skill at the pinned commit
+- [Skill at the pinned commit](https://github.com/lliu56/minicut-skills/tree/6cb1a054b2cc5a8b66c47c02b802be9b6e4b5bbc/skills/minicut-film-studio)
 - [MiniCut](https://minicut.ai)

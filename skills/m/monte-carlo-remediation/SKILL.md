@@ -2,16 +2,13 @@
 name: monte-carlo-remediation
 description: Investigate and remediate data quality alerts using Monte Carlo MCP tools. Runs root cause analysis, assesses blast radius, discovers available tools (MCP/CLI/API), proposes and executes fixes, or escalates with full context when uncertain.
 risk: critical
-source: monte-carlo-data/mc-agent-toolkit/tree/main/skills/remediation
+source: https://github.com/monte-carlo-data/mc-agent-toolkit/tree/main/skills/remediation
 source_repo: monte-carlo-data/mc-agent-toolkit
 source_type: community
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: monte-carlo-data/mc-agent-toolkit/blob/main/LICENSE
+license_source: https://github.com/monte-carlo-data/mc-agent-toolkit/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.

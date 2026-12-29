@@ -2,16 +2,16 @@
 
 # NotebookLM Claude Code Skill
 
-**Let Claude Code chat directly with NotebookLM for source-grounded answers based on your uploaded documents**
+**Let [Claude Code](https://github.com/anthropics/claude-code) chat directly with NotebookLM for source-grounded answers based on your uploaded documents**
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-purple.svg)](https://www.anthropic.com/news/skills)
-[![Based on](https://img.shields.io/badge/Based%20on-NotebookLM%20MCP-green.svg)](PleasePrompto/notebooklm-mcp)
-[![GitHub](https://img.shields.io/github/stars/PleasePrompto/notebooklm-skill?style=social)](PleasePrompto/notebooklm-skill)
+[![Based on](https://img.shields.io/badge/Based%20on-NotebookLM%20MCP-green.svg)](https://github.com/PleasePrompto/notebooklm-mcp)
+[![GitHub](https://img.shields.io/github/stars/PleasePrompto/notebooklm-skill?style=social)](https://github.com/PleasePrompto/notebooklm-skill)
 
 > Use this skill to query your Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed answers from Gemini. Browser automation, library management, persistent auth. Drastically reduced hallucinations - answers still require source verification.
 
-[Installation](#installation) • [Quick Start](#quick-start) • [Why NotebookLM](#why-notebooklm-not-local-rag) • [How It Works](#how-it-works) • MCP Alternative
+[Installation](#installation) • [Quick Start](#quick-start) • [Why NotebookLM](#why-notebooklm-not-local-rag) • [How It Works](#how-it-works) • [MCP Alternative](https://github.com/PleasePrompto/notebooklm-mcp)
 
 </div>
 
@@ -28,15 +28,15 @@ The only implemented environment override is `AAS_NOTEBOOKLM_DATA_DIR`; other `.
 
 ## ⚠️ Important: Local Claude Code Only
 
-**This skill works ONLY with local Claude Code installations, NOT in the web UI.**
+**This skill works ONLY with local [Claude Code](https://github.com/anthropics/claude-code) installations, NOT in the web UI.**
 
-The web UI runs skills in a sandbox without network access, which this skill requires for browser automation. You must use Claude Code locally on your machine.
+The web UI runs skills in a sandbox without network access, which this skill requires for browser automation. You must use [Claude Code](https://github.com/anthropics/claude-code) locally on your machine.
 
 ---
 
 ## The Problem
 
-When you tell Claude Code to "search through my local documentation", here's what happens:
+When you tell [Claude Code](https://github.com/anthropics/claude-code) to "search through my local documentation", here's what happens:
 - **Massive token consumption**: Searching through documentation means reading multiple files repeatedly
 - **Inaccurate retrieval**: Searches for keywords, misses context and connections between docs
 - **Hallucinations**: When it can't find something, it invents plausible-sounding APIs
@@ -44,7 +44,7 @@ When you tell Claude Code to "search through my local documentation", here's wha
 
 ## The Solution
 
-This Claude Code Skill lets Claude Code chat directly with [**NotebookLM**](https://notebooklm.google/) — Google's **source-grounded knowledge base** powered by Gemini 2.5 that provides intelligent, synthesized answers grounded in your uploaded documents.
+This Claude Code Skill lets [Claude Code](https://github.com/anthropics/claude-code) chat directly with [**NotebookLM**](https://notebooklm.google/) — Google's **source-grounded knowledge base** powered by Gemini 2.5 that provides intelligent, synthesized answers grounded in your uploaded documents.
 
 ```
 Your Task → Claude asks NotebookLM → Gemini synthesizes answer → Claude writes correct code
@@ -83,7 +83,7 @@ mkdir -p ~/.claude/skills
 
 # 2. Clone this repository
 cd ~/.claude/skills
-git clone PleasePrompto/notebooklm-skill notebooklm
+git clone https://github.com/PleasePrompto/notebooklm-skill notebooklm
 
 # 3. Open Claude Code and say:
 "What are my skills?"
@@ -159,7 +159,7 @@ Claude automatically selects the right notebook and gets the answer directly fro
 
 ## How It Works
 
-This is a **Claude Code Skill** - a local folder containing instructions and scripts that Claude Code can use when needed. Unlike the MCP server version, this runs directly in Claude Code without needing a separate server.
+This is a **Claude Code Skill** - a local folder containing instructions and scripts that Claude Code can use when needed. Unlike the [MCP server version](https://github.com/PleasePrompto/notebooklm-mcp), this runs directly in Claude Code without needing a separate server.
 
 ### Key Differences from MCP Server
 
@@ -388,14 +388,14 @@ That said, if you run into problems or have questions, feel free to open an issu
 
 ## Credits
 
-This skill is inspired by my **NotebookLM MCP Server** and provides an alternative implementation as a Claude Code Skill:
+This skill is inspired by my [**NotebookLM MCP Server**](https://github.com/PleasePrompto/notebooklm-mcp) and provides an alternative implementation as a Claude Code Skill:
 - Both use Patchright for browser automation (TypeScript for MCP, Python for Skill)
 - Skill version runs directly in Claude Code without MCP protocol
 - Stateless design optimized for skill architecture
 
 If you need:
-- **Persistent sessions** → Use the MCP Server
-- **Multiple tool support** (Codex, Cursor) → Use the MCP Server
+- **Persistent sessions** → Use the [MCP Server](https://github.com/PleasePrompto/notebooklm-mcp)
+- **Multiple tool support** (Codex, Cursor) → Use the [MCP Server](https://github.com/PleasePrompto/notebooklm-mcp)
 - **Quick Claude Code integration** → Use this skill
 
 ---
@@ -411,7 +411,7 @@ Stop the copy-paste dance. Start getting accurate, grounded answers directly in 
 ```bash
 # Get started in 30 seconds
 cd ~/.claude/skills
-git clone PleasePrompto/notebooklm-skill notebooklm
+git clone https://github.com/PleasePrompto/notebooklm-skill notebooklm
 # Open Claude Code: "What are my skills?"
 ```
 
@@ -419,7 +419,7 @@ git clone PleasePrompto/notebooklm-skill notebooklm
 
 <div align="center">
 
-Built as a Claude Code Skill adaptation of my NotebookLM MCP Server
+Built as a Claude Code Skill adaptation of my [NotebookLM MCP Server](https://github.com/PleasePrompto/notebooklm-mcp)
 
 For source-grounded, document-based research directly in Claude Code
 

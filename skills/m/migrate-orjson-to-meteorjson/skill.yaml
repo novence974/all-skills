@@ -1,5 +1,0 @@
-name: "migrate-orjson-to-meteorjson"
-title: "Migrate orjson to meteorjson"
-description: "Migrate direct orjson imports to meteorjson and report remaining transitive dependencies."
-category: "Development"
-include_in_prompt: false

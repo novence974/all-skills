@@ -1,5 +1,0 @@
-name: "mcp_builder"
-title: "Model Context Protocol (MCP) Builder"
-description: "Build, test, and package Model Context Protocol (MCP) servers to expose APIs and tools to AI agents. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

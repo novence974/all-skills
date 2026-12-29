@@ -1,5 +1,0 @@
-name: "nist_csf_specialist"
-title: "Nist Csf Specialist"
-description: "NIST Cybersecurity Framework 2.0 maturity scoring against a target tier, gap analysis, and control mapping between CSF 2.0 and ISO 27001:2022, SOC 2, HIPAA and PCI-DSS v4.0 Use when this method fits the requested task."
-category: "ra-qm-team"
-include_in_prompt: false

@@ -11,12 +11,9 @@ author: monte-carlo-data
 tags: [data-observability, monitoring, monte-carlo, monitors-as-code]
 tools: [claude, cursor, codex]
 license: Apache-2.0
-license_source: "monte-carlo-data/mc-agent-toolkit/blob/930a745a6c1dff183a81986b35a00fa1aeebdaa7/LICENSE"
-license_attribution: "Guide adapted for AAS from monte-carlo-data/mc-agent-toolkit. Original: monte-carlo-data/mc-agent-toolkit/blob/930a745a6c1dff183a81986b35a00fa1aeebdaa7/skills/monitor-creation/SKILL.md. See LICENSE."
+license_source: "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/930a745a6c1dff183a81986b35a00fa1aeebdaa7/LICENSE"
+license_attribution: "Guide adapted for AAS from monte-carlo-data/mc-agent-toolkit. Original: https://github.com/monte-carlo-data/mc-agent-toolkit/blob/930a745a6c1dff183a81986b35a00fa1aeebdaa7/skills/monitor-creation/SKILL.md. See LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Monte Carlo Monitor Creation Skill
 

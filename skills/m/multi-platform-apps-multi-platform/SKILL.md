@@ -1,16 +1,14 @@
 ---
 name: multi-platform-apps-multi-platform
-description: "Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-first architecture and parallel implementation strategies."
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: Build and deploy the same feature consistently across web, mobile, and desktop platforms using API-first architecture and parallel implementation strategies.
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
-license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/multi-platform-apps-multi-platform/SKILL.md). The bundled MIT notice includes the updated upstream credits."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE
+  aas-license-attribution: Adapted for AAS from rmyndharis/antigravity-skills (skills/multi-platform-apps-multi-platform/SKILL.md). The bundled MIT notice includes the updated upstream credits.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Multi-Platform Feature Development Workflow
 
@@ -124,7 +122,7 @@ Build and deploy the same feature consistently across web, mobile, and desktop p
 - Expected output: Native Android implementation with tests
 
 ### 4d. Desktop Implementation (Optional - Electron/Tauri)
-- For a Tauri v2 target, use tauri-development to connect the shared frontend to native commands and verify the desktop package.
+- For a Tauri v2 target, use [tauri-development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tauri-development/SKILL.md) to connect the shared frontend to native commands and verify the desktop package.
 - Use Task tool with subagent_type="frontend-mobile-development::frontend-developer"
 - Prompt: "Implement desktop version using Tauri 2.0 or Electron with:
   - Shared web codebase where possible

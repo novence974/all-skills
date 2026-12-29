@@ -1,17 +1,15 @@
 ---
 name: observability-and-instrumentation
-description: "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works."
-risk: critical
-source: addyosmani/agent-skills/tree/main/skills/observability-and-instrumentation
-source_repo: addyosmani/agent-skills
-source_type: community
-date_added: 2026-07-01
+description: Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works.
 license: MIT
-license_source: addyosmani/agent-skills/blob/main/LICENSE
+metadata:
+  aas-risk: critical
+  aas-source: https://github.com/addyosmani/agent-skills/tree/main/skills/observability-and-instrumentation
+  aas-source-repo: addyosmani/agent-skills
+  aas-source-type: community
+  aas-date-added: '2026-07-01'
+  aas-license-source: https://github.com/addyosmani/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Observability and Instrumentation
 

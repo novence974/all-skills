@@ -11,17 +11,14 @@ author: mobbin
 tags: [mobbin, mcp, ui, ux, design, design-references]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "mobbin/skills/blob/main/LICENSE"
+license_source: "https://github.com/mobbin/skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Mobbin UI references
 
 ## Overview
 
-Mobbin is a library of real screens, user flows and website sections from shipped iOS, Android and web products. This skill tells the agent how to search it through the official Mobbin MCP server (`https://api.mobbin.com/mcp`) and how to cite what it finds, so design and UI code decisions are based on what real products ship instead of on memory. It is adapted from the `search` and `best-practices` skills in mobbin/skills, which also ships a full `redesign-screen` workflow.
+Mobbin is a library of real screens, user flows and website sections from shipped iOS, Android and web products. This skill tells the agent how to search it through the official Mobbin MCP server (`https://api.mobbin.com/mcp`) and how to cite what it finds, so design and UI code decisions are based on what real products ship instead of on memory. It is adapted from the `search` and `best-practices` skills in [mobbin/skills](https://github.com/mobbin/skills), which also ships a full `redesign-screen` workflow.
 
 ## When to Use
 
@@ -101,6 +98,6 @@ Read-only for search. Queries are sent to Mobbin's servers under the user's acco
 
 ## Sources and related skills
 
-- Upstream skills and Mobbin MCP config (MIT): mobbin/skills (`search`, `best-practices`, `redesign-screen`, `plain-writing`)
+- Upstream skills and Mobbin MCP config (MIT): https://github.com/mobbin/skills (`search`, `best-practices`, `redesign-screen`, `plain-writing`)
 - Docs: https://docs.mobbin.com/mcp/introduction
 - Related here: `product-design`, `design-md`

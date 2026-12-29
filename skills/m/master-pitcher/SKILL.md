@@ -11,9 +11,6 @@ author: instax-dutta
 tags: [pitch-deck, fundraising, venture-capital, storytelling, review, founder]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Master Pitcher
 
 ## Overview
@@ -126,6 +123,6 @@ inside the current conversation.
 
 ## Sources and related skills
 
-- Upstream repository: instax-dutta/master-pitcher
+- Upstream repository: <https://github.com/instax-dutta/master-pitcher>
 - `darpa-audit` tests whether the idea deserves to exist before a deck is
   written; `market-validator` gathers outside evidence about demand.

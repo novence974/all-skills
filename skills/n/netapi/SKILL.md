@@ -16,12 +16,9 @@ metadata:
   mcp-docs: https://netapi.com/help/mcp/
   mcp-server: https://mcp.netapi.com/mcp
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/f8cd23305fa9428346f66c412d0b485348f7edfe/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/f8cd23305fa9428346f66c412d0b485348f7edfe/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by slavaolesik in PR #2149. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # NetAPI Domain Intelligence
 

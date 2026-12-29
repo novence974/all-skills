@@ -3,7 +3,7 @@ name: moltnode-chain-reader
 description: "Read 31 blockchains over keyless JSON-RPC with MoltNode (balances, blocks, contract calls) and get Chord swap quotes with an unsigned transaction and simulation."
 category: blockchain
 risk: critical
-source: tuantqse90/moltnode-mcp/tree/main/skills/moltnode
+source: https://github.com/tuantqse90/moltnode-mcp/tree/main/skills/moltnode
 source_repo: tuantqse90/moltnode-mcp
 source_type: official
 date_added: "2026-10-16"
@@ -11,11 +11,8 @@ author: Chord
 tags: [crypto, blockchain, json-rpc, evm, solana, swap]
 tools: [claude, codex, cursor, gemini]
 license: MIT
-license_source: tuantqse90/moltnode-mcp/blob/main/LICENSE
+license_source: https://github.com/tuantqse90/moltnode-mcp/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MoltNode: Keyless Chain Reads and Swap Quotes
 

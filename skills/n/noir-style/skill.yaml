@@ -1,5 +1,0 @@
-name: noir-style
-description: "Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [messageformat, i18n, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ff2314c136b7035a1d0988e0bf31a3a8440be0b8/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ff2314c136b7035a1d0988e0bf31a3a8440be0b8/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2834. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MessageFormat 2 Variable Contract Testing
 
@@ -63,5 +60,5 @@ Use local patterns and synthetic caller values. Dependency provisioning is a sep
 
 - [Unicode UTS 35 Revision 76 MessageFormat](https://www.unicode.org/reports/tr35/tr35-76/tr35-messageFormat.html)
 - [MessageFormat 4.0.0](https://www.npmjs.com/package/messageformat/v/4.0.0)
-- i18n-localization
-- cinematic-ui-ux
+- [i18n-localization](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/i18n-localization/SKILL.md)
+- [cinematic-ui-ux](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/cinematic-ui-ux/SKILL.md)

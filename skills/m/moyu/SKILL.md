@@ -9,9 +9,6 @@ date_added: "2026-03-23"
 license: MIT
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Moyu
 
 > The best code is code you didn't write. The best PR is the smallest PR.

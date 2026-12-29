@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: '2026-02-27'
 license: MIT
-license_source: "microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
+license_source: "https://github.com/microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
 license_attribution: "Adapted for AAS from microsoft/skills (.github/skills/microsoft-azure-webjobs-extensions-authentication-events-dotnet/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents (.NET)
 
@@ -144,7 +141,7 @@ Use the guarded token-issuance function above: preserve SDK validation status, p
 | Custom Extensions Overview | https://learn.microsoft.com/entra/identity-platform/custom-extension-overview |
 | Token Issuance Events | https://learn.microsoft.com/entra/identity-platform/custom-extension-tokenissuancestart-setup |
 | Attribute Collection Events | https://learn.microsoft.com/entra/identity-platform/custom-extension-attribute-collection |
-| GitHub Source | Azure/azure-sdk-for-net/tree/main/sdk/entra/Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents |
+| GitHub Source | https://github.com/Azure/azure-sdk-for-net/tree/main/sdk/entra/Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents |
 
 ## When to Use
 Use when implementing a Microsoft Entra custom authentication extension with Azure Functions triggers in .NET.

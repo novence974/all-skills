@@ -3,19 +3,16 @@ name: nameio-ai-visibility
 description: Audit AI search visibility, funnel gaps, GSC/GA4 attribution, and draft page fixes through an authorized NameIO MCP connection.
 version: 1.0.43
 risk: critical
-source: ludditenoti-maker/nameio-plugin/tree/5fbfe1ef771dbca2624545ef8b8754f497ad57d8/skills/ai-visibility-audit
+source: https://github.com/ludditenoti-maker/nameio-plugin/tree/5fbfe1ef771dbca2624545ef8b8754f497ad57d8/skills/ai-visibility-audit
 source_repo: ludditenoti-maker/nameio-plugin
 source_type: community
 license: MIT
-license_source: ludditenoti-maker/nameio-plugin/blob/5fbfe1ef771dbca2624545ef8b8754f497ad57d8/LICENSE
+license_source: https://github.com/ludditenoti-maker/nameio-plugin/blob/5fbfe1ef771dbca2624545ef8b8754f497ad57d8/LICENSE
 author: NameIO
 upstream_commit: 5fbfe1ef771dbca2624545ef8b8754f497ad57d8
 date_added: '2026-11-28'
 category: marketing
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # NameIO AI Visibility Audit
 
@@ -122,4 +119,4 @@ Expected output structure:
 
 ## Attribution
 
-Adapted from the MIT-licensed `ai-visibility-audit` skill in ludditenoti-maker/nameio-plugin.
+Adapted from the MIT-licensed `ai-visibility-audit` skill in [ludditenoti-maker/nameio-plugin](https://github.com/ludditenoti-maker/nameio-plugin/tree/5fbfe1ef771dbca2624545ef8b8754f497ad57d8/skills/ai-visibility-audit).

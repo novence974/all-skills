@@ -1,5 +1,0 @@
-name: "mediation_analysis"
-title: "Mediation Analysis"
-description: "Dispute analysis and mediation preparation: reads a dispute description for parties, claims, amounts, dates and evidence gaps, and computes BATNA, WATNA, ZOPA and three settlement scenarios from your own numbers Use when this method fits the requested task."
-category: "legal"
-include_in_prompt: false

@@ -3,17 +3,14 @@ name: mcp-ledger-blitz
 description: "Audit MCP and agent skill manifests, check directory listings for duplicates and prepare a per-destination submission plan."
 category: development
 risk: critical
-source: FlicLabs/awesome-mcp-and-skills/tree/b6968ca976069760e3a134085f0142391ac2fabf/skills/mcp-ledger-blitz
+source: https://github.com/FlicLabs/awesome-mcp-and-skills/tree/b6968ca976069760e3a134085f0142391ac2fabf/skills/mcp-ledger-blitz
 source_type: community
 source_repo: FlicLabs/awesome-mcp-and-skills
 license: MIT
-license_source: FlicLabs/awesome-mcp-and-skills/blob/b6968ca976069760e3a134085f0142391ac2fabf/LICENSE
+license_source: https://github.com/FlicLabs/awesome-mcp-and-skills/blob/b6968ca976069760e3a134085f0142391ac2fabf/LICENSE
 author: FlicLabs
 date_added: "2026-12-12"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MCP and skill distribution review
 
@@ -42,4 +39,4 @@ Client schemas and registry rules change independently. A valid local manifest d
 
 ## Source
 
-Adapted from FlicLabs under MIT. The catalog adaptation separates inspection from publication.
+Adapted from [FlicLabs](https://github.com/FlicLabs/awesome-mcp-and-skills/tree/b6968ca976069760e3a134085f0142391ac2fabf/skills/mcp-ledger-blitz) under MIT. The catalog adaptation separates inspection from publication.

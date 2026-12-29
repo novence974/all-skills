@@ -2,16 +2,13 @@
 name: neon-postgres-branches
 description: "Choose and create the right Neon branch type for testing and development. Use when users ask about Neon branching, migration testing with real data, isolated test environments, schema-only branch workflows for sensitive data, or branch creation via Neon CLI or Neon MCP."
 risk: critical
-source: neondatabase/agent-skills/tree/main/skills/neon-postgres-branches
+source: https://github.com/neondatabase/agent-skills/tree/main/skills/neon-postgres-branches
 source_repo: neondatabase/agent-skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: neondatabase/agent-skills/blob/main/LICENSE
+license_source: https://github.com/neondatabase/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Neon Postgres Branching
 ## When to Use
@@ -247,9 +244,9 @@ Because `neon checkout` applies this policy when it **creates** a branch, a fres
 
 Common CI/CD use cases for Neon branches:
 
-- **Per-PR preview deployments:** Branch on PR open, deploy the preview against it, delete on close. Each PR gets an isolated database branch. Injecting the branch's `DATABASE_URL` into the deployed app is hosting-provider-specific — see preview-branches-with-cloudflare, preview-branches-with-vercel, or preview-branches-with-fly for tested patterns.
+- **Per-PR preview deployments:** Branch on PR open, deploy the preview against it, delete on close. Each PR gets an isolated database branch. Injecting the branch's `DATABASE_URL` into the deployed app is hosting-provider-specific — see [preview-branches-with-cloudflare](https://github.com/neondatabase/preview-branches-with-cloudflare), [preview-branches-with-vercel](https://github.com/neondatabase/preview-branches-with-vercel), or [preview-branches-with-fly](https://github.com/neondatabase/preview-branches-with-fly) for tested patterns.
 - **Migration testing in CI:** Run risky schema changes against a branch with production-like data before merge.
-- **Schema diff visibility:** Use the schema-diff GitHub Action to auto-comment a DB-layer diff on the PR.
+- **Schema diff visibility:** Use the [schema-diff GitHub Action](https://github.com/marketplace/actions/neon-schema-diff-github-action) to auto-comment a DB-layer diff on the PR.
 
 ## Examples
 

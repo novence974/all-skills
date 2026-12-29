@@ -1,5 +1,0 @@
-name: materials
-description: "Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via"
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

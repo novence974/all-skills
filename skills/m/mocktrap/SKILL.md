@@ -11,13 +11,10 @@ author: realUdachnik
 tags: [testing, hooks, rust, static-analysis, mutation-testing, quality-gate, sarif]
 tools: [claude, cursor, codex, opencode]
 license: "MIT"
-license_source: "realUdachnik/mocktrap/blob/593ddcca26fb772a77efeeefebf1f4575f1b2f73/LICENSE-MIT"
+license_source: "https://github.com/realUdachnik/mocktrap/blob/593ddcca26fb772a77efeeefebf1f4575f1b2f73/LICENSE-MIT"
 license_attribution: "Adapted from realUdachnik/mocktrap (skills/mocktrap/SKILL.md) at commit 593ddcca26fb772a77efeeefebf1f4575f1b2f73; upstream is dual-licensed MIT OR Apache-2.0 and this bundle retains and uses the MIT terms in LICENSE."
 upstream_commit: "593ddcca26fb772a77efeeefebf1f4575f1b2f73"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # mocktrap
 

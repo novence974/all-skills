@@ -13,13 +13,10 @@ metadata:
   tags: [langgraph, langchain, multi-agent, orchestration, deepagents, rag, tool-calling]
   tools: [claude, cursor, gemini]
   license: "MIT"
-  license_source: "pravin-python/antigravity-awesome-skills/blob/main/LICENSE"
+  license_source: "https://github.com/pravin-python/antigravity-awesome-skills/blob/main/LICENSE"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/multi-agent-architect/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/multi-agent-architect/SKILL.md"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 
 # Multi-Agent Architect & Updater Skill

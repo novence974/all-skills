@@ -1,5 +1,0 @@
-name: "migration_architect"
-title: "Migration Architect"
-description: "Builds a phased migration plan from a JSON spec, diffs two schema versions for breaking changes, and writes a rollback runbook from the plan Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

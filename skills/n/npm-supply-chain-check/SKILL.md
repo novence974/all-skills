@@ -9,11 +9,8 @@ date_added: "2026-11-27"
 author: salemalem
 tags: [npm, supply-chain, dependency-security, malware, provenance, typosquatting]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2559"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2559"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # npm Supply-Chain Check
 
@@ -238,7 +235,7 @@ no credentials.
 ## Sources and related skills
 
 - OSV API: https://google.github.io/osv.dev/post-v1-query/
-- npm registry metadata: npm/registry/blob/main/docs/REGISTRY-API.md
+- npm registry metadata: https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md
 - npm provenance: https://docs.npmjs.com/generating-provenance-statements
 - npmscan MCP server (optional): https://npmscan.com/mcp
 - Related: `dependency-scanning`, `supply-chain-attack-response`,

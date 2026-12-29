@@ -11,12 +11,9 @@ tags: [sme, accounting, audit, finance, database, csv, notion, sql, closing]
 tools: []
 source_repo: WHOISABHISHEKADHIKARI/sme-ops-system-builder
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/db1237944bc0d5f1486b70f2261949cd03b67ca3/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/db1237944bc0d5f1486b70f2261949cd03b67ca3/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1694. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Monthly Closing & Statements
 
@@ -122,7 +119,7 @@ provide a usable link. Report material validation failures or limitations separa
 
 **A selected Notion output is rendered by `notion-manual-import`, so route the
 Notion step there.** When the user selects Notion, hand that step to
-notion-manual-import: it holds the CSV, the property
+[notion-manual-import](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/notion-manual-import/SKILL.md): it holds the CSV, the property
 mapping, the import steps and the verification checklist, and it renders the Field
 Reference below instead of defining a table of its own. Do not restate the mapping
 here and do not improvise the import steps. Manual CSV and mapping outputs need no

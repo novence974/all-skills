@@ -2,14 +2,14 @@
 name: nika
 description: "Runs repeatable AI work as checked, budgeted workflow files."
 risk: critical
-source: supernovae-st/nika-agents/tree/main/skills/nika
+source: https://github.com/supernovae-st/nika-agents/tree/main/skills/nika
 date_added: "2026-07-12"
 source_repo: supernovae-st/nika-agents
 source_type: community
 version: 1.1.0
-author: Thibaut Melen (@ThibautMelen) · SuperNovae Studio (supernovae-st)
+author: Thibaut Melen (@ThibautMelen) · SuperNovae Studio (github.com/supernovae-st)
 license: MIT
-license_source: supernovae-st/nika-agents/blob/main/LICENSE
+license_source: https://github.com/supernovae-st/nika-agents/blob/main/LICENSE
 platforms: [linux, macos]
 prerequisites:
   commands: [nika]
@@ -21,9 +21,6 @@ metadata:
     homepage: https://nika.sh
     requires_toolsets: [terminal]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Nika Skill
 
@@ -191,7 +188,7 @@ Nika also ships a read-only MCP oracle (`nika mcp`) exposing validation and
 learning tools (`nika_check`, `nika_explain`, `nika_schema`, `nika_examples`,
 `nika_template`, `nika_canon`, `nika_catalog`, `nika_tools`). If the user
 wants those wired into their agent client, point them at the wiring guide —
-supernovae-st/nika-agents/tree/main/integrations/mcp —
+https://github.com/supernovae-st/nika-agents/tree/main/integrations/mcp —
 editing the client's own configuration is the user's step, never this
 skill's. Without the oracle, everything above still works over the terminal;
 running workflows stays there regardless, where the budget flags and traces

@@ -2,15 +2,12 @@
 name: mmx-cli
 description: "Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the user wants to create media content, chat with MiniMax models, perform web search, or manage MiniMax API resources from the terminal."
 risk: critical
-source: "MiniMax-AI/cli"
+source: "https://github.com/MiniMax-AI/cli"
 date_added: "2026-04-14"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d7a20a0b4d7326bfa9e76f7d532f1c55de404e90/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d7a20a0b4d7326bfa9e76f7d532f1c55de404e90/LICENSE-CONTENT"
 license_attribution: "Guide submitted by octo-patch in PR #516. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms. The MiniMax-AI/cli README at 75ca0f69bae2bef5d8d751471c2d48045ff3a436 identifies MIT for upstream material. Check its separate notice before reuse."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MiniMax CLI — Agent Skill Guide
 

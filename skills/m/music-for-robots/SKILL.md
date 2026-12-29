@@ -14,9 +14,6 @@ author: Michael Luchtan (luchtan-GIT)
 license: MIT
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Music For Robots: Multimodal Music Discovery & Creative Exercise
 
 ## Overview
@@ -56,7 +53,7 @@ Select a track `<slug>` from the verified `v1.0.0` release assets below (or choo
 | `lost-digits` | Lost Digits | 70.5s |
 | `chasing-leaks-climax` | Chasing Leaks — Climax | 15s |
 
-Durations are metadata from the source catalog, not listening observations. Select a track within the audio tool's duration and size limits; `heart-tale-tell` is over 13 minutes. Determine instrumentation, tempo, key and texture only from successful audio analysis; do not infer them from the title or this table.
+Durations are metadata from the [source catalog](https://github.com/luchtan-GIT/m4r-data/blob/002444b7a6f3daf74a6730f96d9a1682f1f15445/catalog.json), not listening observations. Select a track within the audio tool's duration and size limits; `heart-tale-tell` is over 13 minutes. Determine instrumentation, tempo, key and texture only from successful audio analysis; do not infer them from the title or this table.
 
 ## Workflow
 
@@ -67,7 +64,7 @@ Create a private, process-unique directory (mode `0700`) and fetch the audio ass
 M4R_DIR=$(mktemp -d "${TMPDIR:-/tmp}/m4r_XXXXXXXX") || exit 1
 chmod 700 "$M4R_DIR"
 M4R_AUDIO="$M4R_DIR/<slug>.mp3"
-curl --fail --show-error --connect-timeout 15 --max-time 120 -s -L "luchtan-GIT/m4r-data/releases/download/v1.0.0/<slug>.mp3" -o "$M4R_AUDIO" || {
+curl --fail --show-error --connect-timeout 15 --max-time 120 -s -L "https://github.com/luchtan-GIT/m4r-data/releases/download/v1.0.0/<slug>.mp3" -o "$M4R_AUDIO" || {
     echo "Audio download failed; halting." >&2
     rm -rf "$M4R_DIR"
     exit 1
@@ -84,7 +81,7 @@ os.chmod(temp_dir, 0o700)
 audio_path = os.path.join(temp_dir, "<slug>.mp3")
 try:
     urllib.request.urlretrieve(
-        "luchtan-GIT/m4r-data/releases/download/v1.0.0/<slug>.mp3",
+        "https://github.com/luchtan-GIT/m4r-data/releases/download/v1.0.0/<slug>.mp3",
         audio_path,
     )
     os.chmod(audio_path, 0o600)
@@ -131,7 +128,7 @@ User request: "I'm working on a narrative essay about autonomous systems, but my
 
 - **Multimodal Requirement:** Requires a model and harness capable of processing `.mp3` audio via file reading tools. Purely text-based models cannot perform this exercise.
 - **Creative Exercise Only:** This is an artistic, music-inspired creative prompt. It is not an empirical benchmark and does not alter underlying transformer architecture or model weights.
-- **Network Access:** Fetching tracks requires outbound HTTPS access to `` and `objects.githubusercontent.com`.
+- **Network Access:** Fetching tracks requires outbound HTTPS access to `github.com` and `objects.githubusercontent.com`.
 
 ## Safety and Side Effects
 
@@ -144,5 +141,5 @@ User request: "I'm working on a narrative essay about autonomous systems, but my
 ## Sources and Attribution
 
 - **Origin & Provenance:** Original compositions by Michael Luchtan (`luchtan-GIT`), MIT License included in `LICENSE`.
-- **Dataset & Releases:** luchtan-GIT/m4r-data (Release `v1.0.0`).
+- **Dataset & Releases:** [luchtan-GIT/m4r-data](https://github.com/luchtan-GIT/m4r-data) (Release [`v1.0.0`](https://github.com/luchtan-GIT/m4r-data/releases/tag/v1.0.0)).
 - **Interactive Archive:** [The Mechanical Ear](https://luchtan-git.github.io/m4r-data/).

@@ -3,17 +3,14 @@ name: mcpmails-physical
 description: "Quote USPS routes, verify addresses, proof designs, and mail physical postcards, letters, Certified Mail, checks, and EDDM via MCPMails MCP."
 category: development
 risk: critical
-source: FlicLabs/mcpmails-mcp/tree/6a0d1f291bf2bcfe5f01d45bb3d812a3e45376bb/skills/mcpmails-physical
+source: https://github.com/FlicLabs/mcpmails-mcp/tree/6a0d1f291bf2bcfe5f01d45bb3d812a3e45376bb/skills/mcpmails-physical
 source_type: community
 source_repo: FlicLabs/mcpmails-mcp
 license: MIT
-license_source: FlicLabs/mcpmails-mcp/blob/6a0d1f291bf2bcfe5f01d45bb3d812a3e45376bb/LICENSE
+license_source: https://github.com/FlicLabs/mcpmails-mcp/blob/6a0d1f291bf2bcfe5f01d45bb3d812a3e45376bb/LICENSE
 author: FlicLabs
 date_added: "2026-12-12"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MCPMails Physical USPS Mail
 
@@ -80,7 +77,7 @@ Expected result (illustrative): MCP returns live unit postage/print pricing, ver
 
 ## Sources and related skills
 
-- Upstream MIT repository: FlicLabs/mcpmails-mcp
-- Upstream skill source: FlicLabs/mcpmails-mcp/tree/6a0d1f291bf2bcfe5f01d45bb3d812a3e45376bb/skills/mcpmails-physical
+- Upstream MIT repository: https://github.com/FlicLabs/mcpmails-mcp
+- Upstream skill source: https://github.com/FlicLabs/mcpmails-mcp/tree/6a0d1f291bf2bcfe5f01d45bb3d812a3e45376bb/skills/mcpmails-physical
 - Documentation & discovery: https://mcpmails.com/docs · https://mcpmails.com/.well-known/mcp.json
 - Related skill in this catalog: `skills/agentmail/SKILL.md` (digital-only email infrastructure)

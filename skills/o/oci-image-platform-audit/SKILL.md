@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [oci, container-image, multi-arch, platform, digest, audit]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/49cf8e2f0c98f1d4a64bca65a3ff8140968caf70/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/49cf8e2f0c98f1d4a64bca65a3ff8140968caf70/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2684. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OCI Image Platform Audit
 
@@ -87,6 +84,6 @@ Expected result: PASS for valid matched amd64 + arm64 + non-image artifact layou
 
 ## Sources and related skills
 
-- OCI Image Index Specification v1.1.1
-- OCI Image Config Specification v1.1.1
-- Related skills: unified-ai-gateway, container-scanning, container-security-hardening, docker-expert.
+- [OCI Image Index Specification v1.1.1](https://github.com/opencontainers/image-spec/blob/v1.1.1/image-index.md)
+- [OCI Image Config Specification v1.1.1](https://github.com/opencontainers/image-spec/blob/v1.1.1/config.md)
+- Related skills: [unified-ai-gateway](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/unified-ai-gateway/SKILL.md), [container-scanning](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/container-scanning/SKILL.md), [container-security-hardening](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/container-security-hardening/SKILL.md), [docker-expert](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/docker-expert/SKILL.md).

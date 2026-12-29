@@ -3,18 +3,15 @@ name: movekit
 description: "Import MoveKit looping 3D exercise animations, posters, and metadata into web or mobile apps and build exercise pickers and muted video players."
 category: development
 risk: critical
-source: "movekit-dev/agent-skills/blob/19696b7eb745a0d443f1078088b3ee5511de4556/skills/movekit/SKILL.md"
+source: "https://github.com/movekit-dev/agent-skills/blob/19696b7eb745a0d443f1078088b3ee5511de4556/skills/movekit/SKILL.md"
 source_repo: movekit-dev/agent-skills
 source_type: official
 date_added: "2026-12-09"
 author: movekit-dev
 license: MIT
-license_source: "movekit-dev/agent-skills/blob/19696b7eb745a0d443f1078088b3ee5511de4556/LICENSE"
+license_source: "https://github.com/movekit-dev/agent-skills/blob/19696b7eb745a0d443f1078088b3ee5511de4556/LICENSE"
 tags: [fitness, exercise-animations, workout-app, video-player, mcp, react, react-native, flutter, swiftui]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MoveKit Exercise Animation Integration
 
@@ -117,16 +114,9 @@ Expected result:
 
 ## Sources and related skills
 
-- Upstream skill repository (pinned commit): movekit-dev/agent-skills/tree/19696b7eb745a0d443f1078088b3ee5511de4556
-- Upstream MIT License: movekit-dev/agent-skills/blob/19696b7eb745a0d443f1078088b3ee5511de4556/LICENSE
+- Upstream skill repository (pinned commit): https://github.com/movekit-dev/agent-skills/tree/19696b7eb745a0d443f1078088b3ee5511de4556
+- Upstream MIT License: https://github.com/movekit-dev/agent-skills/blob/19696b7eb745a0d443f1078088b3ee5511de4556/LICENSE
 - Official MoveKit agent docs: https://movekit.com/docs/agents
-- Keyless MoveKit MCP server: movekit-dev/mcp-server (`https://movekit.com/mcp/catalog`)
-- Open exercise metadata dataset (CC BY 4.0): movekit-dev/exercise-database
+- Keyless MoveKit MCP server: https://github.com/movekit-dev/mcp-server (`https://movekit.com/mcp/catalog`)
+- Open exercise metadata dataset (CC BY 4.0): https://github.com/movekit-dev/exercise-database
 - Related skills in this catalog: `fitness-analyzer` (personal workout log analysis, not app media integration), `health-wellness` (workplace wellbeing register), `videodb` (general video indexing/editing).
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/import.mjs` — executable script not bundled in this catalog entry.
-- `scripts/import.py` — executable script not bundled in this catalog entry.

@@ -3,7 +3,7 @@ name: noir-style
 description: Noir art direction for Blender with high-contrast lighting, wet streets, silhouettes, and monochrome or limited-color grading.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -21,7 +21,3 @@ Shadows as design. Silhouettes. Wet ground mirrors. Limited color or mono.
 3. Smoke/fog shafts
 4. Costume readable in silhouette
 5. Grade crushed but detailed shadows
-
-
----
-Source: arjun988/blender-skills (skill `noir-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -5,12 +5,9 @@ risk: critical
 source: "self"
 date_added: "2026-03-04"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/3df2cec72754cb8a86bc5a11eefea4f7158bafba/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/3df2cec72754cb8a86bc5a11eefea4f7158bafba/LICENSE"
 license_attribution: "Original guide by RamonRiosJr in PR #197 under the MIT terms in effect on acceptance. Retain LICENSE. Later AAS prose and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Odoo Upgrade Advisor
 
@@ -52,7 +49,7 @@ BEFORE YOU START:
   ☑ 1. List all installed modules (Settings → Technical → Modules)
         Export to CSV and review for custom/OCA modules
   ☑ 2. Check OCA compatibility matrix for each community module
-        OCA/maintainer-tools/wiki/Migration-Status
+        https://github.com/OCA/maintainer-tools/wiki/Migration-Status
   ☑ 3. Take a full backup (database + filestore) — your restore point
   ☑ 4. Clone production to a staging environment
   ☑ 5. Run the Odoo Upgrade pre-analysis:
@@ -69,7 +66,7 @@ BEFORE YOU START:
 
 ```bash
 # Clone OpenUpgrade for the TARGET version (e.g., upgrading to v17)
-git clone OCA/OpenUpgrade.git \
+git clone https://github.com/OCA/OpenUpgrade.git \
   --branch 17.0 \
   --single-branch \
   /opt/openupgrade
@@ -122,7 +119,7 @@ Users & Security:
 
 - ✅ **Do:** Always upgrade on a **copy of production** (staging) first — never the live instance.
 - ✅ **Do:** Keep the old version running until the new version is **fully validated and signed off**.
-- ✅ **Do:** Check OCA's migration status page: OCA Migration Status
+- ✅ **Do:** Check OCA's migration status page: [OCA Migration Status](https://github.com/OCA/maintainer-tools/wiki/Migration-Status)
 - ✅ **Do:** Use the [Odoo Upgrade Service](https://upgrade.odoo.com/) pre-analysis report to get a list of breaking changes **before writing any code**.
 - ❌ **Don't:** Skip intermediate versions with OpenUpgrade. The official Odoo upgrade service has its own supported-source/target policy; do not impose OpenUpgrade's sequence on it.
 - ❌ **Don't:** Upgrade custom modules and Odoo core simultaneously — adapt Odoo core first, then fix custom modules.

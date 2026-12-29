@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-01-30"
 license: MIT
-license_source: "czlonkowski/n8n-skills/blob/d9c287202999481777868c4ce7441ced847350b3/LICENSE"
+license_source: "https://github.com/czlonkowski/n8n-skills/blob/d9c287202999481777868c4ce7441ced847350b3/LICENSE"
 license_attribution: "Adapted for AAS from czlonkowski/n8n-skills (skills/n8n-mcp-tools-expert/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # n8n MCP Tools Expert
 

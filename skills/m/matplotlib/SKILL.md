@@ -2,16 +2,13 @@
 name: matplotlib
 description: "Matplotlib is Python's foundational visualization library for creating static, animated, and interactive plots."
 license: MIT
-license_source: K-Dense-AI/scientific-agent-skills/blob/0936740e52033a6256085be5fc81e5e56d606110/LICENSE.md
+license_source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/0936740e52033a6256085be5fc81e5e56d606110/LICENSE.md
 metadata:
     skill-author: K-Dense Inc.
 risk: critical
 source: community
 date_added: "2026-03-06"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -319,7 +316,7 @@ plt.savefig('analysis.png', dpi=300, bbox_inches='tight')
 
 This skill includes helper scripts in the `scripts/` directory:
 
-The helper templates require NumPy and Matplotlib; the histogram/all mode additionally imports SciPy. Current examples use Matplotlib 3.10+ (`tick_labels` and `orientation`). The skill content is MIT-licensed under K-Dense attribution; the Matplotlib library has its separate license.
+The helper templates require NumPy and Matplotlib; the histogram/all mode additionally imports SciPy. Current examples use Matplotlib 3.10+ (`tick_labels` and `orientation`). The skill content is MIT-licensed under K-Dense attribution; the Matplotlib library has its separate [license](https://github.com/matplotlib/matplotlib/tree/main/LICENSE).
 
 ### `plot_template.py`
 Template script demonstrating various plot types with best practices. Use this as a starting point for creating new visualizations.

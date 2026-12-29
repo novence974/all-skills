@@ -18,11 +18,8 @@ date_added: "2026-10-15"
 author: UmarSiddiqui
 tags: [polish, ui, performance, verification, refactoring]
 tools: [claude, codex, cursor, gemini, copilot, opencode, windsurf, cline]
-license_source: "UmarSiddiqui/obsess/blob/main/LICENSE"
+license_source: "https://github.com/UmarSiddiqui/obsess/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # /obsess
 
@@ -49,7 +46,7 @@ Don't settle for an unchecked first answer. Don't keep changing something that a
 
 - Verifying rendered UI behaviour needs a browser or screenshot tool in the host; without one it gives a single labelled, unverified proposal and stops.
 - Every run has an attempt ceiling; it does not run unbounded.
-- Upstream reports host evaluations at UmarSiddiqui/obsess#tested-results; this catalog review does not certify those results or model availability.
+- Upstream reports host evaluations at https://github.com/UmarSiddiqui/obsess#tested-results; this catalog review does not certify those results or model availability.
 - The optional installer writes host skill/command configuration. Review target paths and use `--dry-run` before an authorized installation; `--upgrade` replaces an existing copy while keeping a backup.
 
 ## Start with the user's words

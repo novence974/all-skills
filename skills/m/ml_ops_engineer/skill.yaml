@@ -1,5 +1,0 @@
-name: "ml_ops_engineer"
-title: "Ml Ops Engineer"
-description: "MLOps across model deployment, ML pipelines, monitoring, and feature stores, with three offline tools: a PSI/KS drift check on two CSV files, a pipeline definition validator, and a local model registry with regression-aware version compa... Use when this method fits the requested task."
-category: "data-analytics"
-include_in_prompt: false

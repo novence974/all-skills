@@ -2,16 +2,13 @@
 description: "Assess a Monte Carlo data asset’s freshness, alerts, monitoring coverage and upstream health."
 name: monte-carlo-asset-health
 risk: critical
-source: monte-carlo-data/mc-agent-toolkit/tree/main/skills/asset-health
+source: https://github.com/monte-carlo-data/mc-agent-toolkit/tree/main/skills/asset-health
 source_repo: monte-carlo-data/mc-agent-toolkit
 source_type: community
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: monte-carlo-data/mc-agent-toolkit/blob/main/LICENSE
+license_source: https://github.com/monte-carlo-data/mc-agent-toolkit/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -77,7 +74,7 @@ show the empty-state text defined below.
 emoji characters directly (like ⚠️) or plain text. Shortcodes render as raw text
 in the terminal.
 
-**Always display URLs as bare URLs**, never as markdown links (e.g., `text`).
+**Always display URLs as bare URLs**, never as markdown links (e.g., `[text](https://github.com/monte-carlo-data/mc-agent-toolkit/tree/main/skills/asset-health/url)`).
 
 **`{MC_WEBAPP_URL}` appears throughout this template.** Every occurrence must be
 replaced with the actual value returned by calling `get_mc_webapp_url()`. Never

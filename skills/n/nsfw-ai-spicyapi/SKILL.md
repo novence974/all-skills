@@ -11,25 +11,22 @@ author: SpicyAPI
 tags: [image-generation, video-generation, image-to-video, adult-content, api]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "Spicy-API/nsfw-ai-skill/blob/main/LICENSE"
+license_source: "https://github.com/Spicy-API/nsfw-ai-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
 
 - `<support-root>/scripts/spicy.py`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/Spicy-API/nsfw-ai-skill), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 
 # NSFW AI (SpicyAPI)
 
 ## Overview
 
-This skill lets an agent generate adult (18+) images, image-to-video clips, image edits and text through the [SpicyAPI](https://spicyapi.ai) API. It uses the zero-dependency Python CLI from the upstream repository (Spicy-API/nsfw-ai-skill, MIT), which lists live models, reads each model's input schema, quotes the price before a paid run, uploads local images and downloads results.
+This skill lets an agent generate adult (18+) images, image-to-video clips, image edits and text through the [SpicyAPI](https://spicyapi.ai) API. It uses the zero-dependency Python CLI from the upstream repository ([Spicy-API/nsfw-ai-skill](https://github.com/Spicy-API/nsfw-ai-skill), MIT), which lists live models, reads each model's input schema, quotes the price before a paid run, uploads local images and downloads results.
 
 ## When to Use This Skill
 
@@ -57,7 +54,7 @@ When an uploaded image shows a real person and the request is sexual, ask the us
 Ask the user before downloading anything. Clone the upstream repository into a temporary review directory, pinned to a reviewed commit, and inspect it before use:
 
 ```bash
-git clone Spicy-API/nsfw-ai-skill /tmp/nsfw-ai-skill-review
+git clone https://github.com/Spicy-API/nsfw-ai-skill /tmp/nsfw-ai-skill-review
 git -C /tmp/nsfw-ai-skill-review checkout d8a6444828c38d123b1302ee723faeb9bd539f09
 cd /tmp/nsfw-ai-skill-review/skills/nsfw-ai
 python3 scripts/spicy.py models --spicy      # read-only; works without a key
@@ -119,9 +116,3 @@ python3 scripts/spicy.py generate alibaba/wan-2.2-spicy/image-to-video \
 - `SPICY_API_KEY` is read from the environment only. Never echo it, write it to files or include it in logs.
 - Every paid action is gated by an explicit user confirmation (`--yes`) or a user-set `--max-cost` budget.
 - Content rules follow the SpicyAPI [Content Policy](https://spicyapi.ai/legal/content-policy): adults only, no real people without consent, no undressing real photos.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/spicy.py` — executable script not bundled in this catalog entry.

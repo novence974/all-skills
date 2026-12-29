@@ -3,19 +3,16 @@ name: model-handoff
 description: "Pack a bounded (<1,500 est. tokens) HANDOFF.md snapshot before switching models or sessions without re-reading raw chat logs."
 category: development
 risk: critical
-source: Prefy-ai/portable-agent-memory/blob/304d8abd3603c37a3efa6defa8b7af5f69e80bf2/skills/model-handoff/SKILL.md
+source: https://github.com/Prefy-ai/portable-agent-memory/blob/304d8abd3603c37a3efa6defa8b7af5f69e80bf2/skills/model-handoff/SKILL.md
 source_repo: Prefy-ai/portable-agent-memory
 source_type: community
 license: MIT
-license_source: Prefy-ai/portable-agent-memory/blob/304d8abd3603c37a3efa6defa8b7af5f69e80bf2/LICENSE
+license_source: https://github.com/Prefy-ai/portable-agent-memory/blob/304d8abd3603c37a3efa6defa8b7af5f69e80bf2/LICENSE
 author: Prefy-ai
 upstream_commit: 304d8abd3603c37a3efa6defa8b7af5f69e80bf2
 date_added: "2026-12-17"
 tags: [handoff, context-management, multi-model, workflow, agents]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Model Handoff
 
@@ -111,6 +108,6 @@ wc -c HANDOFF.md
 
 ## Sources and Related Skills
 
-- Adapted from `Prefy-ai/portable-agent-memory`, file `skills/model-handoff/SKILL.md` at commit `304d8abd3603c37a3efa6defa8b7af5f69e80bf2`. Local adaptations add explicit overwrite confirmation, safety/risk guidance, distinctions from related handoff skills, and expanded limitations.
+- Adapted from [`Prefy-ai/portable-agent-memory`](https://github.com/Prefy-ai/portable-agent-memory), file `skills/model-handoff/SKILL.md` at commit [`304d8abd3603c37a3efa6defa8b7af5f69e80bf2`](https://github.com/Prefy-ai/portable-agent-memory/blob/304d8abd3603c37a3efa6defa8b7af5f69e80bf2/skills/model-handoff/SKILL.md). Local adaptations add explicit overwrite confirmation, safety/risk guidance, distinctions from related handoff skills, and expanded limitations.
 - Upstream is MIT licensed; the upstream `LICENSE` (Copyright (c) 2026 Dear Innovations OÜ (Prefy)) is retained in this skill directory. Prefy is the upstream author; this repository is an independent adaptation and claims no affiliation with or endorsement by Prefy or the model vendors named here.
 - Related skills: `memory-handoff`, `session-handoff`, `handoff`, and `deja-handoff`.

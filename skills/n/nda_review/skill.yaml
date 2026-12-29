@@ -1,5 +1,0 @@
-name: "nda_review"
-title: "Nda Review"
-description: "Deep clause-by-clause NDA review from Recipient or Discloser perspective. Produces an issue log that quotes the offending clause, with redline, fallback, rationale, owner and deadline Use when this method fits the requested task."
-category: "legal"
-include_in_prompt: false

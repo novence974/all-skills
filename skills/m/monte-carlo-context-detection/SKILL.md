@@ -30,12 +30,9 @@ source: community
 date_added: '2026-09-21'
 risk: critical
 license: Apache-2.0
-license_source: "monte-carlo-data/mc-agent-toolkit/blob/bcc737367b0a5bd08a7f85b44444e92b8036f449/LICENSE"
+license_source: "https://github.com/monte-carlo-data/mc-agent-toolkit/blob/bcc737367b0a5bd08a7f85b44444e92b8036f449/LICENSE"
 license_attribution: "Adapted for AAS from monte-carlo-data/mc-agent-toolkit (skills/context-detection/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 - Use when a data request is ambiguous and you need to identify the relevant Monte Carlo asset, incident or monitoring workflow.
 

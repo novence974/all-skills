@@ -3,7 +3,7 @@ name: materials
 description: Blender PBR and stylized material creation for metal, wood, concrete, fabric, glass, dirt, rust, and procedural shaders. Use for look development, material reuse, and production shading in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -121,7 +121,3 @@ See stylized-style skill. Key differences:
 |-------|-----------|-----------|
 | Surface recipes | `references/surface-recipes.md` | Specific materials |
 | Procedural nodes | `references/procedural-patterns.md` | Wear, dirt, variation |
-
-
----
-Source: arjun988/blender-skills (skill `materials`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -15,12 +15,9 @@ plugin:
     codex: blocked
     claude: blocked
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/82ca80da073da7178346081e3c7793392e03c7b8/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/82ca80da073da7178346081e3c7793392e03c7b8/LICENSE-CONTENT"
 license_attribution: "Guide submitted by tellmefrankie in PR #591. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # News Sentiment Engine
 
 Collect and analyze AI/tech news from multiple sources with Claude-powered sentiment analysis. Open source lite version.
@@ -81,7 +78,7 @@ The optional setup below clones and runs a third-party Node project from
 running it, and do not expose API keys to an unreviewed checkout.
 
 ```bash
-git clone tellmefrankie/news-engine
+git clone https://github.com/tellmefrankie/news-engine
 cd news-engine
 pnpm install --ignore-scripts
 # Configure a private gitignored credential file only if absent; preserve existing values.

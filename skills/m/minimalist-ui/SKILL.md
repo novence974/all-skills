@@ -11,12 +11,9 @@ author: Leonxlnx
 tags: [frontend, design, minimalism, ui]
 tools: [claude, cursor, codex, antigravity]
 license: MIT
-license_source: "leonxlnx/taste-skill/blob/75dc4f0800180a04b2d097cd9b23b55bb42a362a/LICENSE"
-license_attribution: "Adapted for AAS from leonxlnx/taste-skill. Matching licensed revision: leonxlnx/taste-skill/blob/75dc4f0800180a04b2d097cd9b23b55bb42a362a/skills/minimalist-skill/SKILL.md. See LICENSE."
+license_source: "https://github.com/leonxlnx/taste-skill/blob/75dc4f0800180a04b2d097cd9b23b55bb42a362a/LICENSE"
+license_attribution: "Adapted for AAS from leonxlnx/taste-skill. Matching licensed revision: https://github.com/leonxlnx/taste-skill/blob/75dc4f0800180a04b2d097cd9b23b55bb42a362a/skills/minimalist-skill/SKILL.md. See LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Protocol: Premium Utilitarian Minimalism UI Architect
 
 ## When to Use
@@ -120,9 +117,3 @@ When tasked with writing frontend code (HTML, React, Tailwind, Vue) or designing
 5. Add scroll-entry animations to all major content blocks.
 6. Ensure sections have visual depth through imagery, ambient gradients, or subtle textures — no empty flat backgrounds.
 7. Provide code that reflects this high-end, uncluttered, editorial aesthetic natively without requiring manual adjustments.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/observers` — executable script not bundled in this catalog entry.

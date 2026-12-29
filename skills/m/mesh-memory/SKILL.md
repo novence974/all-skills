@@ -5,12 +5,9 @@ risk: safe
 source: dklymentiev/mesh-memory (MIT)
 date_added: "2026-05-23"
 license: MIT
-license_source: "dklymentiev/mesh-memory/blob/e869858de49eb425b11c60b1e210dc2de2409559/LICENSE"
+license_source: "https://github.com/dklymentiev/mesh-memory/blob/e869858de49eb425b11c60b1e210dc2de2409559/LICENSE"
 license_attribution: "Adapted from dklymentiev/mesh-memory for AAS. See LICENSE for the upstream notice."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Mesh Memory
 
@@ -28,7 +25,7 @@ Use this skill when an agent needs persistent memory across sessions: saving its
 
 ## Prerequisites
 
-- A running Mesh Memory instance reachable from the MCP server. Local Docker is the common path -- `docker compose up -d` in the upstream repo brings it up; see dklymentiev/mesh-memory for the full Quick Start.
+- A running Mesh Memory instance reachable from the MCP server. Local Docker is the common path -- `docker compose up -d` in the upstream repo brings it up; see https://github.com/dklymentiev/mesh-memory for the full Quick Start.
 - The MCP server (`mcp_server.py`) registered with your client (Claude Code, Cursor, Claude Desktop, or any other MCP-aware agent).
 - `MESH_API_URL` pointing at the running instance (default: `http://localhost:8000`).
 

@@ -2,15 +2,12 @@
 name: obsidian-markdown
 description: Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.
 risk: critical
-source: "kepano/obsidian-skills"
+source: "https://github.com/kepano/obsidian-skills"
 date_added: "2026-03-21"
 license: MIT
-license_source: "obsidianmd/obsidian-skills/blob/bb9ec95e1b59c3471bd6fd77a78a4042430bfac3/LICENSE"
+license_source: "https://github.com/obsidianmd/obsidian-skills/blob/bb9ec95e1b59c3471bd6fd77a78a4042430bfac3/LICENSE"
 license_attribution: "Adapted for AAS from obsidianmd/obsidian-skills (skills/obsidian-markdown/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Obsidian Flavored Markdown Skill
 

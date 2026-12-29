@@ -8,14 +8,11 @@ source_type: community
 source_repo: heygen-com/hyperframes
 author: HeyGen
 license: Apache-2.0
-license_source: heygen-com/hyperframes/blob/33c17df5aeb7bc45f717e7091e81ea0e0ebe6e23/LICENSE
+license_source: https://github.com/heygen-com/hyperframes/blob/33c17df5aeb7bc45f717e7091e81ea0e0ebe6e23/LICENSE
 date_added: "2026-11-01"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
-Modified by AAS on 2026-11-05 from heygen-com/hyperframes at `33c17df5aeb7bc45f717e7091e81ea0e0ebe6e23`. Apache-2.0 license retained in LICENSE; operational boundaries and examples are AAS adaptations.
+Modified by AAS on 2026-11-05 from [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/tree/33c17df5aeb7bc45f717e7091e81ea0e0ebe6e23/skills/media-use) at `33c17df5aeb7bc45f717e7091e81ea0e0ebe6e23`. Apache-2.0 license retained in LICENSE; operational boundaries and examples are AAS adaptations.
 
 The offline audio fixtures are AAS procedural CC0 substitutes; no upstream Pixabay recording is redistributed. See `audio/assets/sfx/CREDITS.md`.
 
@@ -25,7 +22,7 @@ These rules govern the upstream workflow and bundled references below. Work only
 
 Set `HYPERFRAMES_NO_TELEMETRY=1`, `HYPERFRAMES_SKIP_SKILLS=1`, `HYPERFRAMES_NO_AUTO_INSTALL=1`, `HYPERFRAMES_NO_OPTIONAL_INSTALL=1` and `HYPERFRAMES_NO_UPDATE_CHECK=1` for CLI/helper invocations by default. media-use telemetry also fails closed: it is off unless `MEDIA_USE_TELEMETRY=1` is set explicitly, sends anonymous minimal properties only (never account/profile, email or username), and every existing opt-out (`HYPERFRAMES_NO_TELEMETRY=1`, `DO_NOT_TRACK=1`, CI/dev, shared `telemetryEnabled: false`) wins over that opt-in. Upstream analytics can link usage to an account and send email/username to PostHog; enable only when the user explicitly wants that. Ordinary media-use invocations do not silently download models, use paid remote generators merely because credentials exist, or fetch packages for a missing `hyperframes` CLI; opt in with `MEDIA_USE_ALLOW_MODEL_DOWNLOAD=1`, explicit provider selection, and `MEDIA_USE_ALLOW_NPX_FETCH=1` respectively (or the per-command flags documented in the references). Feedback and issue reports are external messages and require a user request; telemetry consent alone is insufficient. Paid generation, cloud rendering/deployment, publishing, provider uploads, billing and avatar/voice recreation require authorization already covering that action and payer; ask only when it is missing. Honor the user's budget, disclose known costs and limitations, and never hide usage or infer unlimited permission from a host credential. Do not bypass a provider refusal. Obtain rights and consent for source footage, likeness and cloned voices; label recreated material accurately. Keep credentials in the existing secret store or ignored environment files, never chat, output or tracked files.
 
-**Plugin installs:** Before setup or freshness commands, follow the sibling `../hyperframes/references/plugin-installation.md` (pinned upstream plugin rules) when this skill is inside a HyperFrames plugin.
+**Plugin installs:** Before setup or freshness commands, follow the sibling `../hyperframes/references/plugin-installation.md` ([pinned upstream plugin rules](https://github.com/heygen-com/hyperframes/blob/33c17df5aeb7bc45f717e7091e81ea0e0ebe6e23/skills/hyperframes/references/plugin-installation.md)) when this skill is inside a HyperFrames plugin.
 
 ## Preflight
 

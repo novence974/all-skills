@@ -2,16 +2,13 @@
 name: neon-postgres-egress-optimizer
 description: "Diagnose and fix excessive Postgres egress (network data transfer) in a codebase."
 risk: critical
-source: neondatabase/agent-skills/tree/main/skills/neon-postgres-egress-optimizer
+source: https://github.com/neondatabase/agent-skills/tree/main/skills/neon-postgres-egress-optimizer
 source_repo: neondatabase/agent-skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: neondatabase/agent-skills/blob/main/LICENSE
+license_source: https://github.com/neondatabase/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Postgres Egress Optimizer
 ## When to Use

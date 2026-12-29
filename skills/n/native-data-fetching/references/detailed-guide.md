@@ -21,7 +21,7 @@ The snippets are separate integration examples: supply application types/compone
 
 ## Loading, empty, failure and saved content
 
-Restore the separate screen states from the current upstream fetching skill: treat absent data separately from a resolved empty response, retain saved content during a failed refresh, and preserve an unsaved form after failed submission. Hydrate identity before private requests. These are application responsibilities, not states supplied by this guide.
+Restore the separate screen states from the current [upstream fetching skill](https://github.com/expo/skills/blob/main/plugins/expo/skills/expo-data-fetching/SKILL.md): treat absent data separately from a resolved empty response, retain saved content during a failed refresh, and preserve an unsaved form after failed submission. Hydrate identity before private requests. These are application responsibilities, not states supplied by this guide.
 
 ## Common Issues & Solutions
 

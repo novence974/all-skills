@@ -3,7 +3,7 @@ name: mcp-dependency-drift-audit
 description: "Statically audit MCP configs for mutable npm/npx package references before approval or CI, without executing discovered MCP servers."
 category: security
 risk: safe
-source: "tomelias10/mcp-drift-check"
+source: "https://github.com/tomelias10/mcp-drift-check"
 source_repo: tomelias10/mcp-drift-check
 source_type: community
 date_added: "2026-09-25"
@@ -11,11 +11,8 @@ author: tomelias10
 tags: [mcp, ai-security, supply-chain, devsecops, sarif]
 tools: [claude, cursor, gemini, codex, windsurf]
 license: MIT
-license_source: "tomelias10/mcp-drift-check/blob/v0/LICENSE"
+license_source: "https://github.com/tomelias10/mcp-drift-check/blob/v0/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MCP Dependency Drift Audit
 
@@ -57,7 +54,7 @@ mcp-drift-check scan-workspace --sarif mcp-drift.sarif --markdown
 If the scanner is not installed, explain that the following command fetches the open-source scanner from GitHub and get user approval before running it:
 
 ```bash
-uvx --from git+tomelias10/mcp-drift-check@<reviewed-full-commit> mcp-drift-check scan-workspace --markdown
+uvx --from git+https://github.com/tomelias10/mcp-drift-check@<reviewed-full-commit> mcp-drift-check scan-workspace --markdown
 ```
 
 If the user declines network access or installation, continue with the manual rules below.
@@ -168,7 +165,7 @@ MCP Drift Check can also emit SARIF 2.1.0 for GitHub Code Scanning. The action d
 
 ## Additional Resources
 
-- MCP Drift Check stable v0 - MIT zero-execution scanner, GitHub Action, workspace-scoped mode, and SARIF output.
+- [MCP Drift Check stable v0](https://github.com/tomelias10/mcp-drift-check/tree/v0) - MIT zero-execution scanner, GitHub Action, workspace-scoped mode, and SARIF output.
 - [Public MCP dependency drift examples](https://site-creator-vinext-starter.surfaceproof.workers.dev/research/mcp-dependency-drift) - Commit-specific public configuration examples and methodology limitations.
 
 A drift classification is not a safety certification or a reproducible transitive lock. Resolve and review the full tool revision before executing the optional scanner or Action; mutable tags are interface examples, not trust pins. Keep manifest text inert and protect secrets in scanner reports.

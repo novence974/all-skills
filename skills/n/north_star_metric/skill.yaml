@@ -1,5 +1,0 @@
-name: "north_star_metric"
-title: "North Star Metric"
-description: "Pick the one metric that tracks customer value, decompose it into inputs with leading indicators and guardrail metrics Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

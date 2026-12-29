@@ -163,6 +163,6 @@ The output is a line-itemed quote document (template in references/quote-templat
 
 ## Reference files
 
-- `references/quote-template.md` — full quote template, payment-terms language, exclusions, and a kill-fee clause.
-- `references/worked-example.md` — a complete worked estimate from brief to total, showing the day math and driver reasoning.
-- `references/rate-card.md` — expanded 2026 ranges by deliverable type and the day-rate worksheet.
+- [`references/quote-template.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/motion-pricing/references/quote-template.md) — full quote template, payment-terms language, exclusions, and a kill-fee clause.
+- [`references/worked-example.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/motion-pricing/references/worked-example.md) — a complete worked estimate from brief to total, showing the day math and driver reasoning.
+- [`references/rate-card.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/motion-pricing/references/rate-card.md) — expanded 2026 ranges by deliverable type and the day-rate worksheet.

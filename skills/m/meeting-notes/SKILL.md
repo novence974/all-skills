@@ -3,7 +3,7 @@ name: meeting-notes
 description: "Turn rough notes into minutes with conclusions, decisions, action items and open questions. Flag unknown owners and deadlines without inventing commitments."
 category: productivity
 risk: safe
-source: alapha888/agent-skills-en
+source: https://github.com/alapha888/agent-skills-en
 source_repo: alapha888/agent-skills-en
 source_type: community
 date_added: "2026-10-01"
@@ -11,11 +11,8 @@ author: alapha888
 tags: [meetings, minutes, action-items]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: alapha888/agent-skills-en/blob/main/LICENSE
+license_source: https://github.com/alapha888/agent-skills-en/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Meeting Notes
 

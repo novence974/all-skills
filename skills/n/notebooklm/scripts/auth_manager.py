@@ -7,7 +7,7 @@ Based on the MCP server implementation
 Implements hybrid auth approach:
 - Persistent browser profile (user_data_dir) for fingerprint consistency
 - Manual cookie injection from state.json for session cookies (Playwright bug workaround)
-See: microsoft/playwright/issues/36139
+See: https://github.com/microsoft/playwright/issues/36139
 """
 
 import json

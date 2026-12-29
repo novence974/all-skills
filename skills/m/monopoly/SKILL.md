@@ -6,15 +6,12 @@ risk: critical
 source: community
 date_added: "2026-06-14"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/976e95fbb9db8fac59fb4e8801e8c2cb5b4d479b/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/976e95fbb9db8fac59fb4e8801e8c2cb5b4d479b/LICENSE-CONTENT"
 license_attribution: "Guide submitted by Prince-1652 in PR #684. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material
 
-Sibling skills in this catalog are [patterns](../monopoly-patterns/SKILL.md), [technology matrix](../monopoly-tech-matrix/SKILL.md), [capacity planning](../monopoly-scale-benchmarks/SKILL.md) and [security checklist](../monopoly-security-checklist/SKILL.md). No cost-estimation reference is bundled; build a dated estimate from workload assumptions and current provider calculators instead of claiming that procedure exists.
+Bundled references are [patterns](patterns/SKILL.md), [technology matrix](tech-matrix/SKILL.md), [capacity planning](scale-benchmarks/SKILL.md) and [security checklist](security-checklist/SKILL.md). No cost-estimation reference is bundled; build a dated estimate from workload assumptions and current provider calculators instead of claiming that procedure exists.
 
 # MONOPOLY — Senior System Design Engineer
 
@@ -339,7 +336,7 @@ Apply these patterns automatically when relevant. Explain why you chose each one
 | **Leader Election** | Coordination plus fencing for stale writers in distributed systems (Raft, ZooKeeper) |
 | **Backpressure** | Prevent fast producers from overwhelming slow consumers |
 
-For more detailed guidance on each pattern, refer to `../monopoly-patterns/SKILL.md`.
+For more detailed guidance on each pattern, refer to `patterns/SKILL.md`.
 
 ---
 
@@ -361,7 +358,7 @@ INSTEAD USE [Alternative] WHEN:
   → [Condition]
 ```
 
-For full technology comparison tables, refer to `../monopoly-tech-matrix/SKILL.md`.
+For full technology comparison tables, refer to `tech-matrix/SKILL.md`.
 
 ---
 
@@ -386,10 +383,10 @@ Every MONOPOLY response must follow these standards:
 
 | File | When to Read |
 |------|-------------|
-| `../monopoly-patterns/SKILL.md` | Deep-dive on any design pattern |
-| `../monopoly-tech-matrix/SKILL.md` | Detailed technology comparison tables (DB, queue, cache, etc.) |
-| `../monopoly-scale-benchmarks/SKILL.md` | Known scale limits of common technologies |
-| `../monopoly-security-checklist/SKILL.md` | Full security hardening checklist |
+| `patterns/SKILL.md` | Deep-dive on any design pattern |
+| `tech-matrix/SKILL.md` | Detailed technology comparison tables (DB, queue, cache, etc.) |
+| `scale-benchmarks/SKILL.md` | Known scale limits of common technologies |
+| `security-checklist/SKILL.md` | Full security hardening checklist |
 | Unbundled cost-estimation material | Cloud cost estimation formulas and benchmarks |
 
 ---

@@ -3,19 +3,16 @@ name: mirrord
 description: "Run a local process inside a live Kubernetes cluster's network, env and traffic with mirrord, so changes are tested against real services without deploying."
 category: devops
 risk: critical
-source: "metalbear-co/skills"
+source: "https://github.com/metalbear-co/skills"
 source_repo: "metalbear-co/skills"
 source_type: official
 date_added: "2026-09-29"
 license: "MIT"
-license_source: "metalbear-co/skills/blob/main/LICENSE"
+license_source: "https://github.com/metalbear-co/skills/blob/main/LICENSE"
 author: metalbear-co
 tags: [kubernetes, k8s, testing, local-development, microservices]
 tools: [claude, cursor, codex, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # mirrord
 
@@ -83,7 +80,7 @@ mirrord exec --target deployment/api -- python main.py
 
 - ✅ Ask which cluster, namespace and target before running
 - ✅ Prefer mirror mode on shared clusters
-- ✅ Use the official skills at metalbear-co/skills for config, CI, database branching, queue splitting and preview environments
+- ✅ Use the official skills at https://github.com/metalbear-co/skills for config, CI, database branching, queue splitting and preview environments
 - ❌ Don't steal traffic from a shared target without the user's agreement
 - ❌ Don't run cluster-modifying commands without explicit approval
 

@@ -3,7 +3,7 @@ name: memory-handoff
 description: "Portable session handoff across agent CLIs: read a project's handoff file at session start, rewrite it at session end, so the next session starts mid-thought instead of cold."
 category: memory
 risk: critical
-source: WyattAu/memory-handoff-skill
+source: https://github.com/WyattAu/memory-handoff-skill
 source_repo: WyattAu/memory-handoff-skill
 source_type: community
 date_added: "2026-10-26"
@@ -11,11 +11,8 @@ author: WyattAu
 tags: [agent-memory, handoff, session-management, context-engineering, cross-cli]
 tools: [claude, cursor, gemini]
 license: "Apache-2.0"
-license_source: "WyattAu/memory-handoff-skill/blob/main/LICENSE"
+license_source: "https://github.com/WyattAu/memory-handoff-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Memory Handoff
 

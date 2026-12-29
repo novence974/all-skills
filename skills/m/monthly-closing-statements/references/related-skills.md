@@ -1,7 +1,7 @@
 # Related Skills
 
 - @accounting-audit-system-builder - routes to this skill and the other accounting modules.
-- party-ledger-reconciliation - the reconciliations this close depends on.
+- [party-ledger-reconciliation](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/party-ledger-reconciliation/SKILL.md) - the reconciliations this close depends on.
 - @inventory-stock-reconciliation - the inventory gate in this checklist.
 - @tds-booking-payment - the withholding gate in this checklist.
 - @receipt-accounting - the receipt entries completed before the close.

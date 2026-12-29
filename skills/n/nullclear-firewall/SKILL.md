@@ -6,14 +6,11 @@ risk: safe
 source: self
 source_type: self
 license: MIT
-license_source: "Nullclear-Protocol/nullclear/blob/main/LICENSE"
+license_source: "https://github.com/Nullclear-Protocol/nullclear/blob/main/LICENSE"
 date_added: "2026-11-29"
 author: mithgalalfayez
 tags: [security, web3, crypto, firewall, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # NullClear Pre-Execution Transaction Firewall
 
@@ -94,6 +91,6 @@ Expected result (illustrative):
 
 ## Sources and related skills
 
-- Official repository (MIT): Nullclear-Protocol/nullclear
-- Agent integration reference: Nullclear-Protocol/nullclear/blob/main/AGENTS.md
+- Official repository (MIT): https://github.com/Nullclear-Protocol/nullclear
+- Agent integration reference: https://github.com/Nullclear-Protocol/nullclear/blob/main/AGENTS.md
 - Remote MCP endpoint: `https://api.nullclear.dev/mcp`

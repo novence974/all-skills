@@ -3,19 +3,16 @@ name: neverapply
 description: "Find matching jobs, tailor resumes, prepare for interviews and apply to jobs with the user's approval through NeverApply's hosted MCP server (OAuth sign-in)."
 category: career-jobs
 risk: critical
-source: "kasovy/neverapply-mcp"
+source: "https://github.com/kasovy/neverapply-mcp"
 source_repo: kasovy/neverapply-mcp
 source_type: official
 date_added: "2026-10-20"
 author: neverapply
 license: "MIT"
-license_source: "kasovy/neverapply-mcp/blob/main/LICENSE"
+license_source: "https://github.com/kasovy/neverapply-mcp/blob/main/LICENSE"
 tags: [neverapply, jobs, job-search, resume, interview, applications, mcp]
 tools: [claude, cursor, codex, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # NeverApply Job Search
 

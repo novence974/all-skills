@@ -11,11 +11,8 @@ author: Modellix
 tags: [image-generation, video-generation, audio-generation, text-to-speech, speech-to-text, speech-to-speech, modellix, cli, api]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "Modellix/modellix-plugin/blob/main/LICENSE"
+license_source: "https://github.com/Modellix/modellix-plugin/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Modellix
 
@@ -23,7 +20,7 @@ license_source: "Modellix/modellix-plugin/blob/main/LICENSE"
 
 Modellix is a Model-as-a-Service platform for AI image, video, and speech generation or transcription. This skill teaches agents to use the official `modellix-cli` workflow (doctor → model run --wait → task download).
 
-Upstream package: Modellix/modellix-plugin/tree/main/skills/modellix (Open Plugins layout; skill tree under `skills/modellix/`).
+Upstream package: https://github.com/Modellix/modellix-plugin/tree/main/skills/modellix (Open Plugins layout; skill tree under `skills/modellix/`).
 
 ## When to Use This Skill
 

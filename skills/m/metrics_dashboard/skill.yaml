@@ -1,5 +1,0 @@
-name: "metrics_dashboard"
-title: "Metrics Dashboard"
-description: "Designs a product metrics dashboard in four layers (North Star, inputs, guardrails, operational) with owners, comparisons and cadence, and audits the spec Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

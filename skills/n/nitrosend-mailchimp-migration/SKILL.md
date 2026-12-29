@@ -3,18 +3,15 @@ name: nitrosend-mailchimp-migration
 description: "Move a Mailchimp audience to Nitrosend without losing consent: import opt-outs first, connect Mailchimp to sync subscribed members, then rebuild journeys as drafts."
 category: marketing
 risk: critical
-source: nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/mailchimp-migration
+source: https://github.com/nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/mailchimp-migration
 source_repo: nitrosend/claude
 source_type: official
 license: MIT
-license_source: nitrosend/claude/blob/644249d0f6362e146dd1e5c310caea5520d97ecb/LICENSE
+license_source: https://github.com/nitrosend/claude/blob/644249d0f6362e146dd1e5c310caea5520d97ecb/LICENSE
 date_added: "2026-11-24"
 author: Nitrosend
 tags: [email-marketing, migration, mailchimp, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Nitrosend Mailchimp Migration
 
@@ -85,7 +82,7 @@ Expected result (illustrative): opt-out files uploaded by the user and spot-chec
 
 ## Sources and related skills
 
-- Upstream skill: nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/mailchimp-migration (MIT).
+- Upstream skill: https://github.com/nitrosend/claude/tree/644249d0f6362e146dd1e5c310caea5520d97ecb/skills/mailchimp-migration (MIT).
 - Mailchimp integration: https://docs.nitrosend.com/integrations/mailchimp
 - Migration FAQ: https://docs.nitrosend.com/faq#contacts-and-migration
 - Related: `nitrosend-email-platform-migration`, `mailchimp-automation`, `email-marketing-bible`.

@@ -6,14 +6,11 @@ risk: safe
 source: self
 source_type: self
 license: MIT
-license_source: "rider159159/multi-layer-seo-governance/blob/137cec9fb14769786b713066e773b25fcc8434bd/LICENSE"
+license_source: "https://github.com/rider159159/multi-layer-seo-governance/blob/137cec9fb14769786b713066e773b25fcc8434bd/LICENSE"
 date_added: "2026-12-02"
 author: rider159159
 tags: [seo, technical-seo, ssr, architecture, governance]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Multi-Layer Technical SEO Governance
 
@@ -182,13 +179,6 @@ Expected result (illustrative):
 
 ## Sources and related skills
 
-- **Upstream repository (pinned revision):** rider159159/multi-layer-seo-governance @ `137cec9fb14769786b713066e773b25fcc8434bd` (includes companion zero-dependency `scripts/check-seo-url.mjs` and `scripts/check-seo-url.test.mjs` under MIT license).
+- **Upstream repository (pinned revision):** [rider159159/multi-layer-seo-governance @ `137cec9fb14769786b713066e773b25fcc8434bd`](https://github.com/rider159159/multi-layer-seo-governance/tree/137cec9fb14769786b713066e773b25fcc8434bd) (includes companion zero-dependency `scripts/check-seo-url.mjs` and `scripts/check-seo-url.test.mjs` under MIT license).
 - **Primary references:** [Google Search Central — Canonicalization](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls), [HTTP Status Codes & Network Errors](https://developers.google.com/search/docs/crawling-indexing/http-network-errors), and [Robots Meta Tag & X-Robots-Tag](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag).
 - **Related catalog skills:** `seo-technical`, `seo-drift`, `seo-forensic-incident-response`, `nextjs-seo-indexing`, and `frontend-seo`.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/check-seo-url.mjs` — executable script not bundled in this catalog entry.
-- `scripts/check-seo-url.test.mjs` — executable script not bundled in this catalog entry.

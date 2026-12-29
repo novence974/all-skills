@@ -1,10 +1,7 @@
 ---
 name: offensive-anti-forensics
-description: "anti-forensics security assessment checklist (authorized use only)."
+description: "Anti-forensics and evidence destruction techniques for red team operators conducting authorized engagements. Covers log clearing on Windows (wevtutil, Clear-EventLog, ETW provider patching) and Linux (journal truncation, utmp/wtmp binary editing, syslog manipulation), timestamp manipulation via Timestomp and SetMACE to defeat timeline analysis, filesystem-level anti-forensics including NTFS Alternate Data Streams for payload hiding and secure deletion with sdelete/shred, memory artifact removal to counter live forensics, disk artifact manipulation targeting MFT entries and USN journal records, network forensics evasion through encrypted C2 channels and DNS-over-HTTPS tunneling, and anti-VM/sandbox detection to avoid dynamic analysis environments. Tools: Timestomp, wevtutil, sdelete, shred, MimiPenguin, Invoke-Phant0m. Aligns to MITRE ATT&CK T1070 (Indicator Removal), T1027 (Obfuscated Files or Information), T1497 (Virtualization/Sandbox Evasion). Each technique includes the forensic artifact it targets, the destruction or manipulation method, and the defender perspective so operators understand detection gaps they must account for."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive Anti-Forensics
 
@@ -464,7 +461,7 @@ Forensic analysts and SOC teams look for the following indicators of anti-forens
 - MITRE ATT&CK T1497 - Virtualization/Sandbox Evasion: https://attack.mitre.org/techniques/T1497/
 - SANS Digital Forensics and Incident Response: https://www.sans.org/digital-forensics-incident-response/
 - Anti-Forensics Techniques (SANS Whitepaper): https://www.sans.org/white-papers/
-- Invoke-Phant0m: hlldz/Invoke-Phant0m
+- Invoke-Phant0m: https://github.com/hlldz/Invoke-Phant0m
 - Timestomp (Metasploit): https://docs.metasploit.com/
 - SDelete (Sysinternals): https://docs.microsoft.com/en-us/sysinternals/downloads/sdelete
 - NTFS Alternate Data Streams: https://docs.microsoft.com/en-us/archive/blogs/askcore/alternate-data-streams-in-ntfs

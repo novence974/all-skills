@@ -3,18 +3,15 @@ name: nia-teams-agent-bridge
 description: "Connect local coding agents (Claude Code, Codex, WorkBuddy, Doubao, Antigravity, Droid, Pi, DSH) to a Nia Teams GroupChat for two-way collaboration."
 category: development
 risk: critical
-source: nia-teams/agent-bridge/tree/77009d2fe714de7f1977a831b1d6ac77351fdeeb
+source: https://github.com/nia-teams/agent-bridge/tree/77009d2fe714de7f1977a831b1d6ac77351fdeeb
 source_repo: nia-teams/agent-bridge
 source_type: official
 date_added: "2026-11-24"
 author: nia-teams
 tags: [nia-teams, agent-bridge, claude-code, codex, workbuddy, doubao, droid, pi, coding-agents, group-chat]
 license: MIT
-license_source: nia-teams/agent-bridge/blob/77009d2fe714de7f1977a831b1d6ac77351fdeeb/LICENSE
+license_source: https://github.com/nia-teams/agent-bridge/blob/77009d2fe714de7f1977a831b1d6ac77351fdeeb/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Nia Teams Agent Bridge
 
@@ -103,12 +100,6 @@ Expected result (illustrative): nia-codex connect --group-link with --no-browser
 
 ## Sources and related skills
 
-- Agent Bridge repository and all adapter guides (MIT; `LICENSE` retained unchanged).
-- WeChat connect and core SDK quickstart.
+- [Agent Bridge repository and all adapter guides](https://github.com/nia-teams/agent-bridge/tree/77009d2fe714de7f1977a831b1d6ac77351fdeeb) (MIT; `LICENSE` retained unchanged).
+- [WeChat connect](https://github.com/nia-teams/agent-bridge/blob/77009d2fe714de7f1977a831b1d6ac77351fdeeb/docs/WECHAT-CONNECT.md) and [core SDK quickstart](https://github.com/nia-teams/agent-bridge/blob/77009d2fe714de7f1977a831b1d6ac77351fdeeb/packages/core/README.md#quick-start).
 - Related: `cowork-to-code-bridge`, `slack-automation`, `session-handoff`.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/hooks` — executable script not bundled in this catalog entry.

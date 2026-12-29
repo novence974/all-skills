@@ -469,8 +469,8 @@ Data Characteristics:
 
 ### Testing Resources
 - [Jest Documentation](https://jestjs.io/docs/getting-started)
-- Supertest
-- Testing Best Practices
+- [Supertest](https://github.com/visionmedia/supertest)
+- [Testing Best Practices](https://github.com/goldbergyoni/javascript-testing-best-practices)
 
 ### Database Resources
 - [TypeORM Documentation](https://typeorm.io)

@@ -2,16 +2,13 @@
 name: "motion-assets"
 description: "Plans and generates the images and video clips an animated website needs with AI image and video models, without wasting money."
 risk: "critical"
-source: "Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/motion-assets/SKILL.md"
+source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/motion-assets/SKILL.md"
 source_repo: "Moh4696/open-3d-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE"
+license_source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Motion assets
 
@@ -21,7 +18,7 @@ Plans and generates the images and video clips an animated website needs with AI
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/motion-assets/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/Moh4696/open-3d-skills/tree/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/motion-assets). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
 Generated assets make or break an animated site, and they cost real money per attempt. This skill is the production discipline around the models: decide everything that can be decided before spending, make every asset in one look, generate in the order that lets later assets anchor on earlier ones, check each one with numbers, and write it all down.
 
@@ -29,8 +26,8 @@ Generated assets make or break an animated site, and they cost real money per at
 
 | Script | What it does |
 | --- | --- |
-| `scripts/loop_check.py` | Scores how well a clip loops, finds the best loop point, trims and cross-fades it |
-| `scripts/paste_back.py` | Puts the original pixels back into an outpainted image (outpainting re-renders the middle too) |
+| [`scripts/loop_check.py`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/motion-assets/scripts/loop_check.py) | Scores how well a clip loops, finds the best loop point, trims and cross-fades it |
+| [`scripts/paste_back.py`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/motion-assets/scripts/paste_back.py) | Puts the original pixels back into an outpainted image (outpainting re-renders the middle too) |
 
 Related: `alpha-cutout` (clips that need transparency), `scroll-film` (`prep.py seams` scores joins between chained clips), `cursor-rig` (head-turn clips).
 
@@ -52,10 +49,3 @@ Get a yes, then generate.
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Choose models by capability · One look across every asset · Generation order
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/loop_check.py` — executable script not bundled in this catalog entry.
-- `scripts/paste_back.py` — executable script not bundled in this catalog entry.

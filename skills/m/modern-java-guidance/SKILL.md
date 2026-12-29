@@ -12,9 +12,6 @@ license: MIT
 license_source: "LICENSE"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Modern Java Guidance
 
 ## Overview
@@ -30,7 +27,7 @@ Prevents AI coding agents from defaulting to Java 8 and Spring Boot 2.x legacy p
 ## Prerequisites
 
 - Local workspace containing a Java or Spring Boot project (`pom.xml`, `build.gradle`, `build.gradle.kts`, or `.java-version`).
-- Optional: Python 3.11+ with the `mjg` CLI (`wkd09/modern-java-guidance`) for automated version detection and scanning. Everything runs 100% offline with zero external network calls or credentials.
+- Optional: Python 3.11+ with the `mjg` CLI (`https://github.com/wkd09/modern-java-guidance`) for automated version detection and scanning. Everything runs 100% offline with zero external network calls or credentials.
 
 ## How It Works
 
@@ -71,5 +68,5 @@ Expected result: Generates a @Bean SecurityFilterChain using Lambda DSL (authori
 
 ## Sources and related skills
 
-- Source repository: wkd09/modern-java-guidance (MIT License)
+- Source repository: https://github.com/wkd09/modern-java-guidance (MIT License)
 - Related skill: `java-pro`

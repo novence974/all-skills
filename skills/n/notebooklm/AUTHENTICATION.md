@@ -20,7 +20,7 @@ This skill uses a **hybrid authentication approach** that combines the best of b
 
 ### The Problem
 
-Playwright/Patchright has a known bug (#36139) where **session cookies** (cookies without an `Expires` attribute) do not persist correctly when using `launch_persistent_context()` with `user_data_dir`.
+Playwright/Patchright has a known bug ([#36139](https://github.com/microsoft/playwright/issues/36139)) where **session cookies** (cookies without an `Expires` attribute) do not persist correctly when using `launch_persistent_context()` with `user_data_dir`.
 
 **What happens:**
 - ✅ Persistent cookies (with `Expires` date) → Saved correctly to browser profile
@@ -43,7 +43,7 @@ const context = await chromium.launchPersistentContext(userDataDir, {
 });
 ```
 
-But **Python's Playwright API doesn't support this** (#14949):
+But **Python's Playwright API doesn't support this** ([#14949](https://github.com/microsoft/playwright/issues/14949)):
 
 ```python
 # Python - NOT SUPPORTED!
@@ -143,8 +143,8 @@ Even though we use `user_data_dir`, we **still need `state.json`** because:
 
 ## Related Issues
 
-- microsoft/playwright#36139 - Session cookies not persisting
-- microsoft/playwright#14949 - Storage state with persistent context
+- [microsoft/playwright#36139](https://github.com/microsoft/playwright/issues/36139) - Session cookies not persisting
+- [microsoft/playwright#14949](https://github.com/microsoft/playwright/issues/14949) - Storage state with persistent context
 - [StackOverflow Question](https://stackoverflow.com/questions/79641481/) - Session cookie persistence issue
 
 ## Future Improvements

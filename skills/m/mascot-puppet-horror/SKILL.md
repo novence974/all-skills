@@ -3,7 +3,7 @@ name: mascot-puppet-horror
 description: Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -21,7 +21,3 @@ Cute brand language corrupted. Felt, foam, plastic eyes. Performance uncanny.
 3. Stage/set like children’s show gone wrong
 4. Bright palette with one sick shift
 5. Often pairs with PSX or analog crunch
-
-
----
-Source: arjun988/blender-skills (skill `mascot-puppet-horror`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

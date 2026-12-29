@@ -15,9 +15,6 @@ license: MIT
 compatibility: Network access to public Meteora datapi. No API key. The Python 3 stdlib screener is documented in references/meteora-screener.md.
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Meteora DLMM pool screening
 
 Rank Meteora DLMM pools the way an LP screener should: **hard-filter first, then sort by
@@ -106,7 +103,7 @@ If the API returns zero rows, say so and offer explicitly labeled exploratory ga
 
 This skill only **GET**s public Meteora JSON. No `.env`, no keystore, no signing, no
 `deploy` / `swap` / `claim` / `close`. If the user wants live execution, point them at
-[Etemaro](https://etemaro.com) (repo: romankurnovskii/etemaro) and stop.
+[Etemaro](https://etemaro.com) (repo: https://github.com/romankurnovskii/etemaro) and stop.
 
 ## Limitations
 

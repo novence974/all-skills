@@ -12,9 +12,6 @@ license: MIT
 license_source: "LICENSE"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # NidoOffice Local Document Automation
 
 ## Overview
@@ -31,7 +28,7 @@ Unlike cloud-only document APIs or naive XML re-serializers that break existing 
 
 ## Prerequisites
 
-- **NidoOffice** installed locally (free Standard Edition for macOS, Windows and Linux from nidooffice-releases).
+- **NidoOffice** installed locally (free Standard Edition for macOS, Windows and Linux from [nidooffice-releases](https://github.com/stevedat/nidooffice-releases/releases/latest)).
 - Verify CLI availability with `nidooffice --version` (or register the MCP server with `nidooffice mcp install <agent|all>`).
 - **Network / offline behaviour:** All document read, edit, convert, merge, audit, render and PDF tools run 100% locally with no account or network access. Only the optional `search`, `image` and `media` commands/tools contact an external provider configured by the user.
 
@@ -105,5 +102,5 @@ Expected result (illustrative): Updated workbook written cleanly via sheet_apply
 ## Sources and related skills
 
 - Official website & MCP documentation: https://office.nido-holdings.com/ai-mcp
-- MCP launcher & tool reference repository (MIT): stevedat/nidooffice-mcp
-- Official desktop releases (macOS, Windows, Linux): stevedat/nidooffice-releases
+- MCP launcher & tool reference repository (MIT): https://github.com/stevedat/nidooffice-mcp
+- Official desktop releases (macOS, Windows, Linux): https://github.com/stevedat/nidooffice-releases

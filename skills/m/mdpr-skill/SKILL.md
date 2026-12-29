@@ -11,25 +11,22 @@ author: ch040602
 tags: [mdpr, presentations, markdown, powerpoint, codex, visual-review, agent-hints]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: "MIT"
-license_source: "ch040602/mdpr-skill/blob/main/LICENSE"
+license_source: "https://github.com/ch040602/mdpr-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # mdpr-skill
 
 ## Overview
 
 Use this skill as the optional agent companion for
-MDPR, a deterministic
+[MDPR](https://github.com/ch040602/MdPr), a deterministic
 Markdown-to-presentation runtime. MDPR owns parsing, layout, theming,
 validation, and final PPTX/HTML/PDF rendering. This skill helps an agent review
 MDPR workflows, propose weak semantic hints, and explain visual findings without
 taking control of slide geometry.
 
 The upstream skill source is
-`ch040602/mdpr-skill`, which includes
+[`ch040602/mdpr-skill`](https://github.com/ch040602/mdpr-skill), which includes
 schemas, review commands, compatibility artifacts, visual evidence examples, and
 MDPR boundary documentation.
 

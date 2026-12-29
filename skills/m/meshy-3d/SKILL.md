@@ -3,7 +3,7 @@ name: meshy-3d
 description: Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy retexture.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -57,7 +57,7 @@ from urllib.parse import quote, urlsplit
 from urllib.request import Request, urlopen
 
 API = "https://api.meshy.ai"
-USER_AGENT = "blender-skills/1.3.0"
+USER_AGENT = "blender-skills/2.2.0"
 VERSIONS = {"text-to-3d": "v2", "image-to-3d": "v1",
             "multi-image-to-3d": "v1", "retexture": "v2"}
 
@@ -171,7 +171,3 @@ def import_glb(output_path):
 ## Knowledge Reference
 
 Meshy, text-to-3D, image-to-3D, multiview, retexture, GLB, Blender MCP, asset validation
-
-
----
-Source: arjun988/blender-skills (skill `meshy-3d`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

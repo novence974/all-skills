@@ -3,18 +3,15 @@ name: oceandive
 description: "Supervise OceanDive v1.0.1 on macOS/Windows: zero-key desktop control in Antigravity/DSH or Gemini Live voice+screen, Guide annotations, semantic targeting, and a hard local Safety Gate."
 category: development
 risk: critical
-source: Kirakila7/dsh-oceandive/blob/a429be0adc78130c6ec9a00fe642d4a3aaf47d30/skills/oceandive/SKILL.md
+source: https://github.com/Kirakila7/dsh-oceandive/blob/a429be0adc78130c6ec9a00fe642d4a3aaf47d30/skills/oceandive/SKILL.md
 source_repo: Kirakila7/dsh-oceandive
 source_type: community
 license: MIT
-license_source: Kirakila7/dsh-oceandive/blob/a429be0adc78130c6ec9a00fe642d4a3aaf47d30/LICENSE
+license_source: https://github.com/Kirakila7/dsh-oceandive/blob/a429be0adc78130c6ec9a00fe642d4a3aaf47d30/LICENSE
 date_added: "2026-12-17"
 author: Kirakila7
 tags: [oceandive, skydive-alternative, gemini-live, computer-use, mcp-server, macos, windows, desktop-automation]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OceanDive Live
 
@@ -37,10 +34,10 @@ OceanDive (`Kirakila7/dsh-oceandive`) is a zero-npm-dependency open-source deskt
 - **Runtime**: Node.js >= 22 (uses built-in `WebSocket` and zero external npm dependencies).
   - **macOS 14+**: Apple Command Line Tools (`swiftc`) compiles the single-file native Swift HUD & `AXUIElement` helper locally on first run.
   - **Windows 10/11**: Built-in Windows PowerShell + .NET UI Automation (`UIAutomationClient`) + Win32 `WDA_EXCLUDEFROMCAPTURE` HUD (zero compilation).
-- **Approved pinned revision**: Ask the user for explicit approval before installing from the immutable 40-character commit SHA `a429be0adc78130c6ec9a00fe642d4a3aaf47d30` (`Kirakila7/dsh-oceandive/tree/a429be0adc78130c6ec9a00fe642d4a3aaf47d30`):
+- **Approved pinned revision**: Ask the user for explicit approval before installing from the immutable 40-character commit SHA `a429be0adc78130c6ec9a00fe642d4a3aaf47d30` (`https://github.com/Kirakila7/dsh-oceandive/tree/a429be0adc78130c6ec9a00fe642d4a3aaf47d30`):
 
 ```bash
-git clone Kirakila7/dsh-oceandive.git ~/.oceandive/app
+git clone https://github.com/Kirakila7/dsh-oceandive.git ~/.oceandive/app
 git -C ~/.oceandive/app checkout a429be0adc78130c6ec9a00fe642d4a3aaf47d30
 node ~/.oceandive/app/bin/oceandive.js enable antigravity
 ```

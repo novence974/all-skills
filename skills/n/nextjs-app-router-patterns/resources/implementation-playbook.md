@@ -547,5 +547,5 @@ export async function updateProduct(id: string, data: ProductData) {
 ## Resources
 
 - [Next.js App Router Documentation](https://nextjs.org/docs/app)
-- Server Components RFC
+- [Server Components RFC](https://github.com/reactjs/rfcs/blob/main/text/0188-server-components.md)
 - [Vercel Templates](https://vercel.com/templates/next.js)

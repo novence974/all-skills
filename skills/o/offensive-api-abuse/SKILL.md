@@ -1,10 +1,7 @@
 ---
 name: offensive-api-abuse
-description: "api-abuse security assessment checklist (authorized use only)."
+description: "Advanced API exploitation methodology focused on business logic abuse and sophisticated attack patterns that bypass traditional security controls. Covers business logic bypass through API call chaining and workflow manipulation. Addresses GraphQL-specific attacks including batching for credential brute-force, query depth exploitation, and introspection abuse. Includes pagination exploitation for data exfiltration, webhook hijacking for SSRF and data interception, and resource exhaustion through algorithmic complexity attacks. Covers race conditions in API transactions using parallel request techniques. Provides comprehensive JWT manipulation including algorithm confusion, kid injection, jku/x5u abuse, and claim tampering. Details API key leakage detection across source repositories, client-side code, and error messages. Covers undocumented endpoint discovery through predictable naming, debug routes, and source map analysis. Tooling includes Arjun, ParamSpider, jwt_tool, and GraphQL Voyager. Designed for authorized penetration testers targeting business logic layers that automated scanners miss."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive API Abuse and Advanced Exploitation
 
@@ -494,9 +491,9 @@ When you execute these techniques, you generate specific artifacts that defender
 - OWASP Testing Guide -- Business Logic Testing: https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/10-Business_Logic_Testing/
 - GraphQL Security Best Practices: https://graphql.org/learn/security/
 - PortSwigger -- Race Conditions: https://portswigger.net/web-security/race-conditions
-- jwt_tool: ticarpi/jwt_tool
-- Arjun: s0md3v/Arjun
-- ParamSpider: devanshbatham/ParamSpider
-- GraphQL Voyager: graphql-kit/graphql-voyager
+- jwt_tool: https://github.com/ticarpi/jwt_tool
+- Arjun: https://github.com/s0md3v/Arjun
+- ParamSpider: https://github.com/devanshbatham/ParamSpider
+- GraphQL Voyager: https://github.com/graphql-kit/graphql-voyager
 - "Black Hat GraphQL" by Nick Aleks and Dolev Farhi (No Starch Press)
 - RFC 7519 -- JSON Web Token: https://datatracker.ietf.org/doc/html/rfc7519

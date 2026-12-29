@@ -3,18 +3,15 @@ name: mobilebox-cloud-phones
 description: "Drive a Mobilebox cloud Android phone or iOS simulator over MCP or REST: create it, read the screen, tap and type, install an app, then delete it. Needs a Mobilebox account."
 category: testing
 risk: critical
-source: mobilebox-dev/mobilebox/blob/a8bef0e3d80317f4ae58da9a8624803dde80370f/skills/mobilebox/SKILL.md
+source: https://github.com/mobilebox-dev/mobilebox/blob/a8bef0e3d80317f4ae58da9a8624803dde80370f/skills/mobilebox/SKILL.md
 source_repo: mobilebox-dev/mobilebox
 source_type: official
 date_added: "2026-11-23"
 author: mobilebox-dev
 tags: [android, ios, mobile-testing, cloud-phone, mcp, app-testing]
 license: MIT
-license_source: mobilebox-dev/mobilebox/blob/a8bef0e3d80317f4ae58da9a8624803dde80370f/LICENSE
+license_source: https://github.com/mobilebox-dev/mobilebox/blob/a8bef0e3d80317f4ae58da9a8624803dde80370f/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Mobilebox cloud phones
 
@@ -119,6 +116,6 @@ Expected result (illustrative): create_phone -> install_app -> open_app -> type 
 
 ## Sources and related skills
 
-- Source skill: mobilebox-dev/mobilebox/blob/a8bef0e3d80317f4ae58da9a8624803dde80370f/skills/mobilebox/SKILL.md (MIT, `LICENSE` retained in this folder). Live version: https://mobilebox.dev/skill.md
+- Source skill: https://github.com/mobilebox-dev/mobilebox/blob/a8bef0e3d80317f4ae58da9a8624803dde80370f/skills/mobilebox/SKILL.md (MIT, `LICENSE` retained in this folder). Live version: https://mobilebox.dev/skill.md
 - Documentation index: https://mobilebox.dev/llms.txt; REST schema: https://mobilebox.dev/openapi.json; errors: https://mobilebox.dev/docs/errors
 - Related: `android_ui_verification`, `android-ui-journey-testing`, `ios-debugger-agent`, `eas-simulator`, `appium-skill`.

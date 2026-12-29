@@ -35,7 +35,7 @@ The approach differs based on mode:
 ### If PR mode (GitHub PR):
 
 1. Extract the PR number and repo from the target URL.
-   - Example: `monte-carlo-data/dbt/pull/3386` -> owner=`monte-carlo-data`, repo=`dbt`, PR=`3386`
+   - Example: `https://github.com/monte-carlo-data/dbt/pull/3386` -> owner=`monte-carlo-data`, repo=`dbt`, PR=`3386`
 
 2. Fetch PR metadata using `gh`:
 ```bash

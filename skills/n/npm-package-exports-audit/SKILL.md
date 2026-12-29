@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [npm, exports, esm, commonjs, typescript, package-audit]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/b2d1d7acd1304f12ccc7178bfec694b9d0cc40bf/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/b2d1d7acd1304f12ccc7178bfec694b9d0cc40bf/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2667. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # npm Package Exports Audit
 
@@ -107,4 +104,4 @@ Expected diagnostic: In-memory tarball audit parses package/package.json inside 
 
 - [Node.js Packages documentation — Package entry points and Conditional exports](https://nodejs.org/api/packages.html#package-entry-points)
 - [TypeScript Handbook — Modules & `exports` resolution (`node16` / `nodenext`)](https://www.typescriptlang.org/docs/handbook/modules/reference.html#packagejson-exports)
-- Related skills: npm-supply-chain-check, effect-smol-package-development, pre-release-review, javascript-typescript-typescript-scaffold, turborepo-caching, vercel-vgpu.
+- Related skills: [npm-supply-chain-check](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/npm-supply-chain-check/SKILL.md), [effect-smol-package-development](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/effect-smol-package-development/SKILL.md), [pre-release-review](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/pre-release-review/SKILL.md), [javascript-typescript-typescript-scaffold](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/javascript-typescript-typescript-scaffold/SKILL.md), [turborepo-caching](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/turborepo-caching/SKILL.md), [vercel-vgpu](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/vercel-vgpu/SKILL.md).

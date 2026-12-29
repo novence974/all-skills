@@ -1,5 +1,0 @@
-name: "notion_pm"
-title: "Notion Pm"
-description: "Designs Notion databases, views and page structure for PRDs, OKRs, roadmaps and decisions, and writes REST API calls Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false
