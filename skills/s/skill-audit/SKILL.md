@@ -11,11 +11,8 @@ author: aptratcn
 tags: [security, audit, pre-install, malicious-detection, supply-chain]
 tools: [claude, cursor, codex, gemini, copilot]
 license: "MIT"
-license_source: "aptratcn/skill-audit/blob/main/LICENSE"
+license_source: "https://github.com/aptratcn/skill-audit/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Skill Audit — Pre-Install Security Scanner
 
@@ -83,7 +80,7 @@ Risk score + recommendation:
 ### Example 1: Auditing a Suspicious Skill
 
 ```
-User: I want to install fancy-tool from suspicious-author/fancy-tool
+User: I want to install fancy-tool from github.com/suspicious-author/fancy-tool
 
 Agent runs skill-audit:
 
@@ -108,7 +105,7 @@ Recommendation: 🚫 DO NOT INSTALL
 ### Example 2: Lower-risk review (illustrative)
 
 ```
-User: Install this skill from trusted-author/useful-skill
+User: Install this skill from github.com/trusted-author/useful-skill
 
 Agent runs skill-audit:
 
@@ -171,10 +168,4 @@ These summaries are examples to investigate, not independently verified incident
 
 ## Source
 
-This skill is adapted from aptratcn/skill-audit — MIT licensed.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/install.sh` — executable script not bundled in this catalog entry.
+This skill is adapted from [aptratcn/skill-audit](https://github.com/aptratcn/skill-audit) — MIT licensed.

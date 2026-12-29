@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [sqlalchemy, alembic, python, orm, migrations, asyncio]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/a9113a42c0a7962fd7f27ae98320a8f72c0e0c67/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/a9113a42c0a7962fd7f27ae98320a8f72c0e0c67/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2653. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SQLAlchemy 2.0 and Alembic
 
@@ -59,6 +56,6 @@ Always test migrations against an isolated scratch or staging database copy befo
 
 ## Related Skills and Documentation
 
-- For FastAPI routing, dependency injection, and service architecture, see FastAPI Pro and Python FastAPI Development.
-- For zero-downtime SQL rollout patterns across PostgreSQL, MySQL, and SQL Server, see SQL Database Migration Strategy.
+- For FastAPI routing, dependency injection, and service architecture, see [FastAPI Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/fastapi-pro/SKILL.md) and [Python FastAPI Development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/python-fastapi-development/SKILL.md).
+- For zero-downtime SQL rollout patterns across PostgreSQL, MySQL, and SQL Server, see [SQL Database Migration Strategy](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database-migrations-sql-migrations/SKILL.md).
 - See the official [SQLAlchemy 2.0 asyncio guide](https://docs.sqlalchemy.org/en/20/orm/extensions/asyncio.html), [SQLAlchemy constraint naming conventions](https://docs.sqlalchemy.org/en/20/core/constraints.html#constraint-naming-conventions), and [Alembic batch migrations documentation](https://alembic.sqlalchemy.org/en/latest/batch.html).

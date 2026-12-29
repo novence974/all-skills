@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [sqlite, sql, wal, fts5, migrations]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/6b8b6fac61cf132dc01a8577e3f8bf97e7067bd5/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/6b8b6fac61cf132dc01a8577e3f8bf97e7067bd5/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2651. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SQLite Development
 
@@ -65,7 +62,7 @@ Test schema rebuilds, checkpoints, and `VACUUM` on a copy of the database first.
 
 ## Related Skills and Documentation
 
-- For PostgreSQL, MySQL, and SQL Server zero-downtime migrations, see SQL Database Migration Strategy.
-- For engine selection and schema design fundamentals, see Database Design.
-- For PostgreSQL-specific administration and tuning, see PostgreSQL.
+- For PostgreSQL, MySQL, and SQL Server zero-downtime migrations, see [SQL Database Migration Strategy](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database-migrations-sql-migrations/SKILL.md).
+- For engine selection and schema design fundamentals, see [Database Design](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database-design/SKILL.md).
+- For PostgreSQL-specific administration and tuning, see [PostgreSQL](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/postgresql/SKILL.md).
 - See SQLite's official documentation on [WAL mode](https://www.sqlite.org/wal.html), [Foreign Key Support](https://www.sqlite.org/foreignkeys.html), [STRICT tables](https://www.sqlite.org/stricttables.html), and [ALTER TABLE 12-step rebuilds](https://www.sqlite.org/lang_altertable.html).

@@ -1,15 +1,7 @@
 ---
-name: "spark-training-gotchas"
-description: "Preflight and diagnose the ten known failure modes for ML training on NVIDIA DGX Spark. Use when a training run on DGX Spark fails to start, OOMs below the 128GB limit, slows down mid-run, or before any multi-hour training job on GB10."
+name: spark-training-gotchas
+description: Preflight and diagnose the ten known failure modes for ML training on NVIDIA DGX Spark. Use when a training run on DGX Spark fails to start, OOMs below the 128GB limit, slows down mid-run, or before any multi-hour training job on GB10.
 ---
-
-# Spark Training Gotchas
-
-## Purpose
-
-Preflight and diagnose the ten known failure modes for ML training on NVIDIA DGX Spark. Use when a training run on DGX Spark fails to start, OOMs below the 128GB limit, slows down mid-run, or before any multi-hour training job on GB10.
-
-## Method
 
 # Spark Training Gotchas
 
@@ -155,7 +147,7 @@ before a long run, not after hour six.
   the stack moves faster than the docs.
 - **CHECK:** `references/gotcha-checks.md` G8 — the playbook
   repo's recent issues.
-- **FIX:** check `NVIDIA/dgx-spark-playbooks` issues
+- **FIX:** check `github.com/NVIDIA/dgx-spark-playbooks` issues
   before trusting a recipe for an expensive run.
 
 ### G9: Container-First, Not Bare Pip
@@ -206,19 +198,3 @@ PASS/FAIL/WARN where automatable, SKIP when unavailable, or
 `INFO:` for a raw reading (G3, G4). Full commands:
 `references/gotcha-checks.md`. See also
 `spark-environment-setup` for the environment assumed working.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `spark-training-gotchas` in plugin `dgx-spark-ops` of wshobson/agents (`plugins/dgx-spark-ops/skills/spark-training-gotchas/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/preflight.sh` — file not bundled in this catalog entry.

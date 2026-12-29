@@ -1,5 +1,0 @@
-name: "story_splitting"
-title: "Story Splitting"
-description: "Splits oversized epics and stories into thin vertical slices with nine named patterns and a decision tree Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

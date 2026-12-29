@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [sse, server-sent-events, eventsource, replay, testing, reliability]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d23ba2d158f8b030040f95bab44119b46785cca7/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d23ba2d158f8b030040f95bab44119b46785cca7/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2672. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SSE Reconnect and Replay Testing
 
@@ -23,7 +20,7 @@ license_attribution: "Original AAS prose contributed in PR #2672. Code and third
 Verify Server-Sent Events (**SSE**) stream correctness from the client perspective using deterministic loopback fixtures and a real WHATWG `EventSource` client (`eventsource` in Node.js or browser `window.EventSource`). This workflow isolates reconnect transport mechanics (`Last-Event-ID`, `retry:`, HTTP `204 No Content`, frame parsing) from application-level acknowledgment and deduplication.
 
 Distinction from existing streaming skills:
-- `neon-functions` (references/sse.md) builds Hono/`ReadableStream` SSE endpoints and Postgres `LISTEN/NOTIFY` fan-out, noting that replay must be implemented separately without providing a reconnect/replay test harness.
+- `neon-functions` ([references/sse.md](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/neon-functions/references/sse.md)) builds Hono/`ReadableStream` SSE endpoints and Postgres `LISTEN/NOTIFY` fan-out, noting that replay must be implemented separately without providing a reconnect/replay test harness.
 - `embedded-agents-agent-sdk` and `embedded-agents-messages-api` wire Claude Agent SDK / Anthropic Messages API tool runners inside Next.js App Router streams rather than validating low-level SSE cursor resume, duplicate/gap defects, or frame termination.
 - `backend-architect` and `fastapi-pro` provide high-level API/SSE architecture and FastAPI async streaming guidance without executable protocol replay suites.
 
@@ -89,4 +86,4 @@ Expected result: Correct replay asserts headers ['Last-Event-ID' == '2'] on reco
 ## Sources and related skills
 
 - [WHATWG HTML Standard — Server-Sent Events](https://html.spec.whatwg.org/multipage/server-sent-events.html)
-- Related skills: neon-functions SSE, embedded-agents-messages-api, embedded-agents-agent-sdk, backend-architect, fastapi-pro.
+- Related skills: [neon-functions SSE](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/neon-functions/references/sse.md), [embedded-agents-messages-api](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/embedded-agents-messages-api/SKILL.md), [embedded-agents-agent-sdk](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/embedded-agents-agent-sdk/SKILL.md), [backend-architect](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/backend-architect/SKILL.md), [fastapi-pro](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/fastapi-pro/SKILL.md).

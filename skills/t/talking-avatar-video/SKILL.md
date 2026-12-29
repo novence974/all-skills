@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [talking-avatar, talking-head, text-to-video, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/talking-avatar-video-skill/blob/03e427c1220ef7efcfee083b37f4f31aa98311ab/LICENSE"
+license_source: "https://github.com/beatra-ai/talking-avatar-video-skill/blob/03e427c1220ef7efcfee083b37f4f31aa98311ab/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Talking Avatar Video Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `talking-avatar-video` `0.3.0` |
-| Source commit | `beatra-ai/talking-avatar-video-skill@03e427c` (full SHA `03e427c1220ef7efcfee083b37f4f31aa98311ab`) |
+| Source commit | [`beatra-ai/talking-avatar-video-skill@03e427c`](https://github.com/beatra-ai/talking-avatar-video-skill/tree/03e427c1220ef7efcfee083b37f4f31aa98311ab/skills/talking-avatar-video) (full SHA `03e427c1220ef7efcfee083b37f4f31aa98311ab`) |
 | Package tree | `e44d57ecf111824bd4081ff26c9f6e7b4b3bd0d2` (Git tree ID of `skills/talking-avatar-video` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -52,7 +49,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -60,7 +57,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/talking-avatar-video-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/talking-avatar-video-skill.git src
 git -C src checkout --quiet 03e427c1220ef7efcfee083b37f4f31aa98311ab -- skills/talking-avatar-video
 test "$(git -C src rev-parse '03e427c1220ef7efcfee083b37f4f31aa98311ab:skills/talking-avatar-video')" = 'e44d57ecf111824bd4081ff26c9f6e7b4b3bd0d2' && echo TREE-OK
 ```
@@ -290,14 +287,6 @@ Beatra Console under Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/talking-avatar-video-skill/tree/03e427c1220ef7efcfee083b37f4f31aa98311ab/skills/talking-avatar-video)
 - [Product page](https://beatra.ai/skills/talking-avatar-video)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

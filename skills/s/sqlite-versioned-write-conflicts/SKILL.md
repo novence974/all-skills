@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [sqlite, concurrency, versioning, data-integrity, optimistic-locking]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3071. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SQLite versioned write conflicts
 
@@ -67,7 +64,7 @@ The example writes a fresh synthetic SQLite file. Verify all writers and use a m
 
 ## Related Skills and Documentation
 
-- SQLite development for general SQLite workflows.
-- Frontend optimistic mutations for client-side reconciliation when a server reports a conflict.
+- [SQLite development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sqlite-development/SKILL.md) for general SQLite workflows.
+- [Frontend optimistic mutations](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-optimistic-mutations/SKILL.md) for client-side reconciliation when a server reports a conflict.
 - [SQLite UPDATE](https://www.sqlite.org/lang_update.html) for predicates and affected rows.
 - [Python sqlite3 Cursor.rowcount](https://docs.python.org/3.11/library/sqlite3.html#sqlite3.Cursor.rowcount) for the statement outcome.

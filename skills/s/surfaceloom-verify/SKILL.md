@@ -3,18 +3,15 @@ name: surfaceloom-verify
 description: Run registered SurfaceLoom MCP verification Cases and triage failure-first ai-review.md reports while keeping untrusted evidence isolated.
 category: development
 risk: critical
-source: LeonEvo1103/surfaceloom
+source: https://github.com/LeonEvo1103/surfaceloom
 source_repo: LeonEvo1103/surfaceloom
 source_type: community
 license: MIT
-license_source: LeonEvo1103/surfaceloom/blob/dc9536f07921796c1ad2d8e5f5eb500b49c55a39/LICENSE
+license_source: https://github.com/LeonEvo1103/surfaceloom/blob/dc9536f07921796c1ad2d8e5f5eb500b49c55a39/LICENSE
 date_added: '2026-12-11'
 author: LeonEvo1103
 tags: [testing, mcp, ai-agents, playwright, verification]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SurfaceLoom MCP Verification
 
@@ -81,4 +78,4 @@ Running `npx` downloads external npm packages if uncached; obtain user approval 
 
 ## Sources and related skills
 
-Adapted from the canonical upstream `surfaceloom-verify` skill at commit `dc9536f07921796c1ad2d8e5f5eb500b49c55a39` in LeonEvo1103/surfaceloom, MIT license; the upstream MIT `LICENSE` is retained alongside this file. Local adaptation aligns headings with the Agentic Awesome Skills template, adds explicit package-fetch and effect-acknowledgment confirmation gates, and summarizes limitations from upstream `docs/framework/capabilities.md`. See also `agent-evaluation` and `e2e-testing-patterns`.
+Adapted from the [canonical upstream `surfaceloom-verify` skill at commit `dc9536f07921796c1ad2d8e5f5eb500b49c55a39`](https://github.com/LeonEvo1103/surfaceloom/blob/dc9536f07921796c1ad2d8e5f5eb500b49c55a39/skills/surfaceloom-verify/SKILL.md) in [LeonEvo1103/surfaceloom](https://github.com/LeonEvo1103/surfaceloom), MIT license; the upstream MIT `LICENSE` is retained alongside this file. Local adaptation aligns headings with the Agentic Awesome Skills template, adds explicit package-fetch and effect-acknowledgment confirmation gates, and summarizes limitations from upstream `docs/framework/capabilities.md`. See also `agent-evaluation` and `e2e-testing-patterns`.

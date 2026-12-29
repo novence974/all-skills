@@ -3,7 +3,7 @@ name: talivia-agent-kit
 description: "Set up and verify Talivia revenue analytics through MCP, with explicit confirmation for website changes and payment attribution."
 category: marketing
 risk: critical
-source: "talivia-group/agent/tree/f4ed3fc6b554ad5183a57ae13ca2a9bd5162c12a"
+source: "https://github.com/talivia-group/agent/tree/f4ed3fc6b554ad5183a57ae13ca2a9bd5162c12a"
 source_repo: talivia-group/agent
 source_type: community
 date_added: "2026-08-02"
@@ -11,11 +11,8 @@ author: taliviagroup
 tags: [analytics, revenue, attribution, mcp, talivia, marketing]
 tools: [codex, claude]
 license: "MIT"
-license_source: "talivia-group/agent/blob/f4ed3fc6b554ad5183a57ae13ca2a9bd5162c12a/LICENSE"
+license_source: "https://github.com/talivia-group/agent/blob/f4ed3fc6b554ad5183a57ae13ca2a9bd5162c12a/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Talivia Agent Kit
 
@@ -138,5 +135,5 @@ the proposed local diff, and wait for confirmation before writing or deploying.
 
 ## Source
 
-- Upstream repository: talivia-group/agent
+- Upstream repository: [talivia-group/agent](https://github.com/talivia-group/agent/tree/f4ed3fc6b554ad5183a57ae13ca2a9bd5162c12a)
 - Reviewed package version: `@talivia/agent@0.1.0`

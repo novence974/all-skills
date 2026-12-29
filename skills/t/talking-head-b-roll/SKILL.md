@@ -2,16 +2,13 @@
 name: "talking-head-b-roll"
 description: "Add b-roll motion graphics to a talking-head video."
 risk: "critical"
-source: "iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/talking-head-b-roll/SKILL.md"
+source: "https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/talking-head-b-roll/SKILL.md"
 source_repo: "iart-ai/motion-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/LICENSE"
+license_source: "https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Talking-head b-roll
 
@@ -21,11 +18,11 @@ Add b-roll motion graphics to a talking-head video. Transcribes the recording wi
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/talking-head-b-roll/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/motion-skills/tree/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/talking-head-b-roll). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
 The user's recording is already good: the words and delivery are final. A talking head alone is dull to watch, so the film's job is to decide, for each stretch of speech, what the picture shows. The voice never stops; only the picture changes.
 
-The recording is never cut, moved, cropped or scaled. Everything you make is a layer drawn above it: transparent where the speaker should show, opaque where a graphic covers them. `scripts/render.mjs` lays that layer over the recording and keeps its sound.
+The recording is never cut, moved, cropped or scaled. Everything you make is a layer drawn above it: transparent where the speaker should show, opaque where a graphic covers them. [`scripts/render.mjs`](https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/talking-head-b-roll/scripts/render.mjs) lays that layer over the recording and keeps its sound.
 
 Make it in one go: don't ask questions the recording or a sensible default answers, and list what you chose when you deliver. Work in a folder that holds the recording and run the scripts from there; outputs land there. Below, `<skill>` is this skill's folder (the one holding this file).
 
@@ -42,9 +39,3 @@ It prints the video's size, frame rate and length (they go into the page) and th
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 2. Plan: three treatments · 3. Build the page · 4. Check it
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/render.mjs` — executable script not bundled in this catalog entry.

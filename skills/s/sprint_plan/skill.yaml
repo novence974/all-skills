@@ -1,5 +1,0 @@
-name: "sprint_plan"
-title: "Sprint Plan"
-description: "Build and audit the plan for one iteration: goal, real capacity, commit vs stretch, dependencies, risks and definition of done Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

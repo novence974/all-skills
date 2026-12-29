@@ -2,16 +2,13 @@
 name: smartui-skill
 description: "Generates SmartUI visual regression test configurations for screenshot comparison on TestMu AI cloud. Framework-agnostic — works with Playwright, Selenium, Cypress, Puppeteer. Use when user mentions \"SmartUI\", \"visual regression\", \"screenshot comparison\", \"visual testing\"."
 risk: critical
-source: LambdaTest/agent-skills/tree/main/smartui-skill
+source: https://github.com/LambdaTest/agent-skills/tree/main/smartui-skill
 source_repo: LambdaTest/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: LambdaTest/agent-skills/blob/main/LICENSE
+license_source: https://github.com/LambdaTest/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SmartUI Visual Regression Skill
 ## When to Use
@@ -147,7 +144,7 @@ WebDriver driver = new RemoteWebDriver(
 ## Deep Patterns
 
 For advanced patterns, debugging guides, CI/CD integration, and best practices,
-see the upstream skill tree; `reference/playbook.md` is not bundled here. The [official Playwright SDK guide](https://www.testmuai.com/support/docs/smartui-playwright-sdk/) documents the driver package separately from the CLI. Generate configuration with the installed CLI and validate its schema rather than assuming this illustrative config works across versions.
+see the [upstream skill tree](https://github.com/LambdaTest/agent-skills/tree/main/smartui-skill); `reference/playbook.md` is not bundled here. The [official Playwright SDK guide](https://www.testmuai.com/support/docs/smartui-playwright-sdk/) documents the driver package separately from the CLI. Generate configuration with the installed CLI and validate its schema rather than assuming this illustrative config works across versions.
 
 ## Limitations
 

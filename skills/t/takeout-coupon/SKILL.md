@@ -11,12 +11,9 @@ author: moooai
 tags: [coupons, takeout, food-delivery, meituan, eleme]
 tools: [claude, codex]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/cb1458245392b8e6d68e0edd0176aa30a8b2ea70/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/cb1458245392b8e6d68e0edd0176aa30a8b2ea70/LICENSE-CONTENT"
 license_attribution: "Guide submitted by moooai in PR #1944. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms. Retain the MIT notice in LICENSE for upstream moooai/takeout-coupon at a4f393b891c8d7d0d81c53580651c570cd3d4e6c."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Takeout Coupons (Meituan / Ele.me / JD)
 

@@ -3,12 +3,12 @@ name: supply-chain-attack-recon
 description: Authorized read-only review of public software supply-chain exposure
 category: security
 risk: offensive
-source: elementalsouls/Claude-BugHunter
+source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: elementalsouls/Claude-BugHunter/blob/main/LICENSE
+license_source: https://github.com/elementalsouls/Claude-BugHunter/blob/main/LICENSE
 compatibility: Requires explicit written authorization for a target scope plus the
   relevant testing tools for this technique. Docs-only; helper scripts and commands
   not bundled.
@@ -16,9 +16,6 @@ sources: alex-birsan-dependency-confusion, supply-chain-research, github-actions
   cisa-advisories, mandiant-tag, github-security-blog, snyk-research
 report_count: 12
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -77,7 +74,7 @@ TARGET="<brand>"  # set to target brand name
 
 # Direct guesses
 for guess in $TARGET "${TARGET}-tech" "${TARGET}corp" "${TARGET}-io" "${TARGET}-eng"; do
-  curl -sI "$guess" | grep -E "HTTP|status" | head -1
+  curl -sI "https://github.com/$guess" | grep -E "HTTP|status" | head -1
 done
 
 # Via WHOIS / email-domain → GitHub search
@@ -166,7 +163,7 @@ curl -sI "https://rubygems.org/api/v1/gems/$NAME.json" | head -1
 
 # Go modules — slightly different, since module names are URLs
 # Check if module path is reachable
-curl -sI "https://proxy.golang.org/$ORG/$NAME/@latest" | head -1
+curl -sI "https://proxy.golang.org/github.com/$ORG/$NAME/@latest" | head -1
 ```
 
 **Severity calibration:** An absent public package alone is not a vulnerability. Establish the package manager/version, effective registry mapping and credentials, lockfile/integrity behavior and actual dependency reachability. These conditions must form one coherent resolution path; they are not independent OR proofs. Scoped npm packages require ownership of the scope. Use an owner-supplied sanitized build configuration or local fixture rather than publishing a package to establish the mechanism. [npm configuration documentation](https://docs.npmjs.com/cli/v11/configuring-npm/npmrc/) describes the configuration layers and scoped registry settings.
@@ -256,7 +253,7 @@ done
 
 ### Validate injection findings without secret exfiltration
 
-Trace untrusted event data into shell source, checkout paths, permissions and secret availability at the exact revision. Validate a candidate with an isolated, owner-approved workflow fixture using a harmless fixed marker and synthetic inputs; never print environment variables or send tokens to a network endpoint. Opening a PR or triggering CI needs separate specific authorization. Prefer intermediate environment variables with quoted shell expansion or a structured action input. See GitHub secure-use guidance.
+Trace untrusted event data into shell source, checkout paths, permissions and secret availability at the exact revision. Validate a candidate with an isolated, owner-approved workflow fixture using a harmless fixed marker and synthetic inputs; never print environment variables or send tokens to a network endpoint. Opening a PR or triggering CI needs separate specific authorization. Prefer intermediate environment variables with quoted shell expansion or a structured action input. See [GitHub secure-use guidance](https://docs.github.com/en/actions/reference/security/secure-use).
 
 ### Public GitHub Actions run logs (leaks secrets)
 
@@ -281,7 +278,7 @@ Secret-looking log text is a potential exposure. Validity, privileges and scope 
 For high-confidence automated flagging, run the `zizmor` analyzer on all workflow files:
 
 ```bash
-# Install zizmor (Rust-based, from woodruffw/zizmor)
+# Install zizmor (Rust-based, from https://github.com/woodruffw/zizmor)
 cargo install zizmor
 
 # Scan all workflows
@@ -436,4 +433,4 @@ Reference: polyfill.io was compromised in 2024 to serve malicious payloads. A de
 cat scope.txt  # target list from the authorized engagement brief
 ```
 
-> Adapted from elementalsouls/Claude-BugHunter (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
+> Adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.

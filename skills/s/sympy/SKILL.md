@@ -1,16 +1,13 @@
 ---
 name: sympy
 description: "SymPy is a Python library for symbolic mathematics that enables exact computation using mathematical symbols rather than numerical approximations."
-license: sympy/sympy/blob/master/LICENSE
+license: https://github.com/sympy/sympy/blob/master/LICENSE
 metadata:
     skill-author: K-Dense Inc.
 risk: safe
-source: "sympy/sympy"
+source: "https://github.com/sympy/sympy"
 date_added: "2026-03-06"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SymPy - Symbolic Mathematics in Python
 

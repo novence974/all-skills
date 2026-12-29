@@ -1,5 +1,0 @@
-name: "synthetic_buyer_panel"
-title: "Synthetic Buyer Panel"
-description: "Simulated buyer panel: deal reproducible persona cards, run one agent per buyer, tally buy rates, objections and price corridors Use when this method fits the requested task."
-category: "research-ops"
-include_in_prompt: false

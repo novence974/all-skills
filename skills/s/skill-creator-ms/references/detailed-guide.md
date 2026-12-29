@@ -362,7 +362,7 @@ from an unrelated repository. Categorization is metadata, not proof of quality.
 # Acceptance Criteria: <skill-name>
 
 **SDK**: `package-name`
-**Repository**: Azure/azure-sdk-for-<language>
+**Repository**: https://github.com/Azure/azure-sdk-for-<language>
 **Purpose**: Skill testing acceptance criteria
 
 ---

@@ -1,15 +1,7 @@
 ---
-name: "superself"
-description: "Use when a project keeps its state in Superself (a <!-- superself:begin block in AGENTS.md or CLAUDE.md, or self setup resolves the directory to a registered project): read self context at session start, attach work to a work unit, report with evidence, and record confirmed decisions so the ne"
+name: superself
+description: 'Use when a project keeps its state in Superself (a `<!-- superself:begin` block in AGENTS.md or CLAUDE.md, or `self setup` resolves the directory to a registered project): read `self context` at session start, attach work to a work unit, report with evidence, and record confirmed decisions so the next session picks up where this one left off.'
 ---
-
-# Superself
-
-## Purpose
-
-Use when a project keeps its state in Superself (a `<!-- superself:begin` block in AGENTS.md or CLAUDE.md, or `self setup` resolves the directory to a registered project): read `self context` at session start, attach work to a work unit, report with evidence, and record confirmed decisions so the ne
-
-## Method
 
 # Superself
 
@@ -18,7 +10,7 @@ version-controls a project's state — goals, decisions, work units, reports —
 as an append-only event log in a git repository separate from the code. The
 state is derived on demand, so nothing in it is hand-maintained. This skill
 tells an agent how to read and write that state through the `self` CLI. It is
-maintained by the Superself authors: fxylabs/superself
+maintained by the Superself authors: https://github.com/fxylabs/superself
 
 ## When this skill applies
 
@@ -98,13 +90,3 @@ flags without touching state. Topic guides ship with the CLI:
 - `self help work` — the work graph: outcomes, evidence, criteria, and proposals
 - `self help goals` — long-term goals, objectives, milestones, and what reaching one takes
 - `self help workspace` — the store, the projects in it, and moving it between machines
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `superself` in plugin `superself` of wshobson/agents (`plugins/superself/skills/superself/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

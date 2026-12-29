@@ -1,10 +1,10 @@
 # Upstream helpers for slideops
 
-The files listed below were recovered from glukicov/slideops at commit `ba43e89bc7936649be36a1796a62203f704f8c60`. The repository ID is `1349821609`.
+The files listed below were recovered from [glukicov/slideops](https://github.com/glukicov/slideops) at commit `ba43e89bc7936649be36a1796a62203f704f8c60`. The repository ID is `1349821609`.
 
 They retain the upstream **MIT** license reproduced in [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt). This notice applies to the listed support files; it does not replace the license metadata of other catalog files. Preserve the upstream license and this attribution when redistributing them.
 
-License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: glukicov/slideops/blob/ba43e89bc7936649be36a1796a62203f704f8c60/LICENSE
+License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: https://github.com/glukicov/slideops/blob/ba43e89bc7936649be36a1796a62203f704f8c60/LICENSE
 
 | Local file | Original upstream path | Original Git blob SHA | Import changes |
 | --- | --- | --- | --- |

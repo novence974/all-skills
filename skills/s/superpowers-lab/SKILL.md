@@ -2,15 +2,12 @@
 name: superpowers-lab
 description: "Evaluate experimental Claude workflow skills in an isolated lab with reproducible tasks, observed results, and explicit adoption criteria."
 risk: safe
-source: "obra/superpowers-lab"
+source: "https://github.com/obra/superpowers-lab"
 date_added: "2026-02-27"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/177869f0f476325c7e4da7b6a0ed60fbe0ec4782/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/177869f0f476325c7e4da7b6a0ed60fbe0ec4782/LICENSE-CONTENT"
 license_attribution: "Original AAS prose in the revised guide, PR #1912. Earlier material, software and supporting files are outside this declaration."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Superpowers Lab
 
@@ -19,7 +16,7 @@ license_attribution: "Original AAS prose in the revised guide, PR #1912. Earlier
 - You need a reproducible comparison of baseline behavior and a proposed skill.
 
 ## Workflow
-1. Select one experiment from the upstream lab. Read its instructions, status, prerequisites, and license before using it; this entry does not bundle the lab's experiments.
+1. Select one experiment from the [upstream lab](https://github.com/obra/superpowers-lab). Read its instructions, status, prerequisites, and license before using it; this entry does not bundle the lab's experiments.
 2. Define a small representative task, success criteria, time/cost limits, and the files/tools each run may access. Use disposable fixtures and no production credentials.
 3. Record the baseline agent/tool configuration and run the task without the experimental skill. Capture outputs, observed failures, and validation results.
 4. Review the experiment's complete content and any commands before loading it. Run the same task with the experimental skill in an isolated workspace under the same permissions and acceptance criteria.

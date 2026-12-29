@@ -51,7 +51,7 @@ def craft(recipe, inv, tech, station):
 
 ## References
 
-- `references/needs-and-crafting.md`: read when writing the needs model and thresholds, the
+- [`references/needs-and-crafting.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/genres/survival-crafting/references/needs-and-crafting.md): read when writing the needs model and thresholds, the
   tech tree as a graph, multi-step recipe chains, gather and respawn rules, build placement
   and stability, threat escalation or incremental world saves.
 

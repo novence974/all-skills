@@ -3,18 +3,15 @@ name: structmint-automation
 description: "Run deterministic PDF OCR, PDF table diffs, Whisper transcription, WebP/R2/S3 bulk media, CSV/Sheets sync, and Lighthouse CWV audits via StructMint MCP."
 category: automation
 risk: critical
-source: stqnbapxao-source/structmint-b2b-automation-kit
+source: https://github.com/stqnbapxao-source/structmint-b2b-automation-kit
 source_repo: stqnbapxao-source/structmint-b2b-automation-kit
 source_type: community
 license: MIT
-license_source: stqnbapxao-source/structmint-b2b-automation-kit/blob/main/LICENSE
+license_source: https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/blob/main/LICENSE
 date_added: "2026-12-07"
 author: structmint
 tags: [mcp, apify, ocr, pdf, whisper, webp, google-sheets, lighthouse]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # StructMint Automation
 
@@ -54,7 +51,7 @@ Before any Actor launch:
 
 ### 2. Connect via Streamable HTTP MCP or commit-pinned stdio MCP
 
-Use the credential-free MCP configuration below for tool discovery (`initialize` / `tools/list`). Preview the pinned source revision before installing or enabling the stdio server. Use the host's supported secret storage to authorize execution.
+Use the credential-free MCP configuration below for tool discovery (`initialize` / `tools/list`). Preview the [pinned source revision](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/tree/79d3cbb429b11b6d0d826191e2212998a30e8914) before installing or enabling the stdio server. Use the host's supported secret storage to authorize execution.
 
 ```json
 {
@@ -68,7 +65,7 @@ Use the credential-free MCP configuration below for tool discovery (`initialize`
       "args": [
         "-y",
         "--ignore-scripts",
-        "stqnbapxao-source/structmint-b2b-automation-kit/archive/79d3cbb429b11b6d0d826191e2212998a30e8914.tar.gz"
+        "https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/archive/79d3cbb429b11b6d0d826191e2212998a30e8914.tar.gz"
       ]
     }
   }
@@ -124,6 +121,6 @@ After success, retrieve `ARCHIVE.zip` from that run's Key-value store.
 
 ## Sources and related skills
 
-- Source repository: stqnbapxao-source/structmint-b2b-automation-kit
+- Source repository: [stqnbapxao-source/structmint-b2b-automation-kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit)
 - Official MCP Registry ID: `io.github.stqnbapxao-source/structmint-media-pdf-mcp`
 - Related skills in catalog: `apify-ultimate-scraper`, `apify-actor-development`

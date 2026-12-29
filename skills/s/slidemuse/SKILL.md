@@ -3,16 +3,13 @@ name: slidemuse
 description: Turn PDFs, papers, or reports into visually unified image-based PPT decks, with optional editable PPTX restoration. Use for presentation generation from source documents.
 category: presentation-processing
 risk: critical
-source: helloo1568/slidemuse/tree/2820c2f1b072b40a8095a35c3085461f68e6a20e
+source: https://github.com/helloo1568/slidemuse/tree/2820c2f1b072b40a8095a35c3085461f68e6a20e
 source_repo: helloo1568/slidemuse
 source_type: community
 license: MIT
-license_source: helloo1568/slidemuse/blob/2820c2f1b072b40a8095a35c3085461f68e6a20e/LICENSE
+license_source: https://github.com/helloo1568/slidemuse/blob/2820c2f1b072b40a8095a35c3085461f68e6a20e/LICENSE
 date_added: "2026-12-14"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SlideMuse
 

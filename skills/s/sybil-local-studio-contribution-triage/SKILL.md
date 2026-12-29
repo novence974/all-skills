@@ -1,19 +1,17 @@
 ---
-name: "sybil-local-studio-contribution-triage"
-description: "Evaluate PR eligibility from pinned T3 Code policy and immutable submission evidence before any authorised moderation."
-category: "development"
-risk: "critical"
-source: "sybil-solutions/local-studio/tree/f65c8af78582f741b62546c93d7c66439f0cd5b1/.agents/skills/contribution-triage"
-source_repo: "sybil-solutions/local-studio"
-source_type: "community"
-license: "MIT"
-license_source: "sybil-solutions/local-studio/blob/f65c8af78582f741b62546c93d7c66439f0cd5b1/LICENSE"
-author: "T3 Tools Inc."
-date_added: "2026-11-19"
+name: sybil-local-studio-contribution-triage
+description: Evaluate PR eligibility from pinned T3 Code policy and immutable submission evidence before any authorised moderation.
+license: MIT
+metadata:
+  aas-category: development
+  aas-risk: critical
+  aas-source: https://github.com/sybil-solutions/local-studio/tree/f65c8af78582f741b62546c93d7c66439f0cd5b1/.agents/skills/contribution-triage
+  aas-source-repo: sybil-solutions/local-studio
+  aas-source-type: community
+  aas-license-source: https://github.com/sybil-solutions/local-studio/blob/f65c8af78582f741b62546c93d7c66439f0cd5b1/LICENSE
+  aas-author: T3 Tools Inc.
+  aas-date-added: '2026-11-19'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Triage T3 Code Contributions
 
@@ -38,6 +36,6 @@ Eligibility is separate from code review and merge approval. Comments, labels an
 
 ## Source
 
-Adapted from the pinned skill tree. See the [MIT license](LICENSE).
+Adapted from the [pinned skill tree](https://github.com/sybil-solutions/local-studio/tree/f65c8af78582f741b62546c93d7c66439f0cd5b1/.agents/skills/contribution-triage). See the [MIT license](LICENSE).
 
-Local Studio carries these workflows from its T3 Code base.
+Local Studio carries these workflows from its [T3 Code base](https://github.com/pingdotgg/t3code).

@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: ShianMike
 tags: [rust, sqlx, sqlite, connection-pool, transactions, rollback]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/cf8dd109dd37daad6ca388521c7992a2f53be627/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/cf8dd109dd37daad6ca388521c7992a2f53be627/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2697. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SQLx SQLite Transactions
 
@@ -74,7 +71,7 @@ Run the [two-connection rollback fixture](references/pool-write-survives-rollbac
 
 ## Related Skills and Documentation
 
-- For connection pragmas and contention, see SQLite Development.
-- For Rust HTTP handlers and state, see Axum Development.
+- For connection pragmas and contention, see [SQLite Development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sqlite-development/SKILL.md).
+- For Rust HTTP handlers and state, see [Axum Development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/axum-development/SKILL.md).
 - The SQLx API documents [Pool](https://docs.rs/sqlx/latest/sqlx/struct.Pool.html), [Transaction](https://docs.rs/sqlx/latest/sqlx/struct.Transaction.html), and the [Executor trait](https://docs.rs/sqlx/latest/sqlx/trait.Executor.html).
 - SQLite documents [transaction modes](https://www.sqlite.org/lang_transaction.html) and [extended result codes](https://www.sqlite.org/rescode.html#constraint_check).

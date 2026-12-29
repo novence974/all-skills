@@ -11,15 +11,12 @@ author: ndesv21
 tags: [social-media, publishing, scheduling, marketing, twitter, linkedin, instagram, tiktok, discord, telegram, reddit, wordpress, pinterest]
 tools: [claude]
 license: "MIT"
-license_source: "ndesv21/socialclaw/blob/main/LICENSE"
+license_source: "https://github.com/ndesv21/socialclaw/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
     claude: blocked
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SocialClaw — Social Media Publisher
 
@@ -105,7 +102,7 @@ Create a campaign for our product launch:
 
 ## Source
 
-GitHub: ndesv21/socialclaw
+GitHub: [ndesv21/socialclaw](https://github.com/ndesv21/socialclaw)
 Website: [getsocialclaw.com](https://getsocialclaw.com)
 
 ## Limitations

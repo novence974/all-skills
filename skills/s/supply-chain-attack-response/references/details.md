@@ -139,7 +139,7 @@ gh release download v1.2.3 -p "my-binary" -p "my-binary.intoto.jsonl"
 # Verify
 slsa-verifier verify-artifact my-binary \
   --provenance-path my-binary.intoto.jsonl \
-  --source-uri myorg/myrepo \
+  --source-uri github.com/myorg/myrepo \
   --source-tag v1.2.3
 
 echo $?  # 0 = verified successfully
@@ -239,7 +239,7 @@ jobs:
 
 ```bash
 # Install osv-scanner
-go install google/osv-scanner/cmd/osv-scanner@latest
+go install github.com/google/osv-scanner/cmd/osv-scanner@latest
 
 # Scan a project directory (auto-detects lockfiles)
 osv-scanner -r /path/to/project

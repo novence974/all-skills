@@ -7,7 +7,7 @@ source: self
 source_repo: Linji-x/spec-driven-loop
 source_type: self
 license: MIT
-license_source: Linji-x/spec-driven-loop/blob/v1.0.0/LICENSE
+license_source: https://github.com/Linji-x/spec-driven-loop/blob/v1.0.0/LICENSE
 date_added: "2026-08-25"
 author: Linji-x
 tags:
@@ -19,9 +19,6 @@ tags:
 tools:
   - codex
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Spec-Driven Loop
 
@@ -204,9 +201,3 @@ For `CHANGES_REQUESTED`, append a new loop for only the failed ACs, include repr
 ## 10. Deliver
 
 Lead with the result, then report completed scope, incomplete or deferred scope, the acceptance matrix, test and validation evidence, key design decisions, remaining risks, accepted assumptions, and suggested next steps. Ensure the final `LOOP.md` state matches the real outcome.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/spec-driven` — runtime or user-project path, created during use.

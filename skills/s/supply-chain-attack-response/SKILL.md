@@ -5,12 +5,12 @@ description: Detect, respond to, and prevent software supply chain attacks on pa
   verification
 category: security
 risk: offensive
-source: BagelHole/DevOps-Security-Agent-Skills
+source: https://github.com/BagelHole/DevOps-Security-Agent-Skills
 source_repo: BagelHole/DevOps-Security-Agent-Skills
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: BagelHole/DevOps-Security-Agent-Skills/blob/main/LICENSE
+license_source: https://github.com/BagelHole/DevOps-Security-Agent-Skills/blob/main/LICENSE
 compatibility: Requires the relevant security tooling (scanners, vault CLIs) and an
   authorized scope for any active assessment. Docs-only; helper scripts and templates
   not bundled.
@@ -18,9 +18,6 @@ metadata:
   author: devops-skills
   version: '1.0'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -94,7 +91,7 @@ cargo audit --deny yanked
 ```bash
 # Verify a container image signature with cosign
 cosign verify \
-  --certificate-identity "myorg/myrepo/.github/workflows/build.yml@refs/heads/main" \
+  --certificate-identity "https://github.com/myorg/myrepo/.github/workflows/build.yml@refs/heads/main" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
   ghcr.io/myorg/myimage@sha256:<full-reviewed-digest>
 
@@ -110,12 +107,12 @@ python -m sigstore verify identity \
 
 ```bash
 # Install slsa-verifier
-go install slsa-framework/slsa-verifier/v2/cli/slsa-verifier@latest
+go install github.com/slsa-framework/slsa-verifier/v2/cli/slsa-verifier@latest
 
 # Verify provenance of a binary
 slsa-verifier verify-artifact my-binary \
   --provenance-path my-binary.intoto.jsonl \
-  --source-uri myorg/myrepo \
+  --source-uri github.com/myorg/myrepo \
   --source-tag v1.2.3
 ```
 
@@ -197,13 +194,13 @@ RECOMMENDED ACTIONS:
 
 ```bash
 # If the package maintainer account was compromised, fork the last safe version
-git clone original-author/<package>.git
+git clone https://github.com/original-author/<package>.git
 cd <package>
 git checkout v<safe-version>
 # Publish to your private registry or vendor directly
 
 # For npm, point to your fork via package.json
-# "dependencies": { "<package>": "git+yourorg/<package>.git#v1.2.3" }
+# "dependencies": { "<package>": "git+https://github.com/yourorg/<package>.git#v1.2.3" }
 ```
 
 ---
@@ -348,14 +345,14 @@ cosign sign ghcr.io/myorg/myimage@sha256:abc123...
 
 # Verify with expected identity
 cosign verify \
-  --certificate-identity-regexp "myorg/.*" \
+  --certificate-identity-regexp "https://github.com/myorg/.*" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
   ghcr.io/myorg/myimage@sha256:<full-reviewed-digest>
 
 # Verify and extract attestations
 cosign verify-attestation \
   --type slsaprovenance \
-  --certificate-identity-regexp "myorg/.*" \
+  --certificate-identity-regexp "https://github.com/myorg/.*" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
   ghcr.io/myorg/myimage@sha256:<full-reviewed-digest> | jq '.payload' | base64 -d | jq . <!-- security-allowlist: documented payload decoding technique reference, do not execute outside authorized scope -->
 ```
@@ -384,7 +381,7 @@ spec:
           attestors:
             - entries:
                 - keyless:
-                    subject: "myorg/*"
+                    subject: "https://github.com/myorg/*"
                     issuer: "https://token.actions.githubusercontent.com"
                     rekor:
                       url: https://rekor.sigstore.dev
@@ -437,7 +434,7 @@ Invoke this skill when any of the following apply:
 which <tool> && <tool> --help | head -n 20
 ```
 
-> Adapted from BagelHole/DevOps-Security-Agent-Skills (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: helper scripts and templates not bundled.
+> Adapted from [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: helper scripts and templates not bundled.
 
 ### Incident-analysis boundaries
 

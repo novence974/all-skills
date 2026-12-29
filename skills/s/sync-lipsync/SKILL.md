@@ -3,7 +3,7 @@ name: sync-lipsync
 description: "Lip-sync an existing video of a real person to new audio or a typed script with sync. labs through its hosted MCP server, quoting the cost and waiting for approval first."
 category: media
 risk: critical
-source: "synchronicity-labs/skills/tree/77971a9580496fae54f506d11315f9d41db86aa8/skills/lipsync"
+source: "https://github.com/synchronicity-labs/skills/tree/77971a9580496fae54f506d11315f9d41db86aa8/skills/lipsync"
 source_repo: synchronicity-labs/skills
 source_type: official
 date_added: "2026-11-05"
@@ -11,11 +11,8 @@ author: synchronicity-labs
 tags: [lipsync, lip-sync, video, voiceover, text-to-speech, mcp, paid-api, sync-labs]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "synchronicity-labs/skills/blob/77971a9580496fae54f506d11315f9d41db86aa8/LICENSE"
+license_source: "https://github.com/synchronicity-labs/skills/blob/77971a9580496fae54f506d11315f9d41db86aa8/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # sync. labs Lipsync
 
@@ -23,7 +20,7 @@ license_source: "synchronicity-labs/skills/blob/77971a9580496fae54f506d11315f9d4
 
 sync. labs (https://sync.so) makes a person in an existing video say new words: their mouth is re-synced to a new voiceover, a re-recorded take, a song, or a typed script that sync. voices. This skill drives the hosted sync. MCP server (`https://mcp.sync.so/mcp`) to deliver one MP4 with the lips matched to the new speech.
 
-It is adapted from the official `lipsync` skill in synchronicity-labs/skills, which also has separate skills for still photos, AI-generated clips, dubbing into other languages, editing a few spoken words and batch runs. This entry covers single-video lipsync only.
+It is adapted from the official `lipsync` skill in [synchronicity-labs/skills](https://github.com/synchronicity-labs/skills), which also has separate skills for still photos, AI-generated clips, dubbing into other languages, editing a few spoken words and batch runs. This entry covers single-video lipsync only.
 
 ## When to Use
 
@@ -105,7 +102,7 @@ Expected result (illustrative): the agent suggests two or three voices, quotes a
 
 ## Sources and related skills
 
-- Upstream skill (MIT): synchronicity-labs/skills/tree/77971a9580496fae54f506d11315f9d41db86aa8/skills/lipsync
+- Upstream skill (MIT): https://github.com/synchronicity-labs/skills/tree/77971a9580496fae54f506d11315f9d41db86aa8/skills/lipsync
 - Guide: https://sync.so/docs/plugins-and-extensions/agent-skills/lipsync
 - MCP server docs: https://sync.so/docs/plugins-and-extensions/mcp-server
 - Related: `talking-avatar-video` covers a different provider's portrait-to-video workflow.

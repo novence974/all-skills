@@ -423,4 +423,4 @@ from sympy import evalf, N, nsimplify
 - Official Documentation: https://docs.sympy.org/
 - Tutorial: https://docs.sympy.org/latest/tutorials/intro-tutorial/index.html
 - API Reference: https://docs.sympy.org/latest/reference/index.html
-- Examples: sympy/sympy/tree/master/examples
+- Examples: https://github.com/sympy/sympy/tree/master/examples

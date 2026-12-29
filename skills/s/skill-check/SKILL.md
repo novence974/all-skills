@@ -3,7 +3,7 @@ name: skill-check
 description: "Validate Claude Code skills against the agentskills specification. Catches structural, semantic, and naming issues before users do."
 category: development
 risk: safe
-source: olgasafonova/SkillCheck-Free
+source: https://github.com/olgasafonova/SkillCheck-Free
 date_added: "2026-03-11"
 author: olgasafonova
 tags: [validation, linter, agentskills, skill-authoring, code-quality]
@@ -12,9 +12,6 @@ license: MIT
 allowed-tools: Read Glob
 compatibility: claude-code
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SkillCheck
 

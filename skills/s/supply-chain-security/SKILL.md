@@ -2,16 +2,13 @@
 name: supply-chain-security
 description: "Software supply-chain security assessment: SBOM generation, SCA scanning, CI/CD pipeline review, container image audit, build integrity, dependency provenance, and vulnerability reachability verification."
 risk: safe
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Supply Chain Security Testing
 ## When to Use
 
@@ -172,4 +169,4 @@ cosign verify --key cosign.pub myimage:tag
 - SBOM completeness depends on ecosystem tooling maturity.
 - Reachability analysis is heuristic; manual confirmation advised.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).

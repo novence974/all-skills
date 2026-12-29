@@ -3,23 +3,20 @@ name: "suzhe-ui"
 description: "Build restrained commerce and editorial web UIs with CJK/Latin tokens, one signature visual per page, device-tiered motion, and 16 rejected anti-patterns."
 category: "frontend"
 risk: "none"
-source: "suzhe-ai/suzhe-ui"
+source: "https://github.com/suzhe-ai/suzhe-ui"
 source_repo: "suzhe-ai/suzhe-ui"
 source_type: "community"
 license: "Apache-2.0"
-license_source: "suzhe-ai/suzhe-ui/blob/3ec71dac38d7d35eb5563e7cb427f0baafe7d551/LICENSE"
+license_source: "https://github.com/suzhe-ai/suzhe-ui/blob/3ec71dac38d7d35eb5563e7cb427f0baafe7d551/LICENSE"
 author: "SuZhe AI"
 upstream_commit: "3ec71dac38d7d35eb5563e7cb427f0baafe7d551"
 date_added: "2026-12-11"
 tags: [frontend, ui-ux, design-systems, typography, cjk, motion, web-performance]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Suzhe UI
 
-> AAS adaptation of suzhe-ai/suzhe-ui pinned to commit `3ec71dac38d7d35eb5563e7cb427f0baafe7d551`. Upstream Apache-2.0 `LICENSE` and `references/NOTICE.txt` are retained; `tokens.css` and `starter.html` are packaged as fenced code blocks in `references/tokens.md` and `references/starter-template.md` for text-only skill intake compatibility.
+> AAS adaptation of [suzhe-ai/suzhe-ui](https://github.com/suzhe-ai/suzhe-ui/tree/3ec71dac38d7d35eb5563e7cb427f0baafe7d551/skills/suzhe-ui) pinned to commit `3ec71dac38d7d35eb5563e7cb427f0baafe7d551`. Upstream Apache-2.0 `LICENSE` and `references/NOTICE.txt` are retained; `tokens.css` and `starter.html` are packaged as fenced code blocks in `references/tokens.md` and `references/starter-template.md` for text-only skill intake compatibility.
 
 **Restrained skeleton. One signature visual. Fewer elements. Smooth on every device.**
 
@@ -169,6 +166,6 @@ Illustrative expected result (not a measured runtime test):
 
 ## Sources and related skills
 
-- **Upstream repository**: suzhe-ai/suzhe-ui pinned at commit `3ec71dac38d7d35eb5563e7cb427f0baafe7d551` (maintained by [SuZhe AI Open Source](https://suzhe.ai/en/opensource)).
+- **Upstream repository**: [suzhe-ai/suzhe-ui](https://github.com/suzhe-ai/suzhe-ui) pinned at commit `3ec71dac38d7d35eb5563e7cb427f0baafe7d551` (maintained by [SuZhe AI Open Source](https://suzhe.ai/en/opensource)).
 - **License**: Apache License 2.0 (retained verbatim in `LICENSE` and `references/NOTICE.txt`).
 - **Related skills in this catalog**: `apple-design`, `atelier-ui`, `anti-ui-slop`, `frontend-design`.

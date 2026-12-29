@@ -11,11 +11,8 @@ author: glukicov
 tags: [slides, presentations, documentation, docs-as-code, drift-detection, citations, html]
 tools: [claude-code, codex-cli, copilot, opencode]
 license: "MIT"
-license_source: "glukicov/slideops/blob/main/LICENSE"
+license_source: "https://github.com/glukicov/slideops/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -23,7 +20,7 @@ Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](
 # SlideOps: slides from a repo, that tell you when they go stale
 
 > **Catalog copy, frozen at v1.0.0.** The canonical source is
-> glukicov/slideops, which also carries the deck
+> [glukicov/slideops](https://github.com/glukicov/slideops), which also carries the deck
 > template, the two citation scripts, the reference docs, and the companion
 > `slides-to-pdf` skill. For upstream updates consult that repository; this catalog bundles the support files listed in UPSTREAM-NOTICE.md.
 
@@ -186,9 +183,3 @@ to be vendored into the deck's own repo.
   page-per-slide PDF, and verifies the result by rendering the PDF back to images.
 - `@2slides-ppt-generator`: API-driven deck generation from text or documents; use it
   when the source material is not a code repository.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/slides` — runtime or user-project path, created during use.

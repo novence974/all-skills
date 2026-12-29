@@ -1,5 +1,0 @@
-name: "status_update_generator"
-title: "Status Update Generator"
-description: "Renders a weekly executive status update (highlights, blockers, risks, asks, next) from Jira or Linear data and lints it for watermelon status, activity-led highlights and incomplete risks or asks Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

@@ -3,7 +3,7 @@ name: supercov
 description: "Measure line, branch and MC/DC coverage of a project's existing tests with the supercov CLI, then write small, focused tests for the code no test reaches."
 category: testing
 risk: critical
-source: supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov
+source: https://github.com/supercorp-ai/supercov/tree/main/plugins/supercov/skills/supercov
 source_repo: supercorp-ai/supercov
 source_type: community
 date_added: "2026-10-04"
@@ -11,11 +11,8 @@ author: Supercorp
 tags: [testing, coverage, mcdc, test-generation]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: supercorp-ai/supercov/blob/main/LICENSE
+license_source: https://github.com/supercorp-ai/supercov/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Supercov
 

@@ -2,13 +2,13 @@
 
 These SVGs are local copies of the original artwork supplied by the following sources. Their colors and proportions are unchanged. Source revisions and hashes make each asset traceable.
 
-- SVGL, MIT. See `LICENSE-SVGL.txt`.
+- [SVGL](https://github.com/pheralb/svgl), MIT. See `LICENSE-SVGL.txt`.
 - [Linear brand assets](https://linear.app/brand): official light and dark logomarks, downloaded 25 October 2026. Subject to Linear’s published brand usage terms.
 - [American Express](https://www.americanexpress.com/en-us/): the official blue-box asset from its versioned static asset package, downloaded 25 October 2026. Subject to American Express’s brand usage terms.
 - [Circle brand kit](https://www.circle.com/pressroom): official USDC token logo, downloaded 25 October 2026. Subject to Circle’s brand usage policy.
-- Cryptocurrency Icons, CC0 1.0. Flat Bitcoin and Ethereum artwork; see `LICENSE-CRYPTO-FLAT.txt`.
-- Payment icons, Apache 2.0. See `LICENSE-PAYMENT-ICONS.txt`.
-- Simple Icons, CC0 1.0, for the bank marks (Chase, Wells Fargo, Bank of America, Barclays, HSBC, Monzo, Revolut), downloaded 27 October 2026, and Google Docs, downloaded 28 October 2026, all at commit `90646e4bf7f3`; each monochrome glyph is given the brand's own hex from the Simple Icons data as its fill. See `LICENSE-SIMPLE-ICONS.txt`.
+- [Cryptocurrency Icons](https://github.com/spothq/cryptocurrency-icons), CC0 1.0. Flat Bitcoin and Ethereum artwork; see `LICENSE-CRYPTO-FLAT.txt`.
+- [Payment icons](https://github.com/aaronfagan/svg-credit-card-payment-icons), Apache 2.0. See `LICENSE-PAYMENT-ICONS.txt`.
+- [Simple Icons](https://github.com/simple-icons/simple-icons), CC0 1.0, for the bank marks (Chase, Wells Fargo, Bank of America, Barclays, HSBC, Monzo, Revolut), downloaded 27 October 2026, and Google Docs, downloaded 28 October 2026, all at commit `90646e4bf7f3`; each monochrome glyph is given the brand's own hex from the Simple Icons data as its fill. See `LICENSE-SIMPLE-ICONS.txt`.
 
 The asset repositories’ software licenses do not confer ownership of the brands. These marks identify the respective products; follow their brand guidelines for the intended use.
 

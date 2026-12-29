@@ -10,12 +10,9 @@ author: Dan He
 tags: [llm, cost, pipeline, etl, rag, dbt, snowflake, budget, data-engineering]
 tools: [claude, codex, cursor]
 license: MIT
-license_source: "danhe6/skeleton-first/blob/a1d15141ee1477e65970db363d6438b78a17ff9e/LICENSE"
-license_attribution: "Guide adapted for AAS from danhe6/skeleton-first. Original: danhe6/skeleton-first/blob/a1d15141ee1477e65970db363d6438b78a17ff9e/skills/skeleton-first/SKILL.md. See LICENSE."
+license_source: "https://github.com/danhe6/skeleton-first/blob/a1d15141ee1477e65970db363d6438b78a17ff9e/LICENSE"
+license_attribution: "Guide adapted for AAS from danhe6/skeleton-first. Original: https://github.com/danhe6/skeleton-first/blob/a1d15141ee1477e65970db363d6438b78a17ff9e/skills/skeleton-first/SKILL.md. See LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Skeleton first: prove the workflow cheaply, then scale
 
@@ -167,9 +164,3 @@ L3  400         pass   $0.88 total (naive run would have cost $1.60)
 - The run log shows cost, time and decisions per rung.
 - The user knows the real cost per unit, so future runs are predictable.
 - Intermediate outputs from earlier rungs (sample CSVs, partial indexes) are deleted or clearly marked, so only the final result is left for the user.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/AI/agent` — runtime or user-project path, created during use.

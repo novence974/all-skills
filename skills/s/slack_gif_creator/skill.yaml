@@ -1,5 +1,0 @@
-name: "slack_gif_creator"
-title: "Custom Slack GIF & Meme Creator"
-description: "Create lightweight animated GIFs, branded emoji reactions, and video snippets optimized for Slack. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

@@ -1,5 +1,0 @@
-name: "statute_analysis"
-title: "Statute Analysis"
-description: "Reads statute and regulation text: extracts obligations, prohibitions, exceptions, definitions and cross-references, flags and/or ambiguity, untargeted \"notwithstanding\" clauses and undefined standards, and classifies requirements by typ... Use when this method fits the requested task."
-category: "legal"
-include_in_prompt: false

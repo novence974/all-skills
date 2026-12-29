@@ -3,7 +3,7 @@ name: stylized-style
 description: Stylized art direction for Blender with shape language, exaggeration, color harmony, NPR rendering, and hand-painted asset workflows. Use for non-photorealistic game and animation projects.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -138,7 +138,3 @@ Coordinate with rendering skill:
 - `cartoon-style`, `anime-style`, `comic-book-style`, `manga-style`, `hand-painted-style`, `painterly-style`
 - `chibi-style`, `pixel-art-style`, `hd-2d-style`, `stop-motion-craft-style`
 
-
-
----
-Source: arjun988/blender-skills (skill `stylized-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

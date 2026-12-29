@@ -1,5 +1,0 @@
-name: "swot_analysis"
-title: "Swot Analysis"
-description: "Builds and audits an evidence-backed SWOT with TOWS actions for one explicit strategic question Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

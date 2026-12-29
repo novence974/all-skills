@@ -3,19 +3,16 @@ name: syncbook-discovery
 description: "Find reciprocal collaborators on Syncbook or prepare a private profile draft for human review using only explicitly supplied task facts."
 category: productivity
 risk: critical
-source: theguysaccount/syncbook-chatgpt
+source: https://github.com/theguysaccount/syncbook-chatgpt
 source_repo: theguysaccount/syncbook-chatgpt
 source_type: community
 date_added: "2026-10-25"
 author: theguysaccount
 license: MIT
-license_source: theguysaccount/syncbook-chatgpt/blob/main/LICENSE
+license_source: https://github.com/theguysaccount/syncbook-chatgpt/blob/main/LICENSE
 tags: [collaboration, networking, mcp, profiles]
 tools: [claude, cursor, codex, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Syncbook Discovery
 

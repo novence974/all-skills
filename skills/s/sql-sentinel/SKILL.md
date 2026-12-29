@@ -19,11 +19,8 @@ plugin:
     summary: "Clone the upstream analyzer only after pinning or reviewing the exact commit to run."
     docs: SKILL.md
 license: "MIT"
-license_source: "takeaseatventure/sql-sentinel/blob/main/LICENSE"
+license_source: "https://github.com/takeaseatventure/sql-sentinel/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # sql-sentinel
 
@@ -33,7 +30,7 @@ A static-analysis skill that audits SQL for the cost & performance anti-patterns
 
 Built for analytics engineers (dbt, Looker), data platform teams running FinOps / "reduce cloud spend" initiatives, and anyone reviewing a SQL pull request before it hits production. Works across BigQuery, Snowflake, Redshift, and Postgres. Zero dependencies, MIT licensed.
 
-The executable engine and full rule set live in the source repository: takeaseatventure/sql-sentinel. Treat that repository as third-party executable code.
+The executable engine and full rule set live in the source repository: https://github.com/takeaseatventure/sql-sentinel. Treat that repository as third-party executable code.
 
 ## When to Use This Skill
 
@@ -52,7 +49,7 @@ The engine splits a SQL script into statements (honoring quotes and comments), r
 Install or clone the source repository only after choosing a reviewed commit, tag, or release to trust. Do not run code from a mutable default branch just because this skill links to it:
 
 ```bash
-git clone takeaseatventure/sql-sentinel.git
+git clone https://github.com/takeaseatventure/sql-sentinel.git
 cd sql-sentinel
 git checkout <reviewed-commit-or-tag>
 node scripts/sql-sentinel.js path/to/query.sql
@@ -143,10 +140,3 @@ cd scripts && node test.js   # 26 tests, zero dependencies
 - This is a **static** analyzer. It finds anti-patterns in the *text* of SQL; it does not read query plans, row counts, or billing. A flagged query on a 100-row table is cheap; the same query on a billion-row table is the problem the rule exists to prevent.
 - The fact-table heuristic (SQL015) keys off table *names* (`*_events`, `*_log`) and is advisory, not definitive.
 - The intended analyzer reads SQL text rather than executing it; review the pinned engine/dependencies before running and keep private SQL local unless external processing is authorized.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/cost` — runtime or user-project path, created during use.
-- `scripts/sql-sentinel.js` — executable script not bundled in this catalog entry.

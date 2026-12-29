@@ -3,19 +3,16 @@ name: stripe-supabase-billing-guard
 description: "Review and harden Stripe webhooks, Postgres/Supabase billing migrations, RLS, SECURITY DEFINER RPCs, and streaming LLM credit holds against leaks and replay drift."
 category: security
 risk: safe
-source: mariostosic0806/billing-watchdog/tree/12532d04aebe916523cdc450c6eb4548520680b6/skills/stripe-supabase-billing-guard
+source: https://github.com/mariostosic0806/billing-watchdog/tree/12532d04aebe916523cdc450c6eb4548520680b6/skills/stripe-supabase-billing-guard
 source_repo: mariostosic0806/billing-watchdog
 source_type: community
 upstream_commit: 12532d04aebe916523cdc450c6eb4548520680b6
 license: MIT
-license_source: mariostosic0806/billing-watchdog/blob/12532d04aebe916523cdc450c6eb4548520680b6/LICENSE
+license_source: https://github.com/mariostosic0806/billing-watchdog/blob/12532d04aebe916523cdc450c6eb4548520680b6/LICENSE
 author: Mario Stosic
 date_added: "2026-12-03"
 tags: [stripe, supabase, postgres, rls, billing, webhooks, security, llm]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Stripe, Supabase & AI Billing Integrity Guard
 
@@ -210,5 +207,5 @@ Expected result (illustrative):
 
 ## Sources and Related Skills
 
-- Upstream MIT skill source (pinned commit): mariostosic0806/billing-watchdog (`12532d0`)
+- Upstream MIT skill source (pinned commit): [mariostosic0806/billing-watchdog (`12532d0`)](https://github.com/mariostosic0806/billing-watchdog/tree/12532d04aebe916523cdc450c6eb4548520680b6/skills/stripe-supabase-billing-guard)
 - Related catalog skills (distinct scope): `stripe-integration` (general Stripe API integration), `supabase-production` (general Supabase deployment hygiene), `supabase-postgres-best-practices` (Postgres query performance), `billing-automation` (general invoicing/dunning concepts).

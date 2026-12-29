@@ -1,7 +1,7 @@
 {
   "title": "Agentic Engineering: A Survey of Design Patterns, Reasoning, Tool Use, Memory, Multi-Agent Coordination, Training, Safety, and Evaluation for Language Model Agents",
   "authors_placeholder": "Anonymous (DAIR Research Notes)",
-  "anchor_source": "dair-ai/AI-Papers-of-the-Week",
+  "anchor_source": "https://github.com/dair-ai/AI-Papers-of-the-Week",
   "abstract_hints": [
     "Agentic systems built on large language models have moved rapidly from proof-of-concept demonstrations to production deployments across software engineering, scientific research, customer operations, and autonomous computer use.",
     "Their reliability depends less on raw model capability in isolation than on the engineering practice that surrounds the model: how workflows are wired, how reasoning is scaffolded, how tools are selected and invoked, how state is maintained across long horizons, how specialized agents coordinate, how agents are trained on their own trajectories, how systems behave under adversarial or misaligned conditions, and how they are evaluated on open-ended tasks.",

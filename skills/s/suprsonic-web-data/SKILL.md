@@ -9,12 +9,9 @@ date_added: "2026-12-11"
 author: suprsonic
 tags: [web-search, serp, scraping, enrichment, email-verification, api]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
 license_attribution: "Original guide by founden-bot in PR #3052, integrated in PR #3071. Applies to AAS prose. External services and software have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Suprsonic Web Data
 

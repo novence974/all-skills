@@ -1,15 +1,7 @@
 ---
-name: "spark-memory-thermal-ops"
-description: "Manage unified memory and thermals during long-running ML jobs on NVIDIA DGX Spark. Use when planning memory headroom for a training run on GB10, when a job OOMs on unified memory, or when monitoring temperature and power during multi-hour training."
+name: spark-memory-thermal-ops
+description: Manage unified memory and thermals during long-running ML jobs on NVIDIA DGX Spark. Use when planning memory headroom for a training run on GB10, when a job OOMs on unified memory, or when monitoring temperature and power during multi-hour training.
 ---
-
-# Spark Memory Thermal Ops
-
-## Purpose
-
-Manage unified memory and thermals during long-running ML jobs on NVIDIA DGX Spark. Use when planning memory headroom for a training run on GB10, when a job OOMs on unified memory, or when monitoring temperature and power during multi-hour training.
-
-## Method
 
 # Spark Memory & Thermal Ops
 
@@ -236,19 +228,3 @@ failures; this one, the running job.
 
 Memory math worksheets:
 `references/uma-accounting.md`.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `spark-memory-thermal-ops` in plugin `dgx-spark-ops` of wshobson/agents (`plugins/dgx-spark-ops/skills/spark-memory-thermal-ops/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/thermal-sample.sh` — file not bundled in this catalog entry.

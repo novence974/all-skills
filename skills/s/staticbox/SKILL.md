@@ -9,14 +9,11 @@ source_type: official
 date_added: "2026-12-21"
 author: staticbox-co
 license: MIT
-license_source: "staticbox-co/staticbox/blob/91e6d7e98385c2d89a4b3d0a7c2ecd18b8e1c246/LICENSE"
+license_source: "https://github.com/staticbox-co/staticbox/blob/91e6d7e98385c2d89a4b3d0a7c2ecd18b8e1c246/LICENSE"
 license_attribution: "Adapted from staticbox-co/staticbox (skills/staticbox/SKILL.md) at commit 91e6d7e98385c2d89a4b3d0a7c2ecd18b8e1c246. See LICENSE for MIT terms."
 upstream_commit: "91e6d7e98385c2d89a4b3d0a7c2ecd18b8e1c246"
 tags: [browser, chrome, mcp, cdp, playwright, qa, handoff]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # StaticBox
 
@@ -141,6 +138,6 @@ Expected result: browser_navigate returns final URL https://example.com/, HTTP s
 
 ## Sources and related skills
 
-- Upstream skill and integration repository: staticbox-co/staticbox (MIT License; retained verbatim in `LICENSE`).
+- Upstream skill and integration repository: [staticbox-co/staticbox](https://github.com/staticbox-co/staticbox/tree/91e6d7e98385c2d89a4b3d0a7c2ecd18b8e1c246/skills/staticbox) (MIT License; retained verbatim in `LICENSE`).
 - Agent API and CDP ticket reference: [StaticBox Agent Guide](https://staticbox.co/agents.md).
 - Related catalog skills: `browser-automation`, `browser-bridge`, `browser-act`, `playwright-skill`.

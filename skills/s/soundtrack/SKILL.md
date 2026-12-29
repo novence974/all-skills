@@ -2,16 +2,13 @@
 name: "soundtrack"
 description: "Use for soundtrack requests such as “add music to the animation”, “make the music in code”."
 risk: "safe"
-source: "iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/skills/soundtrack/SKILL.md"
+source: "https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/skills/soundtrack/SKILL.md"
 source_repo: "iart-ai/javascript-animation-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/LICENSE"
+license_source: "https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Soundtrack
 
@@ -21,7 +18,7 @@ This skill should be used when the user asks to "add music to the animation", "m
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/skills/soundtrack/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/javascript-animation-skills/tree/096fc18e7db291ea4e00f124df5da370113156b6/skills/soundtrack).
 
 ## Write the sound for this film
 
@@ -44,7 +41,7 @@ Don't ask the user to choose a music source up front. At delivery, mention in on
 
 ## Other sources (only when asked)
 
-- **AI-generated music** (e.g. Lyria via OpenRouter): see `references/ai-music.md`.
+- **AI-generated music** (e.g. Lyria via OpenRouter): see [`references/ai-music.md`](https://github.com/iart-ai/javascript-animation-skills/blob/096fc18e7db291ea4e00f124df5da370113156b6/skills/soundtrack/references/ai-music.md).
 - **The user's own track**: mux it with ffmpeg.
 
 With music you don't control, reverse the direction: **the picture follows the music.** Render, mux, run the check, then move the scene boundaries in the page's `SCENES` table by the reported offsets and re-render. This is cheap because each scene function receives local time (0 at its own start), as the starter is written: moving a boundary never touches scene code.
@@ -61,9 +58,3 @@ For each event it prints the offset to the nearest strong audio onset and the lo
 ## Limits
 
 Synthesized in code: music box, piano-like plucks, pads, bells, soft percussion are fine. Realistic voices, orchestras and genre production are not; use AI music or a real track for those.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/sync-check.mjs` — executable script not bundled in this catalog entry.

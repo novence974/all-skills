@@ -1,15 +1,7 @@
 ---
-name: "social-evidence-research"
-description: "Research public discussion on social platforms and keep every report claim tied to the source material that supports it. Use when researching or comparing how a product, event, or topic is discussed across social platforms or supplied social exports, when turning search results into a cited report,"
+name: social-evidence-research
+description: Research public discussion on social platforms and keep every report claim tied to the source material that supports it. Use when researching or comparing how a product, event, or topic is discussed across social platforms or supplied social exports, when turning search results into a cited report, or when auditing a social research report for discovery-only evidence, double-counted reposts, misattributed comments, claims that go beyond the sample, or hidden access gaps.
 ---
-
-# Social Evidence Research
-
-## Purpose
-
-Research public discussion on social platforms and keep every report claim tied to the source material that supports it. Use when researching or comparing how a product, event, or topic is discussed across social platforms or supplied social exports, when turning search results into a cited report, 
-
-## Method
 
 # Social Evidence Research
 
@@ -65,14 +57,3 @@ Check each claim in the report against the rules above. Flag every claim that re
 - `references/evidence-record.md`: evidence record fields, evidence states, the inspected-part list, and filled examples.
 - `references/report-template.md`: the report layout, with the protocol block, counts, claim table, and limits sections.
 - `references/acceptance-examples.md`: worked inputs with expected results, for checking the method without accounts or paid services.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-- Use only public material or material the user is authorized to share; respect platform terms and rate limits, and never scrape private accounts.
-
-## Source and attribution
-
-Adapted from the skill `social-evidence-research` in plugin `content-marketing` of wshobson/agents (`plugins/content-marketing/skills/social-evidence-research/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

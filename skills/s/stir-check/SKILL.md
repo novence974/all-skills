@@ -10,11 +10,8 @@ author: getstir
 tags: [design-review, ui, frontend, anti-slop, accessibility, landing-page]
 tools: [claude, codex, cursor]
 license: MIT
-license_source: getstir/stir-check/blob/main/LICENSE
+license_source: https://github.com/getstir/stir-check/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Stir Check
 
@@ -216,7 +213,7 @@ Not checked
 
 ## Sources and related skills
 
-- Original work, MIT licence (see `LICENSE`). Source: getstir/stir-check
+- Original work, MIT licence (see `LICENSE`). Source: https://github.com/getstir/stir-check
 - `references/tells.md`: the catalogue of tells, each with how to confirm it and how to fix it.
 - Contrast thresholds: WCAG 2.2 level AA (https://www.w3.org/TR/WCAG22/#contrast-minimum).
 - Related: `web-review`, `design-how-ui-review`, `unslop-ui-audit`, `anti-ui-slop`,

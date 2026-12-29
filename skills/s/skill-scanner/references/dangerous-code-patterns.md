@@ -185,7 +185,7 @@ Not all matches are malicious. These are normal in skill scripts:
 | `subprocess.run(["gh", ...])` | GitHub CLI calls | Standard tool for PR/issue operations |
 | `subprocess.run(["git", ...])` | Git commands | Normal for version control skills |
 | `json.dumps(result)` + `print()` | JSON output to stdout | Standard script output format |
-| `requests.get("...")` | GitHub API calls | Expected for GitHub integration |
+| `requests.get("https://api.github.com/...")` | GitHub API calls | Expected for GitHub integration |
 | `os.environ.get("GITHUB_TOKEN")` | Auth token for API | Normal for authenticated API calls |
 | `Path("pyproject.toml").read_text()` | Reading project config | Normal for analysis skills |
 | `open("output.json", "w")` | Writing results | Normal for tools that produce output files |

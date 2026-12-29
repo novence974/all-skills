@@ -9,12 +9,9 @@ date_added: "2026-12-05"
 author: ShianMike
 tags: [sql, analytics, window-functions, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3071. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SQL Running Totals With Tied Order Values
 
@@ -66,4 +63,4 @@ The fixture creates a synthetic in-memory SQLite database and prints the results
 
 - [SQLite window frame specifications](https://www.sqlite.org/windowfunctions.html#frame_specifications)
 - [PostgreSQL window function examples](https://www.postgresql.org/docs/current/tutorial-window.html)
-- SQL optimization patterns covers execution and query performance.
+- [SQL optimization patterns](https://github.com/sickn33/agentic-awesome-skills/blob/6c7b341823618ce04329bd675b5059e80235691e/skills/sql-optimization-patterns/SKILL.md) covers execution and query performance.

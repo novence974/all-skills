@@ -190,7 +190,7 @@ DANGEROUS_SCRIPT_PATTERNS: list[tuple[str, str, str]] = [
 
 # Domains commonly trusted in skill contexts
 TRUSTED_DOMAINS = {
-    "", "", "raw.githubusercontent.com",
+    "github.com", "api.github.com", "raw.githubusercontent.com",
     "docs.sentry.io", "develop.sentry.dev", "sentry.io",
     "pypi.org", "npmjs.com", "crates.io",
     "docs.python.org", "docs.djangoproject.com",

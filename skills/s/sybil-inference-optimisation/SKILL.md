@@ -1,19 +1,17 @@
 ---
-name: "sybil-inference-optimisation"
-description: "Benchmark and tune local LLM serving against a measured ceiling with controlled comparisons, resource limits and quality gates."
-category: "ai-ml"
-risk: "critical"
-source: "sybil-solutions/inference-optimisation-skill/tree/fda968e7fc1996aa23c67139c755fe541c9d4be0/skills/inference-optimisation"
-source_repo: "sybil-solutions/inference-optimisation-skill"
-source_type: "community"
-license: "MIT"
-license_source: "sybil-solutions/inference-optimisation-skill/blob/fda968e7fc1996aa23c67139c755fe541c9d4be0/LICENSE"
-author: "Sybil Solutions contributors"
-date_added: "2026-11-19"
+name: sybil-inference-optimisation
+description: Benchmark and tune local LLM serving against a measured ceiling with controlled comparisons, resource limits and quality gates.
+license: MIT
+metadata:
+  aas-category: ai-ml
+  aas-risk: critical
+  aas-source: https://github.com/sybil-solutions/inference-optimisation-skill/tree/fda968e7fc1996aa23c67139c755fe541c9d4be0/skills/inference-optimisation
+  aas-source-repo: sybil-solutions/inference-optimisation-skill
+  aas-source-type: community
+  aas-license-source: https://github.com/sybil-solutions/inference-optimisation-skill/blob/fda968e7fc1996aa23c67139c755fe541c9d4be0/LICENSE
+  aas-author: Sybil Solutions contributors
+  aas-date-added: '2026-11-19'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Optimise Local LLM Inference
 
@@ -49,4 +47,4 @@ Resolve `SKILL_DIR` to the directory of this installed skill, independent of the
 
 ## Source
 
-Adapted from the pinned skill tree. See the [MIT license](LICENSE).
+Adapted from the [pinned skill tree](https://github.com/sybil-solutions/inference-optimisation-skill/tree/fda968e7fc1996aa23c67139c755fe541c9d4be0/skills/inference-optimisation). See the [MIT license](LICENSE).

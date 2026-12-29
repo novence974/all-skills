@@ -3,7 +3,7 @@ name: soundza
 description: "Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza, or generate a new sound effect from a prompt, over MCP or a REST API."
 category: media
 risk: safe
-source: "soundza/soundza-mcp/blob/main/skills/soundza/SKILL.md"
+source: "https://github.com/soundza/soundza-mcp/blob/main/skills/soundza/SKILL.md"
 source_repo: "soundza/soundza-mcp"
 source_type: official
 date_added: "2026-10-26"
@@ -11,11 +11,8 @@ author: Soundza
 tags: [audio, sound-effects, music, gamedev, video, mcp]
 tools: [claude, cursor, codex, gemini]
 license: "MIT"
-license_source: "soundza/soundza-mcp/blob/main/LICENSE"
+license_source: "https://github.com/soundza/soundza-mcp/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Soundza
 
@@ -91,10 +88,4 @@ The agent finds the jump, coin and death events in the code, searches once for e
 
 - Developer docs: https://soundza.com/developers
 - Agent docs: https://soundza.com/llms.txt
-- Skill and MCP server: soundza/soundza-mcp
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/sounds` — runtime or user-project path, created during use.
+- Skill and MCP server: https://github.com/soundza/soundza-mcp

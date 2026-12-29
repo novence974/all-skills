@@ -3,7 +3,7 @@ name: stop-motion-craft-style
 description: Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -24,7 +24,3 @@ Claymation, paper craft, felt/plush, wooden puppet
 3. Slight irregularity in forms
 4. Practical light feel
 5. Step-like motion if animating (optional)
-
-
----
-Source: arjun988/blender-skills (skill `stop-motion-craft-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

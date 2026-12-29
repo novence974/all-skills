@@ -18,7 +18,7 @@
    period only runs while the page is public.
 3. **Write the build scripts.** One depot: the minimal `app_build` below. Several depots or
    platforms: one `depot_build_<DepotID>.vdf` per depot (reference, section 1).
-4. **Check the scripts** with `scripts/check_steam_build.py` and fix every ERROR. Then do a
+4. **Check the scripts** with [`scripts/check_steam_build.py`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/steam-publish/scripts/check_steam_build.py) and fix every ERROR. Then do a
    first run with `"Preview" "1"`, which writes logs and a manifest and uploads nothing.
 5. **Upload.** Remove `Preview`, run steamcmd with the build account (Pattern 3). It chunks
    files at about 1 MB, uploads only new chunks and registers a global **BuildID**.
@@ -162,10 +162,10 @@ Run these yourself and report the result:
 
 ## References
 
-- Read `references/steampipe-build-scripts.md` when the app has several depots or platforms,
+- Read [`references/steampipe-build-scripts.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/steam-publish/references/steampipe-build-scripts.md) when the app has several depots or platforms,
   needs `FileExclusion`/`FileProperties`, uses beta branches, uploads from CI, targets Steam
   Deck Verified, or a build fails.
-- `scripts/check_steam_build.py`: run before every upload (Pattern 2); `--help` for all checks.
+- [`scripts/check_steam_build.py`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/steam-publish/scripts/check_steam_build.py): run before every upload (Pattern 2); `--help` for all checks.
 
 ## Related skills
 

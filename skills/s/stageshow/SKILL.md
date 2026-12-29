@@ -8,15 +8,12 @@ source_type: community
 date_added: "2026-11-01"
 author: Benji Taylor
 license: MIT
-license_source: benjitaylor/skills/blob/802057409787133703c56001080169e347305572/stageshow/LICENSE
+license_source: https://github.com/benjitaylor/skills/blob/802057409787133703c56001080169e347305572/stageshow/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Stageshow
 
-Adapted from benjitaylor/skills by Benji Taylor. Original source is MIT licensed; see LICENSE and NOTICE.md for third-party materials. AAS replaces app-bundle icons and five official brand graphics with neutral placeholders pending redistribution rights.
+Adapted from [benjitaylor/skills](https://github.com/benjitaylor/skills/tree/802057409787133703c56001080169e347305572/stageshow) by Benji Taylor. Original source is MIT licensed; see LICENSE and NOTICE.md for third-party materials. AAS replaces app-bundle icons and five official brand graphics with neutral placeholders pending redistribution rights.
 
 ## When to Use
 

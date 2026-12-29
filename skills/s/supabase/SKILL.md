@@ -2,16 +2,13 @@
 name: supabase
 description: "Use when doing ANY task involving Supabase."
 risk: critical
-source: supabase/agent-skills/tree/main/skills/supabase
+source: https://github.com/supabase/agent-skills/tree/main/skills/supabase
 source_repo: supabase/agent-skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: supabase/agent-skills/blob/main/LICENSE
+license_source: https://github.com/supabase/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Supabase
 ## When to Use
@@ -101,7 +98,7 @@ supabase <group> <command> --help  # Flags for a specific command
 - `supabase db advisors` requires **CLI v2.81.3+** → use MCP `get_advisors` as fallback
 - When you need a new migration SQL file, **always** create it with `supabase migration new <name>` first. Never invent a migration filename or rely on memory for the expected format.
 
-**Version check and upgrade:** Run `supabase --version` to check. For CLI changelogs and version-specific features, consult the [CLI documentation](https://supabase.com/docs/reference/cli/introduction) or GitHub releases.
+**Version check and upgrade:** Run `supabase --version` to check. For CLI changelogs and version-specific features, consult the [CLI documentation](https://supabase.com/docs/reference/cli/introduction) or [GitHub releases](https://github.com/supabase/cli/releases).
 
 ## Supabase MCP Server
 

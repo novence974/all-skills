@@ -2,16 +2,13 @@
 name: "talking-head"
 description: "Create an AI talking head from the user's own photos plus a voice sample, or from a self-recorded video by extracting face frames and speech."
 risk: "critical"
-source: "iart-ai/talking-head-skills/blob/eac1f6b01467f6f95d8ab7602310ba0ff67ed91b/skills/talking-head/SKILL.md"
+source: "https://github.com/iart-ai/talking-head-skills/blob/eac1f6b01467f6f95d8ab7602310ba0ff67ed91b/skills/talking-head/SKILL.md"
 source_repo: "iart-ai/talking-head-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/talking-head-skills/blob/eac1f6b01467f6f95d8ab7602310ba0ff67ed91b/LICENSE"
+license_source: "https://github.com/iart-ai/talking-head-skills/blob/eac1f6b01467f6f95d8ab7602310ba0ff67ed91b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Talking-head films
 
@@ -21,7 +18,7 @@ Create an AI talking head from the user's own photos plus a voice sample, or fro
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/talking-head-skills/blob/eac1f6b01467f6f95d8ab7602310ba0ff67ed91b/skills/talking-head/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/talking-head-skills/tree/eac1f6b01467f6f95d8ab7602310ba0ff67ed91b/skills/talking-head). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
 Turn the user's script into a film in which the person appears for the lines that benefit from direct address, and graphics explain the rest. The person is footage in the film. A request for a full talking-head performance is also valid; respect that choice.
 
@@ -32,7 +29,7 @@ pnpm --dir <skill> install --frozen-lockfile
 node <skill>/scripts/talking-head.mjs --help
 ```
 
-Requires Node 22+, ffmpeg/ffprobe, `FAL_KEY` and `ELEVENLABS_API_KEY`. Read the workflow reference for plan fields, commands, recovery and provider limits. Credentials belong in the local environment, never in a plan or output source code. Photos and reference speech are uploaded to fal; voice samples and text go to ElevenLabs.
+Requires Node 22+, ffmpeg/ffprobe, `FAL_KEY` and `ELEVENLABS_API_KEY`. Read [the workflow reference](https://github.com/iart-ai/talking-head-skills/blob/eac1f6b01467f6f95d8ab7602310ba0ff67ed91b/skills/talking-head/references/workflow.md) for plan fields, commands, recovery and provider limits. Credentials belong in the local environment, never in a plan or output source code. Photos and reference speech are uploaded to fal; voice samples and text go to ElevenLabs.
 
 ## Continue the workflow
 

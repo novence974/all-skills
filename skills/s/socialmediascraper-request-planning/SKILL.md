@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: aistudio12
 tags: [mcp, social-data, api, request-planning, offline]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2af7b55e67b67548b1abe534dd51040211aae0d0/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2af7b55e67b67548b1abe534dd51040211aae0d0/LICENSE-CONTENT"
 license_attribution: "Guide submitted by aistudio12 in PR #2660. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SocialMediaScraper Request Planning
 
@@ -42,7 +39,7 @@ Its output is a request plan a developer can inspect before authorizing retrieva
 ## Prerequisites
 
 The host must already have an authorized connection to the
-MIT local MCP adapter.
+[MIT local MCP adapter](https://github.com/aistudio12/socialmediascraper-mcp).
 Discover its actual tools and schemas in the current session. This workflow uses
 only `list_operations`, `describe_operation` and `preview_request`; a host may
 prefix their names. Installing this skill does not install or connect that server.
@@ -153,7 +150,7 @@ never enables those settings or retries a paid request.
 ## Sources and related skills
 
 - [Website](https://socialmediascraper.org/)
-- Local adapter at the referenced revision
+- [Local adapter at the referenced revision](https://github.com/aistudio12/socialmediascraper-mcp/tree/724ae6103d7f12b5212e3e60ad5399f2b64fd36e)
 - [API documentation](https://socialmediascraper.org/docs/)
 - [Current pricing](https://socialmediascraper.org/pricing/)
 - Related catalog skills: `apify-ultimate-scraper`, `seek-and-analyze-video`.

@@ -1,5 +1,0 @@
-name: "sprint_retrospective"
-title: "Sprint Retrospective"
-description: "Data-driven sprint retrospectives from git history: velocity, cycle/lead time, contributor insights, churn hotspots and a markdown retro report with action-item carry-over Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

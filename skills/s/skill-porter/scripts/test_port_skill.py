@@ -55,7 +55,7 @@ class PorterTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Non-regular'): self.port()
     def test_remote_rejected(self):
         with self.assertRaisesRegex(ValueError, 'Remote fetch'):
-            porter.port('example/repo', self.dest, False)
+            porter.port('https://github.com/example/repo', self.dest, False)
         self.assertFalse(self.dest.exists())
     def test_overlap_rejected(self):
         with self.assertRaisesRegex(ValueError, 'overlap'):

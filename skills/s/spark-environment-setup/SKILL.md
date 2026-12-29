@@ -1,15 +1,7 @@
 ---
-name: "spark-environment-setup"
-description: "Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10, aarch64, CUDA 13). Use when installing PyTorch/Unsloth/TRL/vLLM on DGX Spark, hitting libcudart or wheel-ABI errors on aarch64, or choosing between NGC containers and bare pip installs."
+name: spark-environment-setup
+description: Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10, aarch64, CUDA 13). Use when installing PyTorch/Unsloth/TRL/vLLM on DGX Spark, hitting libcudart or wheel-ABI errors on aarch64, or choosing between NGC containers and bare pip installs.
 ---
-
-# Spark Environment Setup
-
-## Purpose
-
-Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10, aarch64, CUDA 13). Use when installing PyTorch/Unsloth/TRL/vLLM on DGX Spark, hitting libcudart or wheel-ABI errors on aarch64, or choosing between NGC containers and bare pip installs.
-
-## Method
 
 # Spark Environment Setup
 
@@ -99,7 +91,7 @@ component the image already pins. Details on both paths:
 
 One more preflight: official DGX Spark playbooks have shipped
 broken before. Check recent issues on
-`NVIDIA/dgx-spark-playbooks` (and the other
+`github.com/NVIDIA/dgx-spark-playbooks` (and the other
 resources in `references/stack-matrix.md`) before trusting a
 recipe verbatim for a long run.
 
@@ -206,13 +198,3 @@ A verified environment is only the starting point. See also:
 `spark-training-gotchas` for failure preflights before a
 training run, and `spark-memory-thermal-ops` for unified-memory
 OOMs and thermal throttling during long ones.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `spark-environment-setup` in plugin `dgx-spark-ops` of wshobson/agents (`plugins/dgx-spark-ops/skills/spark-environment-setup/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

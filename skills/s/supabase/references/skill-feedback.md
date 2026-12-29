@@ -15,5 +15,5 @@ Remove keys, project identifiers, personal data and private schema details from 
 4. **Share the result** — Share the issue URL with the user after submission. If submission fails, give the user this link to create the issue manually:
 
 ```
-supabase/agent-skills/issues/new
+https://github.com/supabase/agent-skills/issues/new
 ```

@@ -2,15 +2,12 @@
 name: skill-rails-upgrade
 description: "Analyze Rails apps and provide upgrade assessments"
 risk: critical
-source: "robzolkos/skill-rails-upgrade"
+source: "https://github.com/robzolkos/skill-rails-upgrade"
 date_added: "2026-02-27"
 license: MIT
-license_source: "robzolkos/skill-rails-upgrade/blob/d9a3432b19efa898692c4cff16e4c74b700dcf93/README.md"
-license_attribution: "MIT applies to the upstream guide adapted for AAS from robzolkos/skill-rails-upgrade/blob/d9a3432b19efa898692c4cff16e4c74b700dcf93/SKILL.md. The README declares MIT. No separate license file was present in that revision. Verify notice requirements before redistribution. Later AAS prose has separate terms."
+license_source: "https://github.com/robzolkos/skill-rails-upgrade/blob/d9a3432b19efa898692c4cff16e4c74b700dcf93/README.md"
+license_attribution: "MIT applies to the upstream guide adapted for AAS from https://github.com/robzolkos/skill-rails-upgrade/blob/d9a3432b19efa898692c4cff16e4c74b700dcf93/SKILL.md. The README declares MIT. No separate license file was present in that revision. Verify notice requirements before redistribution. Later AAS prose has separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use This Skill
 
@@ -227,7 +224,7 @@ List the most important changes the user needs to handle:
 
 - Rails Upgrade Guide: https://guides.rubyonrails.org/upgrading_ruby_on_rails.html
 - Rails Diff: https://railsdiff.org/{current}/{target}
-- Release Notes: rails/rails/releases/tag/v{target}
+- Release Notes: https://github.com/rails/rails/releases/tag/v{target}
 
 ---
 

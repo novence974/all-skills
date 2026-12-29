@@ -11,11 +11,8 @@ author: jack-reson8
 tags: [skills, authoring, lint, audit]
 tools: [claude, codex, cursor]
 license: "MIT"
-license_source: "jack-reson8/skill-skill/blob/main/LICENSE"
+license_source: "https://github.com/jack-reson8/skill-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Skill · skill
 
@@ -71,7 +68,7 @@ Flags: bad name / folder mismatch, description too long or without a trigger cla
 
 ## Runtime prerequisite
 
-Pinned upstream reference: jack-reson8/skill-skill at 0889698c67805fe293293f07ef0ec1e9e725fd24.
+Pinned upstream reference: [jack-reson8/skill-skill at 0889698c67805fe293293f07ef0ec1e9e725fd24](https://github.com/jack-reson8/skill-skill/tree/0889698c67805fe293293f07ef0ec1e9e725fd24).
 
 This catalog entry bundles documentation and `LICENSE` only; `scripts/skill_audit.py` and `scripts/skill_report.py` are not bundled. Perform the static structure checks directly using read-only file inspection, or obtain user consent before fetching and inspecting the scripts at the pinned commit above.
 
@@ -96,10 +93,3 @@ This catalog entry bundles documentation and `LICENSE` only; `scripts/skill_audi
 
 - The audit is static and checks structure, not whether the instructions are correct.
 - The effect test is a quick with/without comparison, not a benchmark.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/skill_audit.py` — executable script not bundled in this catalog entry.
-- `scripts/skill_report.py` — executable script not bundled in this catalog entry.

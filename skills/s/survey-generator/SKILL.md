@@ -10,7 +10,7 @@ source_type: "official"
 date_added: "2026-06-19"
 author: "DAIR.AI"
 license: "MIT"
-license_source: "dair-ai/dair-academy-plugins/blob/main/README.md#license"
+license_source: "https://github.com/dair-ai/dair-academy-plugins/blob/main/README.md#license"
 tags:
   - dair-academy
   - ai
@@ -21,9 +21,6 @@ tools:
   - cursor
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Survey Generator Skill
 
 ## When to Use
@@ -31,7 +28,7 @@ tools:
 Use to curate a source-backed AI/ML literature survey draft and optionally render a passive local HTML artifact through an explicitly authorized Fireworks API call.
 
 
-_Source: dair-ai/dair-academy-plugins (MIT)._
+_Source: [dair-ai/dair-academy-plugins](https://github.com/dair-ai/dair-academy-plugins) (MIT)._
 
 Generate an academic-style survey paper as a single self-contained HTML file.
 
@@ -50,7 +47,7 @@ The agent remains responsible for checking sources, generated prose, citations, 
 The user invokes this skill with at minimum:
 
 - `topic`: a concise survey topic, for example "Agentic Engineering" or "Reasoning Models".
-- `source_url`: a public anchor resource. Any curated list, canonical blog post, arXiv survey, GitHub awesome-list, or index page works. Suggested starting points: DAIR.AI AI Papers of the Week (a continuously updated open-source index of notable AI/ML papers, well suited for broad topics), a GitHub awesome-* repo, an arXiv survey PDF, or a well-maintained papers page.
+- `source_url`: a public anchor resource. Any curated list, canonical blog post, arXiv survey, GitHub awesome-list, or index page works. Suggested starting points: [DAIR.AI AI Papers of the Week](https://github.com/dair-ai/AI-Papers-of-the-Week) (a continuously updated open-source index of notable AI/ML papers, well suited for broad topics), a GitHub awesome-* repo, an arXiv survey PDF, or a well-maintained papers page.
 
 Optional:
 
@@ -72,7 +69,7 @@ Follow these steps in order. Do not skip steps.
 
 Fetch and read `source_url`. If it is a GitHub repo, fetch the README and any relevant `README-*.md` or `papers.md` indices. If it is an arXiv survey, use the abstract, figures, and section headings. If it is a blog post, read it in full. Extract the key subtopics and the papers or systems it references by name.
 
-For broad AI/ML topics, DAIR.AI AI Papers of the Week is a particularly rich anchor: it has weekly issues going back years, each with short summaries of 6 to 10 notable papers, so it is easy to scan across time and filter to the subset that matches your topic.
+For broad AI/ML topics, [DAIR.AI AI Papers of the Week](https://github.com/dair-ai/AI-Papers-of-the-Week) is a particularly rich anchor: it has weekly issues going back years, each with short summaries of 6 to 10 notable papers, so it is easy to scan across time and filter to the subset that matches your topic.
 
 If a paper-search tool is available to your agent (a Papers-of-the-Week MCP, arXiv search, Semantic Scholar, Google Scholar, an organization's internal index, etc.), use it to expand the candidate pool beyond what the anchor resource cites directly.
 

@@ -1,5 +1,0 @@
-name: "skill_tester"
-title: "Skill Tester"
-description: "Validate and score Claude Code skill packages for quality, completeness, and best-practice compliance. Tests Python scripts, checks YAML frontmatter, and generates reports Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

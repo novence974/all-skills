@@ -36,7 +36,7 @@ distribution against the exact GPU path on the same tokens, paired, in the same 
 Full image digests:
 
 - v4.6-nvme: `ghcr.io/sybil-solutions/glm53-flash-offload@sha256:aa74200f16c86588b101be2315aed2f643d148559179eef52a02599016b56e69`.
-  It was built by local-ai-images run 37910016883
+  It was built by local-ai-images run [37910016883](https://github.com/sybil-solutions/local-ai-images/actions/runs/37910016883)
   from this repo at `0fbc0c5` and is SLSA-attested. `GLM53_MODE=nvme` defaults to the N135 CPU-lane forward and the
   N136 decode switches (PRs #10-#12).
 
@@ -52,7 +52,7 @@ Full image digests:
 
   v4.4 control in the same session: 8k C1 17.32, C4 19.27. 16 GiB cap: v4.6 C1 14.38 vs v4.4 12.89 (8k prefill 650).
 - v4.2-nvme: `ghcr.io/sybil-solutions/glm53-flash-offload@sha256:4732a063fa9e28d4d5dc7b2c3b57cb7ed84ecfff40caeb4b5bc59d71be1882b3`.
-  It was built by local-ai-images run 37786722640
+  It was built by local-ai-images run [37786722640](https://github.com/sybil-solutions/local-ai-images/actions/runs/37786722640)
   from this repo at `3bdb502` and is SLSA-attested.
 - The all-RAM modes: `ghcr.io/0xsero/glm53-flash-offload@sha256:bb633b0bcb85573ad40b6c408af5e1036ae062c593e42479f4e4d2ab521e551d`.
   The v4 images contain the same `fast` / `exact` code paths, but those modes were not re-measured in them.
@@ -82,7 +82,7 @@ Per token at C1: 120 picks served from VRAM, 175 from RAM (152 of them computed 
 Container peak was 49.3 GiB of 55, and the RAM tier held 4,830 experts (42.5 GiB).
 
 **Lab acceptance** of image `99b8926e` (v4.1-nvme, the same `nvme` code as v4.2 for caps of 24 GiB and up), in
-local-ai-registry PR #187 on 2026-10-08:
+local-ai-registry PR [#187](https://github.com/sybil-solutions/local-ai-registry/pull/187) on 2026-10-08:
 
 - Decode 17.3 tok/s, and prefill 844 tok/s on a 93,437-token prompt.
 - All six gates pass: load, chat, reasoning, tools, context and speed.
@@ -170,7 +170,7 @@ its CPU worker, decodes this model at 7.5-8.4 tok/s on the same host.
 
 ## `nvme` + B70 expert tier, 55 GiB (campaign N137, 2026-10-09)
 
-Same session, "tier off / tier on". Full tables, the 120 GiB pair and quality: b70-tier.md.
+Same session, "tier off / tier on". Full tables, the 120 GiB pair and quality: [b70-tier.md](https://github.com/sybil-solutions/glm-flash-lite/blob/6fe077da79a4d6fc842cf9f50cb703e4409924ca/docs/b70-tier.md).
 
 | prefill size | prefill speed | decode speed | concurrency | kv cache | gpu count |
 |---|---|---|---|---|---|
@@ -192,11 +192,11 @@ Same session, "tier off / tier on". Full tables, the 120 GiB pair and quality: b
 | CPU-lane kernel ft_core vs N135 (`GLM53_NV_CPU_KERN` 0 vs 1, v4.3 image, 2026-10-09; B70 server on cpus 40-47 in both) | C1 17.70, C4 19.25, prefill 656; CPU 0.209 ms/expert | C1 18.80, C4 19.75, prefill 659; CPU 0.196 ms/expert | **+6.2 % C1, +2.6 % C4**; `MERGE=0` 18.71 / 19.66 (neutral) |
 
 "Prefetch off is faster" (+27-35 %), reported earlier, compared arms run hours apart. The same-session pair above
-reverses it. Analysis: `docs/latency-glm53-c1.md` in moetier.
+reverses it. Analysis: `docs/latency-glm53-c1.md` in [moetier](https://github.com/sybil-solutions/moetier).
 
 ## Raw files
 
-`results/` holds:
+[`results/`](https://github.com/sybil-solutions/glm-flash-lite/tree/6fe077da79a4d6fc842cf9f50cb703e4409924ca/results/) holds:
 
 - campaign runs G067, G066a, C056, C052e, N119-S2a-55g, N119-S3a-55g, N119-S3b2-55g and N119-S3-decode-kl;
 - the 2026-10-08 arms N129-pfon-55g (n129_pfon), N129-s16-r48-16g and N129-s16-r16-16g;

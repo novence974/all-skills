@@ -1,5 +1,0 @@
-name: "stitch_loop"
-title: "Stitch Design-to-Code Loop"
-description: "Run an iterative design-to-code feedback loop with screenshots and atomic fixes. Use when this specific workflow fits the requested task."
-category: "Design"
-include_in_prompt: false

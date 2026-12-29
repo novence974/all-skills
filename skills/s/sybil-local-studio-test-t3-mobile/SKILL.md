@@ -1,19 +1,17 @@
 ---
-name: "sybil-local-studio-test-t3-mobile"
-description: "Verify the native T3 Code client through its Device panel, an isolated backend and the returned target-specific controls."
-category: "development"
-risk: "critical"
-source: "sybil-solutions/local-studio/tree/f65c8af78582f741b62546c93d7c66439f0cd5b1/.agents/skills/test-t3-mobile"
-source_repo: "sybil-solutions/local-studio"
-source_type: "community"
-license: "MIT"
-license_source: "sybil-solutions/local-studio/blob/f65c8af78582f741b62546c93d7c66439f0cd5b1/LICENSE"
-author: "T3 Tools Inc."
-date_added: "2026-11-19"
+name: sybil-local-studio-test-t3-mobile
+description: Verify the native T3 Code client through its Device panel, an isolated backend and the returned target-specific controls.
+license: MIT
+metadata:
+  aas-category: development
+  aas-risk: critical
+  aas-source: https://github.com/sybil-solutions/local-studio/tree/f65c8af78582f741b62546c93d7c66439f0cd5b1/.agents/skills/test-t3-mobile
+  aas-source-repo: sybil-solutions/local-studio
+  aas-source-type: community
+  aas-license-source: https://github.com/sybil-solutions/local-studio/blob/f65c8af78582f741b62546c93d7c66439f0cd5b1/LICENSE
+  aas-author: T3 Tools Inc.
+  aas-date-added: '2026-11-19'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Test T3 Code on Mobile
 
@@ -50,6 +48,6 @@ It mints a short-lived pairing credential and opens the test client's pairing ro
 
 ## Source
 
-Adapted from the pinned skill tree. See the [MIT license](LICENSE).
+Adapted from the [pinned skill tree](https://github.com/sybil-solutions/local-studio/tree/f65c8af78582f741b62546c93d7c66439f0cd5b1/.agents/skills/test-t3-mobile). See the [MIT license](LICENSE).
 
-Local Studio carries these workflows from its T3 Code base.
+Local Studio carries these workflows from its [T3 Code base](https://github.com/pingdotgg/t3code).

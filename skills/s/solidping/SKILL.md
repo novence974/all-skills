@@ -3,7 +3,7 @@ name: solidping
 description: "Run SolidPing uptime monitoring through its hosted MCP server: list and diagnose checks, read results and incidents, create checks across 40+ types, and manage status pages."
 category: devops
 risk: critical
-source: "fclairamb/solidping-plugin/tree/main/skills/solidping-monitoring"
+source: "https://github.com/fclairamb/solidping-plugin/tree/main/skills/solidping-monitoring"
 source_repo: fclairamb/solidping-plugin
 source_type: official
 date_added: "2026-10-17"
@@ -11,11 +11,8 @@ author: fclairamb
 tags: [monitoring, uptime, mcp, incidents, status-page, devops]
 tools: [claude-code, codex, cursor, gemini]
 license: "MIT"
-license_source: "fclairamb/solidping-plugin/blob/main/LICENSE"
+license_source: "https://github.com/fclairamb/solidping-plugin/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SolidPing
 

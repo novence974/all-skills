@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [stac, geospatial, metadata, json-schema, validation, earth-observation]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/4ba381123502991af622adb53f2360773e85e1c4/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2668. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # STAC Catalog Validation
 
@@ -106,6 +103,6 @@ Expected result: Valid 1.1.0 items report 0 specification violations and 0 consi
 
 ## Sources and related skills
 
-- STAC Specification v1.1.0 (Items, Catalogs, Collections)
-- STAC Specification v1.0.0
-- Related skills: geospatial-python (CRS & raster alignment), noaa-radar-satellite-fetching (NOAA archive discovery), radar-satellite-analysis (remote-sensing interpretation), xarray-coordinate-alignment (coordinate alignment).
+- [STAC Specification v1.1.0 (Items, Catalogs, Collections)](https://github.com/radiantearth/stac-spec/tree/v1.1.0)
+- [STAC Specification v1.0.0](https://github.com/radiantearth/stac-spec/tree/v1.0.0)
+- Related skills: [geospatial-python](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geospatial-python/SKILL.md) (CRS & raster alignment), [noaa-radar-satellite-fetching](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/noaa-radar-satellite-fetching/SKILL.md) (NOAA archive discovery), [radar-satellite-analysis](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/radar-satellite-analysis/SKILL.md) (remote-sensing interpretation), [xarray-coordinate-alignment](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/xarray-coordinate-alignment/SKILL.md) (coordinate alignment).

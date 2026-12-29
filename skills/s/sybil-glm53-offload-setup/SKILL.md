@@ -1,19 +1,17 @@
 ---
-name: "sybil-glm53-offload-setup"
-description: "Select, verify and benchmark a GLM-5.3-Flash EXL3 offload mode on a single supported Linux NVIDIA host."
-category: "ai-ml"
-risk: "critical"
-source: "sybil-solutions/glm-flash-lite/tree/6fe077da79a4d6fc842cf9f50cb703e4409924ca/skills/glm53-offload-setup"
-source_repo: "sybil-solutions/glm-flash-lite"
-source_type: "community"
-license: "MIT"
-license_source: "sybil-solutions/glm-flash-lite/blob/6fe077da79a4d6fc842cf9f50cb703e4409924ca/LICENSE"
-author: "0xSero"
-date_added: "2026-11-19"
+name: sybil-glm53-offload-setup
+description: Select, verify and benchmark a GLM-5.3-Flash EXL3 offload mode on a single supported Linux NVIDIA host.
+license: MIT
+metadata:
+  aas-category: ai-ml
+  aas-risk: critical
+  aas-source: https://github.com/sybil-solutions/glm-flash-lite/tree/6fe077da79a4d6fc842cf9f50cb703e4409924ca/skills/glm53-offload-setup
+  aas-source-repo: sybil-solutions/glm-flash-lite
+  aas-source-type: community
+  aas-license-source: https://github.com/sybil-solutions/glm-flash-lite/blob/6fe077da79a4d6fc842cf9f50cb703e4409924ca/LICENSE
+  aas-author: 0xSero
+  aas-date-added: '2026-11-19'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Set Up GLM-5.3-Flash Offload
 
@@ -49,4 +47,4 @@ The panel path is a manifest for [part 1](reference/glm-5.3-flash-exl3-ref-panel
 
 Local adaptations include exclusive creation and readback verification in the disk probe. Historical measurement links point to the upstream revision.
 
-Adapted from the pinned skill tree. See the [MIT license](LICENSE).
+Adapted from the [pinned skill tree](https://github.com/sybil-solutions/glm-flash-lite/tree/6fe077da79a4d6fc842cf9f50cb703e4409924ca/skills/glm53-offload-setup). See the [MIT license](LICENSE).

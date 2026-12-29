@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Campaign sweep protocol (every speed number in this repo). From 0xSero/local-ai-recipe-kit tools/sweep.py.
+"""Campaign sweep protocol (every speed number in this repo). From github.com/0xSero/local-ai-recipe-kit tools/sweep.py.
 
   1. warm-up (512-token request, not recorded)
   2. PREFILL 8k -> 16k -> 32k -> 64k: REPS fresh random-token prompts each (unique ids, no radix hits), TTFT-based

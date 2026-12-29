@@ -8,7 +8,7 @@ Document the exact repository revision, workflow path, package/version or image 
 
 For dependency confusion, confirm actual resolution behavior in an owner-approved local fixture with synthetic packages; registry choices differ by ecosystem, configuration, scopes and lockfiles. A missing public package does not establish ownership or registerability. Defensive registration itself needs owner authorization and compliance with registry terms; do not generate/publish attack packages.
 
-For workflows, trace untrusted data to executable sinks and inspect permissions, secrets, runner isolation and checkout trust. Use harmless markers in isolated fixtures rather than exfiltration. Read GitHub's official security guidance and [npm registry configuration](https://docs.npmjs.com/cli/v11/configuring-npm/npmrc/).
+For workflows, trace untrusted data to executable sinks and inspect permissions, secrets, runner isolation and checkout trust. Use harmless markers in isolated fixtures rather than exfiltration. Read [GitHub's official security guidance](https://docs.github.com/en/actions/reference/security/secure-use) and [npm registry configuration](https://docs.npmjs.com/cli/v11/configuring-npm/npmrc/).
 
 For images/logs, preserve evidence under restricted access, bound archive extraction and scan without executing content or validating discovered credentials. SBOM version matches require reachability/configuration review; they do not prove exploitation. Internal infrastructure remains out of an external-only scope even if a public artifact names it.
 
@@ -48,16 +48,16 @@ The imported list groups both malicious supply-chain compromises and vulnerabili
 
 ### 5. ua-parser-js npm hijack (Oct 2021)
 
-- advisories/GHSA-pjwm-rvh2-c87w
+- https://github.com/advisories/GHSA-pjwm-rvh2-c87w
 - https://www.cisa.gov/news-events/alerts/2021/10/22/malware-discovered-popular-npm-package-ua-parser-js
-- faisalman/ua-parser-js/issues/536
+- https://github.com/faisalman/ua-parser-js/issues/536
 - https://snyk.io/blog/npm-security-malicious-code-found-in-npm-package-ua-parser-js/
 
 ### 6. event-stream npm package (Nov 2018)
 
-- advisories/GHSA-mh6f-8j2x-4483
+- https://github.com/advisories/GHSA-mh6f-8j2x-4483
 - https://github.blog/2018-11-26-npm-package-event-stream/
-- dominictarr/event-stream/issues/116
+- https://github.com/dominictarr/event-stream/issues/116
 - https://snyk.io/blog/a-post-mortem-of-the-malicious-event-stream-backdoor/
 
 ### 7. PHP Git server compromise (March 2021)
@@ -99,7 +99,7 @@ The imported list groups both malicious supply-chain compromises and vulnerabili
 - https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094
 - https://www.openwall.com/lists/oss-security/2024/03/29/4
 - https://research.swtch.com/xz-timeline
-- thesamesam/223949d5a074ebc3dce9ee78baad9e27
+- https://gist.github.com/thesamesam/223949d5a074ebc3dce9ee78baad9e27
 
 ## Deliverable example
 

@@ -1,5 +1,0 @@
-name: "survey_analyzer"
-title: "Survey Analyzer"
-description: "Analyse survey CSV exports (completion, Wilson intervals, segment cross-tabs, open-text themes) and vet questionnaires Use when this method fits the requested task."
-category: "data-analytics"
-include_in_prompt: false

@@ -11,12 +11,9 @@ tags: [sme, accounting, audit, finance, database, csv, notion, sql, filing]
 tools: []
 source_repo: WHOISABHISHEKADHIKARI/sme-ops-system-builder
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/1bd58ddfe21f8a2f716146e23c5f02e7172561a9/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1bd58ddfe21f8a2f716146e23c5f02e7172561a9/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1697. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Source Document & Filing
 
@@ -364,7 +361,7 @@ Our accountant keeps asking for supporting documents and nobody can find them.
 
 - @accounting-audit-system-builder - routes to this skill and the other accounting modules.
 - @purchase-accounting - the purchase entries these documents support.
-- sales-accounting - the sales entries these documents support.
+- [sales-accounting](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sales-accounting/SKILL.md) - the sales entries these documents support.
 - @payment-accounting - the payment entries these documents support.
 - @audit-preparation - reads this register to answer evidence requests.
 

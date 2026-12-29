@@ -5,12 +5,9 @@ risk: safe
 source: hqhq1025/skill-optimizer (MIT)
 date_added: "2026-04-11"
 license: MIT
-license_source: "hqhq1025/skill-optimizer/blob/b9ffd1513e84136b72e2b6f041dc1ebfd9e23a84/LICENSE"
+license_source: "https://github.com/hqhq1025/skill-optimizer/blob/b9ffd1513e84136b72e2b6f041dc1ebfd9e23a84/LICENSE"
 license_attribution: "Adapted from hqhq1025/skill-optimizer for AAS. See LICENSE for the upstream notice."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use This Skill
 

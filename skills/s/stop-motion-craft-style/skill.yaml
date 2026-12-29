@@ -1,5 +1,0 @@
-name: stop-motion-craft-style
-description: "Stop-motion and craft aesthetics for Blender including claymation, paper craft, and handmade physical-material cues."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

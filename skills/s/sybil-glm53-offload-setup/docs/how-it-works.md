@@ -241,7 +241,7 @@ The hardware floors in the third row are PCIe at 25 GB/s, the CPU at 98 GB/s, VR
 expert.
 
 Full analysis: `docs/latency-glm53-c1.md` and `docs/utilization-glm53-s3b*.md` in
-moetier.
+[moetier](https://github.com/sybil-solutions/moetier).
 
 ## Sizing: what is derived from the cap and from VRAM
 

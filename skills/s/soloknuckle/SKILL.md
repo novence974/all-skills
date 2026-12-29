@@ -10,9 +10,6 @@ author: z99wE
 tags: [security, secrets, pre-commit, mcp, devsecops, static-analysis]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Soloknuckle
 
 ## Overview
@@ -76,7 +73,7 @@ This skill is read-oriented when running `check`. It reads local repository file
 
 ## Sources and related skills
 
-- Project: z99wE/soloknuckle
+- Project: https://github.com/z99wE/soloknuckle
 - npm: https://www.npmjs.com/package/soloknuckle
 - Official MCP Registry: `io.github.z99wE/soloknuckle`
 - Related skills: security-audit, secure-code-guardian, pre-commit workflow skills

@@ -3,7 +3,7 @@ name: smart-voice
 description: "Use for replies the user will hear through text-to-speech: brief, no filler, one-word confirmations, words spelled so they're pronounced right, and silence while the user thinks aloud."
 category: productivity
 risk: none
-source: "andrew-hanzhou-li/claude-smart-voice/blob/3eac1111adf6d7269e0133898b811e4bd99c660f/skills/smart-voice/SKILL.md"
+source: "https://github.com/andrew-hanzhou-li/claude-smart-voice/blob/3eac1111adf6d7269e0133898b811e4bd99c660f/skills/smart-voice/SKILL.md"
 source_repo: andrew-hanzhou-li/claude-smart-voice
 source_type: community
 date_added: "2026-12-20"
@@ -11,12 +11,9 @@ author: andrew-hanzhou-li
 tags: [voice, text-to-speech, spoken-replies, pronunciation, studying, accessibility]
 tools: [claude, codex, cursor, gemini]
 license: MIT
-license_source: "andrew-hanzhou-li/claude-smart-voice/blob/3eac1111adf6d7269e0133898b811e4bd99c660f/LICENSE"
+license_source: "https://github.com/andrew-hanzhou-li/claude-smart-voice/blob/3eac1111adf6d7269e0133898b811e4bd99c660f/LICENSE"
 upstream_revision: 3eac1111adf6d7269e0133898b811e4bd99c660f
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Smart Voice
 
@@ -218,7 +215,7 @@ You: "Start with the first and second laws and entropy changes. Those three show
 
 - The skill has no audio of its own. The app or hook that reads the reply decides the voice, the speed and when it stops for an interruption.
 - Silence works by replying with a single "…", because the agent can't send an empty reply. Check that your text-to-speech engine doesn't voice it.
-- In a December 20, 2026 test, voice calls in the Claude app didn't load skills. For those calls, paste the preferences text into the app's Instructions box instead.
+- In a December 20, 2026 test, voice calls in the Claude app didn't load skills. For those calls, paste the [preferences text](https://github.com/andrew-hanzhou-li/claude-smart-voice/blob/3eac1111adf6d7269e0133898b811e4bd99c660f/preferences.txt) into the app's Instructions box instead.
 - Pronunciation still depends on the voice. If a word comes out wrong, the user can say so and the agent spells it phonetically.
 
 ## Safety and side effects
@@ -227,5 +224,5 @@ This skill is text instructions only. It runs no commands, makes no network requ
 
 ## Sources and related skills
 
-- Upstream: andrew-hanzhou-li/claude-smart-voice, MIT, by the same author as this contribution.
+- Upstream: [andrew-hanzhou-li/claude-smart-voice](https://github.com/andrew-hanzhou-li/claude-smart-voice/blob/3eac1111adf6d7269e0133898b811e4bd99c660f/skills/smart-voice/SKILL.md), MIT, by the same author as this contribution.
 - Related: `pronounce-word` speaks a single term aloud, and `voice-agents` covers building voice products.

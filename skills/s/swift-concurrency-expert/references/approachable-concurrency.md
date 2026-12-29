@@ -60,8 +60,8 @@ For SwiftPM, inspect Package.swift swiftSettings for the same flags.
 
 ## Primary language references
 
-- swiftlang/swift-evolution/blob/main/proposals/0461-async-function-isolation.md
-- swiftlang/swift-evolution/blob/main/proposals/0470-isolated-conformances.md
+- https://github.com/swiftlang/swift-evolution/blob/main/proposals/0461-async-function-isolation.md
+- https://github.com/swiftlang/swift-evolution/blob/main/proposals/0470-isolated-conformances.md
 
 Caller isolation and main-actor default are separate opt-in settings; inspect
 NonisolatedNonsendingByDefault/default-isolation settings rather than inferring
