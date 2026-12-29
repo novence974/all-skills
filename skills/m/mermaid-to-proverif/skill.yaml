@@ -1,0 +1,5 @@
+name: "mermaid-to-proverif"
+title: "Mermaid to ProVerif"
+description: "Translate protocol diagrams (Mermaid) into ProVerif models for verification."
+category: "Development"
+include_in_prompt: false

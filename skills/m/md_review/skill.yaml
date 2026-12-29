@@ -1,0 +1,5 @@
+name: "md_review"
+title: "Md Review"
+description: "Pre-publication quality gate for authored Markdown: heading structure, frontmatter, on-disk link resolution, readability, accessibility, terminology. Reads a Markdown file and reports findings with a fix each; exits 1 on blocking findings Use when this method fits the requested task."
+category: "markdown-html"
+include_in_prompt: false

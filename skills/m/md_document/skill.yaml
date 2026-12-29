@@ -1,0 +1,5 @@
+name: "md_document"
+title: "Md Document"
+description: "Convert authored markdown into a polished self-contained HTML document with a table of contents, numbered figures and tables, cross-references, footnotes, and print-ready CSS Use when this method fits the requested task."
+category: "markdown-html"
+include_in_prompt: false

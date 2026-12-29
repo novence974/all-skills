@@ -1,0 +1,5 @@
+name: "marketing_context"
+title: "Marketing Context"
+description: "Create and maintain the foundational context doc (positioning, ICP, competitive landscape, brand voice, customer language) that other marketing skills read first Use when this method fits the requested task."
+category: "marketing"
+include_in_prompt: false

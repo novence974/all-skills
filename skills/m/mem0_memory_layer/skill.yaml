@@ -1,0 +1,5 @@
+name: "mem0_memory_layer"
+title: "Mem0 Memory Layer"
+description: "Design multi-level user, session and agent memory with Mem0 for persistent context across sessions. Use when this specific workflow fits the requested task."
+category: "AI"
+include_in_prompt: false

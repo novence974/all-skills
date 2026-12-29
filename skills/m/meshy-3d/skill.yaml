@@ -1,0 +1,5 @@
+name: meshy-3d
+description: "Use when generating a Blender asset from a prompt or images with Meshy, or retexturing an existing model. Invoke for Meshy, text-to-3D, image-to-3D, multi-image-to-3D, and Meshy retexture."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

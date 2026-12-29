@@ -1,0 +1,5 @@
+name: "marketplace_advisor"
+title: "Marketplace Advisor"
+description: "Strategic advisory for two-sided marketplace founders on chicken-and-egg, take rates, liquidity, and network effects Use when this method fits the requested task."
+category: "vertical-advisors"
+include_in_prompt: false

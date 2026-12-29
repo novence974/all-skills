@@ -1,0 +1,5 @@
+name: "md_slides"
+title: "Md Slides"
+description: "Converts markdown into a self-contained HTML slide deck, lints slides for density (words, bullets, tables, code, image alt text) and builds a timed runsheet from speaker notes Use when this method fits the requested task."
+category: "markdown-html"
+include_in_prompt: false

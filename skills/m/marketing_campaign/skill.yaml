@@ -1,0 +1,5 @@
+name: "marketing_campaign"
+title: "Marketing Campaign Strategy"
+description: "Data-driven marketing campaign planning, audience segmentation, content calendars, and conversion funnels. Use when this method fits the requested task."
+category: "Business"
+include_in_prompt: false

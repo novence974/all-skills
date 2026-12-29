@@ -1,0 +1,5 @@
+name: mascot-puppet-horror
+description: "Mascot and puppet horror art direction for Blender with cheerful brand characters made wrong, felt/foam materials, and uncanny performance."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT
