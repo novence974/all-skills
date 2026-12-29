@@ -1,0 +1,5 @@
+name: "honest_agent_feedback_rules"
+title: "Honest Agent Feedback Rules"
+description: "Add honest-feedback rules to AI coding agents' instruction files: no false completion claims, evidence before done, admit uncertainty. Use when configuring agent instruction files."
+category: "Agents"
+include_in_prompt: false
