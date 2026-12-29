@@ -1,0 +1,7 @@
+name: "unslop-heydamir"
+title: "Unslop (heydamir)"
+description: "Turns vibecoded, AI-looking UI into a designed interface with its own character: audit AI tells, set a direction from the product, then fix spacing, color, icons, copy, type, layout, details, visuals and motion. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated."
+category: "Design / UI"
+include_in_prompt: false
+source: "heydamir/unslop/tree/7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
+license: "CC-BY-4.0"

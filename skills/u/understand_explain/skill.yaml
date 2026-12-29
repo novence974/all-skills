@@ -1,0 +1,5 @@
+name: "understand_explain"
+title: "Codebase Knowledge-Graph Deep Explainer"
+description: "Produces structured deep-dive explanations of files, functions, and modules mapped through dependency, call-chain, and architectural knowledge graphs. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false
