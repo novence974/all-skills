@@ -1,0 +1,5 @@
+name: "test_scenarios"
+title: "Test Scenarios"
+description: "Audits a hand-written QA scenario list (JSON) for coverage gaps across happy, edge, error, empty, concurrent, accessibility and security paths Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "talent_acquisition"
+title: "Talent Acquisition"
+description: "Audits job descriptions for exclusionary wording, jargon and inflated requirements, computes hiring-funnel conversion from an ATS CSV export, and generates weighted interview scorecards Use when this method fits the requested task."
+category: "hr-operations"
+include_in_prompt: false

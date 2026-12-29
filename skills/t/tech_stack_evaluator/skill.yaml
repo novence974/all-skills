@@ -1,0 +1,5 @@
+name: "tech_stack_evaluator"
+title: "Tech Stack Evaluator"
+description: "Evaluate and compare technology stacks with TCO analysis, security assessment, and ecosystem health scoring from figures you supply (nothing is fetched) Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

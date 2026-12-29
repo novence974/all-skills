@@ -1,0 +1,5 @@
+name: "taste_skill"
+title: "Anti-Slop Frontend Taste & Art Direction"
+description: "Equips coding agents with disciplined editorial art direction, visual pacing, quiet micro-interactions, and browser finish checks to eliminate generic AI templates. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "testing-handbook-generator"
+title: "Testing Handbook Generator"
+description: "Generate a project testing handbook: fuzzers, static analysis, sanitizers, coverage plan."
+category: "Development"
+include_in_prompt: false
