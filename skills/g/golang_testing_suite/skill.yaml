@@ -1,0 +1,5 @@
+name: "golang_testing_suite"
+title: "Go Testing & Benchmarking Suite"
+description: "Idiomatic Go testing conventions: table-driven tests, subtests, race detector, and memory benchmarks. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

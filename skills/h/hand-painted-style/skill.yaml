@@ -1,0 +1,5 @@
+name: hand-painted-style
+description: "Hand-painted texture art direction for Blender with brushwork albedo, soft value transitions, and stylized PBR restraint."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

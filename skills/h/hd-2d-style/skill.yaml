@@ -1,0 +1,5 @@
+name: hd-2d-style
+description: "HD-2D art direction combining pixel characters/sprites with 3D environments, depth of field, and theatrical lighting."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

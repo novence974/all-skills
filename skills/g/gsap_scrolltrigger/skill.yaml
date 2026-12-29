@@ -1,0 +1,5 @@
+name: "gsap_scrolltrigger"
+title: "GSAP ScrollTrigger"
+description: "Build scroll-linked animation and pinning with GSAP ScrollTrigger. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

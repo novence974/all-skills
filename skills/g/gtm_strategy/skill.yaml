@@ -1,0 +1,5 @@
+name: "gtm_strategy"
+title: "Gtm Strategy"
+description: "Builds and audits a go-to-market plan: beachhead, motion matched to ACV, funded channels, tested messaging, owned metrics and a T-90 launch sequence Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

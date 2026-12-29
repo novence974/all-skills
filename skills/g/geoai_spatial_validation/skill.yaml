@@ -1,0 +1,5 @@
+name: "geoai_spatial_validation"
+title: "GeoAI Spatial Validation"
+description: "Apply geospatial AI checks: CRS handling, leakage and validity before claims. Use when this specific workflow fits the requested task."
+category: "Data"
+include_in_prompt: false

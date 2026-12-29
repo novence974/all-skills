@@ -1,0 +1,5 @@
+name: "gsap_core_animation"
+title: "GSAP Core Animation"
+description: "Create purposeful web animation with GSAP core: to, from, fromTo, easing, duration and stagger. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

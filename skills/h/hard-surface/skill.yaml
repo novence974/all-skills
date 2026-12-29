@@ -1,0 +1,5 @@
+name: hard-surface
+description: "AAA hard surface modeling for sci-fi, industrial, military, vehicles, weapons, robotics, and mechanical props. Use for boolean/bevel workflows, panel lines, greebles, chamfers, and manufacturing-accur"
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

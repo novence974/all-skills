@@ -1,0 +1,5 @@
+name: "git_guardrails_claude_code"
+title: "Git Guardrails for Claude Code"
+description: "Safety rules and branch protections to prevent autonomous AI agents from making destructive commits. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

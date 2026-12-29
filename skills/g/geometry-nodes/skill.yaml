@@ -1,0 +1,5 @@
+name: geometry-nodes
+description: "Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups. Use for procedural asset generation and instancing pipelines via MCP."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

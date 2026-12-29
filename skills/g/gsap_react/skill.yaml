@@ -1,0 +1,5 @@
+name: "gsap_react"
+title: "GSAP React Integration"
+description: "Integrate GSAP in React with useGSAP hooks and SSR-safe patterns. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

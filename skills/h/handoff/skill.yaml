@@ -1,0 +1,5 @@
+name: "handoff"
+title: "Handoff"
+description: "Package in-progress work into a self-contained context doc or a background agent's prompt, and check the doc is ready (sections present, no placeholders or secrets) Use when this method fits the requested task."
+category: "workflow"
+include_in_prompt: false

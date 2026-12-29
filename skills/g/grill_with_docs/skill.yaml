@@ -1,0 +1,5 @@
+name: "grill_with_docs"
+title: "Documentation Stress-Testing"
+description: "Challenge proposed architectures and pull requests against official upstream library documentation. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

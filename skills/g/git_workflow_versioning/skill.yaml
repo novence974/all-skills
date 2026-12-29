@@ -1,0 +1,5 @@
+name: "git_workflow_versioning"
+title: "Git Workflow & Semantic Versioning"
+description: "Standardized branching models, Conventional Commits, automated changelogs, and SemVer versioning. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

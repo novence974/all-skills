@@ -1,0 +1,5 @@
+name: "graph-evolution"
+title: "Code Graph Evolution"
+description: "Track how a codebase's structure/graph changes across versions."
+category: "Development"
+include_in_prompt: false
