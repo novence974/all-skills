@@ -1,0 +1,5 @@
+name: "kaggle_competition_workflow"
+title: "Kaggle Competition Workflow"
+description: "Run Kaggle competition reports, dataset downloads and submissions reproducibly. Use when this specific workflow fits the requested task."
+category: "AI"
+include_in_prompt: false

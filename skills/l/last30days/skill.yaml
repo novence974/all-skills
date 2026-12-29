@@ -1,0 +1,5 @@
+name: "last30days"
+title: "Last 30 Days Community & Trend Research"
+description: "Researches real-world developer sentiment and emerging updates from the past 30 days across Reddit, X, Hacker News, and web sources. Use when this method fits the requested task."
+category: "Learning and customization"
+include_in_prompt: false

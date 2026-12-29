@@ -1,0 +1,5 @@
+name: "kubernetes_operator"
+title: "Kubernetes Operator"
+description: "Design, scaffold and audit Kubernetes operators: validates CRD YAML, statically audits Go controllers for reconciliation anti-patterns, and scaffolds a controller-runtime project Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

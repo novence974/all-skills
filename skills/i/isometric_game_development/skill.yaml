@@ -1,0 +1,5 @@
+name: "isometric_game_development"
+title: "Isometric Game Development"
+description: "Build isometric games: art pipeline, terrain, sprites, renderer and pathfinding. Use when this specific workflow fits the requested task."
+category: "Games"
+include_in_prompt: false

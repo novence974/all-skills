@@ -1,0 +1,5 @@
+name: "internal_narrative"
+title: "Internal Narrative"
+description: "Build and maintain one coherent company story across employees, investors, customers, candidates, and partners Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

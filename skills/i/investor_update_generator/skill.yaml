@@ -1,0 +1,5 @@
+name: "investor_update_generator"
+title: "Investor Update Generator"
+description: "Check a draft monthly investor update for missing sections, thin metrics, no runway figure, empty lowlights, vague asks and unfilled placeholders, quoting each problem with a fix Use when this method fits the requested task."
+category: "personal-productivity"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "jira_expert"
+title: "Jira Expert"
+description: "Configures Jira projects, workflows, boards, JQL, automation and dashboards, and audits board, issue and workflow exports Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

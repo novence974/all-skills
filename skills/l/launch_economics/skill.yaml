@@ -1,0 +1,5 @@
+name: "launch_economics"
+title: "Launch Economics"
+description: "Pre-launch unit economics, year-one cash model and a computed go/not-yet verdict for a new business that has not opened Use when this method fits the requested task."
+category: "finance"
+include_in_prompt: false

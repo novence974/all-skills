@@ -1,0 +1,5 @@
+name: "interview_synthesis"
+title: "Interview Synthesis"
+description: "Turns customer interview notes into evidenced themes, an opportunity tree, evidence-gap findings and follow-up questions Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false
