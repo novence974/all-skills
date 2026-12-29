@@ -1,0 +1,5 @@
+name: "i18n_sync_manager"
+title: "i18n Localization Sync Manager"
+description: "Automated extraction, synchronization, and translation key validation across multi-language JSON files. Use when this method fits the requested task."
+category: "Communication"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "ideal_customer_profile"
+title: "Ideal Customer Profile"
+description: "Defines which accounts to sell to across eight dimensions with explicit exclusions, audits the definition for gaps, and scores real accounts 0-3 per criterion into strong / workable / marginal / disqualify bands Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

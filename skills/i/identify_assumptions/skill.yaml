@@ -1,0 +1,5 @@
+name: "identify_assumptions"
+title: "Identify Assumptions"
+description: "Scores a JSON list of product assumptions by impact against confidence, flags unevidenced \"high confidence\" claims and picks the few to test first Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false
