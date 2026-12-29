@@ -1,5 +1,5 @@
 ---
-name: marketing-context
+name: marketing_context
 description: >
   Create and maintain the foundational context doc (positioning, ICP,
   competitive landscape, brand voice, customer language) that other marketing

@@ -1,5 +1,5 @@
 ---
-name: signup-flow-cro
+name: signup_flow_cro
 description: >
   Audit and improve signup and registration flows: SSO strategy, field reduction,
   multi-step design, credit-card-required decision, post-submit and mobile patterns.

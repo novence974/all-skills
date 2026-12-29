@@ -1,5 +1,5 @@
 ---
-name: tech-contract-negotiation
+name: tech_contract_negotiation
 description: >
   Classifies a technology contract draft clause by clause as provider-favorable, balanced or
   client-favorable (quoting each term with an opening ask) and scores deal complexity into a tier.

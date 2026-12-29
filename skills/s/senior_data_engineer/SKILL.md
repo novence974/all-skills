@@ -1,5 +1,5 @@
 ---
-name: senior-data-engineer
+name: senior_data_engineer
 description: >
   Data engineering for batch and streaming pipelines with Airflow, dbt, Spark, and Kafka: validates
   CSV/JSON data against a schema or contract, reviews SQL and Spark job metrics, and generates and

@@ -1,5 +1,5 @@
 ---
-name: mcp-builder
+name: mcp_builder
 description: Create MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. The quality of an MCP server is measured by how well it enables LLMs to accomplish real-world tasks.
 license: Apache-2.0
 metadata:

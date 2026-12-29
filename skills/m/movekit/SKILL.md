@@ -120,3 +120,10 @@ Expected result:
 - Keyless MoveKit MCP server: https://github.com/movekit-dev/mcp-server (`https://movekit.com/mcp/catalog`)
 - Open exercise metadata dataset (CC BY 4.0): https://github.com/movekit-dev/exercise-database
 - Related skills in this catalog: `fitness-analyzer` (personal workout log analysis, not app media integration), `health-wellness` (workplace wellbeing register), `videodb` (general video indexing/editing).
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/import.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.
+- `scripts/import.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

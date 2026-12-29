@@ -1,5 +1,5 @@
 ---
-name: pricing-prd
+name: pricing_prd
 description: >
   Write the PRD for a pricing change: model and packaging, experiment design,
   grandfathering, communication and rollback thresholds. Use when turning a

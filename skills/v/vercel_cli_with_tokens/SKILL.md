@@ -1,5 +1,5 @@
 ---
-name: vercel-cli-with-tokens
+name: vercel_cli_with_tokens
 description: "Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login — e.g. \"deploy to vercel\", \"set up vercel\", \"add environment variables to vercel\"."
 risk: safe
 source: "https://github.com/vercel-labs/agent-skills"

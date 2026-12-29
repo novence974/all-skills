@@ -404,3 +404,9 @@ The phase exits already cover most of this; the orchestrator-visible end-state i
 - Every primary finding (no `merged_into`) has `fp_verdict` + `fp_rationale`; every survivor (`TRUE_POSITIVE`/`LIKELY_TP`) also has `severity`, `attack_vector`, `exploitability`, `severity_rationale`.
 - `REPORT.md` exists, severity-filtered per `severity_filter` (Phase 8b safety net guarantees this even when the fp-judge fails to write it).
 - `REPORT.sarif` exists (Phase 8b safety net guarantees this).
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/build_run_plan.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

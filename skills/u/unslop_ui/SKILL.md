@@ -1,5 +1,5 @@
 ---
-name: unslop-ui
+name: unslop_ui
 description: "Audit and redesign AI-generated interfaces with product-specific visual direction, structured design passes, and optional snapshots or story video."
 risk: critical
 source: community

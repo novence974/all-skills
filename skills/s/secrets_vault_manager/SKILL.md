@@ -1,5 +1,5 @@
 ---
-name: secrets-vault-manager
+name: secrets_vault_manager
 description: >
   Generates HashiCorp Vault configs, plans secret rotation from an inventory, and flags
   suspicious access in Vault audit logs. Use when setting up Vault, scheduling rotation,

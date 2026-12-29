@@ -1,5 +1,5 @@
 ---
-name: product-analytics
+name: product_analytics
 description: >
   Product analytics checks for metric trees, event taxonomies and retention
   cohorts. Use when reviewing a North Star and its input metrics, auditing an

@@ -1,5 +1,5 @@
 ---
-name: swift
+name: super-code-swift
 description: "Language-specific super-code guidelines for swift."
 risk: safe
 source: community

@@ -250,3 +250,9 @@ It adds a few minutes, so make it only when the user wants it.
 The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
 
 - `references/refs/story-dashboard-frames.webp` — binary/example asset not bundled in this catalog entry.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `references/refs/story-dashboard-frames.webp`: binary or sample asset from upstream, not bundled; supply your own file at this path when the skill asks for it.

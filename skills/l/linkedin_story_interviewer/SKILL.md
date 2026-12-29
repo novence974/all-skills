@@ -1,5 +1,5 @@
 ---
-name: linkedin-story-interviewer
+name: linkedin_story_interviewer
 description: >
   Interviews a person to surface what they actually have to say, and keeps the
   answers in a local story bank file that later LinkedIn drafts draw on. Use

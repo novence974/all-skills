@@ -1,5 +1,5 @@
 ---
-name: monorepo-navigator
+name: monorepo_navigator
 description: >
   Inspect a monorepo's workspace: dependency graph with cycle detection, version drift between
   packages, and which packages a set of changed files affects. Also covers Turborepo, Nx, pnpm

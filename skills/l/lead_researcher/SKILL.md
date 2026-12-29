@@ -1,5 +1,5 @@
 ---
-name: lead-researcher
+name: lead_researcher
 description: >
   Scores a leads CSV against an ICP JSON file, tiers each lead (A/B/C,
   unscored, disqualified), reports missing data and drafts an opener from the

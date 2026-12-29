@@ -1,5 +1,5 @@
 ---
-name: session-retro
+name: session_retro
 description: >
   Review a coding-agent session and turn its failures and waste into ranked fixes to
   the agent's environment. Use when a session went slow or wrong, after a messy

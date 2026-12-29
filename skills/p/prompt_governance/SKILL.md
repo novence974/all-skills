@@ -1,5 +1,5 @@
 ---
-name: prompt-governance
+name: prompt_governance
 description: >
   Audits a prompt file for injection, bias, safety and quality patterns and keeps approved prompts
   in a versioned local catalog. Use when the user asks to audit prompts for safety, check prompts

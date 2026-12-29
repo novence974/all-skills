@@ -1,5 +1,5 @@
 ---
-name: people-analytics
+name: people_analytics
 description: >
   People analytics for HR data: rank flight-risk employees with a rule-based
   heuristic, analyze engagement surveys (category scores, drivers, segments,

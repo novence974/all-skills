@@ -208,3 +208,9 @@ See `/references/query_syntax.md` for comprehensive syntax documentation.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 The `uniprot_client.py` helper and the four `references/` files listed above are not bundled; they are prerequisites, not provided functionality. Independent REST examples can proceed using the official API documentation. Encode queries through HTTP client parameter support, set timeouts and pagination/result caps, and record accession, release/version, reviewed/unreviewed status and retrieval date. Sequence annotations are evidence with provenance, not clinical diagnoses or experimentally verified function in every case.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/uniprot_client.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

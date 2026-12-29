@@ -1,5 +1,5 @@
 ---
-name: md-slides
+name: md_slides
 description: >
   Converts markdown into a self-contained HTML slide deck, lints slides for
   density (words, bullets, tables, code, image alt text) and builds a timed

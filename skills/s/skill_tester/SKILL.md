@@ -1,5 +1,5 @@
 ---
-name: skill-tester
+name: skill_tester
 description: >
   Validate and score Claude Code skill packages for quality, completeness, and best-practice
   compliance. Tests Python scripts, checks YAML frontmatter, and generates reports. Use when

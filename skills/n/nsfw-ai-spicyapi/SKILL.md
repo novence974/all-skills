@@ -116,3 +116,9 @@ python3 scripts/spicy.py generate alibaba/wan-2.2-spicy/image-to-video \
 - `SPICY_API_KEY` is read from the environment only. Never echo it, write it to files or include it in logs.
 - Every paid action is gated by an explicit user confirmation (`--yes`) or a user-set `--max-cost` budget.
 - Content rules follow the SpicyAPI [Content Policy](https://spicyapi.ai/legal/content-policy): adults only, no real people without consent, no undressing real photos.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/spicy.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

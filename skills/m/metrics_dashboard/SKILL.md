@@ -1,5 +1,5 @@
 ---
-name: metrics-dashboard
+name: metrics_dashboard
 description: >
   Designs a product metrics dashboard in four layers (North Star, inputs, guardrails,
   operational) with owners, comparisons and cadence, and audits the spec. Use when

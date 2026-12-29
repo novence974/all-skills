@@ -420,7 +420,7 @@ uv run "<resolved-atom-analyzer-path>" rule.yar  # check string quality
 "<resolved-review-path>" rule.yar                # all four checks, one JSON result
 ```
 
-See [README.md](../../README.md#scripts) for detailed script documentation.
+See [README.md](references/README.md#scripts) for detailed script documentation.
 
 ## Further Reading
 

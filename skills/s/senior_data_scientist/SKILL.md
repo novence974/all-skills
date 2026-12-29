@@ -1,5 +1,5 @@
 ---
-name: senior-data-scientist
+name: senior_data_scientist
 description: >
   Experiment sizing, feature profiling with leakage checks, and model evaluation from saved
   predictions, plus causal-inference workflows. Use when sizing an A/B test, checking a CSV for

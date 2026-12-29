@@ -1,5 +1,5 @@
 ---
-name: x-twitter-growth
+name: x_twitter_growth
 description: >
   Audits an exported X/Twitter analytics CSV against your own median, turns a long-form draft
   into a checked thread, and flags follower and engagement drops period over period. Use when

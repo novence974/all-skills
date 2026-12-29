@@ -1,5 +1,5 @@
 ---
-name: skill-creator
+name: skill_creator
 description: Create and review reusable skill drafts with bundled Python scaffolding, basic frontmatter validation and ZIP packaging helpers. Use for skill authoring and packaging; verify target-host requirements separately.
 license: MIT
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: product-manager-toolkit
+name: product_manager_toolkit
 description: >
   Product manager toolkit: RICE-scores a feature CSV and flags inputs that make
   the ranking untrustworthy (100% confidence with no evidence, effort 0, impact

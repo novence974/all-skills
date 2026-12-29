@@ -1,5 +1,5 @@
 ---
-name: supabase-postgres-best-practices
+name: supabase_postgres_best_practices
 description: "Use the Supabase agent-skills reference files for Postgres query plans, indexes, connection pooling and row-level security reviews."
 risk: critical
 source: https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices

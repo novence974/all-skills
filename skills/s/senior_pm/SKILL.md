@@ -1,5 +1,5 @@
 ---
-name: senior-pm
+name: senior_pm
 description: >
   Scores portfolio health, risk exposure and resource capacity from a project JSON
   and frames board-ready status reports. Use when running a portfolio review,

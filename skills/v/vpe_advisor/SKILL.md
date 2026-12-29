@@ -1,5 +1,5 @@
 ---
-name: vpe-advisor
+name: vpe_advisor
 description: >
   VP of Engineering advisor with three offline tools: score engineering org
   health from your own state file, classify teams by DORA band, and project

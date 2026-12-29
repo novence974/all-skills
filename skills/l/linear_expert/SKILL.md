@@ -1,5 +1,5 @@
 ---
-name: linear-expert
+name: linear_expert
 description: >
   Administers Linear teams, cycles, projects and triage, and writes GraphQL
   API calls. Use when setting up or fixing a Linear workspace, scripting bulk

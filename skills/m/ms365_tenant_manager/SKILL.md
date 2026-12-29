@@ -1,5 +1,5 @@
 ---
-name: ms365-tenant-manager
+name: ms365_tenant_manager
 description: >
   Generates reviewed PowerShell for Microsoft 365 admin: tenant setup and DNS, bulk
   provisioning, offboarding, Conditional Access and security audits. Use when setting up,

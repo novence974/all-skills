@@ -1,5 +1,5 @@
 ---
-name: regulatory-affairs-head
+name: regulatory_affairs_head
 description: >
   Senior Regulatory Affairs Manager for HealthTech and MedTech. Use when planning
   regulatory strategy, FDA 510(k)/PMA/De Novo submissions, EU MDR CE marking, global
@@ -373,10 +373,10 @@ Targets below are internal heuristics, not regulatory requirements.
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [mdr-745-specialist](../mdr-745-specialist/) | Detailed EU MDR technical requirements |
-| [fda-consultant-specialist](../fda-consultant-specialist/) | FDA submission deep expertise |
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS for regulatory compliance |
-| [risk-management-specialist](../risk-management-specialist/) | ISO 14971 risk management |
+| [mdr-745-specialist) | Detailed EU MDR technical requirements |
+| [fda-consultant-specialist) | FDA submission deep expertise |
+| [quality-manager-qms-iso13485) | QMS for regulatory compliance |
+| [risk-management-specialist) | ISO 14971 risk management |
 
 ---
 
@@ -432,11 +432,11 @@ Targets below are internal heuristics, not regulatory requirements.
 
 | Skill | Integration |
 |-------|------------|
-| [mdr-745-specialist](../mdr-745-specialist/) | Detailed EU MDR technical requirements, GSPR checklists, Annex VIII classification rules, and EUDAMED registration |
-| [fda-consultant-specialist](../fda-consultant-specialist/) | FDA submission deep expertise including QMSR alignment, HIPAA, cybersecurity guidance, and 510(k)/PMA specifics |
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS certification is a prerequisite for MDR conformity assessment and supports FDA QMSR compliance |
-| [risk-management-specialist](../risk-management-specialist/) | ISO 14971 risk management file is required for both FDA submissions and EU MDR Technical Documentation |
-| [quality-manager-qmr](../quality-manager-qmr/) | Regulatory changes affecting the QMS are management review inputs; QMR coordinates compliance across jurisdictions |
+| [mdr-745-specialist) | Detailed EU MDR technical requirements, GSPR checklists, Annex VIII classification rules, and EUDAMED registration |
+| [fda-consultant-specialist) | FDA submission deep expertise including QMSR alignment, HIPAA, cybersecurity guidance, and 510(k)/PMA specifics |
+| [quality-manager-qms-iso13485) | QMS certification is a prerequisite for MDR conformity assessment and supports FDA QMSR compliance |
+| [risk-management-specialist) | ISO 14971 risk management file is required for both FDA submissions and EU MDR Technical Documentation |
+| [quality-manager-qmr) | Regulatory changes affecting the QMS are management review inputs; QMR coordinates compliance across jurisdictions |
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: sales-engineer
+name: sales_engineer
 description: >
   Scores RFP/RFI requirement coverage with a bid/no-bid call, builds a competitive
   feature matrix with battlecard, and plans proof-of-concept engagements from a JSON brief.

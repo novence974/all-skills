@@ -1,5 +1,5 @@
 ---
-name: interface-refinement
+name: interface_refinement
 description: >
   Refine an existing interface with named commands (critique, polish, distill, typeset, colorize ...),
   a product and design context file, and a static detector of 54 generic-UI and quality rules that

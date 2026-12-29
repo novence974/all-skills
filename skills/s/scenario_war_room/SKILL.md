@@ -1,5 +1,5 @@
 ---
-name: scenario-war-room
+name: scenario_war_room
 description: >
   Cross-functional what-if modeling for compound adversity -- shows how one
   problem cascades into the next, with scripts that compute runway impact,

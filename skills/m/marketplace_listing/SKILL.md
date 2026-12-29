@@ -1,5 +1,5 @@
 ---
-name: marketplace-listing
+name: marketplace_listing
 description: >
   Audit Amazon, Etsy and Shopify listings for limits, keyword coverage, risky claims and title formula.
   Use when optimising listing SEO, backend keywords, Etsy tags or product titles.

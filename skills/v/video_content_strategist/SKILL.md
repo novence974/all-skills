@@ -1,5 +1,5 @@
 ---
-name: video-content-strategist
+name: video_content_strategist
 description: >
   Plans a video publishing calendar from topics and pillar ratios, checks video titles,
   descriptions and tags against platform limits with quoted rewrites, and finds underperforming

@@ -1,5 +1,5 @@
 ---
-name: status-update-generator
+name: status_update_generator
 description: >
   Renders a weekly executive status update (highlights, blockers, risks, asks,
   next) from Jira or Linear data and lints it for watermelon status, activity-led

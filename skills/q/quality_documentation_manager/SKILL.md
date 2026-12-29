@@ -1,5 +1,5 @@
 ---
-name: quality-documentation-manager
+name: quality_documentation_manager
 description: >
   Document control for medical device QMS: numbering, lifecycle, change control and
   21 CFR Part 11 compliance, plus a validator that checks a document's metadata JSON.
@@ -498,11 +498,11 @@ Track document control system performance.
 
 | Skill | Integration |
 |-------|------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | Document control (Clause 4.2.3) and record control (Clause 4.2.4) are core QMS processes; the validator enforces ISO 13485 documentation requirements |
-| [qms-audit-expert](../qms-audit-expert/) | Internal audits of Clause 4.2 verify document control effectiveness; audit findings drive document process improvements |
-| [quality-manager-qmr](../quality-manager-qmr/) | Document control metrics (cycle time, overdue reviews, backlog) are reported to management review as QMS performance indicators |
-| [fda-consultant-specialist](../fda-consultant-specialist/) | FDA QMSR (effective Feb 2026) incorporates ISO 13485 Clause 4.2 by reference; Part 11 compliance remains a separate FDA requirement for electronic records |
-| [capa-officer](../capa-officer/) | CAPA actions frequently require document revisions; the change control process tracks CAPA-driven document changes |
+| [quality-manager-qms-iso13485) | Document control (Clause 4.2.3) and record control (Clause 4.2.4) are core QMS processes; the validator enforces ISO 13485 documentation requirements |
+| [qms-audit-expert) | Internal audits of Clause 4.2 verify document control effectiveness; audit findings drive document process improvements |
+| [quality-manager-qmr) | Document control metrics (cycle time, overdue reviews, backlog) are reported to management review as QMS performance indicators |
+| [fda-consultant-specialist) | FDA QMSR (effective Feb 2026) incorporates ISO 13485 Clause 4.2 by reference; Part 11 compliance remains a separate FDA requirement for electronic records |
+| [capa-officer) | CAPA actions frequently require document revisions; the change control process tracks CAPA-driven document changes |
 
 ---
 

@@ -39,3 +39,9 @@ It prints the video's size, frame rate and length (they go into the page) and th
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 2. Plan: three treatments · 3. Build the page · 4. Check it
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/render.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

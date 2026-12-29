@@ -1,5 +1,5 @@
 ---
-name: linkedin-engagement-analytics
+name: linkedin_engagement_analytics
 description: >
   Segments who reacted to and commented on a post from a CSV or JSON export,
   and says whether it reached the intended audience. Use when reviewing a

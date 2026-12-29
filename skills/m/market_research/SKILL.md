@@ -1,5 +1,5 @@
 ---
-name: market-research
+name: market_research
 description: >
   Market sizing and market structure work: TAM/SAM/SOM built top-down and
   bottom-up then reconciled, demand-signal triangulation, and survey audits.

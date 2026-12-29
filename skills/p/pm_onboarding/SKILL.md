@@ -1,5 +1,5 @@
 ---
-name: pm-onboarding
+name: pm_onboarding
 description: >
   Builds a new PM's 30-60-90 day plan from a situation diagnosis: stakeholder map, 1:1
   questions, early wins and a first PRD. Use when starting a PM job, moving to a new

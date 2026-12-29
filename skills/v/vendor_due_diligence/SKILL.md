@@ -1,5 +1,5 @@
 ---
-name: vendor-due-diligence
+name: vendor_due_diligence
 description: >
   Score IT vendors and third-party partners across six risk dimensions from questionnaire JSON,
   list gaps with a fix each, and compare vendors side by side. Use when onboarding, renewing or

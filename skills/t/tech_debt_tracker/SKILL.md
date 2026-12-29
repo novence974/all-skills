@@ -1,5 +1,5 @@
 ---
-name: tech-debt-tracker
+name: tech_debt_tracker
 description: >
   Scan a codebase for technical debt (AST for Python, patterns for other languages), rank the
   inventory by cost of delay, WSJF or RICE, and compare snapshots over time. Use when you need

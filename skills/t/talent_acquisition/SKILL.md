@@ -1,5 +1,5 @@
 ---
-name: talent-acquisition
+name: talent_acquisition
 description: >
   Audits job descriptions for exclusionary wording, jargon and inflated
   requirements, computes hiring-funnel conversion from an ATS CSV export, and

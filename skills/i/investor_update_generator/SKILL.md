@@ -1,5 +1,5 @@
 ---
-name: investor-update-generator
+name: investor_update_generator
 description: >
   Check a draft monthly investor update for missing sections, thin metrics, no
   runway figure, empty lowlights, vague asks and unfilled placeholders, quoting

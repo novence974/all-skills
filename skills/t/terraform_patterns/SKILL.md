@@ -1,5 +1,5 @@
 ---
-name: terraform-patterns
+name: terraform_patterns
 description: >
   Terraform module review: documentation, typing and version-pinning analysis plus an AWS-focused
   misconfiguration scan that quotes the offending line and the corrected setting. Use when writing or

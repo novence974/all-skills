@@ -1,5 +1,5 @@
 ---
-name: migration-architect
+name: migration_architect
 description: >
   Builds a phased migration plan from a JSON spec, diffs two schema versions
   for breaking changes, and writes a rollback runbook from the plan. Use when

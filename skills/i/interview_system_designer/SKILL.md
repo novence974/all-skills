@@ -1,5 +1,5 @@
 ---
-name: interview-system-designer
+name: interview_system_designer
 description: >
   Design interview loops, competency rubrics and question banks, and check interviewer
   calibration on exported interview results. Use when designing an interview process for a

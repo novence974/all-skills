@@ -1,5 +1,5 @@
 ---
-name: linkedin-comment-writer
+name: linkedin_comment_writer
 description: >
   Drafts comments on other people's LinkedIn posts that add a specific the post
   lacked, then gates them offline. Use when commenting on a post, engaging with

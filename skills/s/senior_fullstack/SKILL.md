@@ -1,5 +1,5 @@
 ---
-name: senior-fullstack
+name: senior_fullstack
 description: >
   Scaffolds Next.js, FastAPI+React, MERN or Django+React projects and
   statically scans a codebase for secrets, injection patterns, vulnerable

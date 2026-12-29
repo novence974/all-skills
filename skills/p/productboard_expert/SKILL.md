@@ -1,5 +1,5 @@
 ---
-name: productboard-expert
+name: productboard_expert
 description: >
   Sets up Productboard workspaces, insight triage, driver scoring, releases
   and roadmaps, and writes v2 REST API calls. Use when administering

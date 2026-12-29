@@ -1,5 +1,5 @@
 ---
-name: risk-management-specialist
+name: risk_management_specialist
 description: >
   Medical device risk management per ISO 14971: risk analysis, evaluation,
   control, residual risk and post-production review. Use when you have a hazard
@@ -131,10 +131,10 @@ Load the reference that matches the task — keep this file lean and pull detail
 
 | Skill | Integration |
 |-------|------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | Risk management (Clause 7.1) integrates with QMS product realization planning; risk file is part of the Design History File |
-| [capa-officer](../capa-officer/) | Post-market risk signals may trigger CAPA; CAPA root cause analysis methods (FMEA, FTA) overlap with risk analysis techniques |
-| [regulatory-affairs-head](../regulatory-affairs-head/) | Risk management file is required for FDA submissions and EU MDR Technical Documentation; benefit-risk analysis supports clinical evaluation |
-| [quality-documentation-manager](../quality-documentation-manager/) | Risk management file and records must be controlled per document control procedures (Clause 4.2) |
-| [fda-consultant-specialist](../fda-consultant-specialist/) | FDA cybersecurity guidance (2025 update) requires integration of security risks into ISO 14971 processes for premarket submissions |
-| [infrastructure-compliance-auditor](../infrastructure-compliance-auditor/) | Technical security controls validated by the infrastructure auditor serve as risk mitigations for cybersecurity threats in the risk assessment |
-| [nist-csf-specialist](../nist-csf-specialist/) | NIST CSF risk assessment (ID.RA) maps to ISO 14971 hazard identification and risk estimation; unified risk register possible |
+| [quality-manager-qms-iso13485) | Risk management (Clause 7.1) integrates with QMS product realization planning; risk file is part of the Design History File |
+| [capa-officer) | Post-market risk signals may trigger CAPA; CAPA root cause analysis methods (FMEA, FTA) overlap with risk analysis techniques |
+| [regulatory-affairs-head) | Risk management file is required for FDA submissions and EU MDR Technical Documentation; benefit-risk analysis supports clinical evaluation |
+| [quality-documentation-manager) | Risk management file and records must be controlled per document control procedures (Clause 4.2) |
+| [fda-consultant-specialist) | FDA cybersecurity guidance (2025 update) requires integration of security risks into ISO 14971 processes for premarket submissions |
+| [infrastructure-compliance-auditor) | Technical security controls validated by the infrastructure auditor serve as risk mitigations for cybersecurity threats in the risk assessment |
+| [nist-csf-specialist) | NIST CSF risk assessment (ID.RA) maps to ISO 14971 hazard identification and risk estimation; unified risk register possible |

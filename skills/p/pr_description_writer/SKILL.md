@@ -1,5 +1,5 @@
 ---
-name: pr-description-writer
+name: pr_description_writer
 description: >
   Write PR descriptions with evidence, verification steps and a one-way/two-way
   merge-risk call, and lint the body against the real changed files. Use when

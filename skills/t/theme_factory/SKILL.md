@@ -1,5 +1,5 @@
 ---
-name: theme-factory
+name: theme_factory
 license: Apache-2.0
 description: "This skill provides a curated collection of professional font and color themes, each with carefully selected color palettes and font pairings. Once a theme is chosen, it can be applied to any artifact."
 risk: critical

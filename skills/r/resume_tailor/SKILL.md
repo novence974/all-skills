@@ -1,5 +1,5 @@
 ---
-name: resume-tailor
+name: resume_tailor
 description: >
   Tailor a resume to a job description: report keyword coverage, quote the JD
   line behind each missing keyword and give a fix, then rewrite bullets for

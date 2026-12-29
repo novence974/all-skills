@@ -1,5 +1,5 @@
 ---
-name: research-finance
+name: research_finance
 description: >
   Research budgeting and funding operations: study budget construction, cost
   per participant and per insight, burn against milestones, and portfolio

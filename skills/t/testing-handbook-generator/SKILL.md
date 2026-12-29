@@ -258,10 +258,10 @@ After generating skills, update the repository's main `README.md` to list them.
 | Plugin | Description | Author |
 |--------|-------------|--------|
 | ... other plugins ... |
-| [testing-handbook-skills](plugins/testing-handbook-skills/) | Meta-skill that generates skills from the Testing Handbook | Paweł Płatek |
-| [libfuzzer](plugins/testing-handbook-skills/skills/libfuzzer/) | Coverage-guided fuzzing with libFuzzer for C/C++ | testing-handbook-generator |
-| [aflpp](plugins/testing-handbook-skills/skills/aflpp/) | Multi-core fuzzing with AFL++ | testing-handbook-generator |
-| [semgrep](plugins/testing-handbook-skills/skills/semgrep/) | Fast static analysis for finding bugs | testing-handbook-generator |
+| [testing-handbook-skills) | Meta-skill that generates skills from the Testing Handbook | Paweł Płatek |
+| [libfuzzer) | Coverage-guided fuzzing with libFuzzer for C/C++ | testing-handbook-generator |
+| [aflpp) | Multi-core fuzzing with AFL++ | testing-handbook-generator |
+| [semgrep) | Fast static analysis for finding bugs | testing-handbook-generator |
 ```
 
 ### 2. Update Skills Cross-Reference

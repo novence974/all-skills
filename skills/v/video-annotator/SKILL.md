@@ -147,3 +147,9 @@ Expected result (illustrative): export_annotations(video_path="./renders/cut_v2.
 - Upstream repository (MIT, pinned commit `c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b`): [oldsixxiaolv/video-annotator](https://github.com/oldsixxiaolv/video-annotator/tree/c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b); MIT notice retained at `skills/video-annotator/LICENSE`.
 - Related catalog skills: `remotion`, `cinetic`, `ultrafast` (video generation), `chatcut-video-editor` (hosted transcript editing), `reelcue` (video scoring), `lookdev` (general parameter tuning studio).
 - Affiliation: I (`oldsixxiaolv`) am the author and maintainer of the upstream `oldsixxiaolv/video-annotator` repository.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/pre_invocation_hook.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

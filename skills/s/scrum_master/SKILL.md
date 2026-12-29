@@ -1,5 +1,5 @@
 ---
-name: scrum-master
+name: scrum_master
 description: >
   Scores sprint health, forecasts velocity with a seeded Monte Carlo, checks
   whether retro action items land, and turns roster data into sprint capacity.

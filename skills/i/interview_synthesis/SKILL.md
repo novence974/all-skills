@@ -1,5 +1,5 @@
 ---
-name: interview-synthesis
+name: interview_synthesis
 description: >
   Turns customer interview notes into evidenced themes, an opportunity tree,
   evidence-gap findings and follow-up questions. Use when you have just run interviews, need to show what

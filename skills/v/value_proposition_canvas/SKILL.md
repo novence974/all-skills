@@ -1,5 +1,5 @@
 ---
-name: value-proposition-canvas
+name: value_proposition_canvas
 description: >
   Maps one segment's jobs, pains and gains against your product's relievers and creators
   and checks fit. Use when testing whether an offer matches what customers care about,

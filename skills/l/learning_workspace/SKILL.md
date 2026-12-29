@@ -1,5 +1,5 @@
 ---
-name: learning-workspace
+name: learning_workspace
 description: >
   Set up and run a multi-session study workspace with mission, curriculum,
   lessons and spaced review. Use when learning a topic over weeks, resuming

@@ -1,5 +1,5 @@
 ---
-name: site-architecture
+name: site_architecture
 description: >
   Information architecture, URL hierarchy, internal linking strategy, navigation
   design, and silo structure for websites. Use when auditing a sitemap or URL list

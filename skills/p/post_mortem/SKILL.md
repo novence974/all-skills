@@ -1,5 +1,5 @@
 ---
-name: post-mortem
+name: post_mortem
 description: >
   Run a blameless review with a timeline, contributing causes and owned action
   items. Use when an incident, outage, missed launch or failed experiment

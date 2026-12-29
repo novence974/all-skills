@@ -1,5 +1,5 @@
 ---
-name: program-manager
+name: program_manager
 description: >
   Runs multi-project programs: charters, governance, cross-project dependencies,
   benefits tracking and steering-committee reporting. Use when standing up a

@@ -1,5 +1,5 @@
 ---
-name: marketplace-advisor
+name: marketplace_advisor
 description: >
   Strategic advisory for two-sided marketplace founders on chicken-and-egg, take
   rates, liquidity, and network effects. Use when scoping a marketplace idea or

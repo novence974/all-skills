@@ -182,3 +182,10 @@ Expected result (illustrative):
 - **Upstream repository (pinned revision):** [rider159159/multi-layer-seo-governance @ `137cec9fb14769786b713066e773b25fcc8434bd`](https://github.com/rider159159/multi-layer-seo-governance/tree/137cec9fb14769786b713066e773b25fcc8434bd) (includes companion zero-dependency `scripts/check-seo-url.mjs` and `scripts/check-seo-url.test.mjs` under MIT license).
 - **Primary references:** [Google Search Central — Canonicalization](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls), [HTTP Status Codes & Network Errors](https://developers.google.com/search/docs/crawling-indexing/http-network-errors), and [Robots Meta Tag & X-Robots-Tag](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag).
 - **Related catalog skills:** `seo-technical`, `seo-drift`, `seo-forensic-incident-response`, `nextjs-seo-indexing`, and `frontend-seo`.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/check-seo-url.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.
+- `scripts/check-seo-url.test.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

@@ -1,5 +1,5 @@
 ---
-name: nis2-directive-specialist
+name: nis2_directive_specialist
 description: >
   NIS2 Directive (EU 2022/2555) scope check and Article 21 gap assessment. Use when
   deciding whether an organisation is an essential or important entity, when scoring
@@ -555,12 +555,12 @@ Ask about the two or three inputs that matter most for this request, not the who
 
 | Skill | Integration |
 |-------|------------|
-| [information-security-manager-iso27001](../information-security-manager-iso27001/) | NIS2 measures map closely to ISO 27001 Annex A controls; use ISO 27001 ISMS as the implementation backbone for NIS2 compliance |
-| [infrastructure-compliance-auditor](../infrastructure-compliance-auditor/) | Validate technical controls (DNS, TLS, MFA, encryption, monitoring) that satisfy NIS2 Article 21 requirements |
-| [dora-compliance-expert](../dora-compliance-expert/) | DORA is lex specialis for financial sector entities; coordinate NIS2 and DORA assessments to avoid duplication |
-| [nist-csf-specialist](../nist-csf-specialist/) | NIST CSF 2.0 functions map to NIS2 measures; use CSF maturity assessor to benchmark cybersecurity posture |
-| [soc2-compliance-expert](../soc2-compliance-expert/) | SOC 2 Trust Services Criteria overlap significantly with NIS2 measures; leverage existing SOC 2 evidence |
-| [isms-audit-expert](../isms-audit-expert/) | ISO 27001 audit evidence directly supports NIS2 compliance demonstrations |
+| [information-security-manager-iso27001) | NIS2 measures map closely to ISO 27001 Annex A controls; use ISO 27001 ISMS as the implementation backbone for NIS2 compliance |
+| [infrastructure-compliance-auditor) | Validate technical controls (DNS, TLS, MFA, encryption, monitoring) that satisfy NIS2 Article 21 requirements |
+| [dora-compliance-expert) | DORA is lex specialis for financial sector entities; coordinate NIS2 and DORA assessments to avoid duplication |
+| [nist-csf-specialist) | NIST CSF 2.0 functions map to NIS2 measures; use CSF maturity assessor to benchmark cybersecurity posture |
+| [soc2-compliance-expert) | SOC 2 Trust Services Criteria overlap significantly with NIS2 measures; leverage existing SOC 2 evidence |
+| [isms-audit-expert) | ISO 27001 audit evidence directly supports NIS2 compliance demonstrations |
 
 ---
 

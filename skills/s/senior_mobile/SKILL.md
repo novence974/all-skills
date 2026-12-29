@@ -1,5 +1,5 @@
 ---
-name: senior-mobile
+name: senior_mobile
 description: >
   Mobile development across SwiftUI, Jetpack Compose, React Native (Expo) and Flutter:
   scaffolding, feature architecture, static performance checks and store listings. Use when

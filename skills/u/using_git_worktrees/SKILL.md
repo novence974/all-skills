@@ -1,5 +1,5 @@
 ---
-name: using-git-worktrees
+name: using_git_worktrees
 description: "Git worktrees create isolated workspaces sharing the same repository, allowing work on multiple branches simultaneously without switching."
 risk: critical
 source: community

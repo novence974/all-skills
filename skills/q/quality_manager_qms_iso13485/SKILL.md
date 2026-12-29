@@ -1,5 +1,5 @@
 ---
-name: quality-manager-qms-iso13485
+name: quality_manager_qms_iso13485
 description: >
   ISO 13485 Quality Management System implementation and maintenance for medical
   device organizations: QMS design, document control, internal audit, CAPA and
@@ -121,10 +121,10 @@ Load the reference that matches the task — keep this file lean and pull detail
 
 | Skill | Integration |
 |-------|------------|
-| [quality-manager-qmr](../quality-manager-qmr/) | QMR oversees QMS effectiveness; management review inputs include QMS process performance metrics |
-| [capa-officer](../capa-officer/) | CAPA system (Clause 8.5) is a core QMS process; CAPA effectiveness feeds into management review |
-| [qms-audit-expert](../qms-audit-expert/) | Internal audit program (Clause 8.2.4) evaluates QMS processes; audit findings drive CAPA and improvement |
-| [quality-documentation-manager](../quality-documentation-manager/) | Document and record control (Clause 4.2) provides the documentation foundation for the entire QMS |
-| [risk-management-specialist](../risk-management-specialist/) | ISO 14971 risk management integrates with design control (Clause 7.3) and product realization planning (Clause 7.1) |
-| [fda-consultant-specialist](../fda-consultant-specialist/) | QMSR alignment requires mapping FDA-specific requirements (MDR reporting, UDI, Part 11) beyond ISO 13485 |
-| [regulatory-affairs-head](../regulatory-affairs-head/) | Regulatory strategy informs QMS scope, market-specific requirements, and certification timelines |
+| [quality-manager-qmr) | QMR oversees QMS effectiveness; management review inputs include QMS process performance metrics |
+| [capa-officer) | CAPA system (Clause 8.5) is a core QMS process; CAPA effectiveness feeds into management review |
+| [qms-audit-expert) | Internal audit program (Clause 8.2.4) evaluates QMS processes; audit findings drive CAPA and improvement |
+| [quality-documentation-manager) | Document and record control (Clause 4.2) provides the documentation foundation for the entire QMS |
+| [risk-management-specialist) | ISO 14971 risk management integrates with design control (Clause 7.3) and product realization planning (Clause 7.1) |
+| [fda-consultant-specialist) | QMSR alignment requires mapping FDA-specific requirements (MDR reporting, UDI, Part 11) beyond ISO 13485 |
+| [regulatory-affairs-head) | Regulatory strategy informs QMS scope, market-specific requirements, and certification timelines |

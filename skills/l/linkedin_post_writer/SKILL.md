@@ -1,5 +1,5 @@
 ---
-name: linkedin-post-writer
+name: linkedin_post_writer
 description: >
   Drafts LinkedIn posts from a brief: picks an angle and opening pattern the
   author's real material supports, structures the body, and gates the draft

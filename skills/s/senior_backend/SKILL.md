@@ -1,5 +1,5 @@
 ---
-name: senior-backend
+name: senior_backend
 description: >
   Builds and reviews Node.js REST APIs on PostgreSQL: OpenAPI-to-route scaffolding, schema and
   index analysis with migrations, HTTP load tests with a CI gate. Use when designing endpoints,

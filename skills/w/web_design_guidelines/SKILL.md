@@ -1,5 +1,5 @@
 ---
-name: web-design-guidelines
+name: web_design_guidelines
 description: "Review files for compliance with Web Interface Guidelines."
 risk: safe
 source: community

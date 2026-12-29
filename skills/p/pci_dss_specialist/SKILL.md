@@ -1,5 +1,5 @@
 ---
-name: pci-dss-specialist
+name: pci_dss_specialist
 description: >
   PCI DSS v4.0 control gap check and SAQ/CDE scoping from your own JSON answers.
   Use when you need to find which PCI DSS controls are open, pick the SAQ type and
@@ -116,8 +116,8 @@ Load the reference that matches the task — keep this file lean and pull detail
 
 | Skill | Integration |
 |-------|------------|
-| [infrastructure-compliance-auditor](../infrastructure-compliance-auditor/) | Validates network segmentation, TLS configuration, endpoint security, and logging controls that satisfy PCI DSS Requirements 1, 2, 4, 10, 11 |
-| [nist-csf-specialist](../nist-csf-specialist/) | CSF functions map to PCI DSS requirements; use the control mapper to build unified control matrices for dual-compliance programs |
-| [soc2-compliance-expert](../soc2-compliance-expert/) | SOC 2 CC6 (access), CC7 (operations), CC8 (change management) overlap significantly with PCI DSS; leverage shared evidence |
-| [information-security-manager-iso27001](../information-security-manager-iso27001/) | ISO 27001 Annex A controls provide a management system framework supporting PCI DSS compliance |
-| [nis2-directive-specialist](../nis2-directive-specialist/) | EU entities subject to both NIS2 and PCI DSS can map shared controls (encryption, incident response, access control) |
+| [infrastructure-compliance-auditor) | Validates network segmentation, TLS configuration, endpoint security, and logging controls that satisfy PCI DSS Requirements 1, 2, 4, 10, 11 |
+| [nist-csf-specialist) | CSF functions map to PCI DSS requirements; use the control mapper to build unified control matrices for dual-compliance programs |
+| [soc2-compliance-expert) | SOC 2 CC6 (access), CC7 (operations), CC8 (change management) overlap significantly with PCI DSS; leverage shared evidence |
+| [information-security-manager-iso27001) | ISO 27001 Annex A controls provide a management system framework supporting PCI DSS compliance |
+| [nis2-directive-specialist) | EU entities subject to both NIS2 and PCI DSS can map shared controls (encryption, incident response, access control) |

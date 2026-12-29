@@ -1,5 +1,5 @@
 ---
-name: isms-audit-expert
+name: isms_audit_expert
 description: >
   ISMS auditing for ISO 27001 compliance, control assessment, and certification
   support, with a scheduler that turns a control risk CSV into an annual audit

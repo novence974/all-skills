@@ -1,5 +1,5 @@
 ---
-name: stripe-integration-expert
+name: stripe_integration_expert
 description: >
   Implement Stripe integrations for SaaS billing: subscriptions, checkout, proration, usage-
   based billing, idempotent webhooks, customer portal, dunning, and SCA. Use when building

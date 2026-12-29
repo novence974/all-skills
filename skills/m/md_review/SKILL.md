@@ -1,5 +1,5 @@
 ---
-name: md-review
+name: md_review
 description: >
   Pre-publication quality gate for authored Markdown: heading structure, frontmatter, on-disk
   link resolution, readability, accessibility, terminology. Reads a Markdown file and reports

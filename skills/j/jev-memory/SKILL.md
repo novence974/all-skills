@@ -161,3 +161,9 @@ folder until you delete it.
 This is a locally adapted import of the canonical `skills/jev-memory/SKILL.md` at [the pinned upstream revision](https://github.com/superdesigndev/treg/tree/cf3955032ef8f15dfeff90a84ae24e31583e93e8/skills/jev-memory). The complete upstream license is retained in [LICENSE](LICENSE): Apache 2.0 **with additional terms**, including restrictions on hosted/managed/embedded services; it is not unmodified Apache-2.0 and is not relicensed under AAS's MIT license. Only client workflow documentation is imported, not the registry server. Review those terms before redistribution or service embedding.
 
 Connected behavior requires compatible CLI/MCP capabilities, authorization and potentially paid providers. Source/schema validation does not establish live provider availability, current prices or task success. No live account, payment, outreach, media generation or memory installation was tested during this import.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `examples/claude-code-mods/jev-memory/hooks/jev-memory.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

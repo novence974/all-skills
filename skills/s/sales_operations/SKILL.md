@@ -1,5 +1,5 @@
 ---
-name: sales-operations
+name: sales_operations
 description: >
   Sales operations toolkit: check forecast accuracy and bias from quarterly history,
   track quota attainment and pacing per rep, and assign accounts to balanced

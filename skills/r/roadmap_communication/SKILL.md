@@ -1,5 +1,5 @@
 ---
-name: roadmap-communication
+name: roadmap_communication
 description: >
   Produce executive, customer and internal versions of one roadmap with
   consistent framing and the right detail and risk language for each. Use when

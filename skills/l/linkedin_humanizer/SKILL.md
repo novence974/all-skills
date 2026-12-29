@@ -1,5 +1,5 @@
 ---
-name: linkedin-humanizer
+name: linkedin_humanizer
 description: >
   Audits and rewrites LinkedIn drafts to remove machine-sounding patterns:
   tiered tell catalogue, emoji-pattern scoring, rule explanations, and a voice

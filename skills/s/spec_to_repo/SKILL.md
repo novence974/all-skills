@@ -1,5 +1,5 @@
 ---
-name: spec-to-repo
+name: spec_to_repo
 description: >
   Translate product specs (PRDs, user stories) into a ship-ready repo plan:
   ticket decomposition, branch strategy, and PR sequencing, with scripts that

@@ -51,3 +51,9 @@ Needs Python 3.9+, `pip install playwright pillow`, and `python3 -m playwright i
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Reading the report · Then look · Checks the script cannot do alone
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/check.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

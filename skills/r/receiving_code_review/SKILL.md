@@ -1,5 +1,5 @@
 ---
-name: receiving-code-review
+name: receiving_code_review
 description: Code review requires technical evaluation, not emotional performance.
 license: MIT
 metadata:

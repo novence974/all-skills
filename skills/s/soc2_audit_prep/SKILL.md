@@ -1,5 +1,5 @@
 ---
-name: soc2-audit-prep
+name: soc2_audit_prep
 description: >
   SOC 2 audit-prep playbook plus two checkers: score a controls file per Trust
   Services Criterion and list missing, undated or stale evidence, then run the

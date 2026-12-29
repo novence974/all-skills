@@ -9,7 +9,7 @@ description: Use when independently verifying a supplied PoC against fresh live 
 
 Input: candidate, frozen source records, complete sealed reproduction package
 and registry assignment. Use a fresh context distinct from the reproducer.
-Follow [project guidance](../../references/evidence.md#project-guidance) before target work.
+Follow [project guidance](references/evidence.md#project-guidance) before target work.
 
 ## When NOT to Use
 
@@ -18,8 +18,8 @@ changed PoCs require new reproduction and replay.
 
 ## Replay
 
-1. Read the [standard](../../docs/regression-definition.md) and
-   [file contract](../../references/evidence.md). Verify the package; read setup
+1. Read the [standard](references/regression-definition.md) and
+   [file contract](references/evidence.md). Verify the package; read setup
    and security guidance. Stop execution if prerequisites fail.
 2. Independently build and run actual S0/S1 only inside your attempt directory; never reuse another attempt's build output. List every build directory in `build_dirs`. Execute the
    unchanged PoC with the same input against both. Record whether S0 behaves

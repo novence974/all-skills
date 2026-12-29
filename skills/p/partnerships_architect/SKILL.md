@@ -1,5 +1,5 @@
 ---
-name: partnerships-architect
+name: partnerships_architect
 description: >
   Design strategic partnerships (technology, channel, co-marketing) and the
   programs that scale them. Use when evaluating a partner from a filled-in

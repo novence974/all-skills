@@ -1,5 +1,5 @@
 ---
-name: synthetic-buyer-panel
+name: synthetic_buyer_panel
 description: >
   Simulated buyer panel: deal reproducible persona cards, run one agent per
   buyer, tally buy rates, objections and price corridors. Use when asking

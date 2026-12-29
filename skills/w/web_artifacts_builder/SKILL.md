@@ -1,5 +1,5 @@
 ---
-name: web-artifacts-builder
+name: web_artifacts_builder
 description: "Create React frontend artifacts and bundle a reviewed project into a shareable HTML file."
 risk: critical
 source: community

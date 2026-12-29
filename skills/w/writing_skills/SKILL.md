@@ -1,5 +1,5 @@
 ---
-name: writing-skills
+name: writing_skills
 description: Use when creating, updating, or improving agent skills.
 license: MIT
 metadata:

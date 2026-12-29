@@ -1,5 +1,5 @@
 ---
-name: invoice-organizer
+name: invoice_organizer
 description: >
   Categorize invoices and receipts by vendor, expense, and tax bucket, detect
   duplicates, and produce a tax-ready monthly summary. Use when you have a CSV

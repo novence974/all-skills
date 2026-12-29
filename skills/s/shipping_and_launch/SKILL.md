@@ -1,5 +1,5 @@
 ---
-name: shipping-and-launch
+name: shipping_and_launch
 description: Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
 risk: critical
 source: https://github.com/addyosmani/agent-skills/tree/main/skills/shipping-and-launch

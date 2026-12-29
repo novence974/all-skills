@@ -1,5 +1,5 @@
 ---
-name: sprint-plan
+name: sprint_plan
 description: >
   Build and audit the plan for one iteration: goal, real capacity, commit vs stretch,
   dependencies, risks and definition of done. Use when planning the next

@@ -1,5 +1,5 @@
 ---
-name: linkedin-employee-advocacy
+name: linkedin_employee_advocacy
 description: >
   Designs and runs an employee advocacy programme: who posts what and how
   often, review rules, and what is never scripted. Checks a roster file for

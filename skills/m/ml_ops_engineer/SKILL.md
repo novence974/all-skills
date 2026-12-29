@@ -1,5 +1,5 @@
 ---
-name: ml-ops-engineer
+name: ml_ops_engineer
 description: >
   MLOps across model deployment, ML pipelines, monitoring, and feature stores,
   with three offline tools: a PSI/KS drift check on two CSV files, a pipeline

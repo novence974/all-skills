@@ -1,0 +1,4 @@
+# Starter configuration for references/execution-units.yaml
+# Replace the placeholder values with your own before use.
+skill: trtc-conference
+enabled: true

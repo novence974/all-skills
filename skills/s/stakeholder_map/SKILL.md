@@ -1,5 +1,5 @@
 ---
-name: stakeholder-map
+name: stakeholder_map
 description: >
   Maps stakeholders by power, interest and stance, then plans engagement and
   blocker conversion so objections surface early. Use for a major initiative,

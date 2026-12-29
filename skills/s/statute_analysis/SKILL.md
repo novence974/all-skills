@@ -1,5 +1,5 @@
 ---
-name: statute-analysis
+name: statute_analysis
 description: >
   Reads statute and regulation text: extracts obligations, prohibitions, exceptions, definitions and
   cross-references, flags and/or ambiguity, untargeted "notwithstanding" clauses and undefined standards,

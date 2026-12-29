@@ -1,5 +1,5 @@
 ---
-name: self-improving-agent
+name: self_improving_agent
 description: >
   Curates agent memory and turns repeated lessons into reviewed rules: memory health checks,
   pattern extraction, feedback and regression analysis. Use when MEMORY.md has grown or has broken

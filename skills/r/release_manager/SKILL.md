@@ -1,5 +1,5 @@
 ---
-name: release-manager
+name: release_manager
 description: >
   Turns conventional-commit logs into a changelog and SemVer bump, and scores a
   release plan for readiness, rollback and comms. Use when you have commit text or

@@ -1,5 +1,5 @@
 ---
-name: process-mapper
+name: process_mapper
 description: >
   Map, measure and improve business processes — SIPOC and swimlane capture,
   cycle-time and bottleneck analysis, handoff diagnosis, and a payback-ranked

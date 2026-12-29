@@ -1,5 +1,5 @@
 ---
-name: story-splitting
+name: story_splitting
 description: >
   Splits oversized epics and stories into thin vertical slices with nine named
   patterns and a decision tree. Use when a story is too big, overruns cycle

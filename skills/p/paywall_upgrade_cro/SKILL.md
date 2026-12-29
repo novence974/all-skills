@@ -1,5 +1,5 @@
 ---
-name: paywall-upgrade-cro
+name: paywall_upgrade_cro
 description: >
   Audits in-app paywall and upgrade screens: checks trigger rules (cooldowns,
   frequency caps, value-first timing), paywall copy (headline, CTA, decline text,

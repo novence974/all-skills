@@ -1,5 +1,5 @@
 ---
-name: webapp-testing
+name: webapp_testing
 description: To test local web applications, write native Python Playwright scripts.
 license: Apache-2.0
 metadata:

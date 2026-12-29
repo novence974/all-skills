@@ -1,5 +1,5 @@
 ---
-name: team-communications
+name: team_communications
 description: >
   Audit a team's recurring meetings (cost, KEEP/TRIM/ASYNC/KILL verdicts), route
   pending messages to sync, async or a written decision, and check a status

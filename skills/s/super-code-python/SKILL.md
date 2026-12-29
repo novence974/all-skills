@@ -1,5 +1,5 @@
 ---
-name: python
+name: super-code-python
 description: "Language-specific super-code guidelines for python."
 risk: safe
 source: community

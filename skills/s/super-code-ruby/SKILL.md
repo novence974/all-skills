@@ -1,5 +1,5 @@
 ---
-name: ruby
+name: super-code-ruby
 description: "Language-specific super-code guidelines for ruby."
 risk: safe
 source: community

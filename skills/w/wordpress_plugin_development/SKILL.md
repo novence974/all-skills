@@ -1,5 +1,5 @@
 ---
-name: wordpress-plugin-development
+name: wordpress_plugin_development
 description: "WordPress plugin development workflow covering plugin architecture, hooks, admin interfaces, REST API, security best practices, and WordPress 7.0 features: Real-Time Collaboration, AI Connectors, Abilities API, DataViews, and PHP-only blocks."
 category: granular-workflow-bundle
 risk: safe

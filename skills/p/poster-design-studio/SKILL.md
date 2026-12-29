@@ -289,3 +289,11 @@ Beatra Console under Agents.
 - [Source tree at the pinned commit](https://github.com/beatra-ai/ai-poster-maker-skill/tree/c2c81e2f6b41691c9da65e71b4350f59cb6eace5/skills/poster-design-studio)
 - [Product page](https://beatra.ai/skills/poster-design-studio)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/authorize.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/mcp_client.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/uninstall.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.

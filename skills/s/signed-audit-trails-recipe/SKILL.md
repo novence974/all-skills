@@ -7,7 +7,7 @@ description: Step-by-step cookbook for setting up cryptographically signed audit
 
 Cookbook-style walkthrough for cryptographically signed receipts on every
 Claude Code tool call. This is the teaching skill. For the runtime
-implementation, install the [`protect-mcp`](../../../protect-mcp/) plugin.
+implementation, install the [`protect-mcp`) plugin.
 
 ## What this gives you
 
@@ -129,7 +129,7 @@ python3 -c "
 import json
 path = './receipts/receipts.jsonl'
 lines = open(path).read().splitlines()
-r = json.loads(lines[-1])
+r = json.loads(lines-1
 r['payload']['decision'] = 'deny'
 lines[-1] = json.dumps(r)
 open(path, 'w').write('\n'.join(lines) + '\n')
@@ -241,9 +241,9 @@ create the policy in Step 2.
 
 ## Related in this marketplace
 
-- [`protect-mcp`](../../../protect-mcp/) — the runtime hook implementation
+- [`protect-mcp`) — the runtime hook implementation
   (use this plugin in production)
-- [`review-agent-governance`](../../../review-agent-governance/) — require
+- [`review-agent-governance`) — require
   human approval before review-surface actions; composes with protect-mcp
 
 ## References

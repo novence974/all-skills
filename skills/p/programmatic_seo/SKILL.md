@@ -1,5 +1,5 @@
 ---
-name: programmatic-seo
+name: programmatic_seo
 description: >
   Programmatic page generation at scale using template-based SEO and data
   pipelines: keyword pattern mining, template architecture, and indexation for

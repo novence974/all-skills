@@ -1,5 +1,5 @@
 ---
-name: social-media-manager
+name: social_media_manager
 description: >
   Social media strategy for B2B SaaS (platform selection, content pillars,
   community engagement, crisis response) plus three tools that read your own

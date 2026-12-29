@@ -1,5 +1,5 @@
 ---
-name: linkedin-profile-optimizer
+name: linkedin_profile_optimizer
 description: >
   Audits and rewrites a LinkedIn profile from pasted text: headline, About,
   experience, skills, Featured, banner and photo. Use when reviewing a profile,

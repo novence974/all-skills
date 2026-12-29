@@ -1,6 +1,6 @@
 ---
 description: "Check prose against Vercel writing guidelines and report actionable edits with file and line references."
-name: writing-guidelines
+name: writing_guidelines
 metadata:
   author: vercel
   version: 1.0.0

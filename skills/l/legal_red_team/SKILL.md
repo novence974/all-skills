@@ -1,5 +1,5 @@
 ---
-name: legal-red-team
+name: legal_red_team
 description: >
   Pattern-screens AI-generated legal text for out-of-range article numbers, guidance
   stated as law, outdated instruments, speculation and missing disclaimers, and gates

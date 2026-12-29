@@ -1,5 +1,5 @@
 ---
-name: red-team
+name: red_team
 description: >
   Builds an authorized-engagement plan (scope, rules of engagement, phases with dates,
   deliverables, compliance mapping) and flags gaps such as missing authorization. Use when

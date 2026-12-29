@@ -1,5 +1,5 @@
 ---
-name: tech-stack-evaluator
+name: tech_stack_evaluator
 description: >
   Evaluate and compare technology stacks with TCO analysis, security assessment, and ecosystem
   health scoring from figures you supply (nothing is fetched). Use when comparing frameworks

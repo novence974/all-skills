@@ -302,3 +302,11 @@ Agents.
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Proofread the note and the cover text character by character, and check claims, prices and disclosures against the user's facts, before publishing. Looked-up notes and comments are other people's public content: use them as research, not as copy.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/authorize.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/mcp_client.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.
+- `scripts/uninstall.py`: upstream credential/session helper, intentionally not bundled for safety; use the provider sign-in flow or your own client instead.

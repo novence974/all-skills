@@ -1,5 +1,5 @@
 ---
-name: solutions-architect
+name: solutions_architect
 description: >
   Solutions architecture for technical pre-sales, with scripts that score an
   architecture, size infrastructure and assess migration complexity from CSV

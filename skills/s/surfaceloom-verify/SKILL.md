@@ -79,3 +79,9 @@ Running `npx` downloads external npm packages if uncached; obtain user approval 
 ## Sources and related skills
 
 Adapted from the [canonical upstream `surfaceloom-verify` skill at commit `dc9536f07921796c1ad2d8e5f5eb500b49c55a39`](https://github.com/LeonEvo1103/surfaceloom/blob/dc9536f07921796c1ad2d8e5f5eb500b49c55a39/skills/surfaceloom-verify/SKILL.md) in [LeonEvo1103/surfaceloom](https://github.com/LeonEvo1103/surfaceloom), MIT license; the upstream MIT `LICENSE` is retained alongside this file. Local adaptation aligns headings with the Agentic Awesome Skills template, adds explicit package-fetch and effect-acknowledgment confirmation gates, and summarizes limitations from upstream `docs/framework/capabilities.md`. See also `agent-evaluation` and `e2e-testing-patterns`.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `examples/reference-agent/mcp/cli.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

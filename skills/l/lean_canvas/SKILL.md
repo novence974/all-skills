@@ -1,5 +1,5 @@
 ---
-name: lean-canvas
+name: lean_canvas
 description: >
   Sketches a one-page startup model as testable hypotheses: problem, early
   adopters, value proposition, unfair advantage, riskiest assumptions. Use when

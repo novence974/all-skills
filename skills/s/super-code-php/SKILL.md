@@ -1,5 +1,5 @@
 ---
-name: php
+name: super-code-php
 description: "Language-specific super-code guidelines for php."
 risk: safe
 source: community

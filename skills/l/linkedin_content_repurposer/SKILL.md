@@ -1,5 +1,5 @@
 ---
-name: linkedin-content-repurposer
+name: linkedin_content_repurposer
 description: >
   Turns something made for another channel (a thread, a video or talk
   transcript, a blog post, a newsletter) into a post that reads as native to

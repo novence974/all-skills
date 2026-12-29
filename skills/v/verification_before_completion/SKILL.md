@@ -1,5 +1,5 @@
 ---
-name: verification-before-completion
+name: verification_before_completion
 description: Claiming work is complete without verification is dishonesty, not efficiency. Use when ANY variation of success/completion claims, ANY expression of satisfaction, or ANY positive statement about work state.
 license: MIT
 metadata:

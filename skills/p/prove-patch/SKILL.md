@@ -6,9 +6,9 @@ description: Use when a local security patch commit needs independent scoped and
 # Prove Patch
 
 Use the original baseline, final patch commit, declared `repair_scope`, and unchanged
-reproduction package. Read the [record contract](../../references/records.md). Do not
+reproduction package. Read the [record contract](references/records.md). Do not
 edit the patch or validate an uncommitted tree. Return failures for a new attempt.
-Before target commands, follow its [project guidance](../../references/records.md#project-guidance).
+Before target commands, follow its [project guidance](references/records.md#project-guidance).
 
 1. Review the scoped cases and the patch without the patcher's conclusion. Execute
    each planned input on clean baseline and patched trees with the same retained
@@ -26,7 +26,7 @@ Before target commands, follow its [project guidance](../../references/records.m
    a passing patched suite may omit a baseline run. Include focused tests, regression
    and security checks where relevant. Record specific unproven limits; an empty
    list leaves the result inconclusive.
-3. Run the [three-arm helper](../../scripts/arms.py) with the proof-type recipe in
+3. Run the [three-arm helper) with the proof-type recipe in
    the record contract, `reproduce.baseline_commit`, and final `patch_commit`.
    Require the baseline to fail, patch to pass, and complete baseline revert to
    fail again. Require `receipts/source.json` to identify the pinned commits and
@@ -35,12 +35,12 @@ Before target commands, follow its [project guidance](../../references/records.m
    build, and execution receipts.
 4. Write `prove.json` and a final manifest covering it and every receipt. Run
    `uv run --no-project <script> manifest <prove-attempt-dir>` and then
-   `uv run --no-project <script> check <run-dir>` with the [validator](../../scripts/records.py).
-   Independently inspect the [native proof assessment](../../scripts/native_proof.py)
+   `uv run --no-project <script> check <run-dir>` with the [validator).
+   Independently inspect the [native proof assessment)
    and raw receipts before reporting a result. A complete proof has no findings or
    gaps. Return exact failures and receipt paths to the orchestrator.
 
-[Prove record schema](../../schemas/prove.schema.json):
+[Prove record schema):
 ```json
 {
   "schema_version": 2,

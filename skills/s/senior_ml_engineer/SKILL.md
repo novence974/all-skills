@@ -1,5 +1,5 @@
 ---
-name: senior-ml-engineer
+name: senior_ml_engineer
 description: >
   Productionize ML models and LLM features: Dockerfile and Kubernetes manifests from a deployment spec,
   PSI/KS drift reports between two CSVs, and RAG pipeline plans from a corpus spec. Use when deploying a

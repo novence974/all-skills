@@ -1,5 +1,5 @@
 ---
-name: statistical-analyst
+name: statistical_analyst
 description: >
   Applied statistics for business and product questions — test selection,
   assumption checks, power planning, effect sizes with intervals, multiplicity

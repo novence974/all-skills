@@ -1,5 +1,5 @@
 ---
-name: dart
+name: super-code-dart
 description: "Language-specific super-code guidelines for dart."
 risk: safe
 source: community

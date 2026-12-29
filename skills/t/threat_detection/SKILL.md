@@ -1,5 +1,5 @@
 ---
-name: threat-detection
+name: threat_detection
 description: >
   Scan auth and access logs for brute force, injection, path traversal, admin probing and
   request floods, with triage guidance. Use when analyzing logs for threats or reviewing

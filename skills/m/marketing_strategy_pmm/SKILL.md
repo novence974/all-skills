@@ -1,5 +1,5 @@
 ---
-name: marketing-strategy-pmm
+name: marketing_strategy_pmm
 description: >
   Product marketing toolkit for positioning, GTM planning, battlecards and
   win/loss analysis. Use when you need to size a go-to-market plan from ACV and

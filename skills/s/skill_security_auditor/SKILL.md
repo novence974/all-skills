@@ -1,5 +1,5 @@
 ---
-name: skill-security-auditor
+name: skill_security_auditor
 description: >
   Scans an AI agent skill folder for prompt injection, dangerous Python code (eval, shell, exfiltration,
   credential reads) and supply chain risks (typosquats, unpinned or inline installs). Use when

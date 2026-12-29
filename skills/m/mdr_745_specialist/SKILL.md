@@ -1,5 +1,5 @@
 ---
-name: mdr-745-specialist
+name: mdr_745_specialist
 description: >
   EU MDR 2017/745 compliance specialist for medical device classification,
   technical documentation, clinical evidence, and post-market surveillance. Use when

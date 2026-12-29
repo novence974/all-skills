@@ -1,5 +1,5 @@
 ---
-name: skill-router
+name: skill_router
 description: >
   Matches a free-text intent against the skills catalog and recommends the best-fit skill(s). Use when the user has a vague or cross-domain request and
   asks "which skill should I use", "is there a skill for this", "find the right
@@ -117,3 +117,9 @@ so it always reflects the current library without hardcoding any skill list.
 
 - `scripts/route_skill.py` — intent-to-skill scorer over `cli/skills.json`.
 - `assets/` — sample catalog, sample/flawed/malformed queries and `contract.json`.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/build_manifest.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

@@ -1,5 +1,5 @@
 ---
-name: legal-risk-assessment
+name: legal_risk_assessment
 description: >
   Scores legal risks on a 5x5 Severity x Likelihood matrix, validates risk
   registers and writes markdown risk memos. Use when you need to rate a legal

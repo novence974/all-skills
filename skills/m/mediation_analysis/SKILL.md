@@ -1,5 +1,5 @@
 ---
-name: mediation-analysis
+name: mediation_analysis
 description: >
   Dispute analysis and mediation preparation: reads a dispute description
   for parties, claims, amounts, dates and evidence gaps, and computes BATNA,

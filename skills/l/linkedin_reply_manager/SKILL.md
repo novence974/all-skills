@@ -1,5 +1,5 @@
 ---
-name: linkedin-reply-manager
+name: linkedin_reply_manager
 description: >
   Triages a pasted LinkedIn comment section and drafts replies: which comments
   to answer, in what order, which to ignore. Use when answering comments on

@@ -1,5 +1,5 @@
 ---
-name: outcome-roadmap
+name: outcome_roadmap
 description: >
   Turn a feature-list roadmap into outcome statements placed in Now/Next/Later,
   and check each has a measure (metric with baseline and target). Use when

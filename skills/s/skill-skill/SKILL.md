@@ -93,3 +93,10 @@ This catalog entry bundles documentation and `LICENSE` only; `scripts/skill_audi
 
 - The audit is static and checks structure, not whether the instructions are correct.
 - The effect test is a quick with/without comparison, not a benchmark.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/skill_audit.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.
+- `scripts/skill_report.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

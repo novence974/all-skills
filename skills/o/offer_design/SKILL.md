@@ -1,5 +1,5 @@
 ---
-name: offer-design
+name: offer_design
 description: >
   Build an offer from the buyer's obstacles: component stack, value drivers,
   an affordable guarantee and honest urgency, scored before launch. Use when

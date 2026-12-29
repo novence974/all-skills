@@ -1,5 +1,5 @@
 ---
-name: popup-cro
+name: popup_cro
 description: >
   Popup and modal optimization for conversion: format, trigger, frequency,
   targeting, consent compliance, A/B significance and ROI. Use when auditing

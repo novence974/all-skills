@@ -1,5 +1,5 @@
 ---
-name: internal-comms
+name: internal_comms
 description: >
   Audits an internal announcement draft for the five required elements, jargon and
   reading level; sequences a change by audience and blast radius; ranks channels for

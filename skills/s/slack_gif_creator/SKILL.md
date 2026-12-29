@@ -1,5 +1,5 @@
 ---
-name: slack-gif-creator
+name: slack_gif_creator
 description: "A toolkit providing utilities and knowledge for creating animated GIFs optimized for Slack."
 risk: critical
 source: community

@@ -450,3 +450,9 @@ radare2-skills 项目（radareorg/radare2-skills）提供了更完整的生态�
 ## Analysis boundaries
 
 Analyze only authorized files in an isolated environment; parsers can contain vulnerabilities even during static inspection. Never execute or dynamically debug unknown samples on the host. Empty imports alone do not prove packing or dynamic loading; report uncertainty and keep unavailable dynamic steps blocked. Patch a verified copy, record its hash/offset/architecture, ensure replacement instruction lengths fit and re-disassemble; patches may invalidate signatures. Never start the HTTP command server or install plugins without specific authorization and a reviewed local-only configuration. Upstream tool-index, RULES and dynamic workflows are external and unavailable in this bundle.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/recon.ps1`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

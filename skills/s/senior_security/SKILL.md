@@ -1,5 +1,5 @@
 ---
-name: senior-security
+name: senior_security
 description: >
   STRIDE threat modeling from a JSON data-flow model, DREAD risk scoring, hardcoded-secret
   scanning, and secure architecture guidance. Use when threat-modeling your own system,
@@ -115,21 +115,21 @@ Load the reference that matches the task — keep this file lean and pull detail
 - Compliance mapping: OWASP ASVS, CIS Benchmarks, NIST CSF, PCI-DSS, HIPAA, and SOC 2 alignment at the application layer.
 
 **This skill does NOT cover:**
-- Infrastructure and cloud security hardening (see [senior-devops](../senior-devops/) and [aws-solution-architect](../aws-solution-architect/)).
-- Runtime security monitoring, SIEM rule authoring, and SOC operations (see [senior-secops](../senior-secops/)).
-- Full regulatory compliance programs, audit evidence collection, and certification processes (see [ra-qm-team](../../ra-qm-team/)).
+- Infrastructure and cloud security hardening (see [senior-devops) and [aws-solution-architect)).
+- Runtime security monitoring, SIEM rule authoring, and SOC operations (see [senior-secops)).
+- Full regulatory compliance programs, audit evidence collection, and certification processes (see [ra-qm-team)).
 - Network penetration testing tooling, red team operations, and physical security assessments.
 
 ## Integration Points
 
 | Skill | Integration | Data Flow |
 |-------|-------------|-----------|
-| [senior-devops](../senior-devops/) | CI/CD pipeline security gates | Threat model mitigations feed into pipeline hardening requirements; secret scanner runs as a pre-commit or CI step |
-| [senior-secops](../senior-secops/) | Security monitoring and incident response | Threat model outputs define detection rules; incident severity levels align with SecOps alerting tiers |
-| [senior-backend](../senior-backend/) | Secure API development | Secure code review checklist applied to backend PRs; authentication pattern selection guides API auth implementation |
-| [senior-architect](../senior-architect/) | Security architecture decisions | Defense-in-depth layers and Zero Trust principles inform architecture design reviews; STRIDE results feed architecture risk register |
-| [senior-qa](../senior-qa/) | Security testing integration | Vulnerability assessment findings become QA regression test cases; OWASP Top 10 mapping drives security test coverage |
-| [ra-qm-team](../../ra-qm-team/) | Compliance framework alignment | Security controls mapped to SOC 2, PCI-DSS, and HIPAA requirements; threat model documentation satisfies audit evidence needs |
+| [senior-devops) | CI/CD pipeline security gates | Threat model mitigations feed into pipeline hardening requirements; secret scanner runs as a pre-commit or CI step |
+| [senior-secops) | Security monitoring and incident response | Threat model outputs define detection rules; incident severity levels align with SecOps alerting tiers |
+| [senior-backend) | Secure API development | Secure code review checklist applied to backend PRs; authentication pattern selection guides API auth implementation |
+| [senior-architect) | Security architecture decisions | Defense-in-depth layers and Zero Trust principles inform architecture design reviews; STRIDE results feed architecture risk register |
+| [senior-qa) | Security testing integration | Vulnerability assessment findings become QA regression test cases; OWASP Top 10 mapping drives security test coverage |
+| [ra-qm-team) | Compliance framework alignment | Security controls mapped to SOC 2, PCI-DSS, and HIPAA requirements; threat model documentation satisfies audit evidence needs |
 
 ## Anti-Patterns
 

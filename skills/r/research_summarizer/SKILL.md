@@ -1,5 +1,5 @@
 ---
-name: research-summarizer
+name: research_summarizer
 description: >
   Cluster tagged user research into themes, grade insights as keep / refine /
   demote, and build a linted findings brief. Use when synthesizing user

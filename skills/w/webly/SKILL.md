@@ -428,3 +428,9 @@ Read [references/mcp-and-domains.md](references/mcp-and-domains.md) for the full
   first, then create the second over MCP and `webly link` it.
 - A folder belongs to the site in its `.webly/project.json`. Never deploy it
   to, or claim, a different site unless the person asks.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/webly.mjs`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

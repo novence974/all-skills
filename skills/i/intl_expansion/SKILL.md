@@ -1,5 +1,5 @@
 ---
-name: intl-expansion
+name: intl_expansion
 description: >
   International market expansion strategy for scaling companies. Use when
   expanding to new countries, evaluating international markets, planning

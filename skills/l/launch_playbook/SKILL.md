@@ -1,5 +1,5 @@
 ---
-name: launch-playbook
+name: launch_playbook
 description: >
   Coordinate a launch from T-30 to T+30: owners, run-of-show, internal and
   external comms, rollback and retro. Use when a feature goes GA after beta, a

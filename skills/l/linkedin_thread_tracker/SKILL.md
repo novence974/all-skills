@@ -1,5 +1,5 @@
 ---
-name: linkedin-thread-tracker
+name: linkedin_thread_tracker
 description: >
   Keeps a local log of LinkedIn comments you left, records who replied, and
   reports follow-ups due, overdue, or dead. Use when logging a comment you

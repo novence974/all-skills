@@ -1,5 +1,5 @@
 ---
-name: legal-meeting-briefing
+name: legal_meeting_briefing
 description: >
   Builds a legal meeting briefing from a meeting file, lists every unfilled section as a preparation gap with the fix, and tracks action items with overdue and stale follow-up checks. Use when preparing for a deal review, board, regulatory, litigation, vendor, client, team or cross-functional meeting, or when auditing post-meeting action items.
 license: MIT + Commons Clause

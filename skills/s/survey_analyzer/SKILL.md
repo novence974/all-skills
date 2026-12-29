@@ -1,5 +1,5 @@
 ---
-name: survey-analyzer
+name: survey_analyzer
 description: >
   Analyse survey CSV exports (completion, Wilson intervals, segment cross-tabs,
   open-text themes) and vet questionnaires. Use when reporting survey results or

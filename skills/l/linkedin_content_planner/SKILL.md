@@ -1,5 +1,5 @@
 ---
-name: linkedin-content-planner
+name: linkedin_content_planner
 description: >
   Builds a weekly or monthly LinkedIn publishing plan from content pillars, a
   posting cadence and a format mix, with a founder-oriented pillar set as an

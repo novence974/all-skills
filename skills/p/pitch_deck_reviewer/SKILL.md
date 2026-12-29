@@ -1,5 +1,5 @@
 ---
-name: pitch-deck-reviewer
+name: pitch_deck_reviewer
 description: >
   Review a pitch deck summary for missing slides and evidence-free slides at
   seed or Series A, with a rewrite for each gap. Use when preparing a deck to

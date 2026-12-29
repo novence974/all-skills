@@ -1,5 +1,5 @@
 ---
-name: paid-ads
+name: paid_ads
 description: >
   Plan, check and optimize paid ad campaigns on Google, Meta, LinkedIn, X and TikTok:
   sizes an audience from the numbers you supply (with the arithmetic shown), checks budget

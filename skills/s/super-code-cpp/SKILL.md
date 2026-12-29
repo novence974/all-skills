@@ -1,5 +1,5 @@
 ---
-name: cpp
+name: super-code-cpp
 description: "Language-specific super-code guidelines for cpp."
 risk: safe
 source: community

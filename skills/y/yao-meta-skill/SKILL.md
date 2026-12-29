@@ -113,3 +113,9 @@ Primary: [Method](references/skill-engineering-method.md), [Artifact Design](ref
 - Never run unreviewed scripts even with `--help`; top-level code can have effects.
 - This is a guidance-only adaptation; upstream software and its runtime security
   claims were not tested or bundled in this catalog review.
+
+## Files not bundled with this skill
+
+These paths are mentioned above but are not shipped in this folder, on purpose. Nothing here is a placeholder pretending to work; use the alternative noted for each one.
+
+- `scripts/yao.py`: upstream helper script was not shipped with the skill; follow the manual steps in SKILL.md where this script is mentioned, or recreate it from the description there.

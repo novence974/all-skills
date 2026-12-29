@@ -1,5 +1,5 @@
 ---
-name: prioritization-frameworks
+name: prioritization_frameworks
 description: >
   Ranks a backlog with RICE, ICE, Opportunity Score, MoSCoW or a weighted
   matrix and flags padded confidence, uniform impact, ties and Must-Have

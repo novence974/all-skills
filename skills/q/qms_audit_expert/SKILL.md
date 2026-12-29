@@ -1,5 +1,5 @@
 ---
-name: qms-audit-expert
+name: qms_audit_expert
 description: >
   ISO 13485 internal audit expertise for medical device QMS, with a script that
   checks an audit program (overdue, never-audited, repeat-finding and uncovered
@@ -399,11 +399,11 @@ Track audit program effectiveness:
 
 | Skill | Integration |
 |-------|------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | Provides the QMS process framework that the audit program evaluates; audit results feed into management review inputs |
-| [capa-officer](../capa-officer/) | Major and Minor audit findings trigger CAPA initiation; CAPA effectiveness verification closes the audit finding loop |
-| [quality-documentation-manager](../quality-documentation-manager/) | Document control audit coverage (Clause 4.2) validates document numbering, approval workflows, and Part 11 compliance |
-| [quality-manager-qmr](../quality-manager-qmr/) | Audit program results are a required management review input (Clause 5.6.2); QMR oversees audit program effectiveness |
-| [risk-management-specialist](../risk-management-specialist/) | Risk management process audit (Clause 7.1) verifies ISO 14971 implementation and risk file completeness |
+| [quality-manager-qms-iso13485) | Provides the QMS process framework that the audit program evaluates; audit results feed into management review inputs |
+| [capa-officer) | Major and Minor audit findings trigger CAPA initiation; CAPA effectiveness verification closes the audit finding loop |
+| [quality-documentation-manager) | Document control audit coverage (Clause 4.2) validates document numbering, approval workflows, and Part 11 compliance |
+| [quality-manager-qmr) | Audit program results are a required management review input (Clause 5.6.2); QMR oversees audit program effectiveness |
+| [risk-management-specialist) | Risk management process audit (Clause 7.1) verifies ISO 14971 implementation and risk file completeness |
 
 ---
 

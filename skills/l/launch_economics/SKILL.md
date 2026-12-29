@@ -1,5 +1,5 @@
 ---
-name: launch-economics
+name: launch_economics
 description: >
   Pre-launch unit economics, year-one cash model and a computed go/not-yet
   verdict for a new business that has not opened. Use when asking "is this

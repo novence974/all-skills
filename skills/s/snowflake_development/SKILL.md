@@ -1,5 +1,5 @@
 ---
-name: snowflake-development
+name: snowflake_development
 description: >
   Review Snowflake SQL for pruning and join problems, size warehouses and cut credit spend.
   Use when a Snowflake query is slow or expensive, or when sizing or reviewing warehouses.

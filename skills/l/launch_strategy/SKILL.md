@@ -1,5 +1,5 @@
 ---
-name: launch-strategy
+name: launch_strategy
 description: >
   Plan and execute product launches and feature announcements: phased plans
   (Tier 1-4), channel strategy, Product Hunt playbook, post-launch momentum.

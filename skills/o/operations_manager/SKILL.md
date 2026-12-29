@@ -1,5 +1,5 @@
 ---
-name: operations-manager
+name: operations_manager
 description: >
   Operations management: analyzes process-step CSVs for bottlenecks and flow
   efficiency, compares staffed hours with forecast demand, and checks ticket

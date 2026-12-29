@@ -1,5 +1,5 @@
 ---
-name: seo-specialist
+name: seo_specialist
 description: >
   Checks an article's on-page SEO, a page's title/meta/URL snippet and a
   keyword list's intent and priority, and guides technical audits and link

@@ -1,5 +1,5 @@
 ---
-name: pricing-strategy
+name: pricing_strategy
 description: >
   SaaS pricing design and optimization: value metric, tier architecture, price
   point research, price increases, competitive pricing. Includes three tools that

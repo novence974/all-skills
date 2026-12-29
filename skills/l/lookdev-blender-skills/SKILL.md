@@ -1,5 +1,5 @@
 ---
-name: lookdev
+name: lookdev-blender-skills
 description: "Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, pickers, drag handles) or an inline edit/highlight/comment annotation studio for prose & media, instead of guessing values or shipping a static comparison grid."
 risk: safe
 source: community

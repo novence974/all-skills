@@ -1,5 +1,5 @@
 ---
-name: iso42001-ai-management
+name: iso42001_ai_management
 description: >
   Check a self-attested ISO/IEC 42001:2023 AI Management System profile and per-system AI
   impact assessment against clauses 4-10 and Annex A, and list each gap with a concrete fix.

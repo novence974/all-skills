@@ -1,5 +1,5 @@
 ---
-name: senior-devops
+name: senior_devops
 description: >
   DevOps for CI/CD, containers, Kubernetes, and Terraform. Use when building pipelines,
   containerizing apps, managing clusters, provisioning cloud infra, deploying with blue-

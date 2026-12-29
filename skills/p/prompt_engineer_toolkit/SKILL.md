@@ -1,5 +1,5 @@
 ---
-name: prompt-engineer-toolkit
+name: prompt_engineer_toolkit
 description: >
   Lints prompts, diffs prompt versions for dropped constraints or format changes, and scores
   recorded outputs against an eval suite with a CI gate (exit codes 0/1/2). Use when changing a production prompt, building an eval suite,

@@ -1,5 +1,5 @@
 ---
-name: linkedin-hook-analyzer
+name: linkedin_hook_analyzer
 description: >
   Extracts and classifies the opening-line pattern of LinkedIn posts the user
   pastes or saves, and turns each into a reusable slot template with cautions.

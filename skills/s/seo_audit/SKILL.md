@@ -1,5 +1,5 @@
 ---
-name: seo-audit
+name: seo_audit
 description: >
   Technical SEO auditing: crawlability, indexation, Core Web Vitals, on-page
   and content quality, with an 85-point checklist, remediation plans, and tools

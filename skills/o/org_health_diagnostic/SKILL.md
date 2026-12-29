@@ -1,5 +1,5 @@
 ---
-name: org-health-diagnostic
+name: org_health_diagnostic
 description: >
   Weights 8 dimension scores (1-10, supplied by you) into a stage-adjusted
   traffic-light dashboard with cascade analysis, plus span-of-control and

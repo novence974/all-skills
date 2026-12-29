@@ -1,5 +1,5 @@
 ---
-name: marketing-ops
+name: marketing_ops
 description: >
   Marketing operations hub: routes marketing questions to the right skill,
   sequences multi-skill campaigns, and runs three checks on your own data -

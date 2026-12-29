@@ -1,5 +1,5 @@
 ---
-name: llm-cost-optimizer
+name: llm_cost_optimizer
 description: >
   Estimates LLM token counts and per-request cost from your own price file, flags wasteful prompt
   text with the rewritten line, and models prompt-cache break-even. Use when budgeting LLM spend,

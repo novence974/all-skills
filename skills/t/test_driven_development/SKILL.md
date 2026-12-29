@@ -1,5 +1,5 @@
 ---
-name: test-driven-development
+name: test_driven_development
 description: Use a failing behavioral test to guide a feature or bug fix, then implement and refactor with relevant regression checks.
 license: MIT
 metadata:

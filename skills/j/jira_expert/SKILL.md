@@ -1,5 +1,5 @@
 ---
-name: jira-expert
+name: jira_expert
 description: >
   Configures Jira projects, workflows, boards, JQL, automation and dashboards, and
   audits board, issue and workflow exports. Use when setting up or fixing Jira,

@@ -1,5 +1,5 @@
 ---
-name: nist-csf-specialist
+name: nist_csf_specialist
 description: >
   NIST Cybersecurity Framework 2.0 maturity scoring against a target tier, gap
   analysis, and control mapping between CSF 2.0 and ISO 27001:2022, SOC 2, HIPAA and
@@ -117,9 +117,9 @@ Load the reference that matches the task — keep this file lean and pull detail
 
 | Skill | Integration |
 |-------|------------|
-| [soc2-compliance-expert](../soc2-compliance-expert/) | SOC 2 TSC maps directly to CSF functions; use the control mapper to generate a unified control matrix reducing dual-audit burden |
-| [information-security-manager-iso27001](../information-security-manager-iso27001/) | ISO 27001 Annex A controls are the implementation backbone for CSF categories; CSF maturity scores inform ISMS continual improvement |
-| [infrastructure-compliance-auditor](../infrastructure-compliance-auditor/) | Validates technical controls (access, encryption, monitoring, endpoints) that underpin PROTECT and DETECT function scores |
-| [pci-dss-specialist](../pci-dss-specialist/) | PCI-DSS v4.0 requirements map to CSF categories; use cross-framework mapper for payment environments |
-| [nis2-directive-specialist](../nis2-directive-specialist/) | NIS2 Article 21 measures align to CSF functions; CSF maturity assessment benchmarks NIS2 compliance posture |
-| [dora-compliance-expert](../dora-compliance-expert/) | DORA ICT risk management pillars map to GOVERN and IDENTIFY functions; use CSF as the unifying assessment framework |
+| [soc2-compliance-expert) | SOC 2 TSC maps directly to CSF functions; use the control mapper to generate a unified control matrix reducing dual-audit burden |
+| [information-security-manager-iso27001) | ISO 27001 Annex A controls are the implementation backbone for CSF categories; CSF maturity scores inform ISMS continual improvement |
+| [infrastructure-compliance-auditor) | Validates technical controls (access, encryption, monitoring, endpoints) that underpin PROTECT and DETECT function scores |
+| [pci-dss-specialist) | PCI-DSS v4.0 requirements map to CSF categories; use cross-framework mapper for payment environments |
+| [nis2-directive-specialist) | NIS2 Article 21 measures align to CSF functions; CSF maturity assessment benchmarks NIS2 compliance posture |
+| [dora-compliance-expert) | DORA ICT risk management pillars map to GOVERN and IDENTIFY functions; use CSF as the unifying assessment framework |

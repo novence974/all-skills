@@ -8,7 +8,7 @@ description: Use when deploying before/after systems and building a live-system 
 ## When to Use
 
 Input: sealed preparation/discovery packages, candidate and registry assignment.
-Follow [project guidance](../../references/evidence.md#project-guidance) before target work.
+Follow [project guidance](references/evidence.md#project-guidance) before target work.
 
 ## When NOT to Use
 
@@ -16,8 +16,8 @@ Independent verification of an existing PoC; use replay.
 
 ## Reproduce
 
-1. Read the [standard](../../docs/regression-definition.md) and
-   [file contract](../../references/evidence.md). Verify inputs; read security
+1. Read the [standard](references/regression-definition.md) and
+   [file contract](references/evidence.md). Verify inputs; read security
    guidance. Stop execution if prerequisites fail.
 2. Build and run actual S0/S1 with required services. Trace the candidate to a real
    user/attacker entry point. Build/install CLIs and libraries; exercise supported

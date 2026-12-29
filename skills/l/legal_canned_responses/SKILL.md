@@ -1,5 +1,5 @@
 ---
-name: legal-canned-responses
+name: legal_canned_responses
 description: >
   Draft templated replies to recurring legal inquiries (DSRs, litigation holds, NDAs, vendor, privacy, subpoena, insurance) and screen the inquiry text for escalation triggers first. Use when a legal-ops inbox item needs a standard reply, or when you need to decide whether it must go to counsel instead.
 license: MIT + Commons Clause

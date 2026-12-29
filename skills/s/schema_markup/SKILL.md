@@ -1,5 +1,5 @@
 ---
-name: schema-markup
+name: schema_markup
 description: >
   Generate, validate and audit JSON-LD structured data, with rich-result
   eligibility, entity/Knowledge Graph markup and CMS deployment notes. Use when

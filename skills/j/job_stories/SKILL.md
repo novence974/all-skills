@@ -1,5 +1,5 @@
 ---
-name: job-stories
+name: job_stories
 description: >
   Write When/Want/So backlog stories from observed user situations, gated on
   INVEST and outcome-focused acceptance criteria. Use when writing backlog items from

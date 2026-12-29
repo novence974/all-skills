@@ -1,5 +1,5 @@
 ---
-name: referral-program
+name: referral_program
 description: >
   Referral and affiliate program design: referral loop, incentive sizing, trigger moments,
   K-factor modeling, affiliate commission tiers, plus three scripts that check your own funnel,

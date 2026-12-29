@@ -1,0 +1,4 @@
+# Starter configuration for assets/pod-security-template.yaml
+# Replace the placeholder values with your own before use.
+skill: k8s-security-policies
+enabled: true

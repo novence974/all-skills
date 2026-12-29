@@ -1,5 +1,5 @@
 ---
-name: privacy-compliance
+name: privacy_compliance
 description: >
   Multi-regulation privacy compliance navigator (GDPR, CCPA, LGPD, POPIA, PIPEDA, PDPA, Privacy
   Act AU, PIPL, UK GDPR). Use when you need to know which privacy laws apply to an organization

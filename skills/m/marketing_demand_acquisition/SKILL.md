@@ -1,5 +1,5 @@
 ---
-name: marketing-demand-acquisition
+name: marketing_demand_acquisition
 description: >
   Multi-channel demand generation, paid media optimization, SEO strategy, and
   partnership programs for Series A+ startups

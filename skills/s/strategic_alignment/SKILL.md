@@ -1,5 +1,5 @@
 ---
-name: strategic-alignment
+name: strategic_alignment
 description: >
   Checks whether company strategy cascades into team OKRs: finds orphan goals,
   coverage gaps and likely cross-team conflicts, builds a balanced-scorecard

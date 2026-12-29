@@ -1,5 +1,5 @@
 ---
-name: release-notes
+name: release_notes
 description: >
   Turn tickets, changelogs and git logs into user-facing notes grouped by
   type, breaking changes first. Use when announcing a product release,

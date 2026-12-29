@@ -1,5 +1,5 @@
 ---
-name: pm-career-ladder
+name: pm_career_ladder
 description: >
   Scores a PM against level rubrics from APM to VP/CPO, then builds a gap analysis,
   6-month growth plan or promotion packet. Use when preparing for promotion, calibrating

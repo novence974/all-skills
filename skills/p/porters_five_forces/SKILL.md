@@ -1,5 +1,5 @@
 ---
-name: porters-five-forces
+name: porters_five_forces
 description: >
   Rates the five competitive forces of one precisely defined industry with
   evidence and turns the dominant forces into moves. Use when weighing market

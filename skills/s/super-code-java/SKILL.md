@@ -1,5 +1,5 @@
 ---
-name: java
+name: super-code-java
 description: "Language-specific super-code guidelines for java."
 risk: safe
 source: community

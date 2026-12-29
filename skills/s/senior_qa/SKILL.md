@@ -1,5 +1,5 @@
 ---
-name: senior-qa
+name: senior_qa
 description: >
   Generates Jest + React Testing Library stubs, gates Istanbul/LCOV coverage by threshold with
   per-file gaps, and scaffolds Playwright specs from Next.js routes. Use when you need unit test

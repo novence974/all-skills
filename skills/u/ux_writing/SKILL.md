@@ -1,5 +1,5 @@
 ---
-name: ux-writing
+name: ux_writing
 description: >
   Audits interface microcopy in HTML, JSX/TSX, Vue or strings files: vague labels, blaming errors,
   empty states, glossary terms, case, translation overflow. Use when reviewing UI copy or building a voice sheet.

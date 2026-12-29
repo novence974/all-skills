@@ -1,5 +1,5 @@
 ---
-name: page-cro
+name: page_cro
 description: >
   Landing page and marketing page conversion rate optimization covering value
   proposition clarity, headline effectiveness, CTA hierarchy, visual flow,

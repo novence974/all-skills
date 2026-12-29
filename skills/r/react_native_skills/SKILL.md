@@ -1,5 +1,5 @@
 ---
-name: react-native-skills
+name: react_native_skills
 description: "Review React Native and Expo rendering, lists, animations, navigation and native UI against project versions and measured behavior."
 risk: safe
 source: "https://github.com/vercel-labs/agent-skills"

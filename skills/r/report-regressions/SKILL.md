@@ -9,7 +9,7 @@ description: Use when assembling or refreshing an evidence-linked regression rep
 
 Input: frozen `scope.json`, campaign index, progress ledger, sealed stage packages
 and registry assignment.
-Follow [project guidance](../../references/evidence.md#project-guidance) for every scoped change before reporting.
+Follow [project guidance](references/evidence.md#project-guidance) for every scoped change before reporting.
 
 ## When NOT to Use
 
@@ -17,12 +17,12 @@ Adjudicating evidence or repairing records; return those needs to the caller.
 
 ## Report
 
-1. Read the [standard](../../docs/regression-definition.md),
-   [labels](../../docs/report-definitions.md) and
-   [file contract](../../references/evidence.md). Reconcile the index against
+1. Read the [standard](references/regression-definition.md),
+   [labels](references/report-definitions.md) and
+   [file contract](references/evidence.md). Reconcile the index against
    frozen scope, assigned changes and discovered candidates. Preserve PR/commit IDs and
    accepted duplicate mappings.
-2. Run [report.py](../../scripts/report.py) via `uv run --no-project` with the campaign
+2. Run [report.py) via `uv run --no-project` with the campaign
    directory and `--output ASSIGNED_DIRECTORY/reports` to render HTML, Markdown and JSON.
    Exit 1 means changed evidence or an invalid index; return its diagnostics and record the stage as blocked. Exit 0 may include `UNRESOLVED` findings; report each `unresolved_reason` and the `verification` level of confirmed findings. Never repair decisions, invent
    evidence or edit hashes to pass validation.

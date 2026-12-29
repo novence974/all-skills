@@ -1,5 +1,5 @@
 ---
-name: using-superpowers
+name: using_superpowers
 description: "Use when choosing relevant skills for a task and establishing a skill-selection workflow."
 risk: critical
 source: community

@@ -8,7 +8,7 @@ description: Use when pinning before/after sources and collecting PR or commit c
 ## When to Use
 
 Input: PR URL or repository plus commit/range, and registry assignment.
-Follow [project guidance](../../references/evidence.md#project-guidance) after resolving the target commit.
+Follow [project guidance](references/evidence.md#project-guidance) after resolving the target commit.
 
 ## When NOT to Use
 
@@ -16,8 +16,8 @@ The same inputs have a verified preparation record; reuse it.
 
 ## Prepare
 
-1. Read the [standard](../../docs/regression-definition.md) and
-   [file contract](../../references/evidence.md). Pin the complete change as S0/S1:
+1. Read the [standard](references/regression-definition.md) and
+   [file contract](references/evidence.md). Pin the complete change as S0/S1:
    commit parent or explicit range baseline; merge base to frozen head for unmerged
    PRs; merge first parent to merge commit, squash parent to squash, or the complete
    rebased series for merged PRs. Ambiguous ranges and missing root baselines block
@@ -26,7 +26,7 @@ The same inputs have a verified preparation record; reuse it.
    comments with URLs and collection time. Paginate APIs; record limits and
    lifecycle. Locate security/threat-model documents in both states; record paths
    or search limitations.
-3. Run [snapshot.py](../../scripts/snapshot.py) via `uv run --no-project` with
+3. Run [snapshot.py) via `uv run --no-project` with
    repository, S0, S1 and a new directory, or equivalent Git commands for special
    source needs. Preserve dependency/submodule/LFS revisions. Exclude later history;
    keep exports pristine and build in separate copies.

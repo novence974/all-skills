@@ -1,5 +1,5 @@
 ---
-name: senior-computer-vision
+name: senior_computer_vision
 description: >
   Computer vision engineering for object detection, segmentation, and visual AI, covering CNN
   and Vision Transformer architectures and ONNX/TensorRT deployment. Use when you have a COCO/YOLO

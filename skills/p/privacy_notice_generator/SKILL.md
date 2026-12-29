@@ -1,5 +1,5 @@
 ---
-name: privacy-notice-generator
+name: privacy_notice_generator
 description: >
   Scaffolds a GDPR privacy notice (6 notice types, 9 jurisdictions) and checks an
   existing notice against Art. 13/14 disclosures, quoting what it found and the

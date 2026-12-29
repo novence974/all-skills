@@ -1,5 +1,5 @@
 ---
-name: marketing-analyst
+name: marketing_analyst
 description: >
   Marketing analytics covering campaign analysis, attribution and marketing mix
   modeling, ROI measurement, and performance reporting. Use when analyzing

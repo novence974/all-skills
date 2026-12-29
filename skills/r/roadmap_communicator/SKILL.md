@@ -1,5 +1,5 @@
 ---
-name: roadmap-communicator
+name: roadmap_communicator
 description: >
   Translate one internal roadmap into audience-appropriate formats with
   confidence-band discipline. Use when preparing a roadmap readout, tailoring it

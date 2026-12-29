@@ -1,5 +1,5 @@
 ---
-name: nda-review
+name: nda_review
 description: >
   Deep clause-by-clause NDA review from Recipient or Discloser perspective.
   Produces an issue log that quotes the offending clause, with redline, fallback,

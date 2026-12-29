@@ -1,5 +1,5 @@
 ---
-name: vendor-management
+name: vendor_management
 description: >
   Vendor lifecycle: weighted selection scorecards, risk tiering, renewal and
   notice-deadline tracking, spend concentration, and SLA credits, run on your own

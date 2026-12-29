@@ -1,5 +1,5 @@
 ---
-name: product-strategist
+name: product_strategist
 description: >
   Audits and cascades company OKRs from a JSON file (flags activity-style or
   unmeasurable key results, orphaned KRs and idle teams, then computes product

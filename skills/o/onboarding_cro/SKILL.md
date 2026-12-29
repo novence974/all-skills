@@ -1,5 +1,5 @@
 ---
-name: onboarding-cro
+name: onboarding_cro
 description: >
   Post-signup onboarding optimization: audit an activation funnel for its biggest
   drop-off, estimate time-to-value, audit a checklist design, plus flow design,

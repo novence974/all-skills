@@ -1,5 +1,5 @@
 ---
-name: marketing-psychology
+name: marketing_psychology
 description: >
   Apply behavioral psychology, cognitive biases, and 70+ mental models to
   marketing copy, pricing and campaigns, and audit a page or pricing tiers for

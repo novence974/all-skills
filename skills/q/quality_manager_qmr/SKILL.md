@@ -1,5 +1,5 @@
 ---
-name: quality-manager-qmr
+name: quality_manager_qmr
 description: >
   Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech: management
   review readiness check, quality objectives and KPIs, quality culture, and inspection prep
@@ -425,10 +425,10 @@ FIX 10 issues
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS process management |
-| [capa-officer](../capa-officer/) | CAPA system oversight |
-| [qms-audit-expert](../qms-audit-expert/) | Internal audit program |
-| [quality-documentation-manager](../quality-documentation-manager/) | Document control oversight |
+| [quality-manager-qms-iso13485) | QMS process management |
+| [capa-officer) | CAPA system oversight |
+| [qms-audit-expert) | Internal audit program |
+| [quality-documentation-manager) | Document control oversight |
 
 ---
 
@@ -483,12 +483,12 @@ FIX 10 issues
 
 | Skill | Integration |
 |-------|------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS process management provides the operational foundation that the QMR oversees; QMS metrics feed into management review |
-| [capa-officer](../capa-officer/) | CAPA status and effectiveness rates are required management review inputs; QMR oversees CAPA program performance |
-| [qms-audit-expert](../qms-audit-expert/) | Audit results (internal and external) are required management review inputs; audit finding closure rate is a core QMR KPI |
-| [quality-documentation-manager](../quality-documentation-manager/) | Document control metrics (cycle time, overdue reviews) feed into management review; QMR ensures document system adequacy |
-| [regulatory-affairs-head](../regulatory-affairs-head/) | Regulatory changes affecting the QMS are a required management review input; RA and QMR coordinate compliance status reporting |
-| [risk-management-specialist](../risk-management-specialist/) | Risk management file reviews and post-market risk data inform management review decisions on product safety |
+| [quality-manager-qms-iso13485) | QMS process management provides the operational foundation that the QMR oversees; QMS metrics feed into management review |
+| [capa-officer) | CAPA status and effectiveness rates are required management review inputs; QMR oversees CAPA program performance |
+| [qms-audit-expert) | Audit results (internal and external) are required management review inputs; audit finding closure rate is a core QMR KPI |
+| [quality-documentation-manager) | Document control metrics (cycle time, overdue reviews) feed into management review; QMR ensures document system adequacy |
+| [regulatory-affairs-head) | Regulatory changes affecting the QMS are a required management review input; RA and QMR coordinate compliance status reporting |
+| [risk-management-specialist) | Risk management file reviews and post-market risk data inform management review decisions on product safety |
 
 ---
 

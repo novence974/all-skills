@@ -1,5 +1,5 @@
 ---
-name: ma-playbook
+name: ma_playbook
 description: >
   M&A strategy for acquiring companies or being acquired. Use when evaluating
   acquisitions, preparing to be acquired, conducting due diligence, planning

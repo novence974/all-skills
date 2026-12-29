@@ -1,5 +1,5 @@
 ---
-name: sprint-retrospective
+name: sprint_retrospective
 description: >
   Data-driven sprint retrospectives from git history: velocity, cycle/lead
   time, contributor insights, churn hotspots and a markdown retro report with
