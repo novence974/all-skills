@@ -1,5 +1,0 @@
-name: "cvss-scoring"
-title: "CVSS v4.0 Scoring"
-description: "Produce CVSS v4.0 vectors with per-metric justification."
-category: "Security"
-include_in_prompt: false

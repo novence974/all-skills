@@ -2,16 +2,13 @@
 name: debugging-code
 description: "Interactively debug source code — set breakpoints, step through execution line by line, inspect live variable state, evaluate expressions against the running program, and navigate the call stack to trace root causes."
 risk: critical
-source: AlmogBaku/debug-skill/tree/master/skills/debugging-code
+source: https://github.com/AlmogBaku/debug-skill/tree/master/skills/debugging-code
 source_repo: AlmogBaku/debug-skill
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: AlmogBaku/debug-skill/blob/master/LICENSE
+license_source: https://github.com/AlmogBaku/debug-skill/blob/master/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Interactive Debugger
 ## When to Use
@@ -50,10 +47,10 @@ DAP_VERSION=REVIEWED_TAG DAP_SHA256=TRUSTED_PLATFORM_SHA256 bash /absolute/path/
 Install from sources:
 
 ```bash
-go install AlmogBaku/debug-skill/cmd/dap@REVIEWED_TAG
+go install github.com/AlmogBaku/debug-skill/cmd/dap@REVIEWED_TAG
 ```
 
-This tool is open-sourced and available on GitHub, an external dependency requiring version/provenance review.
+This tool is open-sourced and available on [GitHub](https://github.com/AlmogBaku/debug-skill), an external dependency requiring version/provenance review.
 
 Supports natively Python, Go, Node.js/TypeScript, Rust, C/C++, and any other language that supports DAP.
 

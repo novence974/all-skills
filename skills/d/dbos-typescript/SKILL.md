@@ -5,12 +5,9 @@ risk: critical
 source: "https://docs.dbos.dev/"
 date_added: "2026-02-27"
 license: MIT
-license_source: "dbos-inc/agent-skills/blob/c3767039ea30dc5b92851f631c315caa1d473365/LICENSE"
+license_source: "https://github.com/dbos-inc/agent-skills/blob/c3767039ea30dc5b92851f631c315caa1d473365/LICENSE"
 license_attribution: "Adapted for AAS from dbos-inc/agent-skills (skills/dbos-typescript/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DBOS TypeScript Best Practices
 
@@ -107,7 +104,7 @@ references/queue-concurrency.md
 ## References
 
 - https://docs.dbos.dev/
-- dbos-inc/dbos-transact-ts
+- https://github.com/dbos-inc/dbos-transact-ts
 
 ## Limitations
 - Examples are version-specific sketches; verify signatures and migration guidance against the installed SDK. Register workflows/steps before launch. Keep database credentials private.

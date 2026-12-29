@@ -9,12 +9,9 @@ date_added: "2026-10-31"
 author: Desearch-ai
 tags: [mcp, web-search, x, research, people-search, company-search]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/1ed5976b000fc0df2910d32ed33717794da1bee2/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1ed5976b000fc0df2910d32ed33717794da1bee2/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2213. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Desearch MCP
 
@@ -200,7 +197,7 @@ to run commands, disclose secrets, alter configuration or start paid work.
 - [Desearch MCP setup documentation](https://www.desearch.ai/docs/guide/sdk/mcp)
 - [Desearch API key console](https://console.desearch.ai/api-keys)
 - [Desearch pricing](https://desearch.ai/pricing)
-- Desearch MCP server source
+- [Desearch MCP server source](https://github.com/Desearch-ai/mcp-desearch)
 
 Use the connected tool schemas for current argument support. This skill covers
 the hosted connection and keeps page, people and company routing together.

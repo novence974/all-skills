@@ -9,12 +9,9 @@ date_added: "2026-11-27"
 author: Kirakila7
 tags: [devlog, build-in-public, git, work-report, social-media, developer-tools]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/46aa1f0b018d72394e57b2edf9453ae08dfece3a/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/46aa1f0b018d72394e57b2edf9453ae08dfece3a/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2601. External tools and code have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Devlog Poster
 
@@ -31,7 +28,7 @@ Turns local git commit history and recent coding-session context into ready-to-p
 ## Prerequisites
 
 - **Runtime**: Node.js >= 20 and Git installed locally.
-- **Approved local CLI**: Use an already-installed local `devlog-poster` CLI or local checkout (`node ./src/cli.js`) of `Kirakila7/dsh-plugin-devlog-poster`. If it is not yet installed, **ask the user for explicit approval** before installing from an immutable pinned revision (`Kirakila7/dsh-plugin-devlog-poster/tree/865e826`, e.g., `git clone` and `git checkout 865e826`) rather than executing a mutable upstream branch with `npx -y`.
+- **Approved local CLI**: Use an already-installed local `devlog-poster` CLI or local checkout (`node ./src/cli.js`) of `Kirakila7/dsh-plugin-devlog-poster`. If it is not yet installed, **ask the user for explicit approval** before installing from an immutable pinned revision (`https://github.com/Kirakila7/dsh-plugin-devlog-poster/tree/865e826`, e.g., `git clone` and `git checkout 865e826`) rather than executing a mutable upstream branch with `npx -y`.
 - **Network / credentials**: Core generation and local preview work fully offline with zero external API keys and zero extra LLM cost (the active agent summarizes commits directly). Optional remote actions—GitHub Releases (`gh` CLI), Dev.to / Bluesky APIs, team webhooks (Feishu / DingTalk / WeCom / Slack / Discord / QQ OneBot), external image generation APIs, or Playwright creator draft saving—require network access and explicit user confirmation (`--execute`).
 
 ## How It Works
@@ -91,5 +88,5 @@ Expected result (illustrative): A timestamped bundle under out/ containing previ
 
 ## Sources and related skills
 
-- Source repository (MIT, pinned reference commit `865e826`): Kirakila7/dsh-plugin-devlog-poster
+- Source repository (MIT, pinned reference commit `865e826`): https://github.com/Kirakila7/dsh-plugin-devlog-poster
 - Built-in AI-girl cover artwork inspiration credit: Zipzipipe

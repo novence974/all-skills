@@ -1,153 +1,257 @@
 ---
 name: design-system
-description: "Mechanical implementation invariants for frontend design: token architecture, typography hierarchy, loading order, FOUT prevention, chrome stability, motion timing, color semantics. Use with design when building components, pages, or design systems."
-risk: critical
-source: connerkward/ckw-design-skill/tree/main/design-system
-source_repo: connerkward/ckw-design-skill
-source_type: community
-date_added: 2026-07-01
-license: MIT
-license_source: connerkward/ckw-design-skill/blob/main/LICENSE
-author: Conner K Ward
+description: >
+  Design tokens, light/dark theming, and WCAG contrast validation for HTML
+  documents and decks, compiled into one inlinable CSS bundle. Use when theming
+  a report or deck, when asked "does this palette pass AA/AAA?", when linting a
+  token JSON file, or when text reads fine in light mode and fails in dark.
+license: MIT + Commons Clause
+metadata:
+  version: 1.0.0
+  author: borghei
+  category: markdown-html
+  domain: document-theming
+  updated: 2026-12-03
+  tags: [design-tokens, wcag, contrast, dark-mode, css, typography]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
+# Document Design System
 
+The visual layer for HTML documents and slide decks: a token file in, a single
+self-contained CSS bundle out, with every color pairing checked against WCAG
+before it ships. This is the theming layer for **documents** — type scales,
+reading measure, print roles, light/dark surfaces. It is not a product UI
+component library; there are no buttons, form states, or component variants here.
 
-# Design system
-## When to Use
+## When to use this skill
 
-Use when translating visual conventions into consistent implementation rules for components.
+- **Theming a report or whitepaper** that must render as one self-contained HTML file
+- **Building a deck theme** where type must stay legible at projection distance
+- **Auditing an existing palette** before a public or regulated publication
+- **Diagnosing dark-mode drift** — text that reads fine in light mode and fails in dark
+- **Standardizing across documents** so a series of reports looks like one series
+- **Answering "does this pass AA?"** with a number instead of an opinion
 
+## Inputs the skill expects
 
-Apply with **design** when implementing UI: components, pages, or design systems. Every color, type, and motion choice should trace back to these rules.
+- A design-token JSON file (or the intent to generate one from `assets/sample_tokens.json`)
+- Brand colors, if any exist — a hex value and where it came from
+- Typeface choices plus their fallback stacks (self-contained HTML cannot fetch web fonts)
+- The conformance target: AA (default) or AAA
+- Which artifacts consume the theme: document, deck, or both
+- Whether the output will be printed or exported to PDF
 
-## Token architecture
+## Clarify First
 
-All colors map to a small set of primitives. No random hex values.
+Before generating a theme, settle the inputs below. When one is missing or vague and would change the result, ask about it; when it wouldn't, use a sensible default and say which one you used.
 
-- **Foreground**: Text hierarchy (primary, secondary, muted).
-- **Background**: Surface elevation (base, raised, overlay).
-- **Border**: Separation hierarchy (subtle, default, emphasis).
-- **Brand**: Identity and primary accent.
-- **Semantic**: Destructive, warning, success (and optional info).
+- **Conformance target (AA vs AAA):** why it changes the output: AAA at 7:1 rules out most saturated mid-tones, so the accent and warning colors must be picked differently from the start.
+- **Print / PDF export required:** why it changes the output: print needs a forced light role set and page-break rules; retrofitting them means re-deriving every dark value.
+- **Document or deck:** why it changes the output: the type ratio differs (1.25 vs 1.333) and decks need larger minimum sizes for projection.
+- **Existing brand colors:** why it changes the output: a fixed brand hex constrains the accent ramp and may force the underline-links decision.
 
-Use tokens in code (CSS variables, theme objects); never hardcode hex for UI.
+Ask about the two or three inputs that matter most for this request, not the whole list. If the user wants a result straight away, produce it and state your assumptions at the top.
 
-## Typography
+## Workflows
 
-- **Hierarchy**: Headlines — heavier weight, tighter letter-spacing for presence. Body — comfortable weight for readability. Labels/UI — medium weight, works at smaller sizes. Data — monospace, `tabular-nums` for alignment.
-- Combine size, weight, and letter-spacing so hierarchy is clear at a glance. If you squint and can't tell headline from body, hierarchy is too weak.
-- **Fonts**: pair a display font with a body font; keep hierarchy legible at a glance. *Which* fonts is direction, not mechanics — pick from the domain and push off your first/default instinct (the mean); see design-spatial §2.
-- **Data (functional only)**: real aligned numbers, IDs, timestamps in monospace with `tabular-nums` — mono earns its place when values line up in a column. Do NOT sprinkle mono on decorative eyebrow/metadata microtext ("35MM · DEVELOP · SCAN", fake spec captions) for a "technical" look — that's the current trend-slop, not data. See design-spatial §2.
+### Workflow 1 — Generate a themed CSS bundle from tokens
 
-## Loading order — first seen, first loaded
+1. Copy `assets/sample_tokens.json` and edit the palette, roles, and scales.
+2. Lint the token file first — a malformed ramp produces a valid-looking bundle
+   with inverted colors.
+3. Compile the bundle and inline the result into the target HTML document.
 
-The first viewport must paint complete and correct, fast. Order every resource by whether the user sees it first; the rest waits.
+```bash
+python3 markdown-html/design-system/scripts/token_linter.py \
+  markdown-html/design-system/assets/sample_tokens.json
 
-- **Prioritize only the above-the-fold set** (hero text, hero image/video, brand mark). Preloading everything is the same as preloading nothing — the true criticals lose the bandwidth race. Pick the few things in the first screenful and prioritize *those*.
-- **Fonts: self-host WOFF2.** Convert OTF/TTF → WOFF2 (Brotli; ~half the bytes, identical glyphs) and `<link rel="preload" as="font" type="font/woff2" crossorigin>` the weights used in the first viewport. Never a render-blocking third-party font stylesheet — a Google Fonts `<link>` adds a CSS round-trip plus extra DNS/TLS before the font even starts downloading; self-host instead.
-- **LCP image/video:** `fetchpriority="high"` on the hero image (or the video poster); `<link rel="preload" as="image">` it when it's CSS-referenced (the parser can't see CSS `url()`s early). The hero box must never be empty — ship a poster/low-res placeholder so there's no blank frame.
-- **Below the fold:** `loading="lazy" decoding="async"` on images; `preload="none"` (or `"metadata"`) on video; `defer` non-critical JS. Always reserve space (`aspect-ratio`, or `width`+`height`) so deferred media can't shift layout (CLS).
-- Keep the render-blocking head minimal: inline critical CSS, defer the rest.
+python3 markdown-html/design-system/scripts/theme_builder.py \
+  markdown-html/design-system/assets/sample_tokens.json --out build/theme.css
+```
 
-## Font loading — readable content and stable metrics
+### Workflow 2 — Gate a palette on WCAG contrast
 
-`font-display: swap` **is** the pop — it paints a fallback face, then swaps to the webfont and reflows. Do not use it for any text the user watches load (titles, wordmarks, hero copy). Balance visual stability with immediate readability; do not hide essential headings or controls while awaiting a font.
+1. Declare every real foreground/background combination in the `pairings` block,
+   each with its usage class.
+2. Run the AA gate; it exits 1 on any failing pairing, so it drops into CI directly. A token file with no `pairings` block exits 2 (it never invents a default pair); use `--all-pairs` instead.
+3. Run `--all-pairs` to find combinations nobody declared but a stylesheet will
+   eventually produce, and `--level AAA --no-gate` as an aspirational report.
 
-- **For nonessential decorative display text only, optionally gate visibility on the real font.** Synchronously in `<head>`, add a `fonts-pending` class to `<html>` that holds the display-font text at `opacity: 0`. On `document.fonts.ready` — kick it with `document.fonts.load('<weight> 1em "Family"')` for each critical face — swap to `fonts-ready` and fade the text in (~0.5s). Always include a safety timeout (~2.5s) that reveals regardless, so a font failure can never leave text permanently hidden.
-- Pair this with preload + WOFF2 (above) so the hidden window is a few hundred ms, not seconds — the fade reads as intentional, not as a stall.
-- For body text where a sub-perceptual swap is tolerable, at minimum kill the reflow: define a fallback `@font-face` (or `font-family` fallback) tuned with `size-adjust` / `ascent-override` / `descent-override` so the fallback occupies the same metrics as the webfont and the swap shifts nothing.
+```bash
+python3 markdown-html/design-system/scripts/contrast_validator.py \
+  markdown-html/design-system/assets/sample_tokens.json --level AA
 
-Worked example — an AR product-research page: a head script toggles `fonts-pending → fonts-ready` (titles fade in on `fonts.ready`, 2.5s fallback), preloads the four above-the-fold WOFF2 weights, and self-hosts the brand face so there's no Google round-trip.
+python3 markdown-html/design-system/scripts/contrast_validator.py \
+  markdown-html/design-system/assets/sample_tokens.json \
+  --level AAA --no-gate --format json
+```
 
-## Slow-loading content — never show the ugly intermediate state
+### Workflow 3 — Audit and repair an inherited theme
 
-Anything that *could* take a noticeable moment to be ready — fonts (above), large images, video, `<canvas>` scenes, Three.js / WebGL, lazy-loaded React islands, anything that fetches over the network or runs heavy main-thread setup — must either **arrive fast** or **load gracefully**. The default browser behavior (blank box → partial paint → reflow → final state) is the ugly intermediate state. Catch it.
+1. Run the linter to surface structural rot: non-monotonic ramps, roles present
+   in one mode only, literal hex values that will not respond to theming.
+2. Run the validator with `--all-pairs` to get the full contrast matrix.
+3. Fix in this order — ramp order first, then mode parity, then contrast. Ramp
+   and parity errors invalidate the contrast numbers, so fixing contrast first
+   wastes the work.
 
-Two levers; use both:
+`assets/sample_tokens_legacy.json` is a deliberately damaged theme carrying all
+four failure classes. Expect findings from both commands: the linter reports 4
+errors, 5 warnings and 2 info items and exits 1; the validator with `--all-pairs`
+finds 13 failing role pairs (the 10 declared pairings alone are not used there).
+Every failing pair prints the palette stop that would pass.
 
-- **Arrive faster.** Compress (WOFF2 for fonts, Draco for glTF, WebP/AVIF for images, h264/h265 for video with `preload="metadata"`). Preload the *few* assets the first viewport actually needs (`<link rel="preload">`). Lazy-load below-the-fold so the LCP set isn't competing. Reserve the box (`aspect-ratio`, `width`+`height`) so deferred content can't trigger CLS.
-- **Load gracefully.** Hide the in-flight state behind a styled placeholder, then fade the real thing in. Skeleton boxes, low-res blurred posters, a single ASCII glyph, even just the container's bg color — anything coherent with the design beats the default partial-paint.
+```bash
+python3 markdown-html/design-system/scripts/token_linter.py \
+  markdown-html/design-system/assets/sample_tokens_legacy.json \
+  --max-severity warning --format json
 
-What "ugly" looks like, concretely, and the fix:
+python3 markdown-html/design-system/scripts/contrast_validator.py \
+  markdown-html/design-system/assets/sample_tokens_legacy.json \
+  --all-pairs --no-gate
+```
 
-| Symptom | Fix |
-|---|---|
-| Annotation labels stack at `translate(0,0)` (top-left of container) until JS positions them | Start labels at `opacity: 0` with a `transition: opacity ~0.35s`; first projection sets inline opacity → CSS fades them up. |
-| Canvas/WebGL paints empty/black for a frame on first render | Show a placeholder (CSS art, low-res poster image, or paper/skeleton fill) in the same box; remove it once the first real frame has rendered. |
-| Lazy image fetches and snaps in with a layout-jump | `aspect-ratio` + `<link rel="preload">` (above-the-fold) or `loading="lazy" decoding="async"` (below); fade from `opacity:0` on the `load` event for the first paint. |
-| Video poster pops to first frame on play | `poster` matches a still you control; once `playing` event fires, you've already had a clean handoff. |
-| 3D model "appears" mid-screen with no transition | Keep the canvas visible but at `opacity: 0`; toggle a `.viewer-ready` class (or set inline opacity) inside the GLTFLoader success callback, after the first `tick()`. |
-| Lazy React island flashes a fallback that looks worse than no UI | Replace `Suspense` fallback with a skeleton that traces the final layout, not a spinner. |
+### Real output
 
-Rule of thumb: if a user could screenshot the page mid-load and you'd be embarrassed, you owe it a graceful state. The placeholder doesn't have to be fancy — it has to be *intentional*, sized correctly, and in the design language of what's coming.
+```
+$ python3 markdown-html/design-system/scripts/contrast_validator.py \
+    markdown-html/design-system/assets/flawed_tokens_contrast.json
+Fixes:
+  - light/text-muted on surface: set roles.light.text-muted to 'neutral.600' (7.58:1 on #ffffff)
+  - light/text-muted on surface-raised: set roles.light.text-muted to 'neutral.600' (6.92:1 on #f1f5f9)
 
-## Chrome stays still — status text never resizes layout
+FIX 2 pairing(s) below WCAG AA
+```
 
-Persistent chrome (headers, nav, toolbars, search bars, status regions) must hold a **constant height** no matter what text lands in it. Transient status / loading / explanatory copy — "loading model…", "N matching · M indexed", empty-state hints — must not wrap to a second line and shove adjacent controls down. A status region that grows and shrinks as its message changes is a layout-jank bug, not dynamic content.
+## Exit codes
 
-- **For optional status summaries only, constrain to one line:** `white-space: nowrap; overflow: hidden; text-overflow: ellipsis` so the longest message truncates instead of wrapping.
-- **Reserve the space up front:** give the container a fixed `height` (or `min-height`) sized for the message, so the shortest and longest states — and the empty state — occupy the same footprint.
+| Code | Meaning |
+|------|---------|
+| 0 | Clean: no blocking findings (or `--no-gate` on the two checkers); `theme_builder.py` built the bundle |
+| 1 | Findings: failing contrast pairings, or lint findings at or above `--max-severity` |
+| 2 | Unusable input: missing, empty or non-JSON file, wrong block shape, non-numeric scale value, unresolvable color, no pairings declared |
 
-Only the content area should move while chrome stays fixed; layout shift from transient text reads as broken polish. (Concrete failure this prevents: in a search app, a model-loading message wrapping to two lines and pushing the search bar downward.)
+All three tools take the token file as a positional path or `--input`, and `--format text|json`
+(`theme_builder.py` also has `--format css`). `--json` is a legacy alias.
 
-## Motion
+## Decision frameworks
 
-- Keep timing consistent and purposeful; one well-orchestrated moment (staggered page load with `animation-delay`) beats scattered micro-interactions. Prefer CSS-only for HTML; Motion library for React. (Honor `prefers-reduced-motion` for public/multi-user projects.)
-- **Defaults for restrained/professional UIs** (a starting point, not law): micro-interactions ~150ms, larger transitions 200–250ms, ease-out. A playful/toy-like tone (design-thinking) may want spring/bounce and longer beats — match motion feel to the chosen direction rather than defaulting to these numbers.
-- **Choreography** — for anything beyond a single micro-interaction (route/page transitions, list reorder, reveals, shared elements), load [references/motion-choreography.md](references/motion-choreography.md): when a transition earns its keep (it must *communicate* something or get cut), which kinds to implement and in what order, **style by navigation type** (directional slide only for hierarchical/ordered — a slide between peers lies about depth; laterals fade), a duration table, and craft (compositor-only props, motion-blur on morphs, never raster-scale text, persistent-chrome isolation). Framework-agnostic.
+### Type ratio selection
 
-### Scroll-driven narrative (scrollytelling)
+| Ratio | Name | Use for | Top step of an 8-step scale |
+|-------|------|---------|------------------------------|
+| 1.125 | Major second | Dense reference docs | 1.8x base |
+| 1.200 | Minor third | Technical documentation | 2.5x base |
+| **1.250** | **Major third** | **Reports, whitepapers [PROVEN]** | **3.1x base** |
+| 1.333 | Perfect fourth | Slide decks [PROVEN] | 4.2x base |
+| 1.500 | Perfect fifth | Title treatments only | 8.5x base — unusable in a document |
 
-For **explanatory / editorial / data-walkthrough** content, prefer **scroll-driven graphics over click-interactive widgets**. A reader scrolls by default; making them hunt for and click a toggle to advance an explanation adds friction and gets skipped. Use the NYT/Pudding pattern: pin one graphic (`position: sticky`) while short text "steps" scroll past it, and let each step drive the graphic's state.
+**Use 1.25 for documents and 1.333 for decks.** A document needs 7-8 usable steps
+from caption to H1; at 1.5 the top of that range is 8.5x the base, which no
+report can place on a page. Escape hatch: a single-page poster or title card can
+use 1.5 because it has one heading and no hierarchy to preserve.
 
-- **Mechanics:** one `IntersectionObserver` with `rootMargin: '-48% 0px -48% 0px'` (threshold 0) so a step goes "active" exactly as it crosses the viewport mid-line; the active index re-renders the pinned graphic. ~30 lines — this *is* scrollama minus the dependency; don't add a scroll library.
-- **Layout:** two columns — steps scroll in one, the graphic `sticky top-0 h-screen` in the other; stack on mobile with the graphic sticky on top. Give each step ~85vh so exactly one is centered at a time; dim the inactive step cards (`opacity:.3`) so the live one reads.
-- **Graphic is a pure function of the active step** (`graphic(active)`), holding no click state of its own — so it also screenshots/exports deterministically and degrades to a static figure. Animate *between* states (color / width / opacity, 300–700ms) so scrolling feels continuous, not steppy.
-- **When NOT to:** dashboards, tools, forms — anything the user *operates* rather than *reads* — stay interactive. Scrollytelling is for **narration**, where you own the order. (Public/multi-user builds: honor `prefers-reduced-motion` per the Motion note above; keep the state changes but drop the tweens.)
+### Contrast usage classes
 
-## Spatial composition & layout
+| Class | Threshold (AA) | Applies to | WCAG criterion |
+|-------|----------------|------------|----------------|
+| `body` | 4.5:1 | Body copy, captions, footnotes, inline links | 1.4.3 |
+| `large` | 3:1 | Text >= 18.66px bold or >= 24px regular | 1.4.3 |
+| `ui` | 3:1 | Component boundaries, meaningful graphics | 1.4.11 |
+| `decor` | 1.5:1 | Table rules, dividers — losslessly removable | none (practical floor) |
 
-Grid systems, the 8-point spacing scale, visual-weight balance, alignment, and the render-then-critique loop live in **design-spatial** ([../design-spatial/SKILL.md](../design-spatial/SKILL.md)) — the mechanical counterpart to this file's tokens/type/color. Load it whenever composing pages, dashboards, or components. (Direction nugget that belongs here: match composition ambition to the vision — maximalist earns elaborate/layered code; minimal/refined demands restraint and precise spacing.)
+Classify honestly. A border that is the only thing separating two data regions is
+`ui`, not `decor`. The 1.5:1 `decor` floor is not a WCAG number — it is the point
+below which a rule stops being visible on a mid-quality screen, so it fails at its
+decorative job too.
 
-## Nested radii (only when one rounded element sits inside another)
+### Contrast targets beyond the minimum
 
-Not a push to round things — this governs the case where a rounded element is nested in
-another (a button in a card, an inset panel in a container). When nested:
+| Element | Gate | Target | Why the target exceeds the gate |
+|---------|------|--------|----------------------------------|
+| Body text | 4.5:1 | **10-16:1** (house heuristic) | Heuristic, not a standard: very low ratios tire sustained reading and very high ones can glare on bright displays |
+| Captions | 4.5:1 | 5.5-8:1 | Must stay subordinate to body yet readable |
+| Code text | 4.5:1 | 9-14:1 | Measured against its own tinted surface |
+| Focus ring | 3:1 | 3-6:1 | Against both the element and the adjacent background |
 
-- **Child radius ≤ parent radius**, never larger (a child corner rounder than its parent looks
-  like it's bulging out).
-- **Concentric** is the ideal: `child_radius = max(0, parent_radius − gap)` (the padding between them),
-  so the two curves run parallel and the inner corner echoes the outer. Flat/unrounded children
-  in a rounded parent are fine; what reads as broken is mismatched, non-concentric curves.
+**[RECOMMENDED] Do not use pure black on pure white.** 21:1 is the maximum and many
+designers find it harsher than ~16:1 for extended reading (house heuristic, no WCAG basis).
 
-## Color
+### Dark-mode role derivation
 
-- **Palette from domain**: colors should feel like they came *from* the product's world, not applied on top.
-- **Beyond temperature**: quiet vs loud, dense vs spacious, serious vs playful, geometric vs organic — not just warm/cool.
-- **Color carries meaning**: gray builds structure; color communicates status, action, emphasis, identity. Unmotivated color is noise. (Restraint — one accent, not five — is a direction principle; see design-thinking → *reserve impact for punctuation*.)
-- **Contrast — APCA for decisions, WCAG for the gate.** For *perceptual* contrast judgments (is this text comfortably readable on this surface?) prefer **APCA** ([apcacontrast.com](https://apcacontrast.com/)) — it models lightness perception far better than the WCAG 2 ratio, which mis-rates light-on-dark and mid-tones. Keep **WCAG 2 (4.5 / 3:1) as the compliance floor** — it's what `design-spatial`'s `layout-audit.js` gates on and what accessibility standards require. APCA can inform design, but WCAG conformance requires all applicable criteria, not contrast ratios alone.
-- **Interactive states gain contrast.** `:hover`, `:active`, `:focus` must read as *more* prominent than rest — more contrast, not less. A hover that lowers contrast (e.g. lightens text toward the bg) reads as disabled.
+| Light role points at | Dark role points at | Reason |
+|----------------------|---------------------|--------|
+| neutral 900 (text) | neutral 100 | Read the same ramp from the other end |
+| neutral 0 (surface) | neutral 1000 | Not pure black — 1000 leaves room for raised surfaces |
+| accent 600 | accent **300** | [PROVEN] Move accents 2-3 steps, not 1 |
 
-Avoiding the generic/trend look (Inter, purple-on-white, the same dark-glass card) and varying across generations is **design-spatial §2** — not restated here.
+Moving an accent only one step is the most common dark-mode bug in this domain:
+`accent.600` scores 5.9:1 on white and 3.4:1 on near-black, so it passes the light
+gate and fails the dark one.
 
-## Backgrounds & detail
+## Anti-Patterns
 
-Atmosphere over flat fills — but matched to the chosen aesthetic, not a default. The reflexive gradient-mesh / noise / grain "premium" treatment is itself the designer-trend mean (design-spatial §2); reach for it only when the direction genuinely calls for it, never as decoration for its own sake.
+### The mode-in-the-name role
+**Mistake:** Defining `light-text` and `dark-text` as two separate roles instead of one `text` role with two mode values.
+**Why it happens:** It mirrors how the designer thinks — two comps, two palettes — and each role reads unambiguously in isolation.
+**Instead:** Keep one semantic role and let `roles.light` and `roles.dark` supply the values. The mode belongs in the mode map, not the name. The linter's parity check enforces this by failing any role defined in only one mode.
 
-## Example
+### The literal hex escape hatch
+**Mistake:** Hard-coding one color directly in a component rule because no existing role quite fits.
+**Why it happens:** Adding a role feels like ceremony for a one-off, and the deadline is real.
+**Instead:** Add the role or reuse the nearest one. That hard-coded value will not respond to theming and surfaces months later as the single element that stays dark in light mode. The linter flags it as `ROLE_LITERAL` specifically because it is always cheaper to fix on the day it is written.
 
-**User request:**
+### Untested dark mode
+**Mistake:** Authoring the light theme carefully, mechanically inverting for dark, and never rendering the result.
+**Why it happens:** Dark mode looks like a mechanical transform, and the CSS compiles either way.
+**Instead:** Run the contrast validator across both modes — it checks every mode in the roles map for exactly this reason — and then actually open the document in dark mode. The failures cluster in the mode nobody looked at, especially in saturated accent and warning colors.
 
-> Review this interface with @design-system, identify the highest-impact design problems, and propose an implementation-ready improvement.
+### Trusting a green contrast run
+**Mistake:** Treating a passing validator as proof the theme is accessible.
+**Why it happens:** The tool gives a number and the number is above the threshold, which feels conclusive.
+**Instead:** Read the list of what pairing math cannot see: text over images, semi-transparent overlays, hover and focus states nobody declared, two chart series that both pass against the background but not against each other, and red/green pairs at equal luminance that pass every ratio test and vanish for a deuteranopic reader. Contrast ratio is a luminance metric and is hue-blind by construction.
 
-## Limitations
+### The 40-role sprawl
+**Mistake:** Adding a role per component — `table-header-bg`, `figure-caption-color`, `toc-link-hover`.
+**Why it happens:** Each addition is locally reasonable; no single one looks like a mistake.
+**Instead:** Treat roles as a vocabulary, not a mapping table. Eleven roles cover a document; twenty is a smell; forty means the semantic and component layers have merged and the theme can no longer be re-skinned.
 
-- Use this skill only when the task clearly matches its upstream source and local project context.
-- Verify commands, generated code, dependencies, credentials, and external service behavior before applying changes.
-- Do not treat examples as a substitute for environment-specific tests, security review, or user approval for destructive or costly actions.
+## Files
 
-## Accessibility and fallback requirements
+| File | Purpose |
+|------|---------|
+| `scripts/theme_builder.py` | Compile a token JSON file into one inlinable CSS bundle with light/dark blocks |
+| `scripts/contrast_validator.py` | Score every declared pairing against WCAG AA/AAA in both modes; CI gate |
+| `scripts/tokenlib.py` | Shared loader and WCAG math used by the three tools (library, not a command) |
+| `scripts/token_linter.py` | Structural audit — scale sanity, ramp monotonicity, mode parity, orphan stops |
+| `references/token-architecture.md` | Three-layer token model, role vocabulary, type and spacing scales, dark-mode delivery |
+| `references/wcag-contrast-reference.md` | Luminance math, thresholds, exemptions, remediation recipes, blind spots |
+| `assets/sample_tokens.json` | Working token file — passes the linter and the AA gate as shipped |
+| `assets/sample_tokens_legacy.json` | Deliberately damaged theme for Workflow 3: non-monotonic ramp, mode-parity gap, literal hex, un-re-anchored dark accent |
+| `assets/flawed_tokens_contrast.json` | Lint-clean theme whose light `text-muted` fails AA: validator exits 1 |
+| `assets/malformed_tokens*.json` | Broken JSON and a file with no `pairings`: both exit 2 |
+| `assets/contract.json` | Declared runs checked by `scripts/skill_contract_check.py` |
+| `assets/theme_brief_template.md` | Pre-work brief: decisions to settle before writing hex values |
 
-Keep essential text visible with a readable fallback and failure/no-JavaScript path; font loading must not delay task access or leave focusable invisible controls. Font conversion/self-hosting requires license permission and does not guarantee fixed byte savings or identical rendering. Preserve full status/error text through accessible expansion or equivalent visible detail; do not clip critical messages at zoom, narrow widths or localization. Respect reduced-motion preferences for all users, avoid hiding information during transitions, and provide a static, keyboard-accessible narrative alternative to sticky scrollytelling. A contrast-only audit cannot certify WCAG: test keyboard/focus, semantics, reflow, text alternatives and applicable criteria. External design siblings and layout-audit helpers are not bundled in this tree; verify availability before invoking.
+See the Exit codes section above; a CI job tells a real defect (1) from a broken invocation (2).
+
+## Scope & Limitations
+
+**In Scope:**
+- Lints a design-token JSON file for scale sanity, ramp monotonicity, light/dark mode parity, literal hex values and orphan stops (`token_linter.py`).
+- Scores declared foreground/background pairings against WCAG AA or AAA in every mode, and cross-checks every role with `--all-pairs` (`contrast_validator.py`).
+- Compiles the tokens into one inlinable CSS bundle with light and dark blocks and no `@import`, web fonts or external assets (`theme_builder.py`).
+- Guidance on type ratios, contrast usage classes (`body`, `large`, `ui`, `decor`) and dark-mode role derivation for documents and decks.
+
+**Out of Scope:**
+- Product UI component libraries with buttons, form states or component variants; see `product-team/ui-design-system/`.
+- Rendering markdown into a document or a deck; see `markdown-html/md-document/` and `markdown-html/md-slides/`.
+- Checking the markdown content itself (links, headings, alt text, readability); see `markdown-html/md-review/`.
+- Fetching or embedding web fonts. Typefaces are declared as font stacks only.
+- Color-blindness simulation and foreground-against-foreground checks, such as two chart series side by side.
+
+**Important Caveats:**
+- Contrast ratio is a luminance measure and does not see hue. A passing run does not cover text over images, semi-transparent overlays, undeclared hover or focus states, or red/green pairs at equal luminance.
+- The validator checks the pairings declared in the token file, or every role pair with `--all-pairs`. It cannot see colors set in other stylesheets.
+- Colors must be 3- or 6-digit hex values or `ramp.step` references; other color formats are rejected.
+- The `body`, `large` and `ui` thresholds come from WCAG 2.1 criteria 1.4.3 and 1.4.11. The 1.5:1 `decor` floor is a house value, not a WCAG number.

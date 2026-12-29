@@ -2,15 +2,12 @@
 name: data-structure-protocol
 description: "Give agents persistent structural memory of a codebase — navigate dependencies, track public APIs, and understand why connections exist without re-reading the whole repo."
 risk: safe
-source: "k-kolomeitsev/data-structure-protocol"
+source: "https://github.com/k-kolomeitsev/data-structure-protocol"
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/56df37120c8d7e45e60eabe30f80818f92cef626/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/56df37120c8d7e45e60eabe30f80818f92cef626/LICENSE"
 license_attribution: "Guide submitted by k-kolomeitsev in PR #114. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms. The separate k-kolomeitsev/data-structure-protocol skill at ad9b1034c0bacfe05a2a580880efae4de5be564b carries Apache-2.0."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Data Structure Protocol (DSP)
 
@@ -201,9 +198,9 @@ This skill connects naturally to:
 
 ## References
 
-- **Full architecture specification**: ARCHITECTURE.md
-- **CLI source + reference docs**: skills/data-structure-protocol
-- **Introduction article**: article.md
+- **Full architecture specification**: [ARCHITECTURE.md](https://github.com/k-kolomeitsev/data-structure-protocol/blob/main/ARCHITECTURE.md)
+- **CLI source + reference docs**: [skills/data-structure-protocol](https://github.com/k-kolomeitsev/data-structure-protocol/tree/main/skills/data-structure-protocol)
+- **Introduction article**: [article.md](https://github.com/k-kolomeitsev/data-structure-protocol/blob/main/article.md)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

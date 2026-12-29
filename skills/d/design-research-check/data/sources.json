@@ -1678,7 +1678,7 @@
     {
       "id": "bklit",
       "name": "Bklit UI",
-      "host": "bklit/bklit-ui",
+      "host": "github.com/bklit/bklit-ui",
       "kind": "components",
       "tags": [
         "chart",

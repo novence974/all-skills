@@ -239,7 +239,7 @@ Prerequisites:
 ### Template Organization
 
 ```
-your-org/
+github.com/your-org/
 ├── examples/
 │   ├── minimal/
 │   │   ├── node/

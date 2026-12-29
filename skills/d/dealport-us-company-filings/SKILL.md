@@ -3,18 +3,15 @@ name: dealport-us-company-filings
 description: "Query cited US private company, 50-state parcel, and public-filing records via Dealport MCP or CLI. Use when sizing SMB markets, screening deeds, or resolving corporate owners."
 category: data
 risk: critical
-source: "Dealport-HQ/dealport"
+source: "https://github.com/Dealport-HQ/dealport"
 source_repo: "Dealport-HQ/dealport"
 source_type: community
 license: MIT
-license_source: "Dealport-HQ/dealport/blob/0b3b8ea/LICENSE"
+license_source: "https://github.com/Dealport-HQ/dealport/blob/0b3b8ea/LICENSE"
 date_added: "2026-11-28"
 author: rkmasiello
 tags: [companies, public-filings, real-estate, due-diligence, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Dealport US Company, Parcel, and Public-Filing Research
 
@@ -107,7 +104,7 @@ Expected illustrative result:
 
 ## Sources and related skills
 
-- Upstream repository (pinned MIT release `v0.1.10`, commit `0b3b8ea`): Dealport-HQ/dealport
-- License (MIT): Dealport-HQ/dealport/blob/0b3b8ea/LICENSE
+- Upstream repository (pinned MIT release `v0.1.10`, commit `0b3b8ea`): https://github.com/Dealport-HQ/dealport
+- License (MIT): https://github.com/Dealport-HQ/dealport/blob/0b3b8ea/LICENSE
 - Remote Streamable HTTP MCP endpoint: `https://app.dealport.com/api/mcp`
 - OpenAPI 3.1 specification: https://app.dealport.com/openapi/v1.json

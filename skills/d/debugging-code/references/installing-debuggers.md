@@ -23,8 +23,8 @@ interpreter version.
 **Check:** `dlv version`
 
 **Install:**
-- macOS: `brew install delve` (or `go install go-delve/delve/cmd/dlv@REVIEWED_TAG`)
-- Linux: `go install go-delve/delve/cmd/dlv@REVIEWED_TAG`
+- macOS: `brew install delve` (or `go install github.com/go-delve/delve/cmd/dlv@REVIEWED_TAG`)
+- Linux: `go install github.com/go-delve/delve/cmd/dlv@REVIEWED_TAG`
 
 macOS note: you may need `sudo DevToolsSecurity -enable` for debugging permissions.
 

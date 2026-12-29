@@ -3,19 +3,16 @@ name: deed-page
 description: "Publish an HTML file or static folder to a permanent public https://<slug>.deed.page/ URL with one curl request. No account; the first publish returns a token for updates."
 category: devops
 risk: critical
-source: "f-o-x11/deed-page-skill"
+source: "https://github.com/f-o-x11/deed-page-skill"
 source_repo: "f-o-x11/deed-page-skill"
 source_type: official
 date_added: "2026-10-20"
 license: "MIT"
-license_source: "f-o-x11/deed-page-skill/blob/main/LICENSE"
+license_source: "https://github.com/f-o-x11/deed-page-skill/blob/main/LICENSE"
 author: Avatar 8 LLC
 tags: [deploy, static-site, hosting, publish, html, curl]
 tools: [claude, cursor, codex, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # deed.page publish
 
@@ -25,7 +22,7 @@ deed.page hosts static files (HTML, CSS, JS, images) at `https://<slug>.deed.pag
 is one `curl` request: no account, API key, email code, or claim link. The agent picks the slug,
 and the site stays up until someone deletes it. The first publish returns a token, which is the
 only key that can update or delete that site. Adapted from the official skill:
-f-o-x11/deed-page-skill
+https://github.com/f-o-x11/deed-page-skill
 
 ## When to Use This Skill
 

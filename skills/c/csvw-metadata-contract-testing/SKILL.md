@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [csvw, data-quality, tabular]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # CSVW Metadata Contract Testing
 
@@ -63,5 +60,5 @@ Read the caller's local JSON capture only. No spreadsheet opening, formula evalu
 
 - [W3C CSVW Metadata Vocabulary, Recommendation 17 December 2015](https://www.w3.org/TR/2015/REC-tabular-metadata-20151217/)
 - [W3C Tabular Data Model, Recommendation 17 December 2015](https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/)
-- data-engineer
-- database-design
+- [data-engineer](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/data-engineer/SKILL.md)
+- [database-design](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/database-design/SKILL.md)

@@ -1,5 +1,0 @@
-name: "deep_work"
-title: "Deep Work"
-description: "Measures calendar fragmentation (longest free block, deep-work ratio, one proposed meeting move) and analyses a focus-session log (volume, interruptions, plan drift, trend) Use when this method fits the requested task."
-category: "personal-productivity"
-include_in_prompt: false

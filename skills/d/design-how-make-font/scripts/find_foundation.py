@@ -38,7 +38,7 @@ import fontlib as L  # noqa: E402
 
 UA = {"User-Agent": "make-font-skill/1.0"}
 CATALOG = "https://api.fontsource.org/v1/fonts"
-TREE = "repos/google/fonts/git/trees/main?recursive=1"
+TREE = "https://api.github.com/repos/google/fonts/git/trees/main?recursive=1"
 RAW = "https://raw.githubusercontent.com/google/fonts/main/"
 COARSE = "https://cdn.jsdelivr.net/fontsource/fonts/{id}@latest/latin-{w}-normal.woff2"
 OPEN = ("OFL-1.1", "Apache-2.0", "OFL", "Apache License, Version 2.0")

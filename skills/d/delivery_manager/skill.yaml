@@ -1,5 +1,0 @@
-name: "delivery_manager"
-title: "Delivery Manager"
-description: "Plans releases, picks deployment strategies, runs incidents and tracks DORA metrics and error budgets Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

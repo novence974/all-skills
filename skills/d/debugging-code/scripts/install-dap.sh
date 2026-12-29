@@ -14,7 +14,7 @@ trap 'rm -rf -- "$task_tmpdir"' EXIT
 asset="dap-${task_os}-${task_arch}"
 curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
   --connect-timeout 10 --max-time 120 --max-filesize 104857600 \
-  "$REPO/releases/download/$DAP_VERSION/$asset" -o "$task_tmpdir/dap"
+  "https://github.com/$REPO/releases/download/$DAP_VERSION/$asset" -o "$task_tmpdir/dap"
 if command -v sha256sum >/dev/null 2>&1; then
   actual=$(sha256sum "$task_tmpdir/dap"); actual=${actual%% *}
 else

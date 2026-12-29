@@ -9,13 +9,10 @@ source_type: community
 date_added: "2026-09-14"
 author: jiawood2006
 license: "MIT"
-license_source: "jiawood2006/hermes-skills/blob/main/LICENSE"
+license_source: "https://github.com/jiawood2006/hermes-skills/blob/main/LICENSE"
 tags: [chinese, writing, editing, humanize, de-ai, copywriting, style-clone, ai-detection]
 tools: [claude, cursor, codex, gemini, hermes]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # De-AI Writer — Chinese AI-Smell Removal
 
@@ -146,4 +143,4 @@ Pattern 31 (聊天机器人残留) — the wrapper adds nothing; the content sta
 ## Reference
 
 - [`references/ai-patterns-zh.md`](references/ai-patterns-zh.md) — the full 35-pattern Chinese AI-smell catalog, grouped into 摆姿势 / 机械节奏 / 注水借势 / 格式装饰 / 助手残留, each entry giving 识别特征 → 为什么假 → 改前/改后.
-- Source repository (MIT, optional runnable engine): jiawood2006/hermes-skills
+- Source repository (MIT, optional runnable engine): https://github.com/jiawood2006/hermes-skills

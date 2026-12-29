@@ -1,5 +1,0 @@
-name: "data_breach_response"
-title: "Data Breach Response"
-description: "Scores a personal data breach with the ENISA severity formula, lists the notification duties for the regimes you name, and tracks GDPR/NIS2/PCI deadlines with met/late/expired status Use when this method fits the requested task."
-category: "legal"
-include_in_prompt: false

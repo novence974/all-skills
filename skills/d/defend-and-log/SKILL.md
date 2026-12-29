@@ -7,7 +7,7 @@ source: self
 source_type: self
 date_added: "2026-12-20"
 license: Apache-2.0
-license_source: vincvan/defend-and-log/blob/main/LICENSE
+license_source: https://github.com/vincvan/defend-and-log/blob/main/LICENSE
 author: vincvan
 tags: [cloud-security, logging, observability, terraform, opentofu, bicep, gcp, aws, azure, cloudflare, kubernetes]
 compatibility: >-
@@ -16,12 +16,9 @@ compatibility: >-
 metadata:
   author: "vincvan"
   version: "0.4.2"
-  repository: "vincvan/defend-and-log"
+  repository: "https://github.com/vincvan/defend-and-log"
 allowed-tools: Read Grep Glob
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Defend & Log Optimizer
 
@@ -172,11 +169,5 @@ Executive Snapshot: clouds=[aws], iac=[terraform], runtimes=[typescript]
 
 ## Sources and related skills
 
-- Upstream repository & evaluation suite: `vincvan/defend-and-log` (`v0.4.2`, commit `b29d1f56cb8e9a4e08a7b60be04475ab501c91ca`, Apache-2.0).
+- Upstream repository & evaluation suite: `https://github.com/vincvan/defend-and-log` (`v0.4.2`, commit `b29d1f56cb8e9a4e08a7b60be04475ab501c91ca`, Apache-2.0).
 - Related skills in this catalog: `audit-logging` (general centralized audit-logging planning) and `aws-cloudtrail` (AWS CloudTrail setup checklist). `defend-and-log` focuses specifically on joint IaC + app correlation, multi-cloud silent defaults, `ForceNew`/SIEM-blinding guardrails, and tri-state evidence contracts.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `templates/specs` — runtime or user-project path, created during use.

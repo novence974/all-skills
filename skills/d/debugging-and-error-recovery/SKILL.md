@@ -2,16 +2,13 @@
 name: debugging-and-error-recovery
 description: Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systematic approach to finding and fixing the root cause rather than guessing.
 risk: critical
-source: addyosmani/agent-skills/tree/main/skills/debugging-and-error-recovery
+source: https://github.com/addyosmani/agent-skills/tree/main/skills/debugging-and-error-recovery
 source_repo: addyosmani/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: addyosmani/agent-skills/blob/main/LICENSE
+license_source: https://github.com/addyosmani/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Debugging and Error Recovery
 

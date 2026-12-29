@@ -7,14 +7,11 @@ source: lanadenisehuertas/design-research-check
 source_type: community
 source_repo: lanadenisehuertas/design-research-check
 license: MIT
-license_source: "lanadenisehuertas/design-research-check/blob/main/LICENSE"
+license_source: "https://github.com/lanadenisehuertas/design-research-check/blob/main/LICENSE"
 date_added: "2026-12-09"
 author: lanadenisehuertas
 tags: [design, ui, research, redesign, art-direction]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # design-research-check
 

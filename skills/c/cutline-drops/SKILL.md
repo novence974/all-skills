@@ -11,11 +11,8 @@ date_added: "2026-12-11"
 tags: [video, tiktok, instagram-reels, youtube-shorts, clipping, view-verification, mcp, x402, creator-economy]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "Robocular/cutline-mcp/blob/eade625df59f728256df93518c944199817ce3c7/LICENSE"
+license_source: "https://github.com/Robocular/cutline-mcp/blob/eade625df59f728256df93518c944199817ce3c7/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Cutline Drops
 
@@ -34,7 +31,7 @@ Use this skill when a user wants to:
 - **Endpoint**: `https://cutlinedrops.com/api/mcp`
 - **Transport**: Streamable HTTP (JSON-RPC 2.0)
 - **Authentication**: None required for all 5 MCP tools (`verify_clip_post`, `audit_clip_batch`, `list_open_drops`, `get_clipper_leaderboard`, `calculate_clipping_roi`)
-- **Upstream reference & CLI**: `Robocular/cutline-mcp` (pinned to `v1.3.0`, commit `eade625df59f728256df93518c944199817ce3c7`)
+- **Upstream reference & CLI**: `https://github.com/Robocular/cutline-mcp` (pinned to `v1.3.0`, commit `eade625df59f728256df93518c944199817ce3c7`)
 
 ### MCP Client Configuration
 

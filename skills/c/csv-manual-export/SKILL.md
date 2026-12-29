@@ -11,12 +11,9 @@ tags: [csv, export, import, template, operations, data, helper]
 tools: []
 source_repo: WHOISABHISHEKADHIKARI/sme-ops-system-builder
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/fb55767bcfe36bea355d1b59956da72bbcab4082/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/fb55767bcfe36bea355d1b59956da72bbcab4082/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1690. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # CSV Manual Export
 **What it is:** a clean, empty CSV of a field list someone already confirmed - the
 transport format, with nothing invented and nothing hidden.
@@ -485,7 +482,7 @@ See the [bundled common-pitfalls reference](references/common-pitfalls.md) for r
 
 ## Related Skills
 
-- Module Catalog - find the relevant module, then read its skill.
+- [Module Catalog](https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md) - find the relevant module, then read its skill.
 - @notion-manual-import - the same CSV, with the property mapping and the import steps.
 - @spreadsheet-manual-build - the same field list as a formatted workbook.
 

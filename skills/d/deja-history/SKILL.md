@@ -3,7 +3,7 @@ name: deja-history
 description: "Search this machine's past AI coding sessions across Claude Code, Codex, Cursor, Gemini CLI and thirty-nine other agents before editing, debugging, or denying something exists."
 category: workflow-automation
 risk: safe
-source: "vshulcz/deja-vu/tree/8fbf4e8d71826a28db52be416349c682298bc9cf/claude-plugin/skills/deja-history"
+source: "https://github.com/vshulcz/deja-vu/tree/8fbf4e8d71826a28db52be416349c682298bc9cf/claude-plugin/skills/deja-history"
 source_repo: vshulcz/deja-vu
 source_type: official
 date_added: "2026-11-05"
@@ -11,11 +11,8 @@ author: vshulcz
 tags: [agent-memory, session-history, recall, claude-code, codex, cursor, mcp, cli]
 tools: [claude, claude-code, codex, cursor, gemini, opencode, windsurf]
 license: "MIT"
-license_source: "vshulcz/deja-vu/blob/8fbf4e8d71826a28db52be416349c682298bc9cf/LICENSE"
+license_source: "https://github.com/vshulcz/deja-vu/blob/8fbf4e8d71826a28db52be416349c682298bc9cf/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # deja-history
 
@@ -33,7 +30,7 @@ Search `deja` before re-deriving past work: when the user refers to earlier sess
 
 ## Prerequisites
 
-- The `deja` binary (`v0.24.0` or newer) installed locally via Homebrew (`brew install deja-vu`), Go (`go install vshulcz/deja-vu/cmd/deja@latest`), WinGet (`winget install vshulcz.deja-vu`), or a release archive from `vshulcz/deja-vu/releases`, and initialized once with `deja init`.
+- The `deja` binary (`v0.24.0` or newer) installed locally via Homebrew (`brew install deja-vu`), Go (`go install github.com/vshulcz/deja-vu/cmd/deja@latest`), WinGet (`winget install vshulcz.deja-vu`), or a release archive from `https://github.com/vshulcz/deja-vu/releases`, and initialized once with `deja init`.
 - Either the `deja` MCP tool registered in the host agent (`deja init` registers it automatically), or shell access to run `deja recall` and related read-only CLI commands against the local SQLite FTS5 index.
 - No account, API key, or network connection is required; all indexing and search run locally on the user's machine.
 
@@ -105,5 +102,5 @@ Expected result: lists the prior coding sessions across Claude Code, Codex or Cu
 
 ## Sources and related skills
 
-- Upstream skill (MIT): vshulcz/deja-vu/tree/8fbf4e8d71826a28db52be416349c682298bc9cf/claude-plugin/skills/deja-history
-- Repository and documentation: vshulcz/deja-vu and https://vshulcz.github.io/deja-vu/
+- Upstream skill (MIT): https://github.com/vshulcz/deja-vu/tree/8fbf4e8d71826a28db52be416349c682298bc9cf/claude-plugin/skills/deja-history
+- Repository and documentation: https://github.com/vshulcz/deja-vu and https://vshulcz.github.io/deja-vu/

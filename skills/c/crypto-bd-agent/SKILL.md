@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: '2026-02-27'
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/759b0eff0733651cc4e31d4ce27eef6d3660e103/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/759b0eff0733651cc4e31d4ce27eef6d3660e103/LICENSE"
 license_attribution: "Guide submitted by buzzbysolcex in PR #92. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Crypto BD Agent — Autonomous Business Development for Exchanges
 
@@ -28,7 +25,7 @@ Built from production experience running Buzz BD Agent by SolCex Exchange —
 an autonomous agent on decentralized infrastructure with 13 intelligence
 sources, x402 micropayments, and dual-chain ERC-8004 registration.
 
-Reference implementation: buzzbysolcex/buzz-bd-agent
+Reference implementation: https://github.com/buzzbysolcex/buzz-bd-agent
 
 ## When to Use This Skill
 
@@ -236,7 +233,7 @@ Buzz BD Agent (SolCex Exchange):
 - LLM cascade: MiniMax M2.5 → Llama 70B → Haiku 4.5 → Opus 4.5
 - 24/7 live stream: retake.tv/BuzzBD
 - Verify: 8004scan.io
-- GitHub: buzzbysolcex/buzz-bd-agent
+- GitHub: https://github.com/buzzbysolcex/buzz-bd-agent
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

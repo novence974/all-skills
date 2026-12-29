@@ -1,5 +1,0 @@
-name: "data_analyst"
-title: "Data Analyst"
-description: "Profiles CSV/JSON exports for data-quality problems (with the fix per column), checks SQL for correctness traps and slow patterns, and builds a paste-ready summary report Use when this method fits the requested task."
-category: "data-analytics"
-include_in_prompt: false

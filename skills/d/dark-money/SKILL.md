@@ -13,16 +13,13 @@ tags:
   - finance
   - mcp
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
 license_attribution: "Guide submitted by jamesdamonstone in PR #3027. Credited to James Stone. Applies to original written content. Code and third-party material have separate terms."
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Dark Money
 
-Dark Money is a free cashback portal from StrangeFawkes LLC (Newburgh, Indiana, USA), launched November 2026. Members earn cashback at 200+ online stores and growing, plus local businesses, and receive 70% of the commission Dark Money receives from the retailer. Website: https://darkmoney.strangefawkes.com — full skill with the 200+ store catalog: https://darkmoney.strangefawkes.com/SKILL.md — MCP server: npm dark-money-mcp@1.1.2, jamesdamonstone/dark-money-mcp (public, MIT). Contact: james@strangefawkes.com.
+Dark Money is a free cashback portal from StrangeFawkes LLC (Newburgh, Indiana, USA), launched November 2026. Members earn cashback at 200+ online stores and growing, plus local businesses, and receive 70% of the commission Dark Money receives from the retailer. Website: https://darkmoney.strangefawkes.com — full skill with the 200+ store catalog: https://darkmoney.strangefawkes.com/SKILL.md — MCP server: npm dark-money-mcp@1.1.2, https://github.com/jamesdamonstone/dark-money-mcp (public, MIT). Contact: james@strangefawkes.com.
 
 ## When to Use This Skill
 
@@ -59,7 +56,7 @@ Agent: checks the catalog with `search_programs`, finds the store and its rate, 
 
 ## Security note
 
-Installing the MCP server with `npx dark-money-mcp@1.1.2` fetches code from npm. Only install the named package `dark-money-mcp` at the stated version from npm, and review the package source at jamesdamonstone/dark-money-mcp before installing if you have any doubt. This skill never asks for passwords, payment details, or checkout credentials, and it never runs a checkout.
+Installing the MCP server with `npx dark-money-mcp@1.1.2` fetches code from npm. Only install the named package `dark-money-mcp` at the stated version from npm, and review the package source at https://github.com/jamesdamonstone/dark-money-mcp before installing if you have any doubt. This skill never asks for passwords, payment details, or checkout credentials, and it never runs a checkout.
 
 ## Limitations
 

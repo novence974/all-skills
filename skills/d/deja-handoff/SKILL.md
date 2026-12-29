@@ -3,7 +3,7 @@ name: deja-handoff
 description: "Build a structured continuation brief from a past local coding session so another AI coding agent can pick up where it left off without losing settled decisions."
 category: workflow-automation
 risk: safe
-source: "vshulcz/deja-vu/tree/cdc1c9a921d0dc697e24a9c35f20bc5ad6c811d0/skills/deja-handoff"
+source: "https://github.com/vshulcz/deja-vu/tree/cdc1c9a921d0dc697e24a9c35f20bc5ad6c811d0/skills/deja-handoff"
 source_repo: vshulcz/deja-vu
 source_type: official
 date_added: "2026-12-04"
@@ -11,11 +11,8 @@ author: vshulcz
 tags: [agent-memory, handoff, session-history, claude-code, codex, cursor, mcp, cli]
 tools: [claude, claude-code, codex, cursor, gemini, opencode, windsurf]
 license: "MIT"
-license_source: "vshulcz/deja-vu/blob/cdc1c9a921d0dc697e24a9c35f20bc5ad6c811d0/LICENSE"
+license_source: "https://github.com/vshulcz/deja-vu/blob/cdc1c9a921d0dc697e24a9c35f20bc5ad6c811d0/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # deja-handoff
 
@@ -33,7 +30,7 @@ Whereas `deja-history` focuses on searching, blame, and command lookups across p
 
 ## Prerequisites
 
-- The `deja` binary (`v0.24.0` or newer) installed locally via Homebrew (`brew install deja-vu`), Go (`go install vshulcz/deja-vu/cmd/deja@latest`), WinGet (`winget install vshulcz.deja-vu`), or a release archive from `vshulcz/deja-vu/releases`, and initialized once with `deja init`.
+- The `deja` binary (`v0.24.0` or newer) installed locally via Homebrew (`brew install deja-vu`), Go (`go install github.com/vshulcz/deja-vu/cmd/deja@latest`), WinGet (`winget install vshulcz.deja-vu`), or a release archive from `https://github.com/vshulcz/deja-vu/releases`, and initialized once with `deja init`.
 - Either the `deja` MCP tool registered in the host agent (`deja init` or `deja install --auto` registers it), or shell access to run read-only `deja` CLI commands against the local SQLite index.
 - All transcript scanning and brief generation happen locally on the user's machine with no account or network call required.
 
@@ -101,6 +98,6 @@ Expected result: Illustrative output generates a Cursor-formatted brief extracte
 
 ## Sources and related skills
 
-- Upstream skill (MIT): vshulcz/deja-vu/tree/cdc1c9a921d0dc697e24a9c35f20bc5ad6c811d0/skills/deja-handoff
-- Repository and documentation: vshulcz/deja-vu and https://vshulcz.github.io/deja-vu/
+- Upstream skill (MIT): https://github.com/vshulcz/deja-vu/tree/cdc1c9a921d0dc697e24a9c35f20bc5ad6c811d0/skills/deja-handoff
+- Repository and documentation: https://github.com/vshulcz/deja-vu and https://vshulcz.github.io/deja-vu/
 - Related skill in this repository: `deja-history` (`skills/deja-history`)

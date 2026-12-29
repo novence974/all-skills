@@ -1,5 +1,0 @@
-name: "dependency_map"
-title: "Dependency Map"
-description: "Track cross-team dependencies in one JSON file and get a risk-ranked blocker list, the longest hand-off chain and a Mermaid graph Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

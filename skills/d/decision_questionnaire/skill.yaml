@@ -1,5 +1,0 @@
-name: "decision_questionnaire"
-title: "Decision Questionnaire"
-description: "Turn a blocked decision into an async questionnaire a stakeholder can answer without a meeting. Lints the draft before sending and consolidates replies into a decision record Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

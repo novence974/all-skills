@@ -1,5 +1,0 @@
-name: "cto_advisor"
-title: "Cto Advisor"
-description: "Technical leadership guidance for engineering teams, architecture decisions, and technology strategy Use when this method fits the requested task."
-category: "c-level-advisor"
-include_in_prompt: false

@@ -249,7 +249,7 @@ stats.print_stats(10)  # Top 10 slowest
 
 ```go
 // Delve debugger
-// Install: go install go-delve/delve/cmd/dlv@latest
+// Install: go install github.com/go-delve/delve/cmd/dlv@latest
 // Run: dlv debug main.go
 
 import (

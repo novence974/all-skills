@@ -1,19 +1,17 @@
 ---
-name: "design-how-token-mapping"
-description: "Produce a read-only mapping from hardcoded styling to semantic design tokens with exact, near, ambiguous and missing matches."
-category: "design"
-risk: "safe"
-source: "arla6ka/design.how/tree/1ce5304466db2ba47a7a7524603e86df77c702bd/skills/token-mapping"
-source_repo: "arla6ka/design.how"
-source_type: "community"
-license: "MIT"
-license_source: "arla6ka/design.how/blob/1ce5304466db2ba47a7a7524603e86df77c702bd/LICENSE"
-author: "Arlan Marat"
-date_added: "2026-11-19"
+name: design-how-token-mapping
+description: Produce a read-only mapping from hardcoded styling to semantic design tokens with exact, near, ambiguous and missing matches.
+license: MIT
+metadata:
+  aas-category: design
+  aas-risk: safe
+  aas-source: https://github.com/arla6ka/design.how/tree/1ce5304466db2ba47a7a7524603e86df77c702bd/skills/token-mapping
+  aas-source-repo: arla6ka/design.how
+  aas-source-type: community
+  aas-license-source: https://github.com/arla6ka/design.how/blob/1ce5304466db2ba47a7a7524603e86df77c702bd/LICENSE
+  aas-author: Arlan Marat
+  aas-date-added: '2026-11-19'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Map Styling to Tokens
 
@@ -41,4 +39,4 @@ Apply the bundled [mapping rules](references/mapping-rules.md). Use the glossary
 
 ## Source
 
-Adapted from design.how by Arlan Marat. See [MIT license](LICENSE).
+Adapted from [design.how](https://github.com/arla6ka/design.how/tree/1ce5304466db2ba47a7a7524603e86df77c702bd/skills/token-mapping) by Arlan Marat. See [MIT license](LICENSE).

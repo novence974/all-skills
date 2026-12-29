@@ -3,7 +3,7 @@ name: deja-reflect
 description: "Run an end-of-session reflection with deja-vu: review recurring command friction and corrections, inspect active notes, and store confirmed durable project decisions via deja MCP or CLI."
 category: workflow-automation
 risk: critical
-source: "vshulcz/deja-vu/tree/effad7f877680d1d12d6510cf2d724449cd37fcc/skills/deja-reflect"
+source: "https://github.com/vshulcz/deja-vu/tree/effad7f877680d1d12d6510cf2d724449cd37fcc/skills/deja-reflect"
 source_repo: vshulcz/deja-vu
 source_type: official
 date_added: "2026-12-10"
@@ -11,11 +11,8 @@ author: vshulcz
 tags: [agent-memory, reflection, session-history, claude-code, codex, cursor, mcp, cli]
 tools: [claude, claude-code, codex, cursor, gemini, opencode, windsurf]
 license: "MIT"
-license_source: "vshulcz/deja-vu/blob/effad7f877680d1d12d6510cf2d724449cd37fcc/LICENSE"
+license_source: "https://github.com/vshulcz/deja-vu/blob/effad7f877680d1d12d6510cf2d724449cd37fcc/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # deja-reflect
 
@@ -33,7 +30,7 @@ Whereas `deja-history` searches past sessions, blame, and fixes, and `deja-hando
 
 ## Prerequisites
 
-- The `deja` binary (`v0.25.5` or newer) installed locally via Homebrew (`brew install deja-vu`), Go (`go install vshulcz/deja-vu/cmd/deja@latest`), WinGet (`winget install vshulcz.deja-vu`), or a release archive from `vshulcz/deja-vu/releases`, and initialized once with `deja init`. You can also invoke commands via `npx -y @vshulcz/deja-vu` when `deja` is not on `PATH`.
+- The `deja` binary (`v0.25.5` or newer) installed locally via Homebrew (`brew install deja-vu`), Go (`go install github.com/vshulcz/deja-vu/cmd/deja@latest`), WinGet (`winget install vshulcz.deja-vu`), or a release archive from `https://github.com/vshulcz/deja-vu/releases`, and initialized once with `deja init`. You can also invoke commands via `npx -y @vshulcz/deja-vu` when `deja` is not on `PATH`.
 - Either the `deja` MCP tool registered in the host agent (`deja init` or `deja install --auto` registers it), or shell access to run `deja` CLI commands against the local SQLite index.
 - All inspection and local note storage run on the user's machine with no account or network call required.
 
@@ -110,6 +107,6 @@ Expected result: Illustrative workflow marks the prior note `superseded` while p
 
 ## Sources and related skills
 
-- Upstream skill (MIT): vshulcz/deja-vu/tree/effad7f877680d1d12d6510cf2d724449cd37fcc/skills/deja-reflect
-- Repository and documentation: vshulcz/deja-vu and https://vshulcz.github.io/deja-vu/
+- Upstream skill (MIT): https://github.com/vshulcz/deja-vu/tree/effad7f877680d1d12d6510cf2d724449cd37fcc/skills/deja-reflect
+- Repository and documentation: https://github.com/vshulcz/deja-vu and https://vshulcz.github.io/deja-vu/
 - Related skills in this repository: `deja-history` (`skills/deja-history`) and `deja-handoff` (`skills/deja-handoff`)

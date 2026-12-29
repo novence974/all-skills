@@ -2,15 +2,12 @@
 name: defuddle
 description: Extract clean markdown content from web pages using Defuddle CLI, removing clutter and navigation to save tokens. Use instead of WebFetch when the user provides a URL to read or analyze, for online documentation, articles, blog posts, or any standard web page.
 risk: critical
-source: "kepano/obsidian-skills"
+source: "https://github.com/kepano/obsidian-skills"
 date_added: "2026-03-21"
 license: MIT
-license_source: "obsidianmd/obsidian-skills/blob/bb9ec95e1b59c3471bd6fd77a78a4042430bfac3/LICENSE"
-license_attribution: "Guide adapted for AAS from obsidianmd/obsidian-skills. Original: obsidianmd/obsidian-skills/blob/bb9ec95e1b59c3471bd6fd77a78a4042430bfac3/skills/defuddle/SKILL.md. See LICENSE."
+license_source: "https://github.com/obsidianmd/obsidian-skills/blob/bb9ec95e1b59c3471bd6fd77a78a4042430bfac3/LICENSE"
+license_attribution: "Guide adapted for AAS from obsidianmd/obsidian-skills. Original: https://github.com/obsidianmd/obsidian-skills/blob/bb9ec95e1b59c3471bd6fd77a78a4042430bfac3/skills/defuddle/SKILL.md. See LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Defuddle
 

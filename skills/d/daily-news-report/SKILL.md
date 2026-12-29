@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: NOASSERTION
-license_source: "sickn33/agentic-awesome-skills/blob/c7f7f23bd7ecce8a78ebb19cab04fc1569d5e01b/skills/daily-news-report/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c7f7f23bd7ecce8a78ebb19cab04fc1569d5e01b/skills/daily-news-report/SKILL.md"
 license_attribution: "PR #35 translates the earlier daily news guide. Confirm rights to the underlying text and bundled files independently of the translation."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Daily News Report v3.0
 

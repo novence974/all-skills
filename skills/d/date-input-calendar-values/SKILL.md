@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [ux-design, forms, dates, localization, javascript, playwright]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/072faeadf356617684a0e69dc227614eb305e525/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/072faeadf356617684a0e69dc227614eb305e525/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2820. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Date input calendar values
 
@@ -66,6 +63,6 @@ The example renders a synthetic form in an isolated local browser. Before changi
 
 ## Related Skills and Documentation
 
-- Frontend data contracts for field contracts across application boundaries.
+- [Frontend data contracts](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/frontend-data-contracts/SKILL.md) for field contracts across application boundaries.
 - [HTML date input state](https://html.spec.whatwg.org/multipage/input.html#date-state-(type=date)) for normalized control values and UTC conversion.
 - [Playwright emulation](https://playwright.dev/python/docs/emulation#locale--timezone) for configuring browser time zones.

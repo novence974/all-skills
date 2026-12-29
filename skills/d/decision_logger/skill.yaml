@@ -1,5 +1,0 @@
-name: "decision_logger"
-title: "Decision Logger"
-description: "Two-layer memory for executive decisions, separating raw deliberation from approved decisions to prevent hallucinated consensus Use when this method fits the requested task."
-category: "c-level-advisor"
-include_in_prompt: false

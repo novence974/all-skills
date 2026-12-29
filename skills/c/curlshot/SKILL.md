@@ -3,7 +3,7 @@ name: curlshot
 description: "Capture web page screenshots, PDFs and scrolling videos, or render HTML/Markdown to images, with the hosted CurlShot API."
 category: api-integration
 risk: safe
-source: "SergiuPogor/curlshot-mcp/tree/main/skills/curlshot"
+source: "https://github.com/SergiuPogor/curlshot-mcp/tree/main/skills/curlshot"
 source_repo: SergiuPogor/curlshot-mcp
 source_type: official
 date_added: "2026-10-16"
@@ -11,11 +11,8 @@ author: SergiuPogor
 tags: [screenshot, pdf, html-to-image, headless-browser, api, mcp]
 tools: [claude-code, codex, cursor, gemini]
 license: "MIT"
-license_source: "SergiuPogor/curlshot-mcp/blob/main/LICENSE"
+license_source: "https://github.com/SergiuPogor/curlshot-mcp/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # CurlShot screenshots
 
@@ -122,7 +119,7 @@ Verify current pricing, per-format charges, rate limits and account quota before
 Agents with MCP support can use the hosted server instead of HTTP calls:
 `https://curlshot.com/api/mcp` (streamable HTTP, `Authorization: Bearer <key>`),
 tools `take_screenshot` and `list_devices`. Setup per client is in the
-curlshot-mcp README.
+[curlshot-mcp README](https://github.com/SergiuPogor/curlshot-mcp).
 
 ## Limitations
 

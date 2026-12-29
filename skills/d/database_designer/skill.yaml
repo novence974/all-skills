@@ -1,5 +1,0 @@
-name: "database_designer"
-title: "Database Designer"
-description: "Analyse an existing SQL schema for normalization and constraint gaps, recommend indexes from query patterns, and generate forward/rollback migrations Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

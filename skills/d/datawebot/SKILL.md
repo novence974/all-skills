@@ -3,7 +3,7 @@ name: datawebot
 description: "Find products for sale across online shops, list returned sellers' prices with direct links, and run Amazon and Shopify extraction Jobs through the hosted datawebot MCP server."
 category: data
 risk: critical
-source: "datawebot/datawebot-mcp/tree/main/skills/datawebot"
+source: "https://github.com/datawebot/datawebot-mcp/tree/main/skills/datawebot"
 source_repo: datawebot/datawebot-mcp
 source_type: official
 date_added: "2026-10-22"
@@ -11,11 +11,8 @@ author: datawebot
 tags: [ecommerce, product-search, price-comparison, shopify, amazon, mcp]
 tools: [claude-code, codex, cursor, gemini]
 license: "MIT"
-license_source: "datawebot/datawebot-mcp/blob/main/LICENSE"
+license_source: "https://github.com/datawebot/datawebot-mcp/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # datawebot
 
@@ -140,5 +137,5 @@ Agent:
 ## Additional Resources
 
 - [Docs for agents](https://www.datawebot.com/docs/agents)
-- Source repository
+- [Source repository](https://github.com/datawebot/datawebot-mcp)
 - MCP Registry name: `com.datawebot/datawebot`

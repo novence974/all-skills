@@ -22,14 +22,11 @@ tools:
   - gemini-cli
   - codex-cli
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 
 Use to catch AI-generated UI that "looks off", is misaligned or centered-mush, or fails usability — when you need reproducible spatial measurements and an evidence-based usability review. Metrics do not prove user success, accessibility or overall design quality. Compose it with any taste/token design skill before reporting design "done".
 
-_Source: connerkward/deterministic-design-skill (MIT)._
+_Source: [connerkward/deterministic-design-skill](https://github.com/connerkward/deterministic-design-skill) (MIT)._
 
 # deterministic-design
 
@@ -37,11 +34,11 @@ Thesis: **determinism beats AI randomness.** A model can't trust its own eye on 
 don't. Render the UI and *measure* it.
 
 Two sub-skills (load as needed):
-- **design-spatial** — deterministic layout audit: explicit grid
+- **[design-spatial](https://github.com/connerkward/deterministic-design-skill/blob/main/design-spatial/SKILL.md)** — deterministic layout audit: explicit grid
   + 8-pt spacing, and `layout-audit.js` computes centroid / optical-center / pixel-oracle
   balance and draws an annotated screenshot. **Numbers, not vibes.** Plus a render-then-
   critique vision loop.
-- **design-ux** — usability audit: scores the rendered UI against
+- **[design-ux](https://github.com/connerkward/deterministic-design-skill/blob/main/design-ux/SKILL.md)** — usability audit: scores the rendered UI against
   Nielsen's 10 + interaction heuristics via an authorized separate judge or clearly disclosed self-review → prioritized fix list.
 
 This **improves** existing design skills (including the default Anthropic one) by adding the

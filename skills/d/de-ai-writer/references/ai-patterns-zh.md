@@ -6,7 +6,7 @@
 >
 > **⚠️ 最重要的一条原则**：**单条命中不算证据。** 好的写手会故意用其中任何一条。标注了 `弱证据` 的模式必须**同段落出现 2 条以上**才动手。引文、标题、专有名词里出现的词一律不动。
 >
-> **来源**：中文版由 De-AI Writer 团队整理，模式框架参考 Wikipedia [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)（WikiProject AI Cleanup 维护）与 blader/humanizer（MIT）。中文特有腔调（第 22–25、29–30、35 条等）为本项目补充。
+> **来源**：中文版由 [De-AI Writer](https://github.com/jiawood2006/hermes-skills) 团队整理，模式框架参考 Wikipedia [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)（WikiProject AI Cleanup 维护）与 blader/humanizer（MIT）。中文特有腔调（第 22–25、29–30、35 条等）为本项目补充。
 
 ---
 

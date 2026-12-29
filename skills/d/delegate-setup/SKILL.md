@@ -5,20 +5,17 @@ description: Configure approved delegation lanes across installed implementer CL
   only after explicit user approval.
 risk: safe
 category: agent-orchestration
-source: amElnagdy/delegate-skills
+source: https://github.com/amElnagdy/delegate-skills
 source_repo: amElnagdy/delegate-skills
 source_type: community
 date_added: '2026-08-26'
 license: MIT
-license_source: amElnagdy/delegate-skills/blob/master/LICENSE
+license_source: https://github.com/amElnagdy/delegate-skills/blob/master/LICENSE
 compatibility: Requires Node 18+. No implementer CLIs are required — the skill discovers
   what is available.
 metadata:
   version: 0.5.0
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Delegate Setup
 
 ## When to Use
@@ -218,14 +215,8 @@ Reinstalling the skills package must not rewrite these files — they live outsi
 - Never dispatches work itself — only discovers CLIs and writes config after explicit approval.
 - Docs-only import — executable helpers (`scripts/`) not included; see upstream for full runtime. Requires Node 18+.
 
-> Adapted from amElnagdy/delegate-skills (MIT) — docs-only, runtime not bundled.
+> Adapted from [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) (MIT) — docs-only, runtime not bundled.
 
 ## Configuration trust limits
 
 The schema reference describes upstream behavior, not an implementation supplied here. Installed/authenticated does not establish supported model IDs, quota, safe defaults or enforced read-only behavior. A missing runtime means no project trust hash can be claimed. Before an approved write, inspect symlink destinations, preserve unrelated lanes/settings, use private temporary files and avoid exposing session filenames/account metadata. A usage scan remains opt-in and requires verifying its actual implementation reads only the promised metadata. No discovery, session scan, config write or delegation occurred during this review.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/discover.mjs` — executable script not bundled in this catalog entry.

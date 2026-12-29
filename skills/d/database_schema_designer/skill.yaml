@@ -1,5 +1,0 @@
-name: "database_schema_designer"
-title: "Database Schema Designer"
-description: "Design a new relational schema from product requirements: tables, ORM models, RLS, indexes, migrations and an ERD, then check the DDL with a validator, migration differ and ERD generator Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

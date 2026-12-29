@@ -1,15 +1,7 @@
 ---
-name: "dataset-curation"
-description: "Prepare, format, and validate datasets for supervised fine-tuning and preference training. Use when converting raw data into training format, applying chat templates, configuring sequence packing, generating synthetic training data, or writing a dataset card before a run."
+name: dataset-curation
+description: Prepare, format, and validate datasets for supervised fine-tuning and preference training. Use when converting raw data into training format, applying chat templates, configuring sequence packing, generating synthetic training data, or writing a dataset card before a run.
 ---
-
-# Dataset Curation
-
-## Purpose
-
-Prepare, format, and validate datasets for supervised fine-tuning and preference training. Use when converting raw data into training format, applying chat templates, configuring sequence packing, generating synthetic training data, or writing a dataset card before a run.
-
-## Method
 
 # Dataset Curation
 
@@ -209,14 +201,3 @@ here; `lora-qlora-recipes`, `vision-sft`, and
 skill produces; `trace-to-training-data` is the
 provenance source for graded-trajectory datasets;
 `eval-harness-first` grades the resulting checkpoint.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-- Use only data the user owns or is licensed to train on; remove personal data and secrets before formatting.
-
-## Source and attribution
-
-Adapted from the skill `dataset-curation` in plugin `llm-finetuning` of wshobson/agents (`plugins/llm-finetuning/skills/dataset-curation/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

@@ -18,12 +18,9 @@ source: community
 date_added: '2026-09-21'
 risk: critical
 license: MIT
-license_source: "demo112/yunqu-ai-skills/blob/6676d21fc4e06b54cf1f072d828d2f41ce25eee2/LICENSE"
+license_source: "https://github.com/demo112/yunqu-ai-skills/blob/6676d21fc4e06b54cf1f072d828d2f41ce25eee2/LICENSE"
 license_attribution: "Adapted for AAS from demo112/yunqu-ai-skills (03-devops-pipeline-builder/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 - Use to turn build, test and deployment steps into a CI/CD pipeline. Confirm the deployment target before enabling writes.
 

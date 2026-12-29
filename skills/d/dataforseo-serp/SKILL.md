@@ -2,19 +2,16 @@
 name: dataforseo-serp
 description: Use DataForSEO exports or an authorized connection to cluster keywords by SERP overlap, validate page intent and trace answer-engine citations.
 risk: critical
-source: Illyism/seo-skills
+source: https://github.com/Illyism/seo-skills
 source_repo: Illyism/seo-skills
 source_type: community
 license: MIT
-license_source: Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license
+license_source: https://github.com/Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license
 author: Ilias Ism
 upstream_commit: a158c36a1c2c84a44ee7a1ae69c009caf73e1a35
 date_added: '2026-11-21'
 category: marketing
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DataForSEO SERP Workflows
 
@@ -317,11 +314,4 @@ Drafting before reading the SERP is how a 2,500-word essay ships onto a query wh
 
 Results depend on the configured device, language, region and date. URL overlap is a clustering signal and weak evidence when the result set is small. State provider cost and missing fields.
 
-Adapted from Ilias Ism’s upstream skill.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/docs` — runtime or user-project path, created during use.
-- `docs/help` — runtime or user-project path, created during use.
+Adapted from [Ilias Ism’s upstream skill](https://github.com/Illyism/seo-skills/tree/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/seo/dataforseo-serp).

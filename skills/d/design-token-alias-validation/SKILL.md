@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [design-tokens, dtcg, json-pointer, aliases, validation, design-systems]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/77737fe72d59756bb96ce0345e69a23f96074030/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/77737fe72d59756bb96ce0345e69a23f96074030/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2691. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Design Token Alias Validation
 
@@ -90,4 +87,4 @@ Expected result: Multi-hop valid chains and inherited group $type resolve cleanl
 ## Sources and related skills
 
 - [Design Tokens Format Module 2025.10 (TR)](https://www.designtokens.org/tr/2025.10/format/)
-- Related skills: ui-tokens, design-how-token-mapping, design-theme-guide, design-system, design-token-contrast.
+- Related skills: [ui-tokens](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/ui-tokens/SKILL.md), [design-how-token-mapping](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/design-how-token-mapping/SKILL.md), [design-theme-guide](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/design-theme-guide/SKILL.md), [design-system](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/design-system/SKILL.md), [design-token-contrast](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/design-token-contrast/SKILL.md).

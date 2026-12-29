@@ -1,5 +1,0 @@
-name: "data_storytelling"
-title: "Data Storytelling"
-description: "Check that an analysis write-up says what the data says: figures traced to the results file, headline and caveats, chart choices Use when this method fits the requested task."
-category: "data-analytics"
-include_in_prompt: false
