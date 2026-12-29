@@ -1,5 +1,0 @@
-name: offensive-zigbee-thread-matter
-description: "zigbee-thread-matter security assessment checklist (authorized use only)."
-include_in_prompt: false
-source: SnailSploit/claude-red
-license: MIT

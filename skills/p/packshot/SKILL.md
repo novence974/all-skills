@@ -13,18 +13,15 @@ license: MIT
 license_source: "LICENSE"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Packshot
 
 ## Overview
 
 Packshot takes a finished 3D file and writes a photo-like picture of it: framed, lit with soft boxes, on a clean backdrop with a real shadow. It is a small path tracer that runs in the Chrome or Edge already installed, out of sight, on the user's own computer. The model is not uploaded.
 
-Distinction from related skills: `blender-rendering` and `blenderapi-cycles-render` drive Blender and give full control over scenes. Packshot needs no Blender and no scene setup, and does only one thing: a single product on a plain backdrop. Canonical project: ayu2310/packshot.
+Distinction from related skills: `blender-rendering` and `blenderapi-cycles-render` drive Blender and give full control over scenes. Packshot needs no Blender and no scene setup, and does only one thing: a single product on a plain backdrop. Canonical project: https://github.com/ayu2310/packshot.
 
-Supported inputs include GLB, self-contained glTF, STL, 3MF, OBJ and PLY. See the pinned project guide for format limits.
+Supported inputs include GLB, self-contained glTF, STL, 3MF, OBJ and PLY. See the [pinned project guide](https://github.com/ayu2310/packshot/blob/8633e2aeaa8d648f0d87c927bc80fdfd93aeba3b/README.md) for format limits.
 
 ## When to Use
 
@@ -93,5 +90,5 @@ It downloads and runs code from GitHub (pinned to one commit above), starts an i
 
 ## Sources and related skills
 
-- Project, licence and third-party notices: ayu2310/packshot
+- Project, licence and third-party notices: https://github.com/ayu2310/packshot
 - Related: `blender-rendering`, `blenderapi-cycles-render`, `3d-web-experience`

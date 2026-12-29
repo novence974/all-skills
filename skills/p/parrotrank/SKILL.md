@@ -2,22 +2,19 @@
 name: parrotrank
 description: "Run offline aeo-lint technical checks and authorized ParrotRank MCP or CLI queries for Google SERP ranks, Core Web Vitals, and 4-engine AI citations."
 risk: critical
-source: coduy96/parrotrank-skills/tree/7adf8d2559b2afb9b61fb8a640d53195e5012e39/skills/parrotrank
+source: https://github.com/coduy96/parrotrank-skills/tree/7adf8d2559b2afb9b61fb8a640d53195e5012e39/skills/parrotrank
 source_repo: coduy96/parrotrank-skills
 source_type: community
 license: MIT
-license_source: coduy96/parrotrank-skills/blob/7adf8d2559b2afb9b61fb8a640d53195e5012e39/LICENSE
+license_source: https://github.com/coduy96/parrotrank-skills/blob/7adf8d2559b2afb9b61fb8a640d53195e5012e39/LICENSE
 upstream_commit: 7adf8d2559b2afb9b61fb8a640d53195e5012e39
 date_added: "2026-12-17"
 category: marketing
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # ParrotRank — Offline AEO Linter & Live SEO/AEO MCP
 
-Adapted from coduy96/parrotrank-skills under [MIT License](LICENSE).
+Adapted from [coduy96/parrotrank-skills](https://github.com/coduy96/parrotrank-skills/tree/7adf8d2559b2afb9b61fb8a640d53195e5012e39) under [MIT License](LICENSE).
 
 ## Operational boundaries
 

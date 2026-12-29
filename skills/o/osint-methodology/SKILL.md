@@ -4,12 +4,12 @@ description: Comprehensive OSINT methodology for external red-team operations an
   authorized attack-surface assessments.
 category: security
 risk: offensive
-source: elementalsouls/Claude-BugHunter
+source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: elementalsouls/Claude-BugHunter/blob/main/LICENSE
+license_source: https://github.com/elementalsouls/Claude-BugHunter/blob/main/LICENSE
 compatibility: Requires explicit written authorization for a target scope plus the
   relevant testing tools for this technique. Docs-only; helper scripts and commands
   not bundled.
@@ -74,9 +74,6 @@ triggers:
 - threat actor investigation
 - attribution
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -168,7 +165,7 @@ identity, cloud, media, blockchain or vulnerability data.
 ## Limitations and provenance
 
 Docs-only adaptation of
-elementalsouls/Claude-BugHunter,
+[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter),
 with upstream MIT attribution retained. No scanner engine, corpus, CLI `--deep`
 mode, test evidence or third-party credentials are bundled. Referenced external
 services may require permission, payment, accounts and version-specific APIs.

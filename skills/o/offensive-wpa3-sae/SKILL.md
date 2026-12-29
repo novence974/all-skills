@@ -1,10 +1,7 @@
 ---
 name: offensive-wpa3-sae
-description: "wpa3-sae security assessment checklist (authorized use only)."
+description: "WPA3 / SAE (Simultaneous Authentication of Equals) attack methodology — transition-mode (mixed WPA2/WPA3) downgrade, Dragonblood side-channel attacks (CVE-2019-9494, 9495, 13377, 13456), SAE auth flooding for AP CPU exhaustion, Hash-to-Element (H2E) timing analysis, group downgrade, and 6 GHz / Wi-Fi 6E spec implications (PMF mandatory, no transition mode allowed). Use when target advertises WPA3-SAE or WPA3-Personal/Enterprise, or operates in 6 GHz where WPA3 + PMF are required by spec."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # WPA3 / SAE Attacks
 
@@ -55,7 +52,7 @@ Side-channel and downgrade attacks against the SAE Hunting-and-Pecking algorithm
 The original SAE password-element derivation iterates a variable number of times depending on the password and MAC. Cache hits leak the iteration count.
 
 ```bash
-git clone vanhoefm/dragonblood
+git clone https://github.com/vanhoefm/dragonblood
 cd dragonblood
 
 # Cache-based attack (requires co-located malicious code on target host — limited)
@@ -159,4 +156,4 @@ python3 dragontime.py --bssid <BSSID> --iface wlan0mon
 - IEEE 802.11-2020 (combined spec including WPA3)
 - WFA WPA3 Specification
 - hostapd 2.10 release notes
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

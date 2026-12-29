@@ -11,11 +11,8 @@ author: xwmxcz
 tags: [research, academic, papers, citations, arxiv, semantic-scholar, pdf]
 tools: [claude-code, antigravity, cursor, gemini-cli, codex-cli, opencode]
 license: "MIT"
-license_source: "xwmxcz/papers-skill/blob/main/LICENSE"
+license_source: "https://github.com/xwmxcz/papers-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Papers Skill
 
@@ -29,7 +26,7 @@ results into a literature scan, a deep read of one paper, an impact analysis,
 or a reading list.
 
 This skill is the Skill-mode port of the
-papers-mcp MCP server by the same
+[papers-mcp](https://github.com/xwmxcz/papers-mcp) MCP server by the same
 author. Both projects share the same feature set; this one ships as a
 Claude Code plugin so it can be installed with a single command and needs no
 long-running MCP process.
@@ -191,8 +188,8 @@ follow-ups.
 
 ## Additional Resources
 
-- Skill home (this plugin): xwmxcz/papers-skill
-- Upstream MCP server: xwmxcz/papers-mcp
+- Skill home (this plugin): https://github.com/xwmxcz/papers-skill
+- Upstream MCP server: https://github.com/xwmxcz/papers-mcp
 - Semantic Scholar API docs: https://api.semanticscholar.org/
 - arXiv API docs: https://info.arxiv.org/help/api/
 - PyMuPDF docs: https://pymupdf.readthedocs.io/

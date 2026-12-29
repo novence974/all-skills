@@ -3,18 +3,15 @@ name: pc-parts-sold-prices
 description: "Look up what used PC parts (GPU, CPU, RAM, motherboard, PSU) actually sell for from real eBay sold prices in 7 markets via the read-only pcprice.watch MCP server."
 category: data
 risk: safe
-source: MariosTheof/pc-parts-sold-prices/tree/f80c5ef656b93256d136f9063a75c16027c28136/skills/pc-parts-sold-prices
+source: https://github.com/MariosTheof/pc-parts-sold-prices/tree/f80c5ef656b93256d136f9063a75c16027c28136/skills/pc-parts-sold-prices
 source_repo: MariosTheof/pc-parts-sold-prices
 source_type: community
 license: MIT
-license_source: MariosTheof/pc-parts-sold-prices/blob/f80c5ef656b93256d136f9063a75c16027c28136/LICENSE
+license_source: https://github.com/MariosTheof/pc-parts-sold-prices/blob/f80c5ef656b93256d136f9063a75c16027c28136/LICENSE
 date_added: "2026-12-21"
 author: MariosTheof
 tags: [mcp, pricing, hardware, gpu, ebay, used-market]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Used PC Part Sold Prices
 
@@ -92,7 +89,7 @@ Read-only HTTPS or MCP calls to a public endpoint. No credentials, no accounts, 
 ## Sources and related skills
 
 - [pcprice.watch](https://www.pcprice.watch) and its [MCP setup page](https://www.pcprice.watch/mcp)
-- Upstream skill (pinned revision)
+- [Upstream skill (pinned revision)](https://github.com/MariosTheof/pc-parts-sold-prices/tree/f80c5ef656b93256d136f9063a75c16027c28136/skills/pc-parts-sold-prices)
 - Related catalog skill: `ai-video-pricing` (another read-only pricing MCP).
 
 Adapted from the pinned upstream skill under the MIT licence: the catalog version calls the endpoint with an inline `curl` request instead of the upstream helper script. See [LICENSE](LICENSE).

@@ -1,5 +1,0 @@
-name: offensive-lorawan-sub-ghz
-description: "lorawan-sub-ghz security assessment checklist (authorized use only)."
-include_in_prompt: false
-source: SnailSploit/claude-red
-license: MIT

@@ -9,12 +9,9 @@ author: wd041216-bit
 tags: [github, git, repository, audit, cleanup, workflow, devtools, automation, code-review, security]
 tools: [claude, cursor]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/61ba6d689f974145771955b6bcbba2104afd9d8a/skills/openclaw-github-repo-commander/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/61ba6d689f974145771955b6bcbba2104afd9d8a/skills/openclaw-github-repo-commander/SKILL.md"
 license_attribution: "Guide declared MIT by wd041216-bit in PR #340. No standalone notice accompanied the guide. Check the helper script separately before reuse."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # OpenClaw GitHub Repo Commander
 
 ## Overview
@@ -63,7 +60,7 @@ Re-run applicable checks and report exact coverage/warnings. The bundled helper 
 ### Example 1: Full Repo Audit
 
 ```
-/openclaw-github-repo-commander owner/my-repo
+/openclaw-github-repo-commander https://github.com/owner/my-repo
 ```
 
 Runs all 7 stages and produces a detailed before/after report.
@@ -99,7 +96,7 @@ The helper distinguishes a clean no-match from scanner failure and reports failu
 
 ## Source Attribution
 
-Originally contributed by @wd041216-bit in PR #340. No standalone upstream repository is currently available for this skill.
+Originally contributed by [@wd041216-bit](https://github.com/wd041216-bit) in [PR #340](https://github.com/sickn33/agentic-awesome-skills/pull/340). No standalone upstream repository is currently available for this skill.
 
 **License**: MIT | **Version**: 4.0.0
 

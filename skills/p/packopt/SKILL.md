@@ -3,23 +3,20 @@ name: packopt
 description: "Optimize parcel cartonization, estimate carrier DIM weight and pallet Ti-Hi loads, and screen packaging geometry against the EU PPWR Article 24(1) benchmark."
 category: backend
 risk: safe
-source: "bittee/packopt-mcp/tree/ef9688b2132d0cb249b6b46d173d24d6c0afbe33/skills/packopt"
+source: "https://github.com/bittee/packopt-mcp/tree/ef9688b2132d0cb249b6b46d173d24d6c0afbe33/skills/packopt"
 source_repo: "bittee/packopt-mcp"
 source_type: community
 license: MIT
-license_source: "bittee/packopt-mcp/blob/ef9688b2132d0cb249b6b46d173d24d6c0afbe33/LICENSE"
+license_source: "https://github.com/bittee/packopt-mcp/blob/ef9688b2132d0cb249b6b46d173d24d6c0afbe33/LICENSE"
 upstream_commit: ef9688b2132d0cb249b6b46d173d24d6c0afbe33
 date_added: "2026-12-18"
 author: bittee
 tags: [cartonization, bin-packing, dim-weight, eu-ppwr, logistics, shipping, pallet, mcp]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # PackOpt — 3D Cartonization, DIM Weight & Empty Space
 
-Adapted from bittee/packopt-mcp under [MIT License](LICENSE).
+Adapted from [bittee/packopt-mcp](https://github.com/bittee/packopt-mcp/tree/ef9688b2132d0cb249b6b46d173d24d6c0afbe33/skills/packopt) under [MIT License](LICENSE).
 
 ## Overview
 
@@ -150,6 +147,6 @@ Illustrative result: carrier-specific estimates with assumptions about rounding,
 
 ## Sources and related skills
 
-- Upstream skill & MIT license: bittee/packopt-mcp (`ef9688b`)
+- Upstream skill & MIT license: [bittee/packopt-mcp (`ef9688b`)](https://github.com/bittee/packopt-mcp/tree/ef9688b2132d0cb249b6b46d173d24d6c0afbe33)
 - Live MCP & OpenAPI docs: [https://packopt.xyz/mcp](https://packopt.xyz/mcp) and [https://packopt.xyz/openapi.json](https://packopt.xyz/openapi.json)
 - Related skills in this repository: `carrier-relationship-management` (freight carrier RFPs and rate negotiation), `customs-trade-compliance` (customs filings and tariffs), `eu-einvoicing-en16931-compliance` (EU e-invoicing compliance).

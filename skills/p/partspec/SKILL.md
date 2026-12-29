@@ -3,19 +3,16 @@ name: partspec
 description: "Find, generate, verify, and place mechanical and electronic CAD STEP models via the PartSpec MCP server or REST API for build123d, CadQuery, FreeCAD, and SolidCraft."
 category: development
 risk: safe
-source: rrrrrremy/partspec-mcp/tree/4503ce68102fe214cdcc267b4d4e42e1fa4032a9
+source: https://github.com/rrrrrremy/partspec-mcp/tree/4503ce68102fe214cdcc267b4d4e42e1fa4032a9
 source_repo: rrrrrremy/partspec-mcp
 source_type: community
 license: MIT
-license_source: rrrrrremy/partspec-mcp/blob/4503ce68102fe214cdcc267b4d4e42e1fa4032a9/LICENSE
+license_source: https://github.com/rrrrrremy/partspec-mcp/blob/4503ce68102fe214cdcc267b4d4e42e1fa4032a9/LICENSE
 license_attribution: "Adapted for AAS from rrrrrremy/partspec-mcp (skills/partspec/SKILL.md) at 4503ce68102fe214cdcc267b4d4e42e1fa4032a9; MIT license retained in LICENSE."
 date_added: "2026-12-20"
 author: rrrrrremy
 tags: [cad, step, mcp, build123d, cadquery, freecad, solidcraft, hardware]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PartSpec CAD catalog and parametric generators
 

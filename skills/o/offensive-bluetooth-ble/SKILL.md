@@ -1,10 +1,7 @@
 ---
 name: offensive-bluetooth-ble
-description: "bluetooth-ble security assessment checklist (authorized use only)."
+description: "Bluetooth Low Energy (BLE) attack methodology — GATT enumeration, characteristic read/write without auth, pairing downgrade (Just Works forced), LE Secure Connections bypass, MITM via active relay, sniffing with Sniffle (TI CC1352) / Ubertooth / Frontline, encryption key extraction (LE Legacy Pairing crackable, LE Secure Connections strong), proximity authentication abuse (cars, locks), and companion-app trust analysis. Use for IoT BLE devices, smart locks, fitness trackers, medical devices, BLE beacons, or any device pairing over BLE."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Bluetooth Low Energy (BLE) Attacks
 
@@ -108,7 +105,7 @@ For LE Legacy Pairing with Just Works, crackle recovers the LTK in seconds. For 
 # btproxy / mirage-action-with-mitm — relay between device and victim's phone
 mirage-action-with-mitm
 # Or:
-git clone Charmve/btproxy
+git clone https://github.com/Charmve/btproxy
 sudo python btproxy.py
 ```
 
@@ -189,9 +186,9 @@ jadx -d app_src vendor.apk
 
 ## Key References
 
-- Sniffle: nccgroup/Sniffle
-- crackle: mikeryan/crackle
+- Sniffle: github.com/nccgroup/Sniffle
+- crackle: github.com/mikeryan/crackle
 - bettercap BLE module: bettercap.org
 - Bluetooth Core Spec 5.x — Volume 3 (Host) for GATT/SMP
 - "Bluetooth Low Energy Hacking" (Cap Gemini, NCC research)
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

@@ -1,17 +1,14 @@
 ---
 name: offensive-vuln-classes
-description: "vuln-classes security assessment checklist (authorized use only)."
+description: "Exploit development curriculum covering core vulnerability classes with real-world CVE case studies: stack/heap buffer overflows, use-after-free, integer overflows, format strings, type confusion, and race conditions. Use when learning or teaching vuln classes, researching specific CVE patterns, or building exploit dev knowledge."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: Week 1: Vulnerability Classes with Real-World Examples
 
 ## Metadata
 - **Skill Name**: vulnerability-classes
 - **Folder**: offensive-vuln-classes
-- **Source**: SnailSploit/offensive-checklist/blob/main/1-vulnerability-classes.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/1-vulnerability-classes.md
 
 ## Description
 Exploit development curriculum covering core vulnerability classes with real-world CVE case studies: stack/heap buffer overflows, use-after-free, integer overflows, format strings, type confusion, and race conditions. Use when learning or teaching vuln classes, researching specific CVE patterns, or building exploit dev knowledge.
@@ -64,7 +61,7 @@ Next Week we'll focus on using fuzzing to identify new vulnerabilites and in wee
 
 **Case Study - CVE-2024-27130 (QNAP QTS/QuTS hero Stack Overflow)**:
 
-- **The Bug**: QNAP's QTS and QuTS hero operating systems contained multiple buffer copy vulnerabilities where unsafe functions like `strcpy()` were used to copy user-supplied input into fixed-size stack buffers without proper size validation. The vulnerabilities affected the web administration interface and file handling components. POC
+- **The Bug**: QNAP's QTS and QuTS hero operating systems contained multiple buffer copy vulnerabilities where unsafe functions like `strcpy()` were used to copy user-supplied input into fixed-size stack buffers without proper size validation. The vulnerabilities affected the web administration interface and file handling components. [POC](https://github.com/watchtowrlabs/CVE-2024-27130)
 - **The Attack**: An authenticated remote attacker could send specially crafted requests with oversized input to vulnerable endpoints. The unchecked data would overflow stack buffers, corrupting adjacent memory including return addresses and saved frame pointers.
 - **The Impact**: Remote code execution with the privileges of the QNAP system service. The attacker could gain complete control over the NAS device, accessing stored data, pivoting to other network resources, or installing persistent backdoors.
 - **The Fix**: QNAP released QTS 5.1.7.2770 build 20240520 and QuTS hero h5.1.7.2770 build 20240520 in May 2024, replacing unsafe string copy functions with bounds-checked alternatives and implementing additional input validation.
@@ -88,7 +85,7 @@ Next Week we'll focus on using fuzzing to identify new vulnerabilites and in wee
 
 **Case Study - CVE-2023-4863 (libWebP Heap Buffer Overflow)**:
 
-- **The Bug**: The libWebP library, used by Chrome, Firefox, Edge, and many other applications for processing WebP images, contained a heap buffer overflow in the `BuildHuffmanTable()` function. When parsing specially crafted WebP images with malformed Huffman coding data, the function would write beyond the allocated buffer boundaries. POC
+- **The Bug**: The libWebP library, used by Chrome, Firefox, Edge, and many other applications for processing WebP images, contained a heap buffer overflow in the `BuildHuffmanTable()` function. When parsing specially crafted WebP images with malformed Huffman coding data, the function would write beyond the allocated buffer boundaries. [POC](https://github.com/mistymntncop/CVE-2023-4863)
 - **The Attack**: An attacker could embed a malicious WebP image in a web page or send it via messaging apps. When the victim's browser or application attempted to decode the image, the overflow would occur. The attacker could control the overflow data to corrupt heap metadata and adjacent objects.
 - **The Impact**: Remote code execution with no user interaction beyond viewing a web page or opening an image. Exploited as a zero-day in the wild before public disclosure. The vulnerability affected billions of devices across multiple platforms (Windows, macOS, Linux, Android, iOS).
 - **The Fix**: libWebP 1.3.2 (September 2023) fixed the bounds checking in `BuildHuffmanTable()`. Chrome 116.0.5845.187, Firefox 117.0.1, and other affected software released emergency patches.
@@ -126,7 +123,7 @@ Next Week we'll focus on using fuzzing to identify new vulnerabilites and in wee
 
 - **The Bug**: The Linux kernel's netfilter subsystem (`net/netfilter/nf_tables_api.c`) had a reference counting error in the nf_tables component. An incorrect `NFT_STATEFUL_EXPR` check failed to properly track expression object lifetimes during rule updates, leading to premature object destruction while references still existed.
 - **The Attack**: A local attacker with the ability to create user/network namespaces (unprivileged on many distributions) could manipulate nf_tables firewall rules to trigger the reference counting bug. By creating and modifying stateful expressions in specific sequences, the attacker could cause the kernel to free an object while it was still being referenced, creating a use-after-free condition.
-- **The Impact**: Local privilege escalation from any user to root on systems allowing unprivileged namespaces (default on Ubuntu, Debian, and others). The UAF primitive could be exploited for arbitrary kernel memory read/write, typically used to modify credentials or overwrite function pointers. Affected Linux kernels from 4.1 (2015) through 5.18.1 (2022). Public exploit available.
+- **The Impact**: Local privilege escalation from any user to root on systems allowing unprivileged namespaces (default on Ubuntu, Debian, and others). The UAF primitive could be exploited for arbitrary kernel memory read/write, typically used to modify credentials or overwrite function pointers. Affected Linux kernels from 4.1 (2015) through 5.18.1 (2022). [Public exploit available](https://github.com/theori-io/CVE-2022-32250-exploit).
 - **The Fix**: Linux kernel 5.18.2+ corrected the reference counting logic for stateful expressions, ensuring proper lifetime tracking during rule operations. The patch added explicit reference count increments/decrements at the appropriate points in the code path.
 - **Why It Matters**: Reference counting bugs are subtle and can lead to premature free → use-after-free conditions, or refcount overflow → free while references remain. They're particularly dangerous in kernel code where object lifetime management is critical. The accessibility via unprivileged user namespaces made this vulnerability particularly impactful for local privilege escalation.
 
@@ -244,7 +241,7 @@ Next Week we'll focus on using fuzzing to identify new vulnerabilites and in wee
 
 **Case Study - CVE-2024-0012 (Palo Alto PAN-OS Authentication Bypass)**:
 
-- **The Bug**: Palo Alto Networks PAN-OS software contained an authentication bypass vulnerability in its management web interface. The vulnerability allowed an unauthenticated attacker to bypass authentication checks entirely and gain administrator privileges without providing any credentials.POC
+- **The Bug**: Palo Alto Networks PAN-OS software contained an authentication bypass vulnerability in its management web interface. The vulnerability allowed an unauthenticated attacker to bypass authentication checks entirely and gain administrator privileges without providing any credentials.[POC](https://github.com/0xjessie21/CVE-2024-0012)
 - **The Attack**: An attacker with network access to the PAN-OS management web interface could send specially crafted requests that bypassed authentication logic. No credentials or user interaction were required—the attacker could directly gain administrator access by exploiting the flaw in the authentication validation code.
 - **The Impact**: Complete authentication bypass allowing unauthenticated remote attackers to gain PAN-OS administrator privileges. This enabled attackers to perform administrative actions, tamper with firewall configurations, extract sensitive data, or chain with other vulnerabilities like CVE-2024-9474 for further exploitation.
 - **The Fix**: Palo Alto released patches in versions 10.2.12, 11.0.6, 11.1.5, and 11.2.4 (November 2024) that corrected the authentication validation logic. Additionally, Palo Alto recommended restricting management interface access to only trusted internal IP addresses as a defense-in-depth measure.
@@ -256,7 +253,7 @@ Next Week we'll focus on using fuzzing to identify new vulnerabilites and in wee
 
 **Case Study - CVE-2024-21338 (Windows AppLocker Driver Arbitrary Function Call → Arbitrary Write)**:
 
-- **The Bug**: The Windows AppLocker driver (appid.sys) contained a vulnerability in its IOCTL handler (control code `0x22A018`) that allowed an attacker with local service privileges to call arbitrary kernel function pointers with controlled arguments. The IOCTL was designed to accept kernel function pointers for file operations but remained accessible from user space without proper validation. POC
+- **The Bug**: The Windows AppLocker driver (appid.sys) contained a vulnerability in its IOCTL handler (control code `0x22A018`) that allowed an attacker with local service privileges to call arbitrary kernel function pointers with controlled arguments. The IOCTL was designed to accept kernel function pointers for file operations but remained accessible from user space without proper validation. [POC](https://github.com/hakaioffsec/CVE-2024-21338)
 - **The Attack**: An attacker could impersonate the local service account and send a specially crafted IOCTL request to `\Device\AppId` with malicious function pointers. By choosing the right gadget function, the attacker could perform a 64-bit copy to an arbitrary kernel address - specifically targeting the `PreviousMode` field in the current thread's `KTHREAD` structure. Corrupting `PreviousMode` to `KernelMode` (0) bypasses kernel-mode checks in syscalls like `NtReadVirtualMemory` and `NtWriteVirtualMemory`, granting arbitrary kernel read/write capabilities from user mode.
 - **The Impact**: Local privilege escalation from local service (or admin via impersonation) to kernel-level arbitrary read/write. This primitive enabled the sophisticated FudModule rootkit to perform direct kernel object manipulation (DKOM), disable security callbacks, blind ETW telemetry, and suspend PPL-protected security processes.
 - **The Fix**: Microsoft released patches in February 2024 (Patch Tuesday) that added an `ExGetPreviousMode` check to the IOCTL handler, preventing user-mode initiated IOCTLs from triggering the arbitrary callback invocation.
@@ -268,7 +265,7 @@ Next Week we'll focus on using fuzzing to identify new vulnerabilites and in wee
 
 **Case Study - CVE-2023-32629 (Linux Netfilter nf_tables Race Condition)**:
 
-- **The Bug**: The Linux kernel's netfilter nf_tables subsystem contained a race condition vulnerability due to improper locking when handling batch operations. The vulnerability occurred in the transaction handling code where concurrent access to nf_tables objects wasn't properly synchronized, allowing use-after-free conditions.POC
+- **The Bug**: The Linux kernel's netfilter nf_tables subsystem contained a race condition vulnerability due to improper locking when handling batch operations. The vulnerability occurred in the transaction handling code where concurrent access to nf_tables objects wasn't properly synchronized, allowing use-after-free conditions.[POC](https://github.com/ThrynSec/CVE-2023-32629-CVE-2023-2640---POC-Escalation)
 - **The Attack**: An attacker with `CAP_NET_ADMIN` capability (obtainable through unprivileged user namespaces on many distributions) could exploit the race by sending concurrent netlink messages to manipulate nf_tables rules. By carefully timing these operations across multiple threads, the attacker could trigger a window where one thread frees an object while another thread still holds a reference to it.
 - **The Impact**: Local privilege escalation from unprivileged user to root on systems with unprivileged user namespaces enabled (default on Ubuntu, Debian, Fedora, and others). The use-after-free primitive could be exploited to gain arbitrary kernel read/write capabilities, typically used to modify process credentials or overwrite kernel function pointers. Affected Linux kernels prior to version 6.3.1 (May 2023).
 - **The Fix**: Linux kernel 6.3.1 added proper locking mechanisms around nf_tables batch transaction processing, implemented reference counting to track object lifetimes correctly, and ensured atomic operations for concurrent access to shared netfilter data structures.
@@ -320,7 +317,7 @@ Next Week we'll focus on using fuzzing to identify new vulnerabilites and in wee
 
 **Background**: V8 is the JavaScript engine powering Chrome, Edge, and Node.js. TurboFan is V8's optimizing JIT compiler that converts JavaScript to highly-optimized machine code based on runtime type information.
 
-**The Bug**: TurboFan's `CheckBounds` elimination optimization incorrectly assumed array element types during JIT compilation. When encountering a polymorphic inline cache (an optimization for code that handles multiple types), TurboFan sometimes confused tagged pointers (Heap objects) with SMI (Small Integers, V8's immediate integer representation).POC
+**The Bug**: TurboFan's `CheckBounds` elimination optimization incorrectly assumed array element types during JIT compilation. When encountering a polymorphic inline cache (an optimization for code that handles multiple types), TurboFan sometimes confused tagged pointers (Heap objects) with SMI (Small Integers, V8's immediate integer representation).[POC](https://github.com/mistymntncop/CVE-2024-7971)
 
 **The Attack**:
 

@@ -1,5 +1,0 @@
-name: offensive-bluetooth-ble
-description: "bluetooth-ble security assessment checklist (authorized use only)."
-include_in_prompt: false
-source: SnailSploit/claude-red
-license: MIT

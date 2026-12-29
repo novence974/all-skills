@@ -1,10 +1,7 @@
 ---
 name: offensive-deauth-disassoc
-description: "deauth-disassoc security assessment checklist (authorized use only)."
+description: "Deauthentication and disassociation attacks against 802.11 networks — targeted single-client deauth for handshake capture, broadcast deauth for DoS (with authorization), action-frame attacks bypassing 802.11w (PMF), beacon flooding, mdk4 / aireplay-ng tooling, and rate-limit / PMF-aware operation. Use to coerce client reconnection (handshake capture, evil-twin roaming), as targeted DoS, or to test PMF posture."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Deauth / Disassoc Attacks
 
@@ -129,7 +126,7 @@ Document for each test:
 ## Key References
 
 - aireplay-ng documentation
-- mdk4: aircrack-ng/mdk4
+- mdk4: github.com/aircrack-ng/mdk4
 - IEEE 802.11w-2009 (PMF spec, now folded into 802.11-2020)
 - "Why MAC Address Randomization Doesn't Work" — research on action-frame leakage
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

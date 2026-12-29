@@ -1,17 +1,14 @@
 ---
 name: offensive-crash-analysis
-description: "crash-analysis security assessment checklist (authorized use only)."
+description: "Week 4 exploit development curriculum. Crash triage and analysis methodology: WinDbg/GDB analysis, ASAN/MSAN output interpretation, exploitability assessment, register/stack trace reading, root cause identification. Use when analyzing crash dumps, assessing exploitability, or understanding fuzzer-generated crashes."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: Week 4: Crash Analysis and Exploitability Assessment
 
 ## Metadata
 - **Skill Name**: crash-analysis
 - **Folder**: offensive-crash-analysis
-- **Source**: SnailSploit/offensive-checklist/blob/main/4-crash-analysis.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/4-crash-analysis.md
 
 ## Description
 Week 4 exploit development curriculum. Crash triage and analysis methodology: WinDbg/GDB analysis, ASAN/MSAN output interpretation, exploitability assessment, register/stack trace reading, root cause identification. Use when analyzing crash dumps, assessing exploitability, or understanding fuzzer-generated crashes.
@@ -438,7 +435,7 @@ sudo apt install gdb
 
 # Install Pwndbg (recommended for crash analysis)
 cd ~/tools
-git clone --depth 1 pwndbg/pwndbg
+git clone --depth 1 https://github.com/pwndbg/pwndbg
 cd pwndbg
 ./setup.sh
 
@@ -461,7 +458,7 @@ sudo -E gdb ./program  # -E preserves your environment including HOME
 # Option 3: Install pwndbg for root as well
 sudo su -
 cd /root
-git clone pwndbg/pwndbg
+git clone https://github.com/pwndbg/pwndbg
 cd pwndbg && ./setup.sh
 exit
 
@@ -3109,11 +3106,11 @@ If you want additional crash samples beyond the test suite:
 
 ```bash
 # CASR includes test cases with sample crash reports
-git clone --depth 1 ispras/casr.git ~/casr-tests
+git clone --depth 1 https://github.com/ispras/casr.git ~/casr-tests
 ls ~/casr-tests/casr/tests/casr_tests/casrep/
 
 # Fuzzing101 has vulnerable targets with known bugs
-git clone --depth 1 antonio-morales/Fuzzing101.git ~/Fuzzing101
+git clone --depth 1 https://github.com/antonio-morales/Fuzzing101.git ~/Fuzzing101
 # Follow Exercise1 to build xpdf with bugs
 ```
 
@@ -3547,11 +3544,11 @@ Get-ProcessMitigation -System
 - **Goal**: Use AddressSanitizer (ASAN) to detect and classify memory errors with detailed diagnostics.
 - **Activities**:
   - _Reading_:
-    - AddressSanitizer Algorithm
+    - [AddressSanitizer Algorithm](https://github.com/google/sanitizers/wiki/AddressSanitizerAlgorithm)
     - [AddressSanitizer Memory Error Types](https://clang.llvm.org/docs/AddressSanitizer.html)
   - _Online Resources_:
     - [LLVM Sanitizer Documentation](https://clang.llvm.org/docs/index.html)
-    - Google Sanitizers Wiki
+    - [Google Sanitizers Wiki](https://github.com/google/sanitizers/wiki)
   - _Tool Setup_:
     - Clang compiler with ASAN support
     - Visual Studio 2022+ (for Windows ASAN)
@@ -4972,9 +4969,9 @@ If you built and fuzzed real targets in Week 2 (for example, libWebP, GStreamer,
 - **Goal**: Use automated tools to assess crash exploitability and prioritize vulnerabilities.
 - **Activities**:
   - _Reading_:
-    - CASR - Crash Analysis and Severity Reporter
+    - [CASR - Crash Analysis and Severity Reporter](https://github.com/ispras/casr)
   - _Online Resources_:
-    - Crash Triage Best Practices
+    - [Crash Triage Best Practices](https://github.com/google/fuzzing/blob/master/docs/good-fuzz-target.md)
     - [AFL++ Crash Triage](https://aflplus.plus/docs/fuzzing_in_depth/#4-triaging-crashes)
   - _Tool Setup_:
     - CASR (Rust-based crash analyzer - primary tool)
@@ -5268,7 +5265,7 @@ CASR (Crash Analysis and Severity Reporter) is a modern, Rust-based crash analys
 cargo install casr
 
 # Or from source for latest features
-git clone ispras/casr
+git clone https://github.com/ispras/casr
 cd casr
 cargo build --release
 sudo cp target/release/casr-* /usr/local/bin/
@@ -6255,7 +6252,7 @@ When documenting crashes, always include mitigation context:
 
 ```bash
 # Download MSEC.dll from GitHub (community-maintained build):
-# gr4ysku11/MSECExtensions/releases
+# https://github.com/gr4ysku11/MSECExtensions/releases
 # Download: MSEC.dll_x64 (for 64-bit) or MSEC.dll_x86 (for 32-bit)
 
 # Rename and copy to WinDbg extensions folder:
@@ -6947,7 +6944,7 @@ for ASLR bypass, but GOT overwrite possible. User interaction required (open fil
   - _Reading_:
     - [Dynamic Binary Instrumentation](https://dynamorio.org/page_home.html)
   - _Online Resources_:
-    - Intel Processor Trace
+    - [Intel Processor Trace](https://github.com/intel/libipt)
     - [Taint Analysis Overview](https://users.ece.cmu.edu/~aavgerin/papers/Oakland10.pdf)
   - _Tool Setup_:
     - DynamoRIO with drcov
@@ -6992,7 +6989,7 @@ for ASLR bypass, but GOT overwrite possible. User interaction required (open fil
 ```bash
 # Download and install DynamoRIO
 cd ~/tools
-wget DynamoRIO/dynamorio/releases/download/cronbuild-11.90.20452/DynamoRIO-Linux-11.90.20452.tar.gz
+wget https://github.com/DynamoRIO/dynamorio/releases/download/cronbuild-11.90.20452/DynamoRIO-Linux-11.90.20452.tar.gz
 tar -xzf DynamoRIO-Linux-11.90.20452.tar.gz
 
 # Set environment variables
@@ -7140,7 +7137,7 @@ perf script -i df_trace.data --itrace=b | grep "free"
 sudo apt install libipt-dev
 
 # Example: Decode PT trace programmatically
-# See: intel/libipt/blob/master/doc/howto_libipt.md
+# See: https://github.com/intel/libipt/blob/master/doc/howto_libipt.md
 ```
 
 ### Frida-Based Tracing (Alternative for Closed-Source)
@@ -7568,7 +7565,7 @@ python3 frida_reachability.py 3
 ```bash
 cd ~/tuts/
 # sudo apt remove rr
-git clone --depth rr-debugger/rr.git
+git clone --depth https://github.com/rr-debugger/rr.git
 cd rr
 mkdir build && cd build
 sudo apt-get install ccache cmake make g++-multilib gdb lldb \
@@ -7581,7 +7578,7 @@ sudo make install
 # IMPORTANT: Check system requirements
 # rr depends on access to hardware performance counters (PMU).
 # Newer rr + kernel combinations may require fewer sysctl changes.
-# In VMs, you may need to enable PMU passthrough; otherwise consider the rr.soft fork (much slower).
+# In VMs, you may need to enable PMU passthrough; otherwise consider the [rr.soft fork](https://github.com/sidkshatriya/rr.soft) (much slower).
 
 # Check CPU features (verifies rr can work with your CPU)
 rr cpufeatures
@@ -8594,7 +8591,7 @@ Complete the Reachability Proof Template for this vulnerability:
 - **Activities**:
   - _Reading_:
     - "Fuzzing for Software Security Testing and Quality Assurance" by Ari Takanen - Chapter 9: Fuzzing Case Studies
-    - AFL++ Corpus Minimization
+    - [AFL++ Corpus Minimization](https://github.com/AFLplusplus/AFLplusplus/blob/stable/docs/fuzzing_in_depth.md)
   - _Online Resources_:
     - [Test Case Reduction Strategies](https://lcamtuf.coredump.cx/afl/technical_details.txt)
     - [Delta Debugging Algorithm](https://www.st.cs.uni-saarland.de/papers/tse2002/tse2002.pdf)
@@ -9973,7 +9970,7 @@ Find additional crash variants by:
   - _Reading_:
     - [Exploit Development Process](https://www.corelan.be/index.php/2009/07/19/exploit-writing-tutorial-part-1-stack-based-overflows/)
   - _Online Resources_:
-    - Python Exploit Development Assistance
+    - [Python Exploit Development Assistance](https://github.com/Gallopsled/pwntools)
     - [ExploitDB](https://gitlab.com/exploit-database/exploitdb)
   - _Tool Setup_:
     - Python 3 with pwntools
@@ -11131,7 +11128,7 @@ go build -race -o program_race ./...
 
 ```bash
 # Install delve
-go install go-delve/delve/cmd/dlv@latest
+go install github.com/go-delve/delve/cmd/dlv@latest
 
 # Debug binary
 dlv exec ./program
@@ -12470,8 +12467,3 @@ Next week, we cross the Rubicon. You have the crash, you have the PoC, and you k
 
 <!-- Written by AnotherOne from @Pwn3rzs Telegram channel -->
 
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `resources/VM` — runtime or user-project path, created during use.

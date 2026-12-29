@@ -1,17 +1,14 @@
 ---
 name: offensive-rce
-description: "rce security assessment checklist (authorized use only)."
+description: "Remote Code Execution testing checklist: OS command injection, SSTI-to-RCE, deserialization RCE, file upload RCE, XXE with SSRF to RCE, RCE via dependency confusion, and CVE-based RCE patterns. Use for web app pentests and bug bounty RCE discovery."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: Remote Code Execution
 
 ## Metadata
 - **Skill Name**: rce
 - **Folder**: offensive-rce
-- **Source**: SnailSploit/offensive-checklist/blob/main/rce.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/rce.md
 
 ## Description
 Remote Code Execution testing checklist: OS command injection, SSTI-to-RCE, deserialization RCE, file upload RCE, XXE with SSRF to RCE, RCE via dependency confusion, and CVE-based RCE patterns. Use for web app pentests and bug bounty RCE discovery.

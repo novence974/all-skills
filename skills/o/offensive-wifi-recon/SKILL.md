@@ -1,10 +1,7 @@
 ---
 name: offensive-wifi-recon
-description: "wifi-recon security assessment checklist (authorized use only)."
+description: "Wi-Fi reconnaissance methodology — adapter selection, monitor mode and packet injection setup, regulatory domain handling, multi-band airspace mapping, hidden SSID discovery, BSSID/ESSID/channel/PMF/encryption fingerprinting, client probe analysis, vendor OUI lookup, war-driving with Kismet/airodump-ng/Wigle, and structured airspace data capture for downstream attacks. Use at the start of any wireless engagement to build the target map before active attacks; covers 2.4 GHz, 5 GHz, and 6 GHz (Wi-Fi 6E) bands and adapter compatibility for each."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Wi-Fi Reconnaissance
 
@@ -203,4 +200,4 @@ sudo airodump-ng -c <ch> --bssid <BSSID> -w <name> wlan0mon
 - aircrack-ng documentation: aircrack-ng.org
 - Kismet documentation: kismetwireless.net
 - WIGLE: wigle.net (read the API ToS before automated submissions)
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

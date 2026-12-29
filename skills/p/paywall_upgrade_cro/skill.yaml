@@ -1,5 +1,0 @@
-name: "paywall_upgrade_cro"
-title: "Paywall Upgrade Cro"
-description: "Audits in-app paywall and upgrade screens: checks trigger rules (cooldowns, frequency caps, value-first timing), paywall copy (headline, CTA, decline text, dark patterns) and upgrade-funnel drop-off from JSON files Use when this method fits the requested task."
-category: "business-growth"
-include_in_prompt: false

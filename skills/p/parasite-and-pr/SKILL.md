@@ -2,19 +2,16 @@
 name: parasite-and-pr
 description: Prepare review-ready press, community and social syndication drafts around a verified launch or benchmark, with source and privacy checks.
 risk: critical
-source: Illyism/seo-skills
+source: https://github.com/Illyism/seo-skills
 source_repo: Illyism/seo-skills
 source_type: community
 license: MIT
-license_source: Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license
+license_source: https://github.com/Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license
 author: Ilias Ism
 upstream_commit: a158c36a1c2c84a44ee7a1ae69c009caf73e1a35
 date_added: '2026-11-21'
 category: marketing
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Parasite SEO and press release distribution
 
@@ -257,4 +254,4 @@ Below, the top 5 container platforms compared on build speed, pricing model, and
 
 Syndication outcomes vary by outlet and may change after publication. Confirm editorial rules, canonical behavior and disclosure before approving a channel.
 
-Adapted from Ilias Ism’s upstream skill.
+Adapted from [Ilias Ism’s upstream skill](https://github.com/Illyism/seo-skills/tree/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/marketing/parasite-and-pr).

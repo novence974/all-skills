@@ -1,17 +1,14 @@
 ---
 name: offensive-bug-identification
-description: "bug-identification security assessment checklist (authorized use only)."
+description: "Systematic bug identification methodology: source code review patterns, black-box testing strategies, taint analysis, dangerous function hunting, data flow tracing, and automated scanning setup. Use for code audits, bug bounty triage, or building vulnerability identification pipelines."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: Bug Identification
 
 ## Metadata
 - **Skill Name**: bug-identification
 - **Folder**: offensive-bug-identification
-- **Source**: SnailSploit/offensive-checklist/blob/main/bug-identification.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/bug-identification.md
 
 ## Description
 Systematic bug identification methodology: source code review patterns, black-box testing strategies, taint analysis, dangerous function hunting, data flow tracing, and automated scanning setup. Use for code audits, bug bounty triage, or building vulnerability identification pipelines.
@@ -39,7 +36,7 @@ When this skill is active:
 
 Bug identification is the process of discovering potential vulnerabilities in software through various techniques including static analysis, dynamic analysis, and fuzzing. This document outlines methodologies and tools for effective vulnerability research.
 
-For practical exploit development, see [Exploit Development](../offensive-exploit-development/SKILL.md).
+For practical exploit development, see [Exploit Development](/exploit/development.md).
 
 ```mermaid
 flowchart TD
@@ -161,7 +158,7 @@ Before diving into specific bug hunting techniques, it's essential to understand
 - Named Pipes
 - File & Network IO
 - Windows Messages
-- For authentication-related vulnerabilities, see [Windows Auth](../offensive-lateral-movement/SKILL.md)
+- For authentication-related vulnerabilities, see [Windows Auth](/exploit/windows-auth.md)
 
 ### Kernel
 
@@ -186,7 +183,7 @@ Before diving into specific bug hunting techniques, it's essential to understand
   - IOCTL handlers that accept a fixed‑size struct and pass a user‑controlled `PHYSICAL_ADDRESS` directly to `MmMapIoSpace`
   - then memcpy out/in mapped memory (sometimes via wrappers that swap src/dst) indicate physical memory read/write primitives.
   - Similarly, unguarded MSR read/write paths yield `RDMSR/WRMSR` primitives.
-- See the Lenovo `LnvMSRIO.sys` case study in [windows-kernel.md](../offensive-windows-boundaries/SKILL.md)
+- See the Lenovo `LnvMSRIO.sys` case study in [windows-kernel.md](/exploit/windows-kernel.md)
 
 ### eBPF & XDP
 
@@ -200,14 +197,14 @@ Before diving into specific bug hunting techniques, it's essential to understand
 
 - Namespace/cgroup escapes, device‑mapper abuse, races in snapshotting backends (e.g., overlayfs)
 - Micro‑VM hypercalls in Firecracker, CloudHypervisor, Kata Containers
-- For detailed container exploitation techniques, see [Container](../offensive-container-escape/SKILL.md)
+- For detailed container exploitation techniques, see [Container](/exploit/container.md)
 
 ### Cloud‑Native & IAM Bugs
 
 - Misconfigured IAM policies, privilege‑escalating API actions (AWS `sts:AssumeRole`, Azure Golden SAML)
 - SSRF paths into metadata services (`169.254.169.254`, IMDSv2 bypass techniques)
 - Race conditions in managed control‑plane components (Kubernetes API server, AWS Lambda workers)
-- Kubernetes Attack Vectors: look at kubernetes for a deeper checklist
+- Kubernetes Attack Vectors: look at [kubernetes](/pentest/kubernetes.md) for a deeper checklist
 - **Serverless Vulnerabilities:**
   - Lambda layer poisoning
   - Function URL authentication bypass
@@ -349,7 +346,7 @@ V8 now uses a multi-tier JIT pipeline with distinct exploitation characteristics
 ### AI & LLM Application Security
 
 - Prompt‑injection, sandbox boundary escapes, hidden‑channel data exfil
-- See AI Security for a deeper checklist
+- See [AI Security](/pentest/ai.md) for a deeper checklist
 
 ### Confidential‑Computing / TEE Surface
 
@@ -357,7 +354,7 @@ V8 now uses a multi-tier JIT pipeline with distinct exploitation characteristics
 - **AMD SEV‑SNP**: look for unchecked `VMGEXIT` leafs in PSP firmware; `sevtool --decode` helps locate IDA entry points.
 - **Arm CCA / RMM**: analyze SMC handlers inside Realm Management Monitor (RMM) EL3 firmware.
 - **Cloud offerings (Azure CCE, Google C3)**: focus on paravirtualised MMIO and attestation report flows exposed to guests.
-- For TEE-specific exploitation, see [Secure Enclaves](../offensive-windows-boundaries/SKILL.md)
+- For TEE-specific exploitation, see [Secure Enclaves](/exploit/secure-enclaves.md)
 
 ### GPU & vGPU Surface
 
@@ -396,7 +393,7 @@ V8 now uses a multi-tier JIT pipeline with distinct exploitation characteristics
 - Memory corruption in IOCTL handlers
 - Race conditions in driver communication
 - Improper input validation
-- For detailed EDR analysis techniques, see [EDR](../offensive-edr-evasion/SKILL.md)
+- For detailed EDR analysis techniques, see [EDR](/exploit/edr.md)
 
 #### Research methodology
 
@@ -437,8 +434,8 @@ Static analysis examines code without execution to identify potential vulnerabil
 - Enumerating the ways to feed input to it
 - Examine the file formats and network protocols that the application uses
 - Locating logical vulnerabilities or memory corruptions
-- For Windows-specific techniques, see [Windows Kernel](../offensive-windows-boundaries/SKILL.md)
-- For Linux-specific techniques, see [Linux](../offensive-basic-exploitation/SKILL.md)
+- For Windows-specific techniques, see [Windows Kernel](/exploit/windows-kernel.md)
+- For Linux-specific techniques, see [Linux](/exploit/linux.md)
 
 ### Patch Diffing
 
@@ -467,7 +464,7 @@ Patch diffing is a technique to identify changes across versions of binaries rel
 
 - IDA Pro with plugins like DarunGrim and Diaphora
 - BinDiff Works with analysis output from IDA or Ghidra
-- Ghidriff: Ghidra binary diffing engine
+- [Ghidriff](https://github.com/clearbluejar/ghidriff): Ghidra binary diffing engine
 - Radare2 (radiff2)
 - Ghidra Version Tracking Tool
 - Ghidra 11 built-in Partial Match Correlator
@@ -573,12 +570,12 @@ Starting with Ghidra 11 (December 2024) a built-in _Partial Match Correlator_ co
   - use [ipsw.me](https://ipsw.me/) to download those files
   - convert the downloaded `.ipsw` to `.zip`
 - Determine changes for update
-  - you can use IPSW tool to download and diff
+  - you can use [IPSW tool](https://github.com/blacktop/ipsw) to download and diff
 - Map binaries to CVE
 - Extract the related file(s)
 - Diff the binaries
   - In Ghidra set Decompiler Parameter ID to true
-  - Leverage IDAObjectTypes
+  - Leverage [IDAObjectTypes](https://github.com/PoomSmart/IDAObjcTypes)
 - Root cause the vulnerability
 
 ```bash
@@ -840,8 +837,8 @@ _(Update: Server 2022 build 20349.2300, May 2024, hardened this code path; the o
 - Understanding protocol specifications (ESP and IPv6 fragmentation) was critical
 - Simple buffer checks are still overlooked in complex networking code
 - Even limited primitives (single byte overwrite at constrained offsets) can be dangerous
-- For modern exploitation techniques, see [Modern Samples](../offensive-exploit-development/SKILL.md)
-- For mitigation bypass techniques, see [Modern Mitigations](../offensive-windows-mitigations/SKILL.md)
+- For modern exploitation techniques, see [Modern Samples](/exploit/modern-samples.md)
+- For mitigation bypass techniques, see [Modern Mitigations](/exploit/modern-mitigations.md)
 
 When applying patch diffing to networking protocols:
 
@@ -849,13 +846,13 @@ When applying patch diffing to networking protocols:
 2. Look for missing bounds checks in data processing
 3. Pay attention to buffer size calculations
 4. Check for proper validation of protocol field values and locations
-5. Consider evasion techniques for exploit deployment - see [EDR](../offensive-edr-evasion/SKILL.md)
+5. Consider evasion techniques for exploit deployment - see [EDR](/exploit/edr.md)
 6. Specs: ESP (RFC 4303) and IPv6 (RFC 8200) are essential references when reasoning about header placement and bounds
 
 #### Semi-Automatic Patch Diffing
 
-- Use [WinbIndex](https://winbindex.m417z.com/) to download the changed binary and then use [BinDiff](https://www.zynamics.com/bindiff.html) or Ghidriff to actually see the diff itself
-- You can also use Diaphora instead of BinDiff
+- Use [WinbIndex](https://winbindex.m417z.com/) to download the changed binary and then use [BinDiff](https://www.zynamics.com/bindiff.html) or [Ghidriff](https://github.com/clearbluejar/ghidriff) to actually see the diff itself
+- You can also use [Diaphora](https://github.com/joxeankoret/diaphora) instead of BinDiff
 
 #### Manual Patch Diffing
 
@@ -875,7 +872,7 @@ expand -F:* .\patch\<largest>.cab .\patch
 expand -F:* .\patch\Cab_* .\patch\
 ```
 
-You can use Patch Extract instead
+You can use [Patch Extract](https://gist.github.com/abzcoding/f6191c3aa9ca6d019f360b429d6b510f) instead
 
 ```shell
 gci -Recurse c:\windows\WinSxS\ -Filter ntdll.dll
@@ -895,17 +892,17 @@ With patch clean script you can only see the actual changed files
 
 #### IDA Pro and Rust Tools for Vulnerability Research
 
-- rhabdomancer: IDA Pro headless plugin that locates calls to potentially insecure API functions in binary files
+- [rhabdomancer](https://github.com/0xdea/rhabdomancer): IDA Pro headless plugin that locates calls to potentially insecure API functions in binary files
   - Helps auditors backtrace from candidate points to find pathways allowing access from untrusted input
   - Generates JSON/SARIF reports containing vulnerable function calls and their details
   - Written in Rust using IDA Pro 9 idalib and Binarly's idalib Rust bindings
 
-- haruspex: IDA Pro headless plugin that extracts pseudo-code generated by IDA Pro's decompiler
+- [haruspex](https://github.com/0xdea/haruspex): IDA Pro headless plugin that extracts pseudo-code generated by IDA Pro's decompiler
   - Exports pseudo-code in a format suitable for IDEs or static analysis tools like Semgrep/weggli
   - Creates individual files for each function with their pseudo-code
   - Can be used as a library by third-party crates
 
-- augur: IDA Pro headless plugin that extracts strings and related pseudo-code from binary files
+- [augur](https://github.com/0xdea/augur): IDA Pro headless plugin that extracts strings and related pseudo-code from binary files
   - Stores pseudo-code of functions that reference strings in an organized directory tree
   - Helps trace how strings are used within the application
   - Complements other reverse engineering tools
@@ -975,7 +972,7 @@ Reverse engineering involves analyzing an application while it runs to understan
   - Translate GPA to Host Physical Address (HPA) when needed
   - Understand Second Level Address Translation mechanisms
 
-- For mitigation techniques, see [Mitigation](../offensive-mitigations/SKILL.md) or [Modern Mitigations](../offensive-windows-mitigations/SKILL.md)
+- For mitigation techniques, see [Mitigation](/exploit/mitigation.md) or [Modern Mitigations](/exploit/modern-mitigations.md)
 
 ### Binary Instrumentation
 
@@ -987,7 +984,7 @@ Binary instrumentation is a prerequisite for advanced dynamic analysis methods.
   - Can be combined with Ghidra/IDA to provide more information
     > [!NOTE]
     > Intel Pin is now in sustain‑only mode — no new ISA extensions will be added. Prefer **DynamoRIO** or **Frida‑Stalker** for forward‑looking projects.
-- DynamoRIO: more powerful and faster alternative to `Intel Pin`, but harder to setup
+- [DynamoRIO](https://github.com/DynamoRIO/dynamorio): more powerful and faster alternative to `Intel Pin`, but harder to setup
 - `Frida`: Slower, better for mobile applications
 
 ### Dynamic Taint Analysis
@@ -1005,13 +1002,13 @@ Binary instrumentation is a prerequisite for advanced dynamic analysis methods.
 - Transform the program into a mathematical equation that can be solved
 - Instructions are simulated to maintain a binary formula describing the satisfied conditions for each path
 - Scan types:
-  - `Static`: S2E based on source code, not reliant on architecture, very hard to reason about kernel/libraries
+  - `Static`: [S2E](https://github.com/S2E/s2e) based on source code, not reliant on architecture, very hard to reason about kernel/libraries
   - `Dynamic`: combine concrete state with symbolic state, scales better
 - Engine types:
   - `Full System`: operates on the entire VM by integrating with hypervisors, very powerful but hard to use
-  - `Binary`: Triton based on Pin/Taint Analysis and Angr based on `VEX-IR`
-  - `Source Code`: Klee based on LLVM
-- You can augment fuzzers via symbolic execution, driller is an example
+  - `Binary`: [Triton](https://github.com/JonathanSalwan/Triton) based on Pin/Taint Analysis and [Angr](https://github.com/angr/angr) based on `VEX-IR`
+  - `Source Code`: [Klee](https://github.com/klee/klee) based on LLVM
+- You can augment fuzzers via symbolic execution, [driller](https://github.com/shellphish/driller) is an example
 
 #### Challenges with Symbolic Execution
 
@@ -1045,7 +1042,7 @@ genhtml coverage.info -o cov_html
 
 ## Fuzzing
 
-Fuzzing is a technique where you feed the application malformed inputs and monitor for crashes or unintended behaviors. See the dedicated [Fuzzing](../offensive-basic-exploitation/SKILL.md) document for more detailed techniques.
+Fuzzing is a technique where you feed the application malformed inputs and monitor for crashes or unintended behaviors. See the dedicated [Fuzzing](/exploit/fuzzing.md) document for more detailed techniques.
 
 ### Fuzzing Overview
 
@@ -1163,7 +1160,7 @@ The most effective approach often combines multiple techniques:
 - Reverse engineer first to identify interesting parts
 - Fuzz those parts to find crashes
 - Investigate crashes to find exploitable vulnerabilities
-- For shellcode development, see [Shellcode](../offensive-shellcode/SKILL.md)
+- For shellcode development, see [Shellcode](/exploit/shellcode.md)
 
 ## AI/ML-Assisted Vulnerability Discovery
 
@@ -1260,8 +1257,3 @@ Provide: 1) Root cause hypothesis 2) Exploitability assessment 3) Suggested expl
 | BinDiff 7 | BinDiff 8/Ghidriff | Improved algorithms        |
 | IDA 7.x   | IDA 8.x/Ghidra 11  | Better decompilation       |
 
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/link` — runtime or user-project path, created during use.

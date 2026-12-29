@@ -12,11 +12,8 @@ tags: [multi-agent, orchestration, workflow, adversarial-verification, coding-ag
 tools: [claude, cursor, codex, gemini, antigravity]
 # Optional: declare the upstream license if source_repo is set
 license: "MIT"
-license_source: "Suraj1235/open-dynamic-workflows/blob/main/LICENSE"
+license_source: "https://github.com/Suraj1235/open-dynamic-workflows/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Open Dynamic Workflows
 
@@ -55,7 +52,7 @@ ODW requires a separately installed upstream runtime; this single-file skill doe
 export ANTHROPIC_API_KEY=...        # or an OpenAI-compatible / Ollama endpoint
 
 # One-time install at a reviewed immutable revision
-git clone Suraj1235/open-dynamic-workflows.git
+git clone https://github.com/Suraj1235/open-dynamic-workflows.git
 cd open-dynamic-workflows
 git checkout --detach <REVIEWED_COMMIT_SHA>
 npm install

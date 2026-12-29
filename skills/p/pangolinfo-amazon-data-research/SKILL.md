@@ -13,9 +13,6 @@ tools: [claude, cursor, gemini, codex]
 license: "MIT"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Pangolinfo Amazon Data Research
 
 Use this skill to turn a narrowly defined Amazon research question into a
@@ -169,5 +166,5 @@ compliance. Recommend a follow-up query when evidence is incomplete.
 - [Amazon Data MCP product page](https://www.pangolinfo.com/amazon-data-mcp/)
 - [MCP client setup guide](https://docs.pangolinfo.com/en-help-center/mcp/agents)
 - [Amazon API documentation](https://docs.pangolinfo.com/en-api-reference/amazonApi/amazonAPI)
-- Official bridge source
-- Official Amazon Scraper Skill source
+- [Official bridge source](https://github.com/Pangolin-spg/amazon-data-mcp)
+- [Official Amazon Scraper Skill source](https://github.com/Pangolin-spg/openclaw-skills/tree/main/pangolinfo-amazon-scraper)

@@ -3,18 +3,15 @@ name: optimize-react
 description: "Measure one slow React or Next.js route, trace its delay, fix the cause and compare before and after medians."
 category: frontend
 risk: critical
-source: Heyvhuang/copybook-skills/blob/6897765df660b852aa2e472037e9b7fc387b9aab/plugins/skills/skills/optimize-react/SKILL.md
+source: https://github.com/Heyvhuang/copybook-skills/blob/6897765df660b852aa2e472037e9b7fc387b9aab/plugins/skills/skills/optimize-react/SKILL.md
 source_repo: Heyvhuang/copybook-skills
 source_type: community
 date_added: "2026-12-02"
 author: Copybook and the Vercel Engineering contributors
 tags: [react, nextjs, performance, profiling]
 license: MIT
-license_source: Heyvhuang/copybook-skills/blob/6897765df660b852aa2e472037e9b7fc387b9aab/plugins/skills/skills/optimize-react/LICENSE
+license_source: https://github.com/Heyvhuang/copybook-skills/blob/6897765df660b852aa2e472037e9b7fc387b9aab/plugins/skills/skills/optimize-react/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Speed up React
 
@@ -53,7 +50,7 @@ Inputs: A local production build and a fixture with one workshop session and roo
 Expected result: Both still appear in the HTML. Repeat loopback timings under the same conditions and report the two medians.
 ```
 
-The published worked example records a prior test by Copybook and its actual timings.
+[The published worked example](https://github.com/Heyvhuang/copybook-skills/blob/6897765df660b852aa2e472037e9b7fc387b9aab/plugins/skills/skills/optimize-react/example.md) records a prior test by Copybook and its actual timings.
 
 ## Limitations
 
@@ -65,4 +62,4 @@ Use fixture data for traces and timings. Keep project code and data local. A req
 
 ## Sources
 
-Copybook's published skill is a rewrite of Vercel's MIT skill. The published change record pins the original version and explains the rewrite. [LICENSE](LICENSE) retains the permission notice.
+[Copybook's published skill](https://github.com/Heyvhuang/copybook-skills/blob/6897765df660b852aa2e472037e9b7fc387b9aab/plugins/skills/skills/optimize-react/SKILL.md) is a rewrite of Vercel's MIT skill. The [published change record](https://github.com/Heyvhuang/copybook-skills/blob/6897765df660b852aa2e472037e9b7fc387b9aab/plugins/skills/skills/optimize-react/CHANGES.md) pins the original version and explains the rewrite. [LICENSE](LICENSE) retains the permission notice.

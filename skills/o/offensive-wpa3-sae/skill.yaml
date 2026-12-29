@@ -1,5 +1,0 @@
-name: offensive-wpa3-sae
-description: "wpa3-sae security assessment checklist (authorized use only)."
-include_in_prompt: false
-source: SnailSploit/claude-red
-license: MIT

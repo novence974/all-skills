@@ -3,18 +3,15 @@ name: otc-fund-holding-period-check
 description: "Read-only holding-period and prospectus-based redemption-fee audit for China OTC mutual fund exports (no order execution or wallet access)."
 category: data-science
 risk: safe
-source: Hithink-Tech-Org/ThsFund-Skill/tree/1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b
+source: https://github.com/Hithink-Tech-Org/ThsFund-Skill/tree/1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b
 source_type: official
 source_repo: Hithink-Tech-Org/ThsFund-Skill
 license: MIT
-license_source: Hithink-Tech-Org/ThsFund-Skill/blob/1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b/LICENSE
+license_source: https://github.com/Hithink-Tech-Org/ThsFund-Skill/blob/1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b/LICENSE
 date_added: "2026-12-13"
 author: HiThink-Tech
 tags: [finance, mutual-funds, china-otc, redemption-fee, read-only]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OTC Fund Holding-Period Check
 
@@ -22,7 +19,7 @@ tags: [finance, mutual-funds, china-otc, redemption-fee, read-only]
 
 Compare local lot dates with a supplied fee schedule. Treat percentages in examples as hypothetical.
 
-This skill isolates only the read-only holding-period diagnostic workflow from ThsFund-Skill. Order execution, wallet access, fund subscriptions/redemptions, and order cancellations are intentionally excluded.
+This skill isolates only the read-only holding-period diagnostic workflow from [ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill). Order execution, wallet access, fund subscriptions/redemptions, and order cancellations are intentionally excluded.
 
 ## When to Use
 
@@ -75,5 +72,5 @@ Suppose a supplied example schedule uses FIFO, elapsed calendar days and a 1.5% 
 
 ## Sources and related skills
 
-- **Upstream source**: Hithink-Tech-Org/ThsFund-Skill (pinned revision `1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b`), MIT License (`LICENSE` retained in this skill directory).
-- **Scope notice**: Created as a focused read-only subset limited to holding-period and `<7-day 1.5%` redemption-fee checks per issue #3112, omitting all live order execution and wallet access.
+- **Upstream source**: [Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill) (pinned revision `1492d0c6405b0d9f2ff5a0137e6eef9fc9ea507b`), MIT License (`LICENSE` retained in this skill directory).
+- **Scope notice**: Created as a focused read-only subset limited to holding-period and `<7-day 1.5%` redemption-fee checks per issue [#3112](https://github.com/sickn33/agentic-awesome-skills/issues/3112), omitting all live order execution and wallet access.

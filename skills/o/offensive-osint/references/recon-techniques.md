@@ -30,7 +30,7 @@ site:linkedin.com/in "<company name>" -inurl:/posts
 
 **Tools:**
 - **theHarvester** with `-b linkedin` source (uses search-engine-driven enum).
-- **CrossLinked** — `m8r0wn/CrossLinked` — CLI tool that does the LinkedIn dorking.
+- **CrossLinked** — `https://github.com/m8r0wn/CrossLinked` — CLI tool that does the LinkedIn dorking.
 - **LinkedInDumper** / **Linkook** — open-source enum tools (verify currency; they break frequently).
 - **PhantomBuster** / **Apollo.io** / **RocketReach** / **Hunter.io Email Finder** — paid SaaS that does the enum + email derivation in one workflow.
 

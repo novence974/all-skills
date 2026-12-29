@@ -1,10 +1,7 @@
 ---
 name: offensive-toctou
-description: "toctou security assessment checklist (authorized use only)."
+description: "Time-of-Check / Time-of-Use (TOCTOU) race condition exploitation methodology across binary, kernel, filesystem, web, and container layers. Covers symbolic-link races (open/access/stat split), file-descriptor races, fopen/realpath traversal races, /proc and procfs races, FUSE-backed slow-fs races to widen the window, ptrace and signal races, kernel double-fetch / userspace pointer races, container/runc/symlink escape primitives, kubernetes admission/authz TOCTOU, web auth-vs-authz TOCTOU, JWT-claim TOCTOU at gateway vs service, payment/idempotency races, and modern race-amplification techniques (single-packet attack, slow loris, FUSE pause, cgroup freeze, scheduler shaping). Use when you've identified a 'check then act' pattern in code, when fuzzing for race conditions, or when exploiting concurrency bugs in privileged binaries / kernel / orchestrators."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # TOCTOU — Time-of-Check / Time-of-Use Exploitation
 
@@ -347,4 +344,4 @@ A TOCTOU finding's severity rests on: window size (deterministic vs probabilisti
 - USENIX Security: "FUSE for Profit" — TOCTOU window-widening
 - PortSwigger Research: "Smashing the state machine" (single-packet HTTP/2 attack)
 - runc CVE-2019-5736, CVE-2024-21626 advisories
-- Source: SnailSploit/offensive-checklist/blob/main/toctou.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/toctou.md

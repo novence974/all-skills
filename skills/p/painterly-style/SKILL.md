@@ -3,7 +3,7 @@ name: painterly-style
 description: Painterly art direction spanning watercolor and oil-painting looks for Blender using soft edges, pigment texture, and illustrative lighting.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -24,7 +24,3 @@ Pigment feel. Soft edges. Illustration lighting.
 2. Pigment/paper overlays in mat or comp
 3. Limited harsh specular
 4. Composition like a canvas, not a game HUD shot
-
-
----
-Source: arjun988/blender-skills (skill `painterly-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

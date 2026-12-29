@@ -1,10 +1,7 @@
 ---
 name: offensive-lateral-movement
-description: "lateral-movement security assessment checklist (authorized use only)."
+description: "Comprehensive lateral movement tradecraft for authorized red team engagements covering credential-based movement (pass-the-hash, pass-the-ticket, overpass-the-hash), NTLM relay attacks (ntlmrelayx with PetitPotam, DFSCoerce, PrinterBug coercion), remote execution protocols (WMI, WinRM, DCOM, PsExec and alternatives), RDP session hijacking, and network pivoting through tunneling tools (chisel, ligolo-ng, SSH tunnels, SOCKS proxies). Provides operator-ready command sequences for mimikatz, crackmapexec/netexec, impacket suite, and evil-winrm with emphasis on OPSEC considerations, SMB signing bypass, and detection evasion. Maps to MITRE ATT&CK T1021 (Remote Services), T1550 (Use Alternate Authentication Material), and sub-techniques. Includes defender-perspective detection guidance for blue team awareness and a rapid engagement cheatsheet for common lateral movement scenarios encountered during internal penetration tests and assumed-breach exercises."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive Lateral Movement
 
@@ -441,13 +438,13 @@ MITRE ATT&CK references:
 
 ## Key References
 
-- Mimikatz wiki: gentilkiwi/mimikatz/wiki
-- Impacket examples: fortra/impacket/tree/master/examples
+- Mimikatz wiki: https://github.com/gentilkiwi/mimikatz/wiki
+- Impacket examples: https://github.com/fortra/impacket/tree/master/examples
 - CrackMapExec / NetExec documentation: https://www.netexec.wiki/
-- Evil-WinRM: Hackplayers/evil-winrm
-- Chisel: jpillora/chisel
-- Ligolo-ng: nicocha30/ligolo-ng
-- PetitPotam: topotam/PetitPotam
-- DFSCoerce: Wh04m1001/DFSCoerce
+- Evil-WinRM: https://github.com/Hackplayers/evil-winrm
+- Chisel: https://github.com/jpillora/chisel
+- Ligolo-ng: https://github.com/nicocha30/ligolo-ng
+- PetitPotam: https://github.com/topotam/PetitPotam
+- DFSCoerce: https://github.com/Wh04m1001/DFSCoerce
 - The Hacker Recipes -- NTLM relay: https://www.thehacker.recipes/ad/movement/ntlm/relay
 - MITRE ATT&CK Lateral Movement: https://attack.mitre.org/tactics/TA0008/

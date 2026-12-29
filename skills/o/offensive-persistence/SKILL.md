@@ -1,10 +1,7 @@
 ---
 name: offensive-persistence
-description: "persistence security assessment checklist (authorized use only)."
+description: "Comprehensive persistence tradecraft for authorized red team engagements covering Windows and Linux mechanisms. Windows techniques include registry Run/RunOnce keys, scheduled tasks, WMI event subscriptions, DLL search order hijacking, COM object hijacking, Startup folder drops, service creation, Security Support Provider (SSP) DLL injection, and Active Directory persistence (AdminSDHolder abuse, DCShadow, Golden Ticket, Silver Ticket, Skeleton Key, SID History injection). Linux techniques include cron and at jobs, systemd timers and services, SSH authorized_keys injection, shell profile backdoors (.bashrc/.bash_profile), PAM module backdoors, LD_PRELOAD hijacking, kernel module rootkits, web shells, and Git hook abuse. Provides operator-ready command sequences for SharPersist, Impacket ticketer, schtasks, sc.exe, crontab, and systemctl with OPSEC considerations for each method. Maps to MITRE ATT&CK T1547 (Boot or Logon Autostart), T1053 (Scheduled Task/Job), T1546 (Event Triggered Execution), T1556 (Modify Authentication Process), and sub-techniques. Includes detection indicators and a rapid engagement cheatsheet."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive Persistence
 
@@ -593,10 +590,10 @@ MITRE ATT&CK references:
 
 ## Key References
 
-- SharPersist: mandiant/SharPersist
-- Mimikatz wiki: gentilkiwi/mimikatz/wiki
-- Impacket: fortra/impacket
-- PayloadsAllTheThings -- Persistence: swisskyrepo/PayloadsAllTheThings
+- SharPersist: https://github.com/mandiant/SharPersist
+- Mimikatz wiki: https://github.com/gentilkiwi/mimikatz/wiki
+- Impacket: https://github.com/fortra/impacket
+- PayloadsAllTheThings -- Persistence: https://github.com/swisskyrepo/PayloadsAllTheThings
 - The Hacker Recipes -- AD Persistence: https://www.thehacker.recipes/ad/persistence
 - MITRE ATT&CK Persistence: https://attack.mitre.org/tactics/TA0003/
 - Linux Persistence Techniques (Pepe Berba): https://pberba.github.io/security/2022/02/06/linux-threat-hunting-for-persistence-systemd-timers-cron/

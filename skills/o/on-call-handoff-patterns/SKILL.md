@@ -1,16 +1,14 @@
 ---
 name: on-call-handoff-patterns
-description: "Effective patterns for on-call shift transitions, ensuring continuity, context transfer, and reliable incident response across shifts."
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: Effective patterns for on-call shift transitions, ensuring continuity, context transfer, and reliable incident response across shifts.
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
-license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/on-call-handoff-patterns/SKILL.md). The bundled MIT notice includes the updated upstream credits."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE
+  aas-license-attribution: Adapted for AAS from rmyndharis/antigravity-skills (skills/on-call-handoff-patterns/SKILL.md). The bundled MIT notice includes the updated upstream credits.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # On-Call Handoff Patterns
 

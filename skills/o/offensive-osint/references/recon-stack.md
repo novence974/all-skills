@@ -92,15 +92,15 @@ function Get-Subs {
 | Source | URL | Notes |
 |---|---|---|
 | **Assetnote Wordlists** | `https://wordlists.assetnote.io/` | Best-curated; updated regularly. Subdomain top-N (1k, 10k, 100k, 1M, 10M); content-paths per CMS/framework; per-vendor (AWS, Azure, GitLab, etc.). |
-| **SecLists** | `danielmiessler/SecLists` | Massive collection. Subdomains: `Discovery/DNS/subdomains-top1million-110000.txt`. Content: `Discovery/Web-Content/`. |
-| **jhaddix all.txt** | `jhaddix/86a06c5dc309d08580a018c66354a056` | Long-running curated list. |
-| **OneListForAll** | `six2dez/OneListForAll` | Aggregated; very large (millions). |
-| **dirsearch wordlists** | `maurosoria/dirsearch` | Bundled with the tool. |
+| **SecLists** | `https://github.com/danielmiessler/SecLists` | Massive collection. Subdomains: `Discovery/DNS/subdomains-top1million-110000.txt`. Content: `Discovery/Web-Content/`. |
+| **jhaddix all.txt** | `https://gist.github.com/jhaddix/86a06c5dc309d08580a018c66354a056` | Long-running curated list. |
+| **OneListForAll** | `https://github.com/six2dez/OneListForAll` | Aggregated; very large (millions). |
+| **dirsearch wordlists** | `https://github.com/maurosoria/dirsearch` | Bundled with the tool. |
 | **raft-large-words.txt** | inside SecLists `Discovery/Web-Content/raft-large-words.txt` | Time-tested content wordlist. |
-| **bo0om wordlist** | `bo0om/wordlists` | Russian-language-aware. |
-| **commonspeak2** | `assetnote/commonspeak2-wordlists` | Generated from BigQuery commit data. |
-| **fuzzdb** | `fuzzdb-project/fuzzdb` | Fuzzing payloads + wordlists. |
-| **PayloadsAllTheThings** | `swisskyrepo/PayloadsAllTheThings` | Per-vuln-class payloads (less for enum, more for follow-on). |
+| **bo0om wordlist** | `https://github.com/bo0om/wordlists` | Russian-language-aware. |
+| **commonspeak2** | `https://github.com/assetnote/commonspeak2-wordlists` | Generated from BigQuery commit data. |
+| **fuzzdb** | `https://github.com/fuzzdb-project/fuzzdb` | Fuzzing payloads + wordlists. |
+| **PayloadsAllTheThings** | `https://github.com/swisskyrepo/PayloadsAllTheThings` | Per-vuln-class payloads (less for enum, more for follow-on). |
 | **Custom per-target** | n/a | Best practice: derive a custom wordlist from the target's own content (extract every word from their public website + LinkedIn + careers page → unique → use as seed). |
 
 **Size guidance:**
@@ -128,9 +128,9 @@ ffuf -u "https://target.example/FUZZ" -w raft-large-words.txt -mc 200,301,403 -t
 - [GreyNoise](https://viz.greynoise.io/) — distinguish background noise from targeted scans.
 - [SecurityTrails](https://securitytrails.com/) — passive DNS + asset discovery.
 - [SpiderFoot](https://www.spiderfoot.net/) — automated recon + correlation.
-- theHarvester — subdomain, email, metadata.
-- Recon-ng — web recon framework.
-- Amass / Subfinder — passive subdomain.
+- [theHarvester](https://github.com/laramies/theHarvester) — subdomain, email, metadata.
+- [Recon-ng](https://github.com/lanmaster53/recon-ng) — web recon framework.
+- [Amass](https://github.com/owasp-amass/amass) / [Subfinder](https://github.com/projectdiscovery/subfinder) — passive subdomain.
 - [BuiltWith](https://builtwith.com/) — tech stack enumeration.
 - [Netlas](https://netlas.io/) — large-scale HTTP/DNS/cert pivots.
 - [BinaryEdge](https://www.binaryedge.io/) / [FOFA](https://fofa.so/) / [ZoomEye](https://www.zoomeye.org/) — Shodan/Censys complements.
@@ -192,7 +192,7 @@ Reports: protocols supported (TLS 1.0/1.1/1.2/1.3), cipher suites per protocol, 
 **testssl.sh (thorough + readable output):**
 ```bash
 docker run --rm -ti drwetter/testssl.sh https://target.example
-# Or native install: drwetter/testssl.sh
+# Or native install: https://github.com/drwetter/testssl.sh
 testssl.sh --jsonfile-pretty=tls-report.json target.example:443
 ```
 
@@ -245,7 +245,7 @@ prips 203.0.113.0/22 | xargs -I {} -P 50 sh -c 'PTR=$(dig +short -x {}); [ -n "$
 
 **Mass DNS approach (better for large ranges):**
 ```bash
-# zdns: install via go install zmap/zdns/cmd/zdns@latest
+# zdns: install via go install github.com/zmap/zdns/cmd/zdns@latest
 prips 203.0.113.0/22 | zdns PTR
 ```
 

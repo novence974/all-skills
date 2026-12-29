@@ -1,5 +1,0 @@
-name: "open-sourcing"
-title: "Open-Sourcing a Repository"
-description: "Prepare a repository for public release: secrets hygiene, licensing, CI and release automation."
-category: "Development"
-include_in_prompt: false

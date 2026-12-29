@@ -1,10 +1,7 @@
 ---
 name: offensive-reporting
-description: "reporting security assessment checklist (authorized use only)."
+description: "Penetration test and red team report writing methodology. Covers executive summary structuring (risk-led narrative for non-technical readers), technical finding format (title, severity, affected scope, narrative, reproduction steps, impact, remediation, references), CVSS v3.1 / v4.0 scoring with vector justification, OWASP risk rating, evidence hygiene (redacting credentials, hashing client data, time-stamping every action), screenshot and PoC artifact management, finding chain narratives, scope/limitations/assumptions documentation, retest evidence and remediation tracking, deliverable formats (PDF, DOCX, HTML, JSON for SIEM ingestion), client-customer-deliverable separation, and common report mistakes (over-CVSSing, undermining the triager, missing the 'so what'). Use at the end of an engagement when authoring a deliverable, when restructuring a draft for executive readability, or when establishing a reusable report template for a consulting practice."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Penetration Test Reporting — Professional Methodology
 
@@ -371,4 +368,4 @@ Use these as starting points; adjust per environment.
 - OWASP Testing Guide — reporting chapter
 - FIRST CVSS v3.1 / v4.0 specifications
 - CREST Cyber Security Incident Response and Penetration Testing reporting standards
-- Source: SnailSploit/offensive-checklist/blob/main/reporting.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/reporting.md

@@ -47,7 +47,7 @@ site:{domain} inurl:phpinfo
 site:pastebin.com "{domain}"
 site:ghostbin.com "{domain}"
 site:rentry.co "{domain}"
-site: "{domain}"
+site:gist.github.com "{domain}"
 site:hastebin.com "{domain}"
 "{domain}" "BEGIN RSA PRIVATE KEY"
 ```

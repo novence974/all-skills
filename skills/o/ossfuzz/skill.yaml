@@ -1,5 +1,0 @@
-name: "ossfuzz"
-title: "OSS-Fuzz Integration"
-description: "Integrate a project with OSS-Fuzz for continuous fuzzing."
-category: "Security"
-include_in_prompt: false

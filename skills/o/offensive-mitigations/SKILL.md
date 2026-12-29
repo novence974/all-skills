@@ -1,17 +1,14 @@
 ---
 name: offensive-mitigations
-description: "mitigations security assessment checklist (authorized use only)."
+description: "Security mitigation reference and bypass catalog: ASLR, DEP/NX, RELRO, stack canaries, CFI, sandboxing, seccomp. Covers both detection of enabled mitigations and known bypass techniques. Use when assessing target hardening or planning exploit mitigation bypasses."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: Modern Kernel Exploit Mitigations
 
 ## Metadata
 - **Skill Name**: security-mitigations
 - **Folder**: offensive-mitigations
-- **Source**: SnailSploit/offensive-checklist/blob/main/mitigations.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/mitigations.md
 
 ## Description
 Security mitigation reference and bypass catalog: ASLR, DEP/NX, RELRO, stack canaries, CFI, sandboxing, seccomp. Covers both detection of enabled mitigations and known bypass techniques. Use when assessing target hardening or planning exploit mitigation bypasses.
@@ -449,13 +446,13 @@ Intel allows software to use upper address bits for metadata, similar to ARM's T
       - If the `MemoryInformationClass` is `MemoryImageExtensionInformation` AND the query targets the base address of the `MEM_PRIVATE` payload:
         - Return a benign error like `STATUS_NOT_SUPPORTED` instead of calling the original function.
       - Otherwise, call the original `ZwQueryVirtualMemory`.
-      - Implementation Example
+      - [Implementation Example](https://github.com/hasherezade/libpeconv/blob/master/run%5Fpe/patch%5Fntdll.cpp#L91)
     - **For `0xC00004AC` (Memory Integrity):** Hook `NtManageHotPatch`.
       - Patch the function to immediately return a benign error like `STATUS_NOT_SUPPORTED`.
       - Apply this patch early in the process creation, for both 32-bit and 64-bit.
       - Ensure `FlushInstructionCache` is called if patching after the function might have been cached.
-      - 32-bit Example
-      - 64-bit Example
+      - [32-bit Example](https://github.com/hasherezade/libpeconv/blob/master/run%5Fpe/patch%5Fntdll.cpp#L4)
+      - [64-bit Example](https://github.com/hasherezade/libpeconv/blob/master/run%5Fpe/patch%5Fntdll.cpp#L43)
 
 ## Control Flow Integrity and Execution Protections
 
@@ -484,7 +481,7 @@ Intel allows software to use upper address bits for metadata, similar to ARM's T
 - Modern Windows 10/11 enforce **CET (Shadow Stack)** and **XFG (Cross‑Function Guard)**, which break classic ROP; successful chains must first disable CET (for example with `SetProcessMitigationPolicy`) or switch to JOP/SCS gadgets.
 - an example would be `pop rcx; retn; pop rcx; retn; mov [rcx], rax; pop rbp; retn;`
 - we can use `IAT` to identify and call `WriteProcessMemory` which can be used to circumvent DEP protection through `NtProtectVirtualMemory` API
-- Ropper 2.0 **or Rizin‑ropper** — both support CET/XFG‑aware gadget filtering.
+- [Ropper 2.0](https://github.com/sashs/Ropper) **or Rizin‑ropper** — both support CET/XFG‑aware gadget filtering.
 
 ### Control Flow Integrity (CFI)
 

@@ -38,7 +38,7 @@
 - [ArchiveBox](https://archivebox.io/) — self-hosted (HTML, PDF, screenshots, media).
 - [Hunchly](https://www.hunch.ly/) — investigator evidence capture (paid).
 - Wayback SavePageNow API v3 — on-demand archiving with job IDs.
-- SingleFileZ — browser ext for offline HTML.
+- [SingleFileZ](https://github.com/gildas-lormeau/SingleFileZ) — browser ext for offline HTML.
 - [Kasm Workspaces](https://kasmweb.com/) — containerized OSINT browser isolation.
 
 Never submit private, token-bearing or otherwise sensitive evidence to public archivers/scanners. A new archive or scan submission can publish a URL and trigger target requests; it requires separate data-sharing and publication authorization.
@@ -50,9 +50,9 @@ Never submit private, token-bearing or otherwise sensitive evidence to public ar
 ## 35. Automation & Workflows
 
 - [n8n](https://n8n.io/) — self-hosted workflow automation (RSS → scrape → alert pipelines).
-- Huginn — agent-based monitoring/scraping/alerting.
+- [Huginn](https://github.com/huginn/huginn) — agent-based monitoring/scraping/alerting.
 - [Playwright](https://playwright.dev/) — headless browser automation without bypassing access controls or platform limits.
-- Browsertrix Crawler — archival crawling with WARC export.
+- [Browsertrix Crawler](https://github.com/webrecorder/browsertrix-crawler) — archival crawling with WARC export.
 - [Prefect](https://www.prefect.io/) / [Apache Airflow](https://airflow.apache.org/) — workflow orchestration.
 
 ---

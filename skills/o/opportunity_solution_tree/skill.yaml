@@ -1,5 +1,0 @@
-name: "opportunity_solution_tree"
-title: "Opportunity Solution Tree"
-description: "Maps one outcome to customer opportunities, 3+ solutions each and assumption tests, then audits the tree Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

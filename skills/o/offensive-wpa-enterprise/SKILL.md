@@ -1,10 +1,7 @@
 ---
 name: offensive-wpa-enterprise
-description: "wpa-enterprise security assessment checklist (authorized use only)."
+description: "WPA/WPA2/WPA3-Enterprise (802.1X / EAP) attack methodology — EAP method identification (PEAP-MSCHAPv2, EAP-TTLS, EAP-TLS, EAP-GTC, EAP-PWD, EAP-FAST), evil-twin RADIUS attacks with eaphammer for credential capture, MSCHAPv2 challenge-response cracking, EAP-TLS client certificate theft paths (DPAPI, NDES, AD CS auto-enrollment), supplicant validation bypass (missing server cert validation, missing CN pinning, BYOD misconfigurations), and post-capture pivots into AD via cracked domain credentials. Use for corporate Wi-Fi engagements where the network is 802.1X authenticated."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # WPA-Enterprise (802.1X / EAP) Attacks
 
@@ -203,8 +200,8 @@ nxc smb <dc> -u <user> -p <pass> -d <domain>
 
 ## Key References
 
-- eaphammer: s0lst1c3/eaphammer
+- eaphammer: github.com/s0lst1c3/eaphammer
 - asleap: willhackforsushi.com/asleap
 - crack.sh — NetNTLMv1 (MSCHAPv2) rainbow service
 - RFC 3748 (EAP), RFC 5216 (EAP-TLS), RFC 7170 (EAP-TEAP)
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

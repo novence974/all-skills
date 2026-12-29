@@ -1,8 +1,8 @@
 # Offensive OSINT upstream attribution
 
-Adapted from **Sachin Sharma / Claude-BugHunter**, repository elementalsouls/Claude-BugHunter, ID `1229774092`, pinned commit `58eec1dcfa705268b66eb9129c579b128772adea`.
+Adapted from **Sachin Sharma / Claude-BugHunter**, repository [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), ID `1229774092`, pinned commit `58eec1dcfa705268b66eb9129c579b128772adea`.
 
-The pinned upstream README assigns methodology, Markdown documentation, wordlists, regex catalogs and rubrics to **CC-BY-4.0**, distinct from MIT executable code. This skill and its reference documents retain that content license; the earlier catalog MIT label was incorrect. The preserved license and warranty disclaimer are in [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt), originally LICENSE-CONTENT. No upstream endorsement is implied.
+The pinned [upstream README](https://github.com/elementalsouls/Claude-BugHunter/blob/58eec1dcfa705268b66eb9129c579b128772adea/README.md#license) assigns methodology, Markdown documentation, wordlists, regex catalogs and rubrics to **CC-BY-4.0**, distinct from MIT executable code. This skill and its reference documents retain that content license; the earlier catalog MIT label was incorrect. The preserved license and warranty disclaimer are in [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt), originally [LICENSE-CONTENT](https://github.com/elementalsouls/Claude-BugHunter/blob/58eec1dcfa705268b66eb9129c579b128772adea/LICENSE-CONTENT). No upstream endorsement is implied.
 
 AAS originally added frontmatter, sections and confirmation boundaries, and restored two references. This revision restores the other thirteen references and modifies misleading severity/ownership claims, command guidance, privacy, source interpretation and runtime availability. Historical upstream changelog claims are retained as history, not AAS test evidence. The original source hashes below are provenance, not hashes of the modified local files. No external testing tool, executable helper, engine, disclosed-report library or dashboard is installed by this bundle.
 

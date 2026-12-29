@@ -22,10 +22,10 @@
 
 | Tool | Purpose |
 |------|---------|
-| Sherlock | Username search across social networks |
-| Maigret | Profile collector by username |
+| [Sherlock](https://github.com/sherlock-project/sherlock) | Username search across social networks |
+| [Maigret](https://github.com/soxoj/maigret) | Profile collector by username |
 | [What's My Name](https://whatsmyname.app/) | Username search |
-| Holehe | Email registration check |
+| [Holehe](https://github.com/megadose/holehe) | Email registration check |
 | [Epieos](https://epieos.com/) | Email pivots and metadata |
 | [OSINT Industries](https://osint.industries/) | Email/username/phone lookups |
 | [Hunter.io](https://hunter.io/) | Domain → emails |
@@ -33,7 +33,7 @@
 | [Emailable](https://emailable.com/) | Email verification |
 | [Mugetsu](https://mugetsu.io/) | X/Twitter username history |
 | [RocketReach](https://rocketreach.co/) / [Apollo](https://www.apollo.io/) | Email enrichment + pattern guessing |
-| PhoneInfoga | Phone number intelligence |
+| [PhoneInfoga](https://github.com/sundowndev/phoneinfoga) | Phone number intelligence |
 
 Browser extensions: [GetProspect](https://chromewebstore.google.com/detail/email-finder-getprospect/bhbcbkonalnjkflmdkdodieehnmmeknp), [SignalHire](https://chrome.google.com/webstore/detail/signalhire-find-email-or/aeidadjdhppdffggfgjpanbafaedankd).
 
@@ -65,7 +65,7 @@ Browser extensions: [GetProspect](https://chromewebstore.google.com/detail/email
 | Platform | Tool |
 |----------|------|
 | Instagram | [Picuki](https://www.picuki.com/) — profile view without account |
-| X/Twitter | snscrape — historical scraper references; verify current support and platform access rules, without bypassing login or rate controls |
+| X/Twitter | [snscrape](https://github.com/snscrape/snscrape) — historical scraper references; verify current support and platform access rules, without bypassing login or rate controls |
 | Facebook | [Graph Search](https://inteltechniques.com/tools/Facebook.html), [sowsearch.info](https://sowsearch.info/), [lookup-id.com](https://lookup-id.com/), [whopostedwhat.com](https://whopostedwhat.com/) |
 | Facebook (research) | [Meta Content Library](https://transparency.meta.com/researcher) — CrowdTangle successor (researcher-gated) |
 | YouTube/Twitch | [Social Blade](https://socialblade.com/) — analytics |

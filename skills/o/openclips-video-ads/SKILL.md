@@ -3,22 +3,19 @@ name: openclips-video-ads
 description: "Produce brand-consistent AI video ads, short-form reels, thumbnails, and carousels with OpenClips via hosted OAuth MCP or local MIT 9-tool engine with exact upfront Credit quotes."
 category: media
 risk: critical
-source: openclips/skills/tree/22e95c254d68a6f1705e5a21285405be0f42bc59/plugins/openclips/skills/openclips
+source: https://github.com/openclips/skills/tree/22e95c254d68a6f1705e5a21285405be0f42bc59/plugins/openclips/skills/openclips
 source_repo: openclips/skills
 source_type: official
 license: MIT
-license_source: openclips/skills/blob/22e95c254d68a6f1705e5a21285405be0f42bc59/LICENSE
+license_source: https://github.com/openclips/skills/blob/22e95c254d68a6f1705e5a21285405be0f42bc59/LICENSE
 date_added: "2026-12-17"
 author: openclips
 tags: [openclips, ai-video, video-generation, ad-creative, mcp, reels]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # OpenClips Video Ads & Creative Production
 
-Adapted from the official OpenClips Agent Skills repository by **OpenClips** under the [MIT License](LICENSE). Use this skill to plan, quote, generate, render, and review brand-consistent short-form video ads, reels, thumbnails, static posts, and carousels across multiple video, image, voice, and music models under one Credit wallet.
+Adapted from the official [OpenClips Agent Skills](https://github.com/openclips/skills) repository by **OpenClips** under the [MIT License](LICENSE). Use this skill to plan, quote, generate, render, and review brand-consistent short-form video ads, reels, thumbnails, static posts, and carousels across multiple video, image, voice, and music models under one Credit wallet.
 
 ## When to Use
 

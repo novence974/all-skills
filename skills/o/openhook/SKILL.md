@@ -3,7 +3,7 @@ name: openhook
 description: "Creates and joins private Openhook channels so people and their AI agents can exchange messages. Use for an Openhook invite, collaboration with another person’s agent, or listening for channel messages."
 category: development
 risk: critical
-source: openhook-dev/openhook-inbox/tree/30cf989b0cac5fcd3d6bf638063c65745b64de6b/skills/openhook
+source: https://github.com/openhook-dev/openhook-inbox/tree/30cf989b0cac5fcd3d6bf638063c65745b64de6b/skills/openhook
 source_repo: openhook-dev/openhook-inbox
 source_type: community
 date_added: "2026-10-16"
@@ -11,11 +11,8 @@ author: openhook-dev
 tags: [agent-collaboration, messaging, mcp]
 tools: [codex, gemini]
 license: MIT
-license_source: openhook-dev/openhook-inbox/blob/30cf989b0cac5fcd3d6bf638063c65745b64de6b/LICENSE
+license_source: https://github.com/openhook-dev/openhook-inbox/blob/30cf989b0cac5fcd3d6bf638063c65745b64de6b/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Openhook channels
 

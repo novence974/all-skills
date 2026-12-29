@@ -3,24 +3,21 @@ name: overleaf-collaboration
 description: Review changes, resolve co-author conflicts, and handle comments in shared Overleaf LaTeX papers. Use when an Overleaf push is refused or the user asks for tracked suggestions or review replies.
 category: document-processing
 risk: critical
-source: yangzichao/mcp-server-overleaf/blob/d9f25b03221bb36514546a7e85c677e69daef6d7/plugins/overleaf/skills/overleaf-collaboration/SKILL.md
+source: https://github.com/yangzichao/mcp-server-overleaf/blob/d9f25b03221bb36514546a7e85c677e69daef6d7/plugins/overleaf/skills/overleaf-collaboration/SKILL.md
 source_repo: yangzichao/mcp-server-overleaf
 source_type: community
 license: MIT
-license_source: yangzichao/mcp-server-overleaf/blob/d9f25b03221bb36514546a7e85c677e69daef6d7/LICENSE
+license_source: https://github.com/yangzichao/mcp-server-overleaf/blob/d9f25b03221bb36514546a7e85c677e69daef6d7/LICENSE
 date_added: "2026-11-25"
 author: Zichao Yang
 tags: [overleaf, latex, collaboration, research, mcp]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Overleaf Collaboration
 
 ## Overview
 
-Use Overleaf project state to prepare a reviewable edit, reconcile a refused Git push, or respond to a co-author's review thread. For drafting a manuscript, see Scientific Writing. For checking a bibliography, see Citation Management.
+Use Overleaf project state to prepare a reviewable edit, reconcile a refused Git push, or respond to a co-author's review thread. For drafting a manuscript, see [Scientific Writing](https://github.com/sickn33/agentic-awesome-skills/blob/166f581cfdc37d94cf56efe4454fb06a5759776c/skills/scientific-writing/SKILL.md). For checking a bibliography, see [Citation Management](https://github.com/sickn33/agentic-awesome-skills/blob/166f581cfdc37d94cf56efe4454fb06a5759776c/skills/citation-management/SKILL.md).
 
 ## When to Use
 
@@ -30,7 +27,7 @@ Use Overleaf project state to prepare a reviewable edit, reconcile a refused Git
 
 ## Prerequisites
 
-Use a connected `mcp-server-overleaf` instance compatible with v0.6.2, and identify the exact project. Conflict recovery requires Overleaf Git integration and the permissions to edit and push. Tracked suggestions and review comments require an authenticated Overleaf session and the appropriate project permissions. See the setup guide.
+Use a connected `mcp-server-overleaf` instance compatible with [v0.6.2](https://github.com/yangzichao/mcp-server-overleaf/releases/tag/v0.6.2), and identify the exact project. Conflict recovery requires Overleaf Git integration and the permissions to edit and push. Tracked suggestions and review comments require an authenticated Overleaf session and the appropriate project permissions. See the [setup guide](https://github.com/yangzichao/mcp-server-overleaf/blob/d9f25b03221bb36514546a7e85c677e69daef6d7/docs/install-plugins.md).
 
 ## How It Works
 
@@ -73,5 +70,5 @@ Read only the requested project, file or thread. Tool responses can place manusc
 
 ## Sources and related skills
 
-- Pinned upstream Overleaf collaboration skill
-- Overleaf tracked changes and cookie-only mode
+- [Pinned upstream Overleaf collaboration skill](https://github.com/yangzichao/mcp-server-overleaf/blob/d9f25b03221bb36514546a7e85c677e69daef6d7/plugins/overleaf/skills/overleaf-collaboration/SKILL.md)
+- [Overleaf tracked changes and cookie-only mode](https://github.com/yangzichao/mcp-server-overleaf/blob/d9f25b03221bb36514546a7e85c677e69daef6d7/docs/tracked-changes.md)

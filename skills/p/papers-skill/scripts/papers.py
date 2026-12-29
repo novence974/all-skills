@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 papers.py — Standalone academic paper toolkit (Skill-mode port of papers-mcp).
-Original MCP project: xwmxcz/papers-mcp
+Original MCP project: https://github.com/xwmxcz/papers-mcp
 
 Usage:
   python papers.py search <query> [--limit 10]

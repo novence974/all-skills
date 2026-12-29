@@ -3,18 +3,15 @@ name: paper-research
 description: "Zero-dependency academic literature review, novelty checking, BibTeX/RIS/PRISMA 2020 export, and mechanical draft citation auditing."
 category: research
 risk: critical
-source: "justluan1/paper-research/tree/3fc56cb44d145ed0cfb6808e5537b5c7f06a581c/skills/paper-research"
+source: "https://github.com/justluan1/paper-research/tree/3fc56cb44d145ed0cfb6808e5537b5c7f06a581c/skills/paper-research"
 source_repo: "justluan1/paper-research"
 source_type: "community"
 license: "MIT"
-license_source: "justluan1/paper-research/blob/main/LICENSE"
+license_source: "https://github.com/justluan1/paper-research/blob/main/LICENSE"
 date_added: "2026-12-19"
 author: "justluan1"
 tags: [academic-research, literature-review, bibtex, citation-audit, prisma-2020]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Paper Research Skill
 
@@ -116,5 +113,5 @@ Illustrative expected result:
 
 ## Sources and related skills
 
-- Upstream repository: justluan1/paper-research (pinned commit `3fc56cb44d145ed0cfb6808e5537b5c7f06a581c`, [MIT License](./LICENSE)).
+- Upstream repository: [justluan1/paper-research](https://github.com/justluan1/paper-research) (pinned commit `3fc56cb44d145ed0cfb6808e5537b5c7f06a581c`, [MIT License](./LICENSE)).
 - Related catalog skill: `citation-management` (focuses on individual citation lookups with external packages; `paper-research` provides a zero-dependency Python stdlib end-to-end novelty check, OpenReview/Europe PMC retrieval, arXiv HTML5 extraction, retraction blocking, and PRISMA 2020 export).

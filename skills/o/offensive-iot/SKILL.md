@@ -1,10 +1,7 @@
 ---
 name: offensive-iot
-description: "iot security assessment checklist (authorized use only)."
+description: "IoT and embedded device security testing methodology. Covers hardware reconnaissance (UART, JTAG, SWD, SPI flash, I2C EEPROM, eMMC chip-off), firmware acquisition (vendor portals, OTA capture, flash dump, binwalk extraction), firmware analysis (filesystem mounting, binary triage, hardcoded secrets, default credential discovery), bootloader attacks (U-Boot console, secure-boot bypass, fault injection), runtime attacks on embedded Linux/RTOS (busybox CVEs, MTD writes, /dev/mem), wireless protocol attacks (Zigbee, BLE, Z-Wave, LoRaWAN, Thread/Matter, sub-GHz), MQTT/CoAP/Modbus/BACnet/OPC-UA exploitation, mobile companion app analysis, cloud-IoT API abuse, and side-channel/glitching basics. Use for IoT pentest, smart-home assessment, ICS/OT testing, or embedded vulnerability research."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # IoT & Embedded — Offensive Testing Methodology
 
@@ -435,4 +432,4 @@ For each finding capture:
 - Embedded Security CTF (microcorruption.com) — practice MCU exploitation
 - IoT Hackers Handbook (Aditya Gupta) — canonical methodology
 - CISA ICS-CERT advisory feed
-- Source: SnailSploit/offensive-checklist/blob/main/iot-embedded.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/iot-embedded.md

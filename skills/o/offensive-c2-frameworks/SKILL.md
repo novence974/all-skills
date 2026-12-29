@@ -1,10 +1,7 @@
 ---
 name: offensive-c2-frameworks
-description: "c2-frameworks security assessment checklist (authorized use only)."
+description: "Command and Control framework deployment, configuration, and operational tradecraft for red team engagements. Covers Cobalt Strike (malleable C2 profiles, Beacon types HTTP/HTTPS/DNS/SMB, Beacon Object Files for in-memory execution, sleep and jitter tuning, named pipe pivoting), Sliver (implant generation across mTLS/WireGuard/DNS transport, operator multiplayer mode, armory extensions), Mythic (agent ecosystem with Apollo/Poseidon/Medusa, C2 profile configuration, translation containers), Havoc (Demon agent with sleep obfuscation via Ekko/Zilean, indirect syscalls, dotnet inline execution), Metasploit (msfvenom payload generation, multi/handler staging, Meterpreter post-exploitation modules), redirector architecture using Apache mod_rewrite and Nginx, domain fronting through CDN providers, DNS-based C2 for restrictive network egress, and TLS certificate management for infrastructure OPSEC. Tools: Cobalt Strike, Sliver, Mythic, Havoc, Metasploit Framework. Aligns to MITRE ATT&CK T1071 (Application Layer Protocol), T1573 (Encrypted Channel), T1090 (Proxy/Connection Proxy)."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive C2 Frameworks
 
@@ -234,12 +231,12 @@ Mythic is a modular C2 platform with a web-based UI and a plug-in architecture f
 
 ```bash
 # Install Mythic
-git clone its-a-feature/Mythic.git
+git clone https://github.com/its-a-feature/Mythic.git
 cd Mythic
-./mythic-cli install github MythicAgents/apollo
-./mythic-cli install github MythicAgents/poseidon
-./mythic-cli install github MythicAgents/medusa
-./mythic-cli install github MythicC2Profiles/http
+./mythic-cli install github https://github.com/MythicAgents/apollo
+./mythic-cli install github https://github.com/MythicAgents/poseidon
+./mythic-cli install github https://github.com/MythicAgents/medusa
+./mythic-cli install github https://github.com/MythicC2Profiles/http
 
 # Start Mythic
 ./mythic-cli start
@@ -590,10 +587,10 @@ Network defenders and threat hunters target C2 at multiple layers:
 - MITRE ATT&CK T1573 - Encrypted Channel: https://attack.mitre.org/techniques/T1573/
 - MITRE ATT&CK T1090 - Proxy: https://attack.mitre.org/techniques/T1090/
 - Cobalt Strike Documentation: https://hstechdocs.helpsystems.com/manuals/cobaltstrike/
-- Sliver C2 Wiki: BishopFox/sliver/wiki
+- Sliver C2 Wiki: https://github.com/BishopFox/sliver/wiki
 - Mythic Documentation: https://docs.mythic-c2.net/
-- Havoc Framework: HavocFramework/Havoc
+- Havoc Framework: https://github.com/HavocFramework/Havoc
 - Metasploit Framework: https://docs.metasploit.com/
-- Red Team Infrastructure Wiki: bluscreenofjeff/Red-Team-Infrastructure-Wiki
-- Malleable C2 Profile Collection: threatexpress/malleable-c2
-- RITA (Real Intelligence Threat Analytics): activecm/rita
+- Red Team Infrastructure Wiki: https://github.com/bluscreenofjeff/Red-Team-Infrastructure-Wiki
+- Malleable C2 Profile Collection: https://github.com/threatexpress/malleable-c2
+- RITA (Real Intelligence Threat Analytics): https://github.com/activecm/rita

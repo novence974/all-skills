@@ -1,17 +1,14 @@
 ---
 name: offensive-initial-access
-description: "initial-access security assessment checklist (authorized use only)."
+description: "Initial access techniques checklist: phishing (spear/smishing), credential stuffing, exposed service exploitation, supply chain attacks, watering hole, VPN/RDP brute force, public-facing application exploitation. Maps to MITRE ATT&CK TA0001. Use when planning initial access phases of red team engagements."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: Modern Initial Access
 
 ## Metadata
 - **Skill Name**: initial-access
 - **Folder**: offensive-initial-access
-- **Source**: SnailSploit/offensive-checklist/blob/main/initial-access.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/initial-access.md
 
 ## Description
 Initial access techniques checklist: phishing (spear/smishing), credential stuffing, exposed service exploitation, supply chain attacks, watering hole, VPN/RDP brute force, public-facing application exploitation. Maps to MITRE ATT&CK TA0001. Use when planning initial access phases of red team engagements.
@@ -50,8 +47,8 @@ When this skill is active:
   - get your domain warmed up (send some legitimate emails first with no attachment and links)
   - Advanced attacks may involve delivering backdoored trusted applications (e.g., older Electron apps with V8 exploits) via phishing to bypass application control like WDAC.
 - Spear-phishing/ phishing / stealing valid credentials
-  - Check your mail with Phishious before sending it to your victim
-  - use decode-spam-headers to analyze returned SMTP headers
+  - Check your mail with [Phishious](https://github.com/CanIPhish/Phishious) before sending it to your victim
+  - use [decode-spam-headers](https://github.com/mgeeky/decode-spam-headers) to analyze returned SMTP headers
   - Be aware that default Microsoft Office settings now block macros in files downloaded from the internet (marked with `MOTW`). Success often requires significant social engineering to convince users to bypass these protections or using alternative delivery methods (e.g., containers that don't propagate `MOTW`, signed add-ins).
   - images and link increase spam score, be wary of it
   - don't use `no-reply` like usernames
@@ -106,16 +103,16 @@ When this skill is active:
 
 ### Command & Control
 
-- Use a two-stage Mythic C2 as our command and control
+- Use a two-stage [Mythic C2](https://github.com/its-a-feature/Mythic) as our command and control
 - Stage one should be lean and hard to detect, it would be used for situational awareness
-  - Merlin for Linux (no upstream commits since 2023, still functional)
-  - Poseidon + Apfell for macOS
-  - Apollo in shellcode form for Windows
+  - [Merlin](https://github.com/MythicAgents/merlin) for Linux (no upstream commits since 2023, still functional)
+  - [Poseidon](https://github.com/MythicAgents/poseidon) + [Apfell](https://github.com/MythicAgents/apfell) for macOS
+  - [Apollo](https://github.com/MythicAgents/Apollo) in shellcode form for Windows
     - to get rid of apollo console
     - open it via `detect-it-easy`, select `pe` and uncheck `readonly`
     - then select `WINDOWS_GUI` in `Subsystem` inside `IMAGE_OPTIONAL_HEADER`
     - also notice apollo is a 32-bit executable
-  - also checkout Nimplant or [others](https://mythicmeta.github.io/overview/)
+  - also checkout [Nimplant](https://github.com/MythicAgents/Nimplant) or [others](https://mythicmeta.github.io/overview/)
   - [Nighthawk](https://nighthawkc2.io/evanesco/)
 - Stage two should be in-memory, inline-execute and feature reach
   - Nighthawk, Cobalt Strike, etc
@@ -129,7 +126,7 @@ For detailed information on converting executables and DLLs to shellcode, includ
 - Tools like Donut, sRDI, Pe2shc and Amber
 - Open-source shellcode loaders like ScareCrow and NimPackt-v1
 
-See the [Shellcode documentation](../offensive-shellcode/SKILL.md).
+See the [Shellcode documentation](/exploit/shellcode.md).
 
 ### EDR Evasion Techniques
 
@@ -142,7 +139,7 @@ For detailed information on EDR evasion techniques, including:
 - Call Stack Obfuscation
 - Sleep Obfuscation
 
-See the [EDR Evasion documentation](../offensive-edr-evasion/SKILL.md)
+See the [EDR Evasion documentation](/exploit/edr.md)
 
 ### Modern CyberDefense Stack
 
@@ -263,11 +260,11 @@ For detailed information on EDR evasion techniques, including:
 - Persistence strategies
 - Event correlation evasion
 
-See the [EDR Evasion documentation](../offensive-edr-evasion/SKILL.md).
+See the [EDR Evasion documentation](exploit/edr.md).
 
 ### Windows Defender Bypass Techniques
 
-For detailed information on Windows Defender bypass techniques, including ASR bypasses and custom detection rules evasion, see the [EDR Evasion documentation](../offensive-edr-evasion/SKILL.md).
+For detailed information on Windows Defender bypass techniques, including ASR bypasses and custom detection rules evasion, see the [EDR Evasion documentation](exploit/edr.md).
 
 ## Hosting Payloads
 
@@ -295,7 +292,7 @@ For detailed information on Windows Defender bypass techniques, including ASR by
 - initial access is getting harder, for example for MAC you can still bypass
   - Unsigned apps (gets through with few clicks)
   - Office Macros + `.SLK` Excel4 macros (constrained by gatekeeper)
-  - you can use Mystikal
+  - you can use [Mystikal](https://github.com/D00MFist/Mystikal)
 - Use `LNK, CHM, CPL, DLL, MSI, HTML, SVG`; hold `Office w/macros, ISO, VHD, XSL`.
 
 #### Windows Script Host
@@ -321,7 +318,7 @@ For detailed information on Windows Defender bypass techniques, including ASR by
   - LNK
     - EXE/ZIP embedded into LNK
     - can be polyglot-ted with `HTA/ISO/PDF/ZIP/RAR/7z`
-    - use icons to weaponize, inspect with LEcmd to make sure not disclosing MAC & hostname
+    - use icons to weaponize, inspect with [LEcmd](https://github.com/EricZimmerman/LECmd) to make sure not disclosing MAC & hostname
     - always run through a LOLBIN like `conhost.exe`
   - HTML Smuggling
     - body `onload` callback
@@ -334,7 +331,7 @@ For detailed information on Windows Defender bypass techniques, including ASR by
       - invoke `URL.createObjectURL()` and set `<a href="...">`
       - set download name via `<a>.download`
       - programmatically click the anchor to trigger the download
-    - use detect-headless to identify sandboxes
+    - use [detect-headless](https://github.com/infosimples/detect-headless) to identify sandboxes
     - run anti-headless logic after some time elapses
     - Can bypass most secure gateways, but the downloaded file (e.g., ISO, ZIP, LNK, document) still faces endpoint scrutiny. **If the smuggled file relies on macros (e.g., `.docm`), it will likely be blocked by default Office security unless the user explicitly enables content.**
   - COM Hijack
@@ -357,7 +354,7 @@ For detailed information on Windows Defender bypass techniques, including ASR by
   - CAB
   - VHD / VHDX
   - WIM
-  - check MOTW Comparison to make sure
+  - check [MOTW Comparison](https://github.com/nmantani/archiver-MOTW-support-comparison) to make sure
 
 > [!Note]
 > (Windows 11 22H2+): ISOs opened via double-click in Explorer inherit MOTW. Using `Mount-DiskImage` via PowerShell typically avoids propagation; validate on your build.
@@ -436,8 +433,8 @@ cmd /c wscript evil.wsf | decoy.pdf
 
 - Set of policies enforced by Microsoft Defender Exploit Guard attempting to contain malicious activities
 - [Defender ASR Rules](https://adamsvoboda.net/extracting-asr-rules/)
-- ExtractedDefender
-- commial ASR
+- [ExtractedDefender](https://github.com/HackingLZ/ExtractedDefender)
+- [commial ASR](https://github.com/commial/experiments/tree/master/windows-defender/ASR)
 
 ### Execute
 
@@ -447,7 +444,7 @@ cmd /c wscript evil.wsf | decoy.pdf
   - `Wscript.Shell.Exec` - prefix with `obf_` to facilitate later obfuscation
   - `InvokeVerbEx` - evades detection but sometimes doesn't work with LOLBIN
   - `RDS.DataSpace` - supposed to be obsolete, but still works
-- use AMSITools to review AMSI events
+- use [AMSITools](https://gist.github.com/mgeeky/013b16a3e4a88b6022d3d7dbfe3d6f6f) to review AMSI events
 
 ```bash
 # evade ASR
@@ -500,7 +497,7 @@ End Sub
 - implement single-instance / single-run logic
 - don't hijack `MMDeviceEnumerator`, user sees issues
 - use `CacheTask` -> `{0358B920-0AC7-98F4-58E32CD89148}`
-- learn more here
+- learn more [here](https://gist.github.com/mgeeky/7d2f8363f5e8961daa51b56869101a8a)
 
 ### Lures
 
@@ -574,7 +571,7 @@ End Sub
 - Obfuscate strings
 - Avoid overly long lines
 - Payload obfuscation is trickier
-- use VisualBasicObfuscator
+- use [VisualBasicObfuscator](https://github.com/mgeeky/VisualBasicObfuscator)
 - Sandbox Evasion
   - detect if running in sandbox environment, don't run any further. **Doesn't bypass the default user-facing macro block.**
   - validation of username/domain
@@ -613,7 +610,7 @@ End Sub
 - `.MSM` - Windows merge module installer's file (not usable)
 - `.MST` - Windows installer transformation file
 - Files are stored in `.CAB` archives, that are bundled into `MSI` media table
-- To extract contents from `.MSI` we can use lessmsi, ORCA or msidump
+- To extract contents from `.MSI` we can use [lessmsi](https://github.com/activescott/lessmsi), [ORCA](https://github.com/MicrosoftDocs/win32/blob/docs/desktop-src/Msi/orca-exe.md) or [msidump](https://github.com/mgeeky/msidump)
 - `ORCA` & `MSISnatcher` lets us backdoor existing MSI file
 
 ### Manual
@@ -679,7 +676,7 @@ evil.msi /q && sleep 5 && msiexec /q /x evil.msi
   - windows store
   - browsing a website with `ms-appinstaller` link
   - via PowerShell `Add-Package -Path .\evil.appx`
-  - via remote host through `DCOM` - checkout ProvisionAppx
+  - via remote host through `DCOM` - checkout [ProvisionAppx](https://github.com/CCob/ProvisionAppx)
   - a static Azure blob storage website -> HTML with `ms-appinstaller` URL handler -> use a signed binary (179$)
 
 ## Executables
@@ -698,7 +695,7 @@ evil.msi /q && sleep 5 && msiexec /q /x evil.msi
   - `Resource Editors` - remove Icon, version information
   - `Shellcode Loaders` - load shellcode in a stealthily
   - `Shellcode Encoders` - `Shikata Ga Nai`
-- you can use ProtectMyTooling for various packers
+- you can use [ProtectMyTooling](https://github.com/mgeeky/ProtectMyTooling) for various packers
 - **Note on Online Scanners:** While services like AntiScan.Me can give an initial idea of detection rates, they don't replace testing against a local, isolated machine representative of the target environment. Defenses like Windows Defender may behave differently in a real system compared to online sandboxes.
 - **Targeted Evasion:** Aiming for a universal "0 detection rate" can be time-consuming. It's often more effective to gather intelligence on the target's specific security solutions and focus evasion efforts accordingly.
 
@@ -759,7 +756,7 @@ For detailed information on shellcode loaders, techniques, and implementation, i
 - Methods to hide shellcode
 - Storage solutions (including Certificate Table approach)
 
-See the [Shellcode documentation](../offensive-shellcode/SKILL.md).
+See the [Shellcode documentation](exploit/shellcode.md).
 
 ### Formats
 
@@ -776,7 +773,7 @@ See the [Shellcode documentation](../offensive-shellcode/SKILL.md).
   - call `kernel32!FreeLibraryAndExitThread` when your evil DLL execution is done
   - keep `DLLMain` as simple as possible, or better don't used it at all, use the bullet point below
   - DLL hijacking/proxying/side-loading/planting/search-order hijacking to evade detection
-  - use Spartacus or Crassus for DLL Hijacking automation
+  - use [Spartacus](https://github.com/sadreck/Spartacus) or [Crassus](https://github.com/vu-ls/Crassus) for DLL Hijacking automation
   - for DLL Side-Loading use `Frida+WFH`,`Koppeling`, `Siofra` or `Spartacus` and `Crassus`
   - Beware MS Defender might trigger on DLL Side-Loading/Hijacking
 - `CPL`
@@ -802,7 +799,7 @@ For detailed information on EDR evasion techniques, including:
 - Call stack obfuscation
 - DripLoader technique
 
-See the [EDR Evasion documentation](../offensive-edr-evasion/SKILL.md).
+See the [EDR Evasion documentation](exploit/edr.md).
 
 ## Emerging Initial-Access
 

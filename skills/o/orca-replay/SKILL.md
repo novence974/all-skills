@@ -21,17 +21,14 @@ tools:
   - cursor
   - gemini-cli
 license: "Apache-2.0"
-license_source: "Continuum-AI-Corp/OrcaReplay/blob/main/LICENSE"
+license_source: "https://github.com/Continuum-AI-Corp/OrcaReplay/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Reading a recorded agent run
 
 ## Overview
 
-OrcaReplay records a coding-agent run below the
+[OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) records a coding-agent run below the
 harness and can replay it offline or fork it onto another model. This skill is the judgement layer
 over its MCP server: it tells an agent when to stop guessing about the past and go read the
 recording instead.

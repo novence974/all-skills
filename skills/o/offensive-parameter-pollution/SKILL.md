@@ -1,17 +1,14 @@
 ---
 name: offensive-parameter-pollution
-description: "parameter-pollution security assessment checklist (authorized use only)."
+description: "HTTP parameter pollution (HPP) checklist: duplicate parameter injection, backend vs frontend parsing differences, WAF bypass via HPP, server-side vs client-side HPP, and practical exploitation patterns. Use when testing web applications for parameter handling flaws."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: HTTP Parameter Pollution (HPP)
 
 ## Metadata
 - **Skill Name**: parameter-pollution
 - **Folder**: offensive-parameter-pollution
-- **Source**: SnailSploit/offensive-checklist/blob/main/parameter-pollution.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/parameter-pollution.md
 
 ## Description
 HTTP parameter pollution (HPP) checklist: duplicate parameter injection, backend vs frontend parsing differences, WAF bypass via HPP, server-side vs client-side HPP, and practical exploitation patterns. Use when testing web applications for parameter handling flaws.

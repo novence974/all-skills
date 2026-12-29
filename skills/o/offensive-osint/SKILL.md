@@ -3,12 +3,12 @@ name: offensive-osint
 description: Operational arsenal for authorized external red-team and bug-bounty recon.
 category: security
 risk: offensive
-source: elementalsouls/Claude-BugHunter
+source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
 date_added: '2026-09-20'
 license: CC-BY-4.0
-license_source: elementalsouls/Claude-BugHunter/blob/58eec1dcfa705268b66eb9129c579b128772adea/LICENSE-CONTENT
+license_source: https://github.com/elementalsouls/Claude-BugHunter/blob/58eec1dcfa705268b66eb9129c579b128772adea/LICENSE-CONTENT
 compatibility: Requires explicit written authorization for a target scope plus the
   relevant testing tools for this technique. Includes 15 reference documents; no executable helpers or testing tools are
   bundled. Review and install external tools separately before authorized use.
@@ -143,9 +143,6 @@ triggers:
 - prior disclosures
 - bug bounty reference
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -449,4 +446,4 @@ These are upstream historical claims, not AAS execution evidence. Current author
 cat scope.txt  # target list from the authorized engagement brief
 ```
 
-> Adapted from elementalsouls/Claude-BugHunter by Sachin Sharma, under CC-BY-4.0 for methodology and documentation. AAS modifies safety boundaries, evidence interpretation, examples and availability notes; see the attribution notice and preserved license. Executable helpers and engines are not bundled.
+> Adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) by Sachin Sharma, under CC-BY-4.0 for methodology and documentation. AAS modifies safety boundaries, evidence interpretation, examples and availability notes; see the attribution notice and preserved license. Executable helpers and engines are not bundled.

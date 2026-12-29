@@ -10,12 +10,9 @@ author: tellmefrankie
 tags: [options, sentiment-analysis, trading, polygon, market-analysis]
 tools: [websearch]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/760ea6601755d6fdf18b3950f1d2109144a9d8de/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/760ea6601755d6fdf18b3950f1d2109144a9d8de/LICENSE-CONTENT"
 license_attribution: "Guide submitted by tellmefrankie in PR #590. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Options Flow Analyzer
 
 Analyze options chain data with explicitly labeled heuristic filters. The historical upstream calls these “real” and “lottery” buckets; those names do not establish trader intent, trade quality or a predictive signal. Verify the current data provider (Polygon.io/Massive), plan and schema.

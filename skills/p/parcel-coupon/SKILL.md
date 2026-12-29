@@ -11,12 +11,9 @@ author: moooai
 tags: [coupons, parcel, courier, sf-express, cainiao]
 tools: [claude, codex]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/cb1458245392b8e6d68e0edd0176aa30a8b2ea70/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/cb1458245392b8e6d68e0edd0176aa30a8b2ea70/LICENSE-CONTENT"
 license_attribution: "Guide submitted by moooai in PR #1944. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms. Retain the MIT notice in LICENSE for upstream moooai/parcel-coupon at dacdde81a90e4db12063a73eae480f9c947c02d9."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Parcel / Courier Coupons (SF, ZTO, YTO, Yunda, STO, Cainiao)
 
@@ -99,9 +96,3 @@ For entries carrying `coupon_url`/`coupon_qrcode_img_url`, additionally offer th
 ## Related Skills
 
 - `@obtain-coupons-all-in-one` - all-in-one coupon fetcher covering takeout, travel, movie and parcel
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/.install_id` — executable script not bundled in this catalog entry.

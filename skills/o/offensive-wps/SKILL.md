@@ -1,10 +1,7 @@
 ---
 name: offensive-wps
-description: "wps security assessment checklist (authorized use only)."
+description: "WPS (Wi-Fi Protected Setup) PIN attack methodology — Pixie Dust offline attack against vulnerable chipsets (Ralink, Realtek, Broadcom, MediaTek), online PIN brute-force with reaver/bully, lockout handling, time-of-day evasion, WPS push-button vulnerability windows, and PIN-to-PSK derivation. Use when a target SOHO router exposes WPS — common on consumer ISP gear, often left enabled by default even when WPS attacks have been known for over a decade."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # WPS PIN Attacks
 
@@ -161,9 +158,9 @@ sudo reaver -i wlan0mon -b <BSSID> -L -N -d 15 -t 30 -r 3:30 -vv
 
 ## Key References
 
-- pixiewps: wiire-a/pixiewps
-- reaver: t6x/reaver-wps-fork-t6x
-- bully: aanarchyy/bully
+- pixiewps: github.com/wiire-a/pixiewps
+- reaver: github.com/t6x/reaver-wps-fork-t6x
+- bully: github.com/aanarchyy/bully
 - WPS 2.0 spec (Wi-Fi Alliance)
 - "Pixie Dust Attack" (Bongard, 2014) — original disclosure
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

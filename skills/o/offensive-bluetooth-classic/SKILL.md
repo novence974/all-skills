@@ -1,10 +1,7 @@
 ---
 name: offensive-bluetooth-classic
-description: "bluetooth-classic security assessment checklist (authorized use only)."
+description: "Bluetooth Classic (BR/EDR) attack methodology — device discovery, service enumeration via SDP, LMP/L2CAP layer attacks, legacy PIN cracking (BlueBorne / KNOB), Bluetooth file-transfer abuse (BlueSnarfing legacy), unauthenticated profile abuse (HSP, HFP, OPP), and modern relevance against older industrial / automotive / accessory targets. Use when in-scope devices use Bluetooth Classic (Bluetooth ≤ 4.0 BR/EDR) — common in legacy car kits, industrial sensors, older medical devices, and audio accessories."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Bluetooth Classic (BR/EDR) Attacks
 
@@ -74,7 +71,7 @@ Forces Bluetooth pairing to negotiate a 1-byte encryption key — making the lin
 
 ```bash
 # Test with internalblue (requires Broadcom firmware patch)
-git clone seemoo-lab/internalblue
+git clone https://github.com/seemoo-lab/internalblue
 internalblue
 > log keys
 # Patch firmware to allow 1-byte key; pair with target; observe weak key
@@ -91,7 +88,7 @@ A family of buffer overflows / info leaks in major Bluetooth stacks (Linux BlueZ
 
 ```bash
 # Armis blueborne-scanner — checks for patch-level
-git clone ArmisSecurity/blueborne
+git clone https://github.com/ArmisSecurity/blueborne
 python blueborne_scanner.py AA:BB:CC:DD:EE:FF
 ```
 
@@ -152,8 +149,8 @@ internalblue → log keys → re-pair target
 
 ## Key References
 
-- internalblue: seemoo-lab/internalblue
+- internalblue: github.com/seemoo-lab/internalblue
 - KNOB attack: knobattack.com
 - BlueBorne: armis.com/blueborne
 - Bluetooth Core Spec — Volume 2 (BR/EDR Controller)
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

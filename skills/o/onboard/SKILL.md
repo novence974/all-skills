@@ -3,7 +3,7 @@ name: onboard
 description: "Decompose mixed project materials (code, docs, PDF/Excel/PPT) into a sourced overview and a goal-driven three-tier learning path, then teach it interactively."
 category: learning
 risk: safe
-source: Keviniscool-boy/onboard
+source: https://github.com/Keviniscool-boy/onboard
 source_repo: Keviniscool-boy/onboard
 source_type: community
 date_added: "2026-10-24"
@@ -18,11 +18,8 @@ tools:
 - cursor
 - gemini
 license: "MIT"
-license_source: "Keviniscool-boy/onboard/blob/main/LICENSE"
+license_source: "https://github.com/Keviniscool-boy/onboard/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use
 
@@ -32,7 +29,7 @@ license_source: "Keviniscool-boy/onboard/blob/main/LICENSE"
 
 ## Runtime prerequisite
 
-Pinned upstream reference: Keviniscool-boy/onboard at 7f4bbd5 (v3.2.1).
+Pinned upstream reference: [Keviniscool-boy/onboard at 7f4bbd5](https://github.com/Keviniscool-boy/onboard/tree/7f4bbd544712986317145f4616c35f13576c2d5d) (v3.2.1).
 
 This catalog entry bundles the full SKILL.md plus both read-only helper scripts under `scripts/` (`fingerprint.mjs`, `inventory.mjs`). Commands such as `node scripts/fingerprint.mjs <folder>` run from this skill directory and require Node.js 18+ and Git. The scripts read file metadata, Git state, and content hashes of files up to 512 KB — they never read secret-named files, never write to source materials, and make no network requests.
 

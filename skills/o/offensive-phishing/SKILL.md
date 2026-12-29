@@ -1,10 +1,7 @@
 ---
 name: offensive-phishing
-description: "phishing security assessment checklist (authorized use only)."
+description: "Phishing campaign execution methodology for authorized red team engagements. Covers end-to-end campaign lifecycle: infrastructure provisioning (GoPhish, SMTP relay configuration, domain acquisition and aging, SPF/DKIM/DMARC alignment), payload delivery vectors (Office macro weaponization, HTA droppers, ISO/IMG container abuse, LNK shortcut hijacking, OneNote embedded payloads, HTML smuggling), email authentication bypass techniques (SPF softfail exploitation, DKIM replay attacks, display name spoofing, homoglyph and cousin domain registration), credential harvesting with MFA bypass (EvilGinx2 transparent proxy, Modlishka session relay, pixel-perfect HTML cloning), spear phishing pretext development informed by OSINT, email security gateway evasion, QR code phishing (quishing), and callback phishing for initial access. Integrates with GoPhish for campaign management, EvilGinx2 for adversary-in-the-middle credential interception, King Phisher for template design, and the Social Engineering Toolkit for payload generation. Maps to MITRE ATT&CK T1566 (Phishing) and sub-techniques T1566.001 (Spearphishing Attachment), T1566.002 (Spearphishing Link), T1566.003 (Spearphishing via Service). Assumes you have written authorization and a defined scope before any campaign execution."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive Phishing
 
@@ -70,7 +67,7 @@ GoPhish is the standard open-source phishing framework. Deploy it on a VPS with 
 
 ```bash
 # Download and extract GoPhish
-wget gophish/gophish/releases/download/v0.12.1/gophish-v0.12.1-linux-64bit.zip
+wget https://github.com/gophish/gophish/releases/download/v0.12.1/gophish-v0.12.1-linux-64bit.zip
 unzip gophish-v0.12.1-linux-64bit.zip -d /opt/gophish
 
 # Generate TLS certificate with Let's Encrypt
@@ -307,7 +304,7 @@ EvilGinx2 operates as a reverse proxy between the victim and the real authentica
 
 ```bash
 # Install EvilGinx2
-git clone kgretzky/evilginx2.git
+git clone https://github.com/kgretzky/evilginx2.git
 cd evilginx2
 make
 
@@ -514,9 +511,9 @@ POST-ENGAGEMENT
 
 - MITRE ATT&CK T1566 -- Phishing (T1566.001 Attachment, T1566.002 Link, T1566.003 Service)
 - GoPhish Documentation -- https://docs.getgophish.com
-- EvilGinx2 -- kgretzky/evilginx2
-- King Phisher -- rsmusllp/king-phisher
-- Social Engineering Toolkit (SET) -- trustedsec/social-engineer-toolkit
-- dnstwist -- Domain permutation engine -- elceef/dnstwist
+- EvilGinx2 -- https://github.com/kgretzky/evilginx2
+- King Phisher -- https://github.com/rsmusllp/king-phisher
+- Social Engineering Toolkit (SET) -- https://github.com/trustedsec/social-engineer-toolkit
+- dnstwist -- Domain permutation engine -- https://github.com/elceef/dnstwist
 - NIST SP 800-177 -- Trustworthy Email
 - RFC 7208 (SPF), RFC 6376 (DKIM), RFC 7489 (DMARC)

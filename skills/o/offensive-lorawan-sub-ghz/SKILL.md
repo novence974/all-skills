@@ -1,10 +1,7 @@
 ---
 name: offensive-lorawan-sub-ghz
-description: "lorawan-sub-ghz security assessment checklist (authorized use only)."
+description: "LoRaWAN and sub-GHz (433 / 868 / 915 MHz) attack methodology — LoRaWAN ABP/OTAA join attack, network/session key reuse, frame counter replay, downlink injection on TTN/Helium-style networks, sub-GHz protocol replay (KeeLoq garage doors, fixed-code remotes, TPMS spoofing, smart plug telemetry), HackRF / RTL-SDR / Flipper Zero workflows, signal analysis with Inspectrum / Universal Radio Hacker, and reconstruction of proprietary packet formats. Use for LoRaWAN deployments (smart cities, asset tracking, industrial telemetry), or any wireless device using the unlicensed 433/868/915 MHz bands (garage openers, doorbells, IoT sensors, RC equipment)."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # LoRaWAN & Sub-GHz Attacks
 
@@ -44,7 +41,7 @@ hackrf_transfer -r capture.iq -f 868000000 -s 1000000 -n 60000000
 # Or LoRa-specific: rak_common_for_gateway
 
 # Decode with PHY + MAC stack
-git clone Lora-net/LoRaMac-node
+git clone https://github.com/Lora-net/LoRaMac-node
 # Or use ChirpStack as a sniffing gateway
 ```
 
@@ -63,7 +60,7 @@ ABP devices have NwkSKey + AppSKey flashed at manufacture. Common flaws:
 
 ```bash
 # If you have NwkSKey + AppSKey + DevAddr, decode/inject with lorawan-test-tools
-git clone IoTsec/loraserver-attack-tools
+git clone https://github.com/IoTsec/loraserver-attack-tools
 python lora_inject.py --nwkskey <NWKS> --appskey <APPS> --devaddr <ADDR>
 ```
 
@@ -101,7 +98,7 @@ KeeLoq uses a 32-bit block cipher with a manufacturer key. The manufacturer key 
 
 ```bash
 # rolling-code-tools (research)
-git clone AndrewMohawk/RollingPwn
+git clone https://github.com/AndrewMohawk/RollingPwn
 ```
 
 Modern KeeLoq deployments (last 5 years) have rotated manufacturer keys, but legacy hardware (older garage doors, some industrial equipment) is in scope.
@@ -178,8 +175,8 @@ gqrx                           # spectrum view to find activity
 
 ## Key References
 
-- rtl_433 protocol database: merbanan/rtl_433
-- Universal Radio Hacker: jopohl/urh
-- RollingPwn (KeeLoq research): AndrewMohawk/RollingPwn
+- rtl_433 protocol database: github.com/merbanan/rtl_433
+- Universal Radio Hacker: github.com/jopohl/urh
+- RollingPwn (KeeLoq research): github.com/AndrewMohawk/RollingPwn
 - LoRaWAN Specification: lora-alliance.org
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

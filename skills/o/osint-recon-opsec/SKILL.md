@@ -9,12 +9,9 @@ date_added: "2026-12-08"
 author: sickn33
 tags: [osint, opsec, privacy, metadata]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/211cff221597d030ff84006f625b1be8ba52525f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/211cff221597d030ff84006f625b1be8ba52525f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2945. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OSINT reconnaissance and exposure audit
 
@@ -107,4 +104,4 @@ Keep external collection read-only and within the approved scope. Sherlock sends
 - [Sherlock usage](https://sherlockproject.xyz/usage)
 - [Have I Been Pwned FAQ](https://haveibeenpwned.com/FAQs)
 - [ExifTool documentation](https://exiftool.org/)
-- Privacy by Design covers product-level privacy design and data handling. This skill audits existing public exposure and publication files.
+- [Privacy by Design](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/privacy-by-design) covers product-level privacy design and data handling. This skill audits existing public exposure and publication files.

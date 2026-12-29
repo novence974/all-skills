@@ -1,17 +1,14 @@
 ---
 name: offensive-edr-evasion
-description: "edr-evasion security assessment checklist (authorized use only)."
+description: "EDR evasion offensive checklist: hook unhooking (user/kernel), direct syscalls, PPID spoofing, process injection variants, AMSI bypass, ETW patching, memory encryption, and behavior-based evasion. Use when planning EDR bypass during red team engagements or researching AV/EDR evasion techniques."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: Endpoint Detection and Response
 
 ## Metadata
 - **Skill Name**: edr-evasion
 - **Folder**: offensive-edr-evasion
-- **Source**: SnailSploit/offensive-checklist/blob/main/edr.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/edr.md
 
 ## Description
 EDR evasion offensive checklist: hook unhooking (user/kernel), direct syscalls, PPID spoofing, process injection variants, AMSI bypass, ETW patching, memory encryption, and behavior-based evasion. Use when planning EDR bypass during red team engagements or researching AV/EDR evasion techniques.
@@ -391,8 +388,8 @@ A novel technique exploiting Windows Error Reporting (WER) to temporarily disabl
 #### Sleep Obfuscation
 
 - ROP-Styles sleep obfuscations
-  - Ekko
-  - FOLIAGE
+  - [Ekko](https://github.com/Cracked5pider/Ekko)
+  - [FOLIAGE](https://github.com/y11en/FOLIAGE)
   - these setup `_CONTEXT` in advance so that `EIP/RIP` points to native API
   - and then schedule APC with `NtContinue` to jump to that requested API
 
@@ -538,14 +535,14 @@ A novel technique exploiting Windows Error Reporting (WER) to temporarily disabl
 
 #### Unhooking Tools
 
-- unhook BOF - module refreshing (less reliable now **due to alternative EDR telemetry sources**)
-- Unhookme - dynamic unhooking
+- [unhook BOF](https://github.com/rsmudge/unhook-bof) - module refreshing (less reliable now **due to alternative EDR telemetry sources**)
+- [Unhookme](https://github.com/mgeeky/UnhookMe) - dynamic unhooking
 
 #### Direct System Calls
 
 - malware circumvents hook in system DLL by directly system calling into kernel
 - you can implement own syscall in assembly and bypass `ntdll.dll` hooks
-- or obtain `SSN`(System Service Number) dynamically and call them(can be done via SysWhispers2)
+- or obtain `SSN`(System Service Number) dynamically and call them(can be done via [SysWhispers2](https://github.com/jthuraisamy/SysWhispers2))
   - Direct syscalls bypass user-mode hooks in `ntdll.dll` but do not inherently bypass kernel-level monitoring (e.g., via kernel callbacks or ETW). EDRs are increasingly monitoring for patterns indicative of direct syscall usage itself (e.g., unusual call stack origins for syscalls).
     > [!CAUTION]
     > having syscall assembly instructions can be flagged, also this only helps the loader to evade the EDR not the malware itself
@@ -558,9 +555,9 @@ A novel technique exploiting Windows Error Reporting (WER) to temporarily disabl
 
 Bypasses user-mode hooks but not kernel monitoring. Requires System Service Dispatch Table (SSDT) index:
 
-- FreshyCalls - sorting system call addresses
-- SysWhispers2 - modernized syscall resolution
-- SysWhispers3 - adds x86/Wow64 support
+- [FreshyCalls](https://github.com/crummie5/FreshyCalls) - sorting system call addresses
+- [SysWhispers2](https://github.com/jthuraisamy/SysWhispers2) - modernized syscall resolution
+- [SysWhispers3](https://github.com/klezVirus/SysWhispers3) - adds x86/Wow64 support
 - [Runtime Function Table](https://www.mdsec.co.uk/2022/04/resolving-system-service-numbers-using-the-exception-directory/) - reliable SSN computation
 
 #### Indirect System Calls
@@ -791,8 +788,8 @@ This technique allows for creating a new process with more direct control, poten
 
 #### Advanced Process Execution Alternatives
 
-- TangledWinExec - alternative process execution techniques
-- rad9800 - indirectly loading DLL through a work item
+- [TangledWinExec](https://github.com/daem0nc0re/TangledWinExec) - alternative process execution techniques
+- [rad9800](https://github.com/rad9800/misc/blob/main/bypasses/WorkItemLoadLibrary.c) - indirectly loading DLL through a work item
 
 #### Acquiring Process Handles
 
@@ -823,7 +820,7 @@ This technique allows for creating a new process with more direct control, poten
   - CallStackMasker
   - Unwinder
   - TitanLdr
-  - uwd - Rust library for call stack spoofing with `#[no_std]` support
+  - [uwd](https://github.com/joaoviictorti/uwd) - Rust library for call stack spoofing with `#[no_std]` support
     - Offers both `Synthetic` (thread-like stack emulation) and `Desync` (JOP gadget-based stack misalignment) methods
     - Provides inline macros for spoofing functions and syscalls
     - Compatible with both MSVC and GNU toolchains on x86_64
@@ -891,7 +888,7 @@ This technique allows for creating a new process with more direct control, poten
   - Alternatively, increment AMSI magic value deeper in code
 - ETW (`ntdll.dll!NtTraceEvent` and `ntdll.NtTraceControl`):
   - Use patchless strategy for evasion
-- Consider tools like SharpBlock
+- Consider tools like [SharpBlock](https://github.com/CCob/SharpBlock)
 
 #### Modern AMSI Bypass Techniques
 
@@ -1415,9 +1412,9 @@ A novel evasion technique that exploits mismatches between EDR data collection a
 #### String Obfuscation
 
 - Use strings obfuscation libraries to make static analysis more difficult:
-  - Golang - Garble
-  - Rust - obfstr
-  - Nim - NimProtect
+  - Golang - [Garble](https://github.com/burrowers/garble)
+  - Rust - [obfstr](https://github.com/CasualX/obfstr)
+  - Nim - [NimProtect](https://github.com/itaymigdal/NimProtect)
 
 #### PE Attribute Cloning & Code Signing for Evasion
 
@@ -1495,7 +1492,7 @@ A novel evasion technique that exploits mismatches between EDR data collection a
 
 #### DripLoader Technique
 
-- Implementation available at xuanxuan0/DripLoader
+- Implementation available at [github.com/xuanxuan0/DripLoader](https://github.com/xuanxuan0/DripLoader)
 - Technique details:
   - Reserve 64KB chunks with `NO_ACCESS` protection
   - Allocate chunks with `Read+Write` permissions in that reserved pool (4KB each)
@@ -1509,7 +1506,7 @@ A novel evasion technique that exploits mismatches between EDR data collection a
 
 - using a less known C&C tool with indirect system calls and the help of `.dll` is recommended
 - you should avoid the built-in `execute assembly` option of C&C tools, use community extensions instead (beacon object file or inline execute assembly)
-- for example Certify and SharpHound
+- for example [Certify](https://github.com/GhostPack/Certify) and [SharpHound](https://github.com/BloodHoundAD/SharpHound)
 - sample EDR bypass
   - user downloads a zip that contains `.lnk` file(modern browsers refuse to download a link file directly)
   - `.lnk` executes `mshta.exe` with the malware location as argument(to bypass AppLocker)
@@ -1577,7 +1574,7 @@ Additional reading:
 
 ### Windows Defender Bypass Tools
 
-Available at hackmosphere/DefenderBypass:
+Available at [github.com/hackmosphere/DefenderBypass](https://github.com/hackmosphere/DefenderBypass):
 
 - **myEncoder3.py** - Transforms binary files to hex and applies XOR encryption
 - **InjectBasic.cpp** - Basic shellcode injector in C++
@@ -1597,7 +1594,7 @@ Available at hackmosphere/DefenderBypass:
 A sophisticated technique that abuses the Windows Security Center (WSC) service to disable Windows Defender by registering a fake antivirus:
 
 - **Concept**: WSC is used by legitimate antiviruses to notify Windows that another AV is present, causing Windows to automatically disable Defender
-- **Implementation**: defendnot directly interacts with the undocumented WSC API to register itself as an antivirus
+- **Implementation**: [defendnot](https://github.com/es3n1n/defendnot) directly interacts with the undocumented WSC API to register itself as an antivirus
 - **Advantages**:
   - Completely disables Windows Defender rather than just evading detection
   - Uses legitimate Windows functionality (WSC service)

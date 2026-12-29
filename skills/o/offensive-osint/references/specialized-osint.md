@@ -17,11 +17,11 @@
 
 ### 29.1 Malware Analysis & Sandboxes
 
-- Static: pefile, FLOSS, capa.
+- Static: [pefile](https://github.com/erocarrera/pefile), [FLOSS](https://github.com/mandiant/flare-floss), [capa](https://github.com/mandiant/capa).
 - Similarity: SSDEEP, TLSH.
 - Sandboxes: [ANY.RUN](https://any.run/), [Hybrid Analysis](https://www.hybrid-analysis.com/), [CAPE](https://capesandbox.com/), [Tria.ge](https://tria.ge/).
 - Intelligence: [Intezer](https://analyze.intezer.com/) (code reuse), [VirusTotal](https://www.virustotal.com/) — **caution: verify the selected product’s sharing and retention mode; never upload private samples without explicit approval**.
-- TLS: JA3, JA4.
+- TLS: [JA3](https://github.com/salesforce/ja3), [JA4](https://github.com/FingerprinTLS/ja4).
 
 ### 29.2 Vulnerability Prioritization Data Sources
 
@@ -36,8 +36,8 @@ Methodology in companion skill §28. Concrete data sources here.
 | **Metasploit module catalog** | `https://www.rapid7.com/db/modules/` (or `msfconsole > search cve:CVE-2024-XXXX`) | Automation availability. |
 | **InTheWild.io** | `https://inthewild.io/` | Community-curated "actively exploited" tracker. |
 | **OpenCVE** | `https://www.opencve.io/` | Timeline + watchlist + alerts. |
-| **Trickest CVE → POC mapping** | `trickest/cve` | Auto-generated CVE → public POC repo links. |
-| **GitHub Security Advisories** | `advisories` | Per-language / per-ecosystem advisories. |
+| **Trickest CVE → POC mapping** | `https://github.com/trickest/cve` | Auto-generated CVE → public POC repo links. |
+| **GitHub Security Advisories** | `https://github.com/advisories` | Per-language / per-ecosystem advisories. |
 | **MITRE CVE List** | `https://cve.mitre.org/cve/` | Official CVE registry. |
 | **VulnDB** | `https://vulndb.cyberriskanalytics.com/` | Paid; commercial enrichment. |
 | **OSV.dev** | `https://osv.dev/` | Open-source vulnerability DB; JSON API. |

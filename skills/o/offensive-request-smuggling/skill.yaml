@@ -1,5 +1,0 @@
-name: offensive-request-smuggling
-description: "request-smuggling security assessment checklist (authorized use only)."
-include_in_prompt: false
-source: SnailSploit/claude-red
-license: MIT

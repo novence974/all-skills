@@ -9,12 +9,9 @@ date_added: "2026-12-14"
 author: LittleChenLiya
 tags: [orchestration, multi-agent, task-planning, verification]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/b23efd46bb62b50d5864b0ea14c47d9c7b0a750d/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/b23efd46bb62b50d5864b0ea14c47d9c7b0a750d/LICENSE-CONTENT"
 license_attribution: "Original guide by LittleChenLiya in PR #3168, integrated in PR #3212. Applies to AAS prose. External services and software have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Parallel Workstream Delegation
 
@@ -102,5 +99,5 @@ This is illustrative output, not a measured benchmark.
 
 ## Sources and related skills
 
-- teamlead (optional durable runner, MIT): LittleChenLiya/teamlead
+- teamlead (optional durable runner, MIT): https://github.com/LittleChenLiya/teamlead
 - Related: task planning and code review skills in this catalog; this skill focuses on the run record and artifact verification rather than prompt wording.

@@ -1,10 +1,7 @@
 ---
 name: offensive-zigbee-thread-matter
-description: "zigbee-thread-matter security assessment checklist (authorized use only)."
+description: "Zigbee, Thread, and Matter mesh-protocol attack methodology — IEEE 802.15.4 sniffing with TI CC2531 / CC2540 / Sonoff Zigbee Dongle E, KillerBee toolkit, Touchlink commissioning abuse with the well-known transport key, replay/injection attacks, Zigbee Cluster Library command abuse for door locks and bulbs, Thread network credential theft, Matter commissioning chain analysis, and 6LoWPAN/IPv6 routing exploitation. Use when targeting smart-home or commercial mesh deployments, Zigbee-based door locks, lighting, or sensor networks."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Zigbee / Thread / Matter Attacks
 
@@ -66,7 +63,7 @@ for the derivation and the separate authentication weaknesses in Touchlink comma
 
 ```bash
 # z3sec — Zigbee 3 commissioning attack toolkit
-git clone IoTsec/Z3sec
+git clone https://github.com/IoTsec/Z3sec
 python z3sec_inter_pan.py --command "factory_reset_request" --device <addr>
 python z3sec_inter_pan.py --command "join_network" --network <PANID>
 ```
@@ -163,9 +160,9 @@ python z3sec_inter_pan.py --command "join_network" --target <addr>
 
 ## Key References
 
-- KillerBee: riverloopsec/killerbee
-- Z3sec: IoTsec/Z3sec
+- KillerBee: github.com/riverloopsec/killerbee
+- Z3sec: github.com/IoTsec/Z3sec
 - "Zigbee Insecurity" research (CON Black Hat talks)
 - Thread spec: threadgroup.org/support
 - Matter / CSA spec: csa-iot.org/all-solutions/matter
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

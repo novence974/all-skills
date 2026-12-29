@@ -9,12 +9,9 @@ date_added: "2026-12-05"
 author: Koushik-Katkam
 tags: [opentype, validation, offline]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ba1f53c01b92748068f2e2a2d2fd2efaef817392/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ba1f53c01b92748068f2e2a2d2fd2efaef817392/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2972. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OpenType fvar Axis and Instance Validation
 
@@ -63,5 +60,5 @@ Read one explicitly selected, stable local evidence file. Use a reviewed capture
 ## Sources and related skills
 
 - [OpenType 1.9.1, fvar](https://learn.microsoft.com/en-us/typography/opentype/spec/fvar)
-- design-how-make-font
-- better-typography
+- [design-how-make-font](https://github.com/sickn33/agentic-awesome-skills/blob/6c7b341823618ce04329bd675b5059e80235691e/skills/design-how-make-font/SKILL.md)
+- [better-typography](https://github.com/sickn33/agentic-awesome-skills/blob/6c7b341823618ce04329bd675b5059e80235691e/skills/better-typography/SKILL.md)

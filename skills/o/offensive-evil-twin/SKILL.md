@@ -1,10 +1,7 @@
 ---
 name: offensive-evil-twin
-description: "evil-twin security assessment checklist (authorized use only)."
+description: "Evil Twin / KARMA / Mana access point methodology — rogue AP construction with hostapd-mana / wifiphisher / airgeddon, KARMA universal probe response, Mana selective probe response, captive portal phishing, deauth-driven client coercion to attacker AP, MAC randomization defeat via PNL leak analysis, post-association MITM (DNS, ARP, transparent proxy), credential capture for portal/web/SMB, and detection-evasion tactics. Use to coerce client devices onto an attacker-controlled AP, intercept their traffic, harvest credentials, or deliver payloads via captive portal."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Evil Twin / KARMA / Mana
 
@@ -215,9 +212,9 @@ mitmproxy --mode transparent --showhost --ssl-insecure
 
 ## Key References
 
-- hostapd-mana: sensepost/hostapd-mana
+- hostapd-mana: github.com/sensepost/hostapd-mana
 - wifiphisher: wifiphisher.org
-- airgeddon: v1s1t0r1sh3r3/airgeddon
+- airgeddon: github.com/v1s1t0r1sh3r3/airgeddon
 - KARMA / Mana original talks (DEF CON, Sensepost research)
 - "Probing into the Past" research on PNL exploitation
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

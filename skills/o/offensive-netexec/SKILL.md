@@ -1,10 +1,16 @@
 ---
 name: offensive-netexec
-description: "Authorized NetExec (nxc) usage reference for assessing Windows network services on systems the user owns or has explicit written permission to test."
+description: >
+  Use this skill whenever the user asks about NetExec (nxc) — a network
+  exploitation and post-exploitation tool for Active Directory environments.
+  Triggers include: any mention of 'nxc', 'netexec', 'crackmapexec' successor
+  questions, AD enumeration, SMB/LDAP/WinRM/MSSQL/SSH/RDP/VNC/WMI/FTP/NFS
+  protocol attacks, password spraying, credential dumping (SAM, NTDS, LSASS,
+  DPAPI), Kerberoasting, ASREPRoasting, lateral movement, BloodHound collection,
+  module usage, or any pentest workflow involving Windows domain environments.
+  This skill covers ALL protocols, ALL modules, and ALL core features of NetExec.
+  Always provide full command examples with correct flags and options.
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # NetExec (nxc) — Reference Skill
 

@@ -1,10 +1,7 @@
 ---
 name: offensive-z-wave
-description: "z-wave security assessment checklist (authorized use only)."
+description: "Z-Wave attack methodology — sniffing with Z-Force / EZ-Wave / RTL-SDR + ZniffMobile, S0 (legacy) network-key derivation flaw and key reuse, S2 (modern) ECDH commissioning analysis, replay/injection on unauthenticated nodes, default-key brute-force on test deployments, and home-automation hub pivots. Use when targeting Z-Wave smart home devices (door locks, sensors, garage controllers) — common in mid-2010s smart home deployments still in production."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Z-Wave Attacks
 
@@ -33,7 +30,7 @@ Z-Wave runs in the 800/900 MHz ISM band (US: 908 MHz, EU: 868 MHz). Older networ
 
 ```bash
 # EZ-Wave (HackRF firmware-based)
-git clone cureHsu/EZ-Wave
+git clone https://github.com/cureHsu/EZ-Wave
 ezwave-sniff -f 908.4MHz -o capture.pcap
 
 # Wireshark with the Z-Wave dissector parses captured frames
@@ -143,7 +140,7 @@ wireshark cap.pcap   # filter zwave
 
 ## Key References
 
-- EZ-Wave: cureHsu/EZ-Wave (HackRF-based)
+- EZ-Wave: github.com/cureHsu/EZ-Wave (HackRF-based)
 - "Z-Force and the Z-Wave Sniffer" — original research
 - Silicon Labs Z-Wave 700-series spec
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

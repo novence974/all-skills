@@ -8,7 +8,7 @@ import re
 import unicodedata
 from urllib.parse import urlsplit
 
-USER_AGENT_BASE = "paper-research/1.0 (+justluan1/paper-research)"
+USER_AGENT_BASE = "paper-research/1.0 (+https://github.com/justluan1/paper-research)"
 DEFAULT_OUT_DIR = "paper-research"
 CACHE_SUBDIR = ".cache"
 

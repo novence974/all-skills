@@ -9,11 +9,8 @@ date_added: "2026-12-07"
 author: azandeporter
 tags: [content-research, social-media, creators, outliers, youtube, bluesky]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2918"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2918"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Outlier Research
 
@@ -129,6 +126,6 @@ any channel with too few posts or too low a median to score.
 
 ## Sources and related skills
 
-- Original work by the author, MIT. Maintained at Distinctfulhq/social-media-skills.
+- Original work by the author, MIT. Maintained at https://github.com/Distinctfulhq/social-media-skills.
 - Collecting guide: [references/collecting.md](references/collecting.md).
 - Related: `apify-content-analytics`, `apify-tiktok-scraper`, `social-content`, `competitor-analysis`.

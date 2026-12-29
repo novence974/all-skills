@@ -10,11 +10,8 @@ date_added: "2026-12-14"
 author: rhinorescuejason-cpu
 tags: [openshorts, docker, ffmpeg, video, youtube-shorts, podcast, clipping, subtitles]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/e28e30500f322e6c51a38f9f13b82f1f34b97699/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/e28e30500f322e6c51a38f9f13b82f1f34b97699/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OpenShorts (MIT) Self-Hosted Long-to-Shorts Clip Pipeline
 
@@ -54,7 +51,7 @@ Unlike per-minute cloud clipping SaaS or raw FFmpeg silence-trimming scripts, Op
    ```
 2. With explicit user confirmation, clone `mutonby/openshorts` into a fresh workspace and initialize `.env` from `.env.example` without committing `.env`:
    ```bash
-   git clone mutonby/openshorts.git
+   git clone https://github.com/mutonby/openshorts.git
    cd openshorts
    cp .env.example .env
    ```
@@ -129,7 +126,7 @@ Illustrative expected result:
 
 ## Sources and related skills
 
-- Upstream MIT repository (pinned revision `e28e30500f322e6c51a38f9f13b82f1f34b97699`): rhinorescuejason-cpu/ai-video-agent-skills
+- Upstream MIT repository (pinned revision `e28e30500f322e6c51a38f9f13b82f1f34b97699`): [rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/e28e30500f322e6c51a38f9f13b82f1f34b97699/skills/openshorts-local-clip-pipeline/SKILL.md)
 - Companion guide & free local 1080x1920 9:16 safe-zone overlay checker: [ShortsCutAI — OpenShorts Local Clip Pipeline](https://shortscutai.com/skills/openshorts-local-clip-pipeline) · [9:16 Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker)
-- Upstream open-source project (MIT): mutonby/openshorts
+- Upstream open-source project (MIT): [mutonby/openshorts](https://github.com/mutonby/openshorts)
 - Related merged skills: `ffmpeg-lufs-voiceover-mastering`, `faster-whisper-karaoke-silence-cutter`, `whisperx-diarized-captions`, `voxcpm-local-voice-design-clone`

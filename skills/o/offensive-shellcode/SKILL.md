@@ -1,10 +1,7 @@
 ---
 name: offensive-shellcode
-description: "shellcode security assessment checklist (authorized use only)."
+description: "Shellcode development reference for offensive security engagements. Use when writing custom x86/x64 shellcode, implementing position-independent code (PIC), building shellcode loaders, evading AV/EDR detection, or converting PE files to shellcode. Covers null byte avoidance, API hashing, encoder/decoder patterns, staged vs stageless payloads, Windows PEB traversal, and cross-platform shellcode techniques."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 ## Shellcode Development Workflow
 
@@ -111,9 +108,9 @@ Most scrutinized step — EDR checks thread start address against image-backed m
 | ThreadlessInject | No new threads created |
 
 **Indirect execution resources:**
-- FlavorTown
-- AlternativeShellcodeExec
-- ThreadlessInject
+- [FlavorTown](https://github.com/Wra7h/FlavorTown)
+- [AlternativeShellcodeExec](https://github.com/aahmad097/AlternativeShellcodeExec)
+- [ThreadlessInject](https://github.com/epi052/ThreadlessInject)
 
 ---
 
@@ -121,17 +118,17 @@ Most scrutinized step — EDR checks thread start address against image-backed m
 
 | Tool | Purpose |
 |------|---------|
-| Donut | EXE/DLL → shellcode |
-| sRDI | DLL → position-independent shellcode |
-| Pe2shc | PE → shellcode |
-| Amber | Reflective PE packer |
+| [Donut](https://github.com/TheWover/donut) | EXE/DLL → shellcode |
+| [sRDI](https://github.com/monoxgas/sRDI) | DLL → position-independent shellcode |
+| [Pe2shc](https://github.com/hasherezade/pe_to_shellcode) | PE → shellcode |
+| [Amber](https://github.com/EgeBalci/amber) | Reflective PE packer |
 
 **Open-source loaders:**
-- ScareCrow
-- NimPackt-v1
-- NullGate — indirect syscalls + junk-write sequencing
-- DripLoader — chunked RW writes + direct syscalls + JMP trampoline
-- ProtectMyTooling — chain multiple protections
+- [ScareCrow](https://github.com/optiv/ScareCrow)
+- [NimPackt-v1](https://github.com/chvancooten/NimPackt-v1)
+- [NullGate](https://github.com/specterops/NullGate) — indirect syscalls + junk-write sequencing
+- [DripLoader](https://github.com/xuanxuan0/DripLoader) — chunked RW writes + direct syscalls + JMP trampoline
+- [ProtectMyTooling](https://github.com/mgeeky/ProtectMyTooling) — chain multiple protections
 - Direct-syscall helpers: SysWhispers3, FreshyCalls (now baseline requirements)
 
 ---
@@ -144,7 +141,7 @@ Most scrutinized step — EDR checks thread start address against image-backed m
 | PE Resources (`RCDATA`) | High | Most scanned by AV |
 | Extra PE section | Medium | Use second-to-last section |
 | Certificate Table | Low | Keeps signed PE signature intact |
-| Internet-hosted | Variable | SharpShooter |
+| Internet-hosted | Variable | [SharpShooter](https://github.com/mdsecactivebreach/SharpShooter) |
 
 **Certificate Table technique** (recommended):
 - Pad Certificate Table with shellcode bytes; update PE headers
@@ -174,7 +171,7 @@ Remote injection is more detectable:
 - EDR call-stack back-tracing (`NtOpenProcess` invocation source)
 - More scrutinized steps: OpenProcess → Allocate → Write → Execute
 
-**Defender bypass tools** (DefenderBypass):
+**Defender bypass tools** ([DefenderBypass](https://github.com/hackmosphere/DefenderBypass)):
 - `myEncoder3.py` — XOR-encrypt binary shellcode
 - `InjectBasic.cpp` — basic C++ injector
 - `InjectCryptXOR.cpp` — XOR decrypt + inject
@@ -205,7 +202,7 @@ Remote injection is more detectable:
 
 ## DripLoader Technique
 
-xuanxuan0/DripLoader:
+[github.com/xuanxuan0/DripLoader](https://github.com/xuanxuan0/DripLoader):
 
 1. Reserve 64KB chunks with `NO_ACCESS`
 2. Allocate 4KB `RW` chunks within that pool

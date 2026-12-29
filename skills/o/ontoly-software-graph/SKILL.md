@@ -11,11 +11,8 @@ author: 0xsarwagya
 tags: [software-graph, codebase-analysis, mcp, typescript, architecture, impact-analysis]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: MIT
-license_source: "0xsarwagya/ontoly/blob/main/LICENSE"
+license_source: "https://github.com/0xsarwagya/ontoly/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Ontoly Software Graph
 

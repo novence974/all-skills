@@ -1,17 +1,14 @@
 ---
 name: offensive-fast-checking
-description: "fast-checking security assessment checklist (authorized use only)."
+description: "Speed-optimized offensive checklist for rapid assessment: quick-win vulnerability patterns, fast recon shortcuts, automated scanner configurations, and triage shortcuts. Use for time-boxed assessments, CTF-speed engagements, or initial rapid surface mapping."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # SKILL: Fast Testing Checklist
 
 ## Metadata
 - **Skill Name**: fast-checking
 - **Folder**: offensive-fast-checking
-- **Source**: SnailSploit/offensive-checklist/blob/main/fast-checking.md
+- **Source**: https://github.com/SnailSploit/offensive-checklist/blob/main/fast-checking.md
 
 ## Description
 Speed-optimized offensive checklist for rapid assessment: quick-win vulnerability patterns, fast recon shortcuts, automated scanner configurations, and triage shortcuts. Use for time-boxed assessments, CTF-speed engagements, or initial rapid surface mapping.
@@ -491,8 +488,3 @@ A combination of my own methodology and the Web Application Hacker's Handbook Ta
   - XSS: Obfuscation, different tags/events, encoding.
 - [ ] HTTP/2/3 behavior differences, domain fronting checks, SNI/Host mismatch.
 
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `resources/functions` — runtime or user-project path, created during use.

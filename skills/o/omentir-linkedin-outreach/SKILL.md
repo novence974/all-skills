@@ -3,7 +3,7 @@ name: omentir-linkedin-outreach
 description: "Run LinkedIn prospecting and outreach through the Omentir MCP server: find people, score fit, draft messages, and check campaigns. Never signs into LinkedIn."
 category: marketing
 risk: critical
-source: vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach
+source: https://github.com/vanshyadav1408/Omentir/tree/main/plugins/omentir/skills/linkedin-outreach
 source_repo: vanshyadav1408/Omentir
 source_type: official
 date_added: "2026-09-28"
@@ -11,17 +11,14 @@ author: vanshyadav1408
 tags: [linkedin, sales, outreach, lead-generation, prospecting, mcp]
 tools: [claude, cursor, codex]
 license: MIT
-license_source: vanshyadav1408/Omentir/blob/main/LICENSE
+license_source: https://github.com/vanshyadav1408/Omentir/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # LinkedIn outreach through Omentir
 
 Omentir already holds the user's LinkedIn connection and daily send limits. Talk to that workspace over MCP. Do not open LinkedIn in the Bot browser. Do not ask the user to take over for a LinkedIn password, passkey, two-factor code, or CAPTCHA.
 
-> Imported from the official Omentir `linkedin-outreach` skill (source, MIT). The opening paragraph and the First calls, Finding people, Sending, and Grok Bot sections are the upstream text, unchanged. Overview, When to Use This Skill, Prerequisites, Examples, and Limitations were added for this catalog.
+> Imported from the official Omentir `linkedin-outreach` skill ([source](https://github.com/vanshyadav1408/Omentir/blob/main/plugins/omentir/skills/linkedin-outreach/SKILL.md), MIT). The opening paragraph and the First calls, Finding people, Sending, and Grok Bot sections are the upstream text, unchanged. Overview, When to Use This Skill, Prerequisites, Examples, and Limitations were added for this catalog.
 
 ## Overview
 

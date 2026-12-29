@@ -43,11 +43,11 @@ ident = sts.get_caller_identity()
 ### 23.3 GitHub PAT
 
 ```
-GET user
+GET https://api.github.com/user
 Header: Authorization: token <ghp_*>
 ```
 - `200` → live; response contains `login`, `id`, `name`, `email` (if public).
-- `X-OAuth-Scopes` applies to classic/OAuth scopes, not a complete fine-grained-token permission report. Effective access also depends on resource selection, user permissions and organization policy. Consult GitHub’s token permissions.
+- `X-OAuth-Scopes` applies to classic/OAuth scopes, not a complete fine-grained-token permission report. Effective access also depends on resource selection, user permissions and organization policy. Consult [GitHub’s token permissions](https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens).
 - `401` → request rejected; inspect provider error, credential type, expiry and endpoint compatibility before concluding revoked/invalid.
 - Detectability: low.
 
@@ -193,23 +193,23 @@ TOKEN="ghp_..."
 H="Authorization: token $TOKEN"
 
 # Scopes already captured from X-OAuth-Scopes header
-curl -sS -m 10 -I -H "$H" user | grep -i 'X-OAuth-Scopes'
+curl -sS -m 10 -I -H "$H" https://api.github.com/user | grep -i 'X-OAuth-Scopes'
 
 # All repos accessible (own + collaborator + org member)
-curl -sS -m 10 -H "$H" "user/repos?affiliation=owner,collaborator,organization_member&per_page=100"
+curl -sS -m 10 -H "$H" "https://api.github.com/user/repos?affiliation=owner,collaborator,organization_member&per_page=100"
 
 # Org memberships
-curl -sS -m 10 -H "$H" "user/orgs"
+curl -sS -m 10 -H "$H" "https://api.github.com/user/orgs"
 
 # Per-org: members, repos, secrets (secrets endpoint is metadata-only — names not values)
 ORG="<orgname>"
-curl -sS -m 10 -H "$H" "orgs/$ORG/members"
-curl -sS -m 10 -H "$H" "orgs/$ORG/repos?per_page=100"
-curl -sS -m 10 -H "$H" "orgs/$ORG/actions/secrets"   # requires admin:org
+curl -sS -m 10 -H "$H" "https://api.github.com/orgs/$ORG/members"
+curl -sS -m 10 -H "$H" "https://api.github.com/orgs/$ORG/repos?per_page=100"
+curl -sS -m 10 -H "$H" "https://api.github.com/orgs/$ORG/actions/secrets"   # requires admin:org
 
 # Per-repo workflow secrets (metadata)
 REPO="<orgname/reponame>"
-curl -sS -m 10 -H "$H" "repos/$REPO/actions/secrets"
+curl -sS -m 10 -H "$H" "https://api.github.com/repos/$REPO/actions/secrets"
 ```
 
 **Slack token — workspace enum:**

@@ -3,18 +3,15 @@ name: og-social-card-audit
 description: "Audit a web repository's OpenGraph/Twitter social preview cards, favicon/PWA icon matrix (180x180, 192x192, 512x512), relative og:image bugs, and oversized (>500 KB) LCP images offline before launch."
 category: development
 risk: safe
-source: RaphaelAI-OpenLab/raphael-agent-skills
+source: https://github.com/RaphaelAI-OpenLab/raphael-agent-skills
 source_repo: RaphaelAI-OpenLab/raphael-agent-skills
 source_type: official
 license: MIT
-license_source: RaphaelAI-OpenLab/raphael-agent-skills/blob/118591825da62546d8f594c4aa488b6ce98355e7/LICENSE
+license_source: https://github.com/RaphaelAI-OpenLab/raphael-agent-skills/blob/118591825da62546d8f594c4aa488b6ce98355e7/LICENSE
 date_added: "2026-12-16"
 author: liuxiaopai-ai
 tags: [opengraph, social-cards, favicon, lcp, web-performance, visual-assets, qa]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OpenGraph, Icon Matrix & Visual Asset Audit
 
@@ -100,9 +97,3 @@ export const metadata: Metadata = {
 - **Static local audit only**: Does not fetch live production URLs, simulate social-bot TLS/CDN blocks, or verify server-side dynamic OG image routes (`@vercel/og` / Satori) at runtime.
 - **No automatic destructive edits**: Reports findings first and never overwrites, re-encodes, or deletes user image assets without explicit confirmation.
 - **No credential or network access**: Inspects only static source/metadata files and public visual assets; never reads `.env` files, executes target project code, or sends files over the network.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/audit-visual-assets.js` — executable script not bundled in this catalog entry.

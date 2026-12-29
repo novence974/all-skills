@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [onnx, onnxruntime, opset, compatibility, ml-inference, verification]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/0a61fdbd4b1aca2fa495e67ca9acdb8a4f649426/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0a61fdbd4b1aca2fa495e67ca9acdb8a4f649426/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2689. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ONNX Opset Compatibility Audit
 
@@ -83,4 +80,4 @@ Expected result: Compatible fixture (ir_version=10, ai.onnx opset=21) passes all
 
 - [ONNX Runtime Compatibility Reference](https://onnxruntime.ai/docs/reference/compatibility.html)
 - [ONNX IR & Opset Versioning Docs](https://onnx.ai/onnx/repo-docs/Versioning.html)
-- Related skills: model-serving-kubernetes, transformers-js, ml-engineer.
+- Related skills: [model-serving-kubernetes](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/model-serving-kubernetes/SKILL.md), [transformers-js](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/transformers-js/SKILL.md), [ml-engineer](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/ml-engineer/SKILL.md).

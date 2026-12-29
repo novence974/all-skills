@@ -2,15 +2,12 @@
 name: oss-hunter
 description: "Automatically hunt for high-impact OSS contribution opportunities in trending repositories."
 risk: safe
-source: "jackjin1997/ClawForge"
+source: "https://github.com/jackjin1997/ClawForge"
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/1a60d58ba00ce1d6829d17b68c014f53c03ee361/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1a60d58ba00ce1d6829d17b68c014f53c03ee361/LICENSE"
 license_attribution: "Guide submitted by jackjin1997 in PR #61. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OSS Hunter 🎯
 
@@ -75,6 +72,6 @@ Generate a structured report for the human:
 
 ## Contributing to the Matrix
 
-Build a better hunter by adding new heuristics to Phase 3. Submit your improvements to the ClawForge.
+Build a better hunter by adding new heuristics to Phase 3. Submit your improvements to the [ClawForge](https://github.com/jackjin1997/ClawForge).
 
 *Powered by OpenClaw & ClawForge.*

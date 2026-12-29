@@ -1,10 +1,7 @@
 ---
 name: offensive-wpa2-psk
-description: "wpa2-psk security assessment checklist (authorized use only)."
+description: "WPA/WPA2-PSK attack methodology — four-way handshake capture via targeted deauthentication, PMKID attacks (no client required), hcxdumptool / hcxpcapngtool conversion to hashcat hc22000 format, GPU-accelerated cracking with dictionary, mask, and rule-based attacks, vendor default-PSK generators (UPC, Sky, BT, etc.), 802.11r FT key cracking, opportunistic key cache analysis, and signal-level optimization. Use when the in-scope network is WPA/WPA2 Personal — the most common consumer/SMB encryption mode."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # WPA/WPA2-PSK Attacks
 
@@ -173,7 +170,7 @@ hashcat -m 22000 hash.hc22000 -a 3 ?d?d?d?d?d?d?d?d?d?d
 ## Key References
 
 - hashcat docs (mode 22000): hashcat.net/wiki/doku.php?id=cracking_wpawpa2
-- hcxtools: ZerBea/hcxtools
+- hcxtools: github.com/ZerBea/hcxtools
 - ZerBea PMKID research (original 2018 disclosure)
 - 802.11i-2004 (WPA2 spec)
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

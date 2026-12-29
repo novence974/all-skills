@@ -1,10 +1,7 @@
 ---
 name: offensive-network-attacks
-description: "network-attacks security assessment checklist (authorized use only)."
+description: "Dense description covering ARP spoofing, LLMNR/NBT-NS/mDNS poisoning, DNS poisoning, MITM attacks, VLAN hopping, DHCP attacks, 802.1X/NAC bypass, IPv6 attacks. Tools: Bettercap, Responder, mitm6, Ettercap, Wireshark. MITRE T1557, T1040. Use when conducting internal network assessments or testing Layer 2/3 attack surface."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Network Attacks (Layer 2/3) -- Offensive Methodology
 
@@ -479,16 +476,16 @@ MITRE ATT&CK references:
 ## Key References
 
 - Bettercap documentation: https://www.bettercap.org/modules/
-- Responder: lgandx/Responder
-- mitm6: dirkjanm/mitm6
-- Impacket (ntlmrelayx): fortra/impacket
+- Responder: https://github.com/lgandx/Responder
+- mitm6: https://github.com/dirkjanm/mitm6
+- Impacket (ntlmrelayx): https://github.com/fortra/impacket
 - Ettercap: https://www.ettercap-project.org/
-- Yersinia: tomac/yersinia
-- THC-IPV6: vanhauser-thc/thc-ipv6
-- Inveigh: Kevin-Robertson/Inveigh
+- Yersinia: https://github.com/tomac/yersinia
+- THC-IPV6: https://github.com/vanhauser-thc/thc-ipv6
+- Inveigh: https://github.com/Kevin-Robertson/Inveigh
 - Scapy: https://scapy.readthedocs.io/
-- PCredz: lgandx/PCredz
-- Singularity (DNS rebinding): nccgroup/singularity
+- PCredz: https://github.com/lgandx/PCredz
+- Singularity (DNS rebinding): https://github.com/nccgroup/singularity
 - The Hacker Recipes -- NTLM relay: https://www.thehacker.recipes/ad/movement/ntlm/relay
 - MITRE ATT&CK T1557: https://attack.mitre.org/techniques/T1557/
 - MITRE ATT&CK T1040: https://attack.mitre.org/techniques/T1040/

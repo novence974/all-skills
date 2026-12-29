@@ -1,10 +1,7 @@
 ---
 name: offensive-krack-fragattacks
-description: "krack-fragattacks security assessment checklist (authorized use only)."
+description: "KRACK (CVE-2017-13077..082) and FragAttacks (CVE-2020-24586..588 + 26139-26147) — key reinstallation, fragmentation, and aggregation attacks against WPA2 supplicants. Covers Vanhoef's test scripts, viability against modern patched stacks (mostly mitigated post-2021), residual unpatched embedded devices and IoT vendors, and the practical limitations of these attacks in modern engagements. Use when assessing legacy supplicants, embedded clients, or vendors with poor patch cadence."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # KRACK & FragAttacks
 
@@ -31,7 +28,7 @@ The 4-way handshake's M3 retransmission causes the supplicant to reinstall the s
 
 ```bash
 # Vanhoef's official test scripts
-git clone vanhoefm/krackattacks-scripts
+git clone https://github.com/vanhoefm/krackattacks-scripts
 cd krackattacks-scripts/krackattack
 sudo ./krack-test-client.py --interface wlan0
 # Tests the supplicant on a connected client
@@ -53,7 +50,7 @@ Not a PSK recovery — you don't get the wireless password from KRACK.
 FragAttacks abuse 802.11 fragmentation and aggregation to inject frames that mix encrypted and plaintext fragments, or to splice attacker-controlled fragments into legitimate frames.
 
 ```bash
-git clone vanhoefm/fragattacks
+git clone https://github.com/vanhoefm/fragattacks
 cd fragattacks
 sudo ./test-fragattacks.py wlan0 --interface wlan0
 # Suite of ~12 tests covering each variant
@@ -114,4 +111,4 @@ For each vulnerable CVE:
 - FragAttacks: fragattacks.com (Vanhoef)
 - Original papers: USENIX Security 2017 (KRACK), USENIX Security 2021 (FragAttacks)
 - CISA advisories tracking embedded vendor patches
-- Source: SnailSploit/offensive-checklist/blob/main/wireless.md
+- Source: https://github.com/SnailSploit/offensive-checklist/blob/main/wireless.md

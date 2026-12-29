@@ -1,5 +1,0 @@
-name: offensive-dependency-confusion
-description: "dependency-confusion security assessment checklist (authorized use only)."
-include_in_prompt: false
-source: SnailSploit/claude-red
-license: MIT

@@ -1,10 +1,7 @@
 ---
 name: offensive-cicd-pipeline
-description: "cicd-pipeline security assessment checklist (authorized use only)."
+description: "Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodies, workflow_run event abuse, GITHUB_TOKEN over-scoping, composite action supply chain compromise), Jenkins attack paths (Groovy sandbox escapes, script console remote code execution, Java remoting deserialization, credential store dumping, shared library injection), GitLab CI exploitation (YAML anchor injection, runner registration token abuse, CI variable extraction, protected branch bypass via merge request pipelines), and Azure DevOps pipeline agent compromise with service connection theft. Includes artifact poisoning techniques across all platforms, tooling guidance for gato and jenkins-attack-framework, and maps to MITRE ATT&CK T1195.002 (Supply Chain Compromise: Compromise Software Supply Chain). Covers enumeration of pipeline configurations, privilege escalation from contributor to code execution, lateral movement through pipeline trust boundaries, and persistence via modified workflow definitions. Each technique section provides working exploitation code, detection indicators, and defensive countermeasures."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive CI/CD Pipeline Exploitation
 
@@ -102,11 +99,11 @@ Enumerate GITHUB_TOKEN permissions to understand your execution scope:
 # Inside a compromised workflow step, dump token permissions
 curl -sS -H "Authorization: token $GITHUB_TOKEN" \
   -H "Accept: application/vnd.github+json" \
-  repos/$GITHUB_REPOSITORY | jq '.permissions'
+  https://api.github.com/repos/$GITHUB_REPOSITORY | jq '.permissions'
 
 # Check if the token can push to the repository
 curl -sS -H "Authorization: token $GITHUB_TOKEN" \
-  repos/$GITHUB_REPOSITORY/git/refs/heads/main
+  https://api.github.com/repos/$GITHUB_REPOSITORY/git/refs/heads/main
 ```
 
 Composite action supply chain attacks target reusable actions referenced without SHA pinning:
@@ -511,12 +508,12 @@ Key defensive controls:
 ## Key References
 
 - OWASP Top 10 CI/CD Security Risks: https://owasp.org/www-project-top-10-ci-cd-security-risks/
-- Cider Security (now Palo Alto) CI/CD Goat: cider-security-research/cicd-goat
-- gato - GitHub Actions enumeration and attack tool: praetorian-inc/gato
-- jenkins-attack-framework: Accenture/jenkins-attack-framework
+- Cider Security (now Palo Alto) CI/CD Goat: https://github.com/cider-security-research/cicd-goat
+- gato - GitHub Actions enumeration and attack tool: https://github.com/praetorian-inc/gato
+- jenkins-attack-framework: https://github.com/Accenture/jenkins-attack-framework
 - Abusing GitHub Actions (Synacktiv): https://www.synacktiv.com/en/publications
 - MITRE ATT&CK T1195.002: https://attack.mitre.org/techniques/T1195/002/
-- GitHub Actions Security Hardening: en/actions/security-guides/security-hardening-for-github-actions
+- GitHub Actions Security Hardening: https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions
 - Attacking and Defending CI/CD Pipelines (NCC Group): https://research.nccgroup.com
 - GitLab CI/CD Security: https://docs.gitlab.com/ee/ci/security/
 - Azure DevOps Pipeline Security: https://learn.microsoft.com/en-us/azure/devops/pipelines/security/

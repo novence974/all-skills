@@ -1,10 +1,7 @@
 ---
 name: offensive-dependency-confusion
-description: "dependency-confusion security assessment checklist (authorized use only)."
+description: "Deep-dive offensive methodology for dependency confusion and namespace attacks across all major package ecosystems. Covers npm scope confusion exploiting the gap between public and private scoped packages and .npmrc misconfigurations where registry mappings fail to pin internal scopes exclusively. Addresses PyPI namespace attacks through --extra-index-url resolution ordering, NuGet feed priority exploitation when multiple package sources are configured without clear directives, Maven and Gradle repository ordering where artifact resolution traverses repositories sequentially, Go module proxy abuse through GOPROXY misconfiguration, Ruby gems namespace squatting, and Docker image tag confusion with unqualified image references. Provides complete proof-of-concept methodology using safe callbacks including DNS canary via interactsh or Burp Collaborator and HTTP beacon with no destructive payload. Covers reconnaissance techniques for discovering internal package names through GitHub repository analysis, error message harvesting, JavaScript source map extraction, lock file parsing, job postings mentioning internal tools, and package manifest inspection. Directly references and builds upon Alex Birsan's seminal 2021 dependency confusion research. Each ecosystem section includes registry-specific exploitation mechanics, configuration vulnerabilities, and defensive countermeasures for engagement reporting."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive Dependency Confusion and Namespace Attacks
 
@@ -427,7 +424,7 @@ curl -s "https://proxy.golang.org/corp.example.com/internal-lib/@v/list"
 ```bash
 # Recon: extract Go module dependencies
 cat go.sum | awk '{print $1}' | sort -u | \
-  grep -v '\|golang.org\|google.golang.org' > go_internal_modules.txt
+  grep -v 'github.com\|golang.org\|google.golang.org' > go_internal_modules.txt
 ```
 
 ```go
@@ -504,7 +501,7 @@ uses safe callbacks only.
 
 ```bash
 # interactsh (preferred -- free, reliable OOB detection)
-go install projectdiscovery/interactsh/cmd/interactsh-client@latest
+go install github.com/projectdiscovery/interactsh/cmd/interactsh-client@latest
 interactsh-client -v
 # Burp Collaborator -- generate payload from Burp Pro, monitor Collaborator tab
 # Self-hosted -- run a logging DNS server on your own NS-delegated domain
@@ -594,12 +591,12 @@ the engagement window closes.
 ## Key References
 
 - Alex Birsan, "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies" (2021): https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610
-- confused -- dependency confusion scanner: visma-prodsec/confused
+- confused -- dependency confusion scanner: https://github.com/visma-prodsec/confused
 - npm documentation on scopes and registry configuration: https://docs.npmjs.com/cli/v9/using-npm/scope
 - pip documentation on --index-url vs --extra-index-url: https://pip.pypa.io/en/stable/cli/pip_install/
 - NuGet Package Source Mapping: https://learn.microsoft.com/en-us/nuget/consume-packages/package-source-mapping
 - SLSA Framework (Supply-chain Levels for Software Artifacts): https://slsa.dev/
-- interactsh -- OOB interaction gathering: projectdiscovery/interactsh
+- interactsh -- OOB interaction gathering: https://github.com/projectdiscovery/interactsh
 - "Backstabber's Knife Collection: A Review of Open Source Software Supply Chain Attacks" (2020)
 - MITRE ATT&CK T1195.001 -- Supply Chain Compromise: Compromise Software Dependencies and Development Tools
-- GitHub Advisory Database: advisories
+- GitHub Advisory Database: https://github.com/advisories

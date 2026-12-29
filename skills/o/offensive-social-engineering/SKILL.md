@@ -1,10 +1,7 @@
 ---
 name: offensive-social-engineering
-description: "social-engineering security assessment checklist (authorized use only)."
+description: "Social engineering attack techniques beyond email phishing for authorized red team and physical penetration testing engagements. Covers pretexting methodology (persona creation, authority and urgency psychological triggers, rapport building), vishing (voice phishing via caller ID spoofing, IVR system exploitation, VoIP infrastructure setup with Twilio/Asterisk), smishing (SMS-based phishing, carrier gateway abuse, short code impersonation), physical social engineering (tailgating and piggybacking, RFID badge cloning with Proxmark3, lock picking and bypass, dumpster diving for sensitive documents), USB drop attacks (Rubber Ducky keystroke injection, Bash Bunny multi-vector payloads, O.MG cable covert implants, BadUSB firmware attacks), watering hole attack planning and execution, and OSINT-driven targeting (LinkedIn harvesting, organizational chart reconstruction, employee pattern analysis). Integrates with the Social Engineering Toolkit for attack automation, Proxmark3 for RFID/NFC cloning, USB Rubber Ducky and Bash Bunny for physical payload delivery, and BeEF for browser exploitation. Maps to MITRE ATT&CK T1598 (Phishing for Information), T1566 (Phishing), T1091 (Replication Through Removable Media), and T1189 (Drive-by Compromise). All techniques require explicit written authorization and defined rules of engagement."
 ---
-
-> **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).
-
 
 # Offensive Social Engineering
 
@@ -568,12 +565,12 @@ POST-ENGAGEMENT
 - MITRE ATT&CK T1566 -- Phishing
 - MITRE ATT&CK T1091 -- Replication Through Removable Media
 - MITRE ATT&CK T1189 -- Drive-by Compromise
-- Social Engineering Toolkit (SET) -- trustedsec/social-engineer-toolkit
-- Proxmark3 -- RfidResearchGroup/proxmark3
+- Social Engineering Toolkit (SET) -- https://github.com/trustedsec/social-engineer-toolkit
+- Proxmark3 -- https://github.com/RfidResearchGroup/proxmark3
 - Hak5 USB Rubber Ducky -- https://docs.hak5.org/hak5-usb-rubber-ducky
 - Hak5 Bash Bunny -- https://docs.hak5.org/bash-bunny
 - O.MG Cable -- https://o.mg.lol
 - BeEF Framework -- https://beefproject.com
-- linkedin2username -- initstring/linkedin2username
-- CrossLinked -- m8sec/CrossLinked
+- linkedin2username -- https://github.com/initstring/linkedin2username
+- CrossLinked -- https://github.com/m8sec/CrossLinked
 - Christopher Hadnagy, "Social Engineering: The Science of Human Hacking"
