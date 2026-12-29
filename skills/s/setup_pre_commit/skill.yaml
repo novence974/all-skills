@@ -1,0 +1,5 @@
+name: "setup_pre_commit"
+title: "Pre-Commit Hooks & Lint Guardrails"
+description: "Configure Lefthook, Husky, ESLint, Prettier, and git hook scripts to enforce code hygiene on commit. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

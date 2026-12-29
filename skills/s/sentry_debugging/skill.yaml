@@ -1,0 +1,5 @@
+name: "sentry_debugging"
+title: "Sentry Debugging"
+description: "Debug errors, performance issues and traces with Sentry evidence. Use when this specific workflow fits the requested task."
+category: "Observability"
+include_in_prompt: false

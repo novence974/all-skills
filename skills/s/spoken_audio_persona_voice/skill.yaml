@@ -1,0 +1,11 @@
+name: "spoken_audio_persona_voice"
+title: "Spoken Audio Persona Voice and Length"
+description: "Match a voice note to the established persona, stated voice preferences and stated length instead of using the default voice and a short note blindly, when sending spoken audio as Muse."
+category: "Communication"
+include_in_prompt: false
+amends:
+  skill: spoken_audio
+  reviewed_revision: 5b4ddc8ad474ab9ad8d3c234f78500376e9b997de28d984b167a730944926806
+skill_improvement:
+  managed: true
+  status: active

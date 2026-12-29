@@ -1,0 +1,5 @@
+name: "solutions_architect"
+title: "Solutions Architect"
+description: "Solutions architecture for technical pre-sales, with scripts that score an architecture, size infrastructure and assess migration complexity from CSV or JSON Use when this method fits the requested task."
+category: "sales-success"
+include_in_prompt: false

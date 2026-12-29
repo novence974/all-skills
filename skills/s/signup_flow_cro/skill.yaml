@@ -1,0 +1,5 @@
+name: "signup_flow_cro"
+title: "Signup Flow Cro"
+description: "Audit and improve signup and registration flows: SSO strategy, field reduction, multi-step design, credit-card-required decision, post-submit and mobile patterns Use when this method fits the requested task."
+category: "business-growth"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "source_driven_development"
+title: "Source-Driven Architecture"
+description: "Anchor implementation strictly in authoritative source code, official docs, and primary specifications. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

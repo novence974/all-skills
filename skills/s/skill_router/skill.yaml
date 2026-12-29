@@ -1,0 +1,5 @@
+name: "skill_router"
+title: "Skill Router"
+description: "Matches a free-text intent against the skills catalog and recommends the best-fit skill(s) Use when this method fits the requested task."
+category: "workflow"
+include_in_prompt: false

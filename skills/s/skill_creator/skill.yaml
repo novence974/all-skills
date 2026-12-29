@@ -1,0 +1,5 @@
+name: "skill_creator"
+title: "AI Skill Creator & Architect"
+description: "Author, structure, and test new AI agent skills following official Anthropic and standard specifications. Use when this method fits the requested task."
+category: "Learning and customization"
+include_in_prompt: false

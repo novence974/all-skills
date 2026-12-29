@@ -1,0 +1,5 @@
+name: "shipping_and_launch"
+title: "Shipping & Production Launch Protocol"
+description: "End-to-end launch checklist: DNS verification, health check endpoints, rollout strategies, and rollback plans. Use when this method fits the requested task."
+category: "Privacy"
+include_in_prompt: false

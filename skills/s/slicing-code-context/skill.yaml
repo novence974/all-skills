@@ -1,0 +1,5 @@
+name: "slicing-code-context"
+title: "Slicing Code Context"
+description: "Slice minimal relevant code context for reviewing a function or finding."
+category: "Development"
+include_in_prompt: false

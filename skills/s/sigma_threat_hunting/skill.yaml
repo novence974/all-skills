@@ -1,0 +1,5 @@
+name: "sigma_threat_hunting"
+title: "Sigma Threat Hunting"
+description: "Hunt threats using Sigma detection rules over security logs. Use when this specific workflow fits the requested task."
+category: "Security"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "shabbat_times"
+title: "Shabbat and Hebrew Calendar Times"
+description: "Get Shabbat times, Jewish holidays, Hebrew dates and Zmanim via the Hebcal API for a location/date. Use for Hebrew-calendar features."
+category: "Data"
+include_in_prompt: false

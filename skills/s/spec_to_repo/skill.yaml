@@ -1,0 +1,5 @@
+name: "spec_to_repo"
+title: "Spec To Repo"
+description: "Translate product specs (PRDs, user stories) into a ship-ready repo plan: ticket decomposition, branch strategy, and PR sequencing, with scripts that check ticket sizes, tracer-bullet blocking links, PR plans and branch names Use when this method fits the requested task."
+category: "product-team"
+include_in_prompt: false

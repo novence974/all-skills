@@ -1,0 +1,5 @@
+name: "snowflake_development"
+title: "Snowflake Development"
+description: "Review Snowflake SQL for pruning and join problems, size warehouses and cut credit spend Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false
