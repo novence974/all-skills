@@ -1,0 +1,5 @@
+name: "fda_consultant_specialist"
+title: "Fda Consultant Specialist"
+description: "FDA regulatory consultant for medical device companies: 510(k)/PMA/De Novo pathway choice, QSR/QMSR (21 CFR 820) documentation gaps, HIPAA safeguards and device cybersecurity Use when this method fits the requested task."
+category: "ra-qm-team"
+include_in_prompt: false

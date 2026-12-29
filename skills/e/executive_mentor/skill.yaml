@@ -1,0 +1,5 @@
+name: "executive_mentor"
+title: "Executive Mentor"
+description: "Adversarial thinking partner that stress-tests plans, prepares board meetings, and surfaces blind spots Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

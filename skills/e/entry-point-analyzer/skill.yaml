@@ -1,0 +1,5 @@
+name: "entry-point-analyzer"
+title: "Contract Entry-Point Analysis"
+description: "Identify state-changing entry points in smart contracts to scope a security audit."
+category: "Security"
+include_in_prompt: false

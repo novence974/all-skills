@@ -1,0 +1,5 @@
+name: "figma_plugin_api"
+title: "Figma Plugin API Operations"
+description: "Run Figma Plugin API scripts for canvas writes, inspections and bulk design operations. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

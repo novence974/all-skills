@@ -1,0 +1,5 @@
+name: "eval_harness"
+title: "AI Evaluation & Benchmarking Harness"
+description: "Systematic testing framework to evaluate LLM prompt performance, accuracy, drift, and latency. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

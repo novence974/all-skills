@@ -1,0 +1,5 @@
+name: "fastapi_patterns"
+title: "FastAPI Production Patterns"
+description: "Best practices for scalable Python APIs using FastAPI, Pydantic v2, dependency injection, and async routers. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

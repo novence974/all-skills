@@ -1,0 +1,5 @@
+name: "evident_charts_critique"
+title: "Evident Charts Critique"
+description: "Make and critique charts and check rendered images for errors. Use when this specific workflow fits the requested task."
+category: "Data"
+include_in_prompt: false

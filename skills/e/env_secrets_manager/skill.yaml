@@ -1,0 +1,5 @@
+name: "env_secrets_manager"
+title: "Env Secrets Manager"
+description: "Scans source for hardcoded secrets, validates .env files against .env.example, and checks key drift between staging and production, with rotation playbooks for Vault, AWS SSM, 1Password and Doppler Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

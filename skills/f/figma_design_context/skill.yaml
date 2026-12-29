@@ -1,0 +1,5 @@
+name: "figma_design_context"
+title: "Figma Design Context"
+description: "Fetch Figma design context through MCP to ground UI implementation in real frames, tokens and components. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

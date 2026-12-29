@@ -1,0 +1,5 @@
+name: "feature_flag_strategy"
+title: "Feature Flag Strategy"
+description: "Plan a flag-gated rollout: classify the flag, pick a rollout shape, set kill-switch thresholds and retire the flag Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

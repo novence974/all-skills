@@ -1,0 +1,5 @@
+name: "epub_converter"
+title: "EPUB Converter"
+description: "Convert Markdown documents and chat summaries into professional EPUB ebooks with metadata, chapters and validation. Use when this specific workflow fits the requested task."
+category: "Documents"
+include_in_prompt: false

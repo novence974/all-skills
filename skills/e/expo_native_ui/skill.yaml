@@ -1,0 +1,5 @@
+name: "expo_native_ui"
+title: "Expo Native UI"
+description: "Build Expo apps with Expo Router, styling, components and animations. Use when this specific workflow fits the requested task."
+category: "Mobile"
+include_in_prompt: false

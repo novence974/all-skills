@@ -1,0 +1,5 @@
+name: "figma_generate_library"
+title: "Figma Design System Library"
+description: "Build or update a Figma design-system library from an existing codebase. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false
