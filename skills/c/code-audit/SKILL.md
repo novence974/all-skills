@@ -2,16 +2,13 @@
 name: code-audit
 description: "Authorized source-code security review and SAST workflows: Semgrep and CodeQL pattern hunting, dangerous API identification, and fix verification."
 risk: safe
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Source Code Security Audit
 ## When to Use
 
@@ -92,4 +89,4 @@ Finding：位置 + 数据流 + PoC + 修复建议
 - Static analysis produces false positives; manual triage is required.
 - Coverage depends on language support of the chosen SAST engine.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).

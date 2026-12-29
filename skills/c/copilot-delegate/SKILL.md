@@ -5,21 +5,18 @@ description: Delegate coding tasks to the GitHub Copilot CLI (`copilot`) only wh
   responsibility.
 risk: critical
 category: agent-orchestration
-source: amElnagdy/delegate-skills
+source: https://github.com/amElnagdy/delegate-skills
 source_repo: amElnagdy/delegate-skills
 source_type: community
 date_added: '2026-08-26'
 license: MIT
-license_source: amElnagdy/delegate-skills/blob/master/LICENSE
+license_source: https://github.com/amElnagdy/delegate-skills/blob/master/LICENSE
 compatibility: Requires the `copilot` CLI installed and authenticated (`copilot login`),
   Node 18+ to run the relay (the copilot CLI itself requires Node 22+), and git. The
   orchestrator must be able to run shell commands and read files.
 metadata:
   version: 0.5.0
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Copilot Delegate
 
 ## When to Use
@@ -163,10 +160,4 @@ the human first instead of encoding it in a brief.
 - Docs-only import — executable `scripts/relay.mjs` not included; see upstream for full runtime. Requires `copilot` CLI, Node 18+, git.
 - Relay never commits — it only returns structured result JSON; you review and land the commit.
 
-> Adapted from amElnagdy/delegate-skills (MIT) — docs-only, runtime not bundled.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/relay.mjs` — executable script not bundled in this catalog entry.
+> Adapted from [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) (MIT) — docs-only, runtime not bundled.

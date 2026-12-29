@@ -11,19 +11,16 @@ author: JDDavenport
 tags: [personal-context, claude-code, memory, knowledge-management, agent-workflows]
 tools: [claude, codex, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/fdd0ea94c3dc59d5866935be605696944b152a06/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/fdd0ea94c3dc59d5866935be605696944b152a06/LICENSE-CONTENT"
 license_attribution: "Guide submitted by JDDavenport in PR #776. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
 
 - `<support-root>/scripts/install.sh`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/JDDavenport/context-kit), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 
 # Context Kit
@@ -55,7 +52,7 @@ user explicitly approves the exact subset.
    paths it will write to.
 2. Prefer cloning or downloading the repository for inspection before executing any installer:
    ```bash
-   git clone JDDavenport/context-kit.git
+   git clone https://github.com/JDDavenport/context-kit.git
    cd context-kit
    sed -n '1,220p' scripts/install.sh
    ```
@@ -103,7 +100,7 @@ If anything is unclear, stop at inspection and provide the user with the exact l
 ### Example: Inspect before installing
 
 ```bash
-git clone JDDavenport/context-kit.git
+git clone https://github.com/JDDavenport/context-kit.git
 cd context-kit
 sed -n '1,220p' scripts/install.sh
 find templates skills -maxdepth 2 -type f | sort
@@ -147,9 +144,3 @@ section immediately.
 - It does not replace a dedicated secrets manager, CRM, password vault, or medical record system.
 - It is for local personal context hygiene, not for collecting private information about other people
   without a legitimate reason.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/install.sh` — executable script not bundled in this catalog entry.

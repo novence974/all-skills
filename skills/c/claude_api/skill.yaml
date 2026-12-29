@@ -1,5 +1,0 @@
-name: "claude_api"
-title: "Claude API Integration Patterns"
-description: "Best practices for Anthropic Claude API: prompt caching, streaming responses, tool calling, and token budgeting. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

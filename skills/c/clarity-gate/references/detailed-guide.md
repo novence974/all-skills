@@ -581,8 +581,8 @@ Reply "confirmed" or flag any I misread.
 
 | Project | Purpose | URL |
 |---------|---------|-----|
-| Source of Truth Creator | Create epistemically calibrated docs | frmoretto/source-of-truth-creator |
-| Stream Coding | Documentation-first methodology | frmoretto/stream-coding |
+| Source of Truth Creator | Create epistemically calibrated docs | github.com/frmoretto/source-of-truth-creator |
+| Stream Coding | Documentation-first methodology | github.com/frmoretto/stream-coding |
 | ArXiParse | Scientific paper verification | arxiparse.org |
 
 ---

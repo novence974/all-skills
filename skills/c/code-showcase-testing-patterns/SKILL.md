@@ -2,16 +2,13 @@
 name: code-showcase-testing-patterns
 description: "Use when writing Jest tests for React Native screens with theme providers, mocked GraphQL hooks or repeated setup. Build reusable factories and verify visible behavior after a press."
 risk: critical
-source: ChrisWiles/claude-code-showcase/tree/main/.claude/skills/testing-patterns
+source: https://github.com/ChrisWiles/claude-code-showcase/tree/main/.claude/skills/testing-patterns
 source_repo: ChrisWiles/claude-code-showcase
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: ChrisWiles/claude-code-showcase/blob/main/LICENSE
+license_source: https://github.com/ChrisWiles/claude-code-showcase/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Testing Patterns and Utilities
 ## When to Use

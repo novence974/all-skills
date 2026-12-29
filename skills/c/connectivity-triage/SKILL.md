@@ -1,15 +1,7 @@
 ---
-name: "connectivity-triage"
-description: "Use this skill when debugging active macOS connectivity failures, when an API or MCP service times out or disconnects, when DNS resolution is failing or inconsistent, or when video calls or other interactive traffic show packet loss or latency. Isolate local-LAN, DNS, upstream-path, and remote-servi"
+name: connectivity-triage
+description: Use this skill when debugging active macOS connectivity failures, when an API or MCP service times out or disconnects, when DNS resolution is failing or inconsistent, or when video calls or other interactive traffic show packet loss or latency. Isolate local-LAN, DNS, upstream-path, and remote-service/application fault domains with built-in, non-destructive tools.
 ---
-
-# Connectivity Triage
-
-## Purpose
-
-Use this skill when debugging active macOS connectivity failures, when an API or MCP service times out or disconnects, when DNS resolution is failing or inconsistent, or when video calls or other interactive traffic show packet loss or latency. Isolate local-LAN, DNS, upstream-path, and remote-servi
-
-## Method
 
 # Connectivity Triage
 
@@ -184,14 +176,3 @@ Read `references/details.md` for command-by-command interpretation, ambiguity ha
 - `incident-runbook-templates` - Turn recurring connectivity incidents into repeatable response procedures
 - `on-call-handoff-patterns` - Preserve active connectivity evidence across responder handoffs
 - `postmortem-writing` - Document confirmed causes and corrective actions after the incident
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-- Diagnose read-only first; do not change network, DNS, or proxy settings without the user's approval.
-
-## Source and attribution
-
-Adapted from the skill `connectivity-triage` in plugin `incident-response` of wshobson/agents (`plugins/incident-response/skills/connectivity-triage/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

@@ -775,7 +775,7 @@ npx convex logs
 
 - [Official Docs](https://docs.convex.dev)
 - [Convex Stack (Blog)](https://stack.convex.dev)
-- GitHub
+- [GitHub](https://github.com/get-convex/convex-backend)
 - [Discord Community](https://convex.dev/community)
 - [Convex Chef (AI Starter)](https://chef.convex.dev)
 

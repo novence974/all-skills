@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-06"
 license: CC-BY-SA-4.0
-license_source: "trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
-license_attribution: "Adapted for AAS from Trail of Bits. Original: trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md. See LICENSE for the ShareAlike terms. CC-BY-SA-4.0 for the support files listed in UPSTREAM-NOTICE.md"
+license_source: "https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
+license_attribution: "Adapted for AAS from Trail of Bits. Original: https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md. See LICENSE for the ShareAlike terms. CC-BY-SA-4.0 for the support files listed in UPSTREAM-NOTICE.md"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -241,6 +238,6 @@ For each flagged violation, ask: **Does this operation's input depend on secret 
 
 ## References
 
-- Cryptocoding Guidelines - Defensive coding for crypto
+- [Cryptocoding Guidelines](https://github.com/veorq/cryptocoding) - Defensive coding for crypto
 - [KyberSlash](https://kyberslash.cr.yp.to/) - Division timing in post-quantum crypto
 - [BearSSL Constant-Time](https://www.bearssl.org/constanttime.html) - Practical constant-time techniques

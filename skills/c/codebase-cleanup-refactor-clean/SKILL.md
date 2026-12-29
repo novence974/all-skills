@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
+license_source: "https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
 license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/codebase-cleanup-refactor-clean/SKILL.md). The bundled MIT notice includes the updated upstream credits."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Refactor and Clean Code
 
@@ -60,7 +57,7 @@ $ARGUMENTS
 ## Resources
 
 - `resources/implementation-playbook.md` for detailed patterns and examples.
-- For Tree-sitter structural search and multi-file AST rewrites, see ast-grep Codemods.
+- For Tree-sitter structural search and multi-file AST rewrites, see [ast-grep Codemods](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ast-grep-codemods/SKILL.md).
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

@@ -1,16 +1,14 @@
 ---
 name: claude-d3js-skill
-description: "This skill provides guidance for creating sophisticated, interactive data visualisations using d3.js."
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: This skill provides guidance for creating sophisticated, interactive data visualisations using d3.js.
 license: NOASSERTION
-license_source: "chrisvoncsefalvay/claude-d3js-skill/blob/e198c87d03f1c9811acbff681886fac24baee53d/SKILL.md"
-license_attribution: "The guide and its original files match chrisvoncsefalvay/claude-d3js-skill. The distribution license is unresolved in upstream issue #6."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/chrisvoncsefalvay/claude-d3js-skill/blob/e198c87d03f1c9811acbff681886fac24baee53d/SKILL.md
+  aas-license-attribution: 'The guide and its original files match chrisvoncsefalvay/claude-d3js-skill. The distribution license is unresolved in upstream issue #6.'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # D3.js Visualisation
 

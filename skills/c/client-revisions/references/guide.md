@@ -153,6 +153,6 @@ The outputs are emails and contract language, not files. Good handling means:
 
 ## Reference files
 
-- `references/sow-clauses.md` — full SOW revision section, approval-gate language, and "round" definition variants.
-- `references/email-templates.md` — consolidated-feedback, change-order, extra-round, and stalled-approval email templates.
-- `references/feedback-translator.md` — expanded vague-to-targeted feedback lookup and the "problem not fix" coaching note for clients.
+- [`references/sow-clauses.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/client-revisions/references/sow-clauses.md) — full SOW revision section, approval-gate language, and "round" definition variants.
+- [`references/email-templates.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/client-revisions/references/email-templates.md) — consolidated-feedback, change-order, extra-round, and stalled-approval email templates.
+- [`references/feedback-translator.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/client-revisions/references/feedback-translator.md) — expanded vague-to-targeted feedback lookup and the "problem not fix" coaching note for clients.

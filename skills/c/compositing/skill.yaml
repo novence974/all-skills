@@ -1,5 +1,0 @@
-name: compositing
-description: "Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outputs via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

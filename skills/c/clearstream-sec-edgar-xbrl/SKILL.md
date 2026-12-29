@@ -12,9 +12,6 @@ tools: [claude, cursor, gemini, codex]
 license: MIT
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # ClearStream SEC EDGAR XBRL & Form 4 Filings
 
 ## Overview
@@ -118,7 +115,7 @@ Illustrative expected result (not a measured run): A JSON dataset containing up 
 
 ## Sources and related skills
 
-- ClearStream Agent Skills repository (MIT): clearstream-api/clearstream-agent-skills
-- ClearStream MCP server (`io.github.clearstream-api/clearstream-mcp` v1.1.0): clearstream-api/clearstream-mcp
+- ClearStream Agent Skills repository (MIT): https://github.com/clearstream-api/clearstream-agent-skills
+- ClearStream MCP server (`io.github.clearstream-api/clearstream-mcp` v1.1.0): https://github.com/clearstream-api/clearstream-mcp
 - Apify Actor page: https://apify.com/clearstream/sec-edgar-filings-rag-api
 - Related skills in this catalog: `dealport-us-company-filings` (US private companies, parcels, Form ADV/D), `xvary-stock-research` (local Python four-pillar equity memos)

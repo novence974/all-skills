@@ -2,16 +2,13 @@
 name: council
 description: "Use for Council of High Intelligence deliberations, structured decision triads, opposing viewpoints and confidence-weighted votes on complex tradeoffs."
 risk: safe
-source: "0xNyk/council-of-high-intelligence"
+source: "https://github.com/0xNyk/council-of-high-intelligence"
 source_repo: "0xNyk/council-of-high-intelligence"
 source_type: community
 license: MIT
-license_source: "0xNyk/council-of-high-intelligence/blob/92d5ab2716c92a5a5a63c7e8606835c1c0a53cdc/LICENSE"
+license_source: "https://github.com/0xNyk/council-of-high-intelligence/blob/92d5ab2716c92a5a5a63c7e8606835c1c0a53cdc/LICENSE"
 date_added: "2026-12-14"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Council of High Intelligence
 
@@ -174,4 +171,4 @@ A simulated panel shares one model's biases. Votes express support under the sta
 
 ## Source
 
-Adapted from 0xNyk's Codex protocol and 18 profiles under the [MIT license](LICENSE). This portable edition omits provider dispatch, tool grants and installer dependencies.
+Adapted from [0xNyk's Codex protocol and 18 profiles](https://github.com/0xNyk/council-of-high-intelligence/tree/92d5ab2716c92a5a5a63c7e8606835c1c0a53cdc) under the [MIT license](LICENSE). This portable edition omits provider dispatch, tool grants and installer dependencies.

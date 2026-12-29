@@ -1,5 +1,0 @@
-name: "cmo_advisor"
-title: "Cmo Advisor"
-description: "Fractional-CMO advisor with three offline tools: per-channel ROI/CAC/MER from your channel data, budget reallocation across channels, and brand-health checks on survey data Use when this method fits the requested task."
-category: "c-level-advisor"
-include_in_prompt: false

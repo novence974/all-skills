@@ -304,7 +304,7 @@ pip install ${PACKAGE_NAME}
 ### From source
 
 ```bash
-git clone ${GITHUB_ORG}/${REPO_NAME}.git
+git clone https://github.com/${GITHUB_ORG}/${REPO_NAME}.git
 cd ${REPO_NAME}
 pip install -e .
 ```
@@ -329,7 +329,7 @@ ${QUICK_START_CODE}
 
 ```bash
 # Clone and setup
-git clone ${GITHUB_ORG}/${REPO_NAME}.git
+git clone https://github.com/${GITHUB_ORG}/${REPO_NAME}.git
 cd ${REPO_NAME}
 python -m venv venv
 source venv/bin/activate

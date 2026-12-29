@@ -223,7 +223,7 @@ updates:
 
 Always pin to digest. Check current digests at:
 - `gcr.io/distroless/nodejs20-debian12` → `docker pull gcr.io/distroless/nodejs20-debian12 && docker inspect gcr.io/distroless/nodejs20-debian12 --format='{{index .RepoDigests 0}}'`
-- Use Google's distroless tags page for latest releases
+- Use [Google's distroless tags page](https://github.com/GoogleContainerTools/distroless/blob/main/README.md) for latest releases
 
 ---
 
@@ -243,5 +243,5 @@ When an image is too large:
 ```bash
 # Analyze image layers to find what's taking space
 docker history --no-trunc myapp:latest
-dive myapp:latest    # Interactive layer explorer: wagoodman/dive
+dive myapp:latest    # Interactive layer explorer: https://github.com/wagoodman/dive
 ```

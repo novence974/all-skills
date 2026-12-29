@@ -3,7 +3,7 @@ name: compositing
 description: Blender compositor workflows for beauty stacks, render passes, color grade, glare, and delivery outputs via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -84,7 +84,3 @@ Combined
 | Pass Stack | `references/pass-stack.md` | When needed |
 | Grade Presets | `references/grade-presets.md` | When needed |
 | Delivery Outputs | `references/delivery-outputs.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `compositing`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

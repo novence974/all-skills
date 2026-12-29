@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/eca46228ed88d600bbca3ef43626e6d860db0b7a/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/eca46228ed88d600bbca3ef43626e6d860db0b7a/LICENSE"
 license_attribution: "Original guide by PabloSMD in PR #58 under the MIT terms in effect on acceptance. Retain LICENSE. Later AAS prose and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Computer Vision Pipeline Review
 
@@ -35,8 +32,8 @@ To provide expert guidance on designing, implementing, and optimizing state-of-t
 
 ### 2. Promptable Segmentation (SAM 3)
 - **Text-to-Mask**: Ability to segment objects using natural language descriptions (e.g., "the blue container on the right").
-- **SAM 3D**: separate Objects/Body repositories and checkpoints address 3D reconstruction; they are not an automatic SAM 3 segmentation capability. See SAM 3D Body.
-- **Unified Logic**: Use SAM 3’s documented task interfaces and task-specific benchmark conditions; do not generalize an upstream metric into “2x accuracy” for every dataset.
+- **SAM 3D**: separate Objects/Body repositories and checkpoints address 3D reconstruction; they are not an automatic SAM 3 segmentation capability. See [SAM 3D Body](https://github.com/facebookresearch/sam-3d-body).
+- **Unified Logic**: Use [SAM 3’s documented task interfaces](https://github.com/facebookresearch/sam3) and task-specific benchmark conditions; do not generalize an upstream metric into “2x accuracy” for every dataset.
 
 ### 3. Vision Language Models (VLMs)
 - **Visual Grounding**: Leveraging Florence-2, PaliGemma 2, or Qwen2-VL for semantic scene understanding.

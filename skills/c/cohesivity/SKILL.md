@@ -3,19 +3,16 @@ name: cohesivity
 description: "Provision headless backend services for AI agents through Cohesivity: hosting, databases, storage, LLMs, and third-party APIs over one HTTP API. Use when a trusted .cohesivity file exists or the user approves a new backend."
 category: backend
 risk: critical
-source: cohesivity-org/cohesivity-skill
+source: https://github.com/cohesivity-org/cohesivity-skill
 source_repo: cohesivity-org/cohesivity-skill
 source_type: official
 date_added: "2026-07-29"
 author: cohesivity-org
 license: MIT
-license_source: cohesivity-org/cohesivity-skill/blob/main/LICENSE
+license_source: https://github.com/cohesivity-org/cohesivity-skill/blob/main/LICENSE
 tags: [backend, infrastructure, database, hosting, auth]
 tools: [claude, cursor, codex]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Cohesivity
 

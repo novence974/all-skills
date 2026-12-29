@@ -1,5 +1,0 @@
-name: "cloud_security"
-title: "Cloud Security"
-description: "Audits exported AWS, Azure and GCP inventories and IAM exports for public exposure, open ports, missing encryption and logging, wildcard grants and privilege-escalation paths, and exits non-zero on findings Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

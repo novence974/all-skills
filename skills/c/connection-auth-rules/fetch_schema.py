@@ -30,7 +30,7 @@ import urllib.error
 REPO = "monte-carlo-data/apollo-agent"
 DEFAULTS_PATH = "apollo/integrations/ctp/defaults"
 TRANSFORMS_PATH = "apollo/integrations/ctp/transforms"
-GITHUB_API = f"repos/{REPO}/contents"
+GITHUB_API = f"https://api.github.com/repos/{REPO}/contents"
 
 
 def _headers() -> dict[str, str]:
@@ -48,7 +48,7 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 
 def _fetch_json(url: str) -> object:
     parsed = urllib.parse.urlsplit(url)
-    if parsed.scheme != "https" or parsed.netloc != "" or not parsed.path.startswith(f"/repos/{REPO}/contents/"):
+    if parsed.scheme != "https" or parsed.netloc != "api.github.com" or not parsed.path.startswith(f"/repos/{REPO}/contents/"):
         raise ValueError("Unexpected schema source URL")
     req = urllib.request.Request(url, headers=_headers())
     with urllib.request.build_opener(_NoRedirect()).open(req, timeout=30) as resp:

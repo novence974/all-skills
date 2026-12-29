@@ -8,13 +8,10 @@ source_type: community
 source_repo: c2g-dev/city2graph
 author: Yuta Sato
 license: BSD-3-Clause
-license_source: c2g-dev/city2graph/blob/981f328a2cf891fa7f3b0f31b1dfdb0dbbc5df0d/LICENSE
+license_source: https://github.com/c2g-dev/city2graph/blob/981f328a2cf891fa7f3b0f31b1dfdb0dbbc5df0d/LICENSE
 date_added: "2026-12-06"
 tags: [geospatial, urban-analytics, graph-neural-networks, gtfs, overture-maps, python]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # City2Graph
 

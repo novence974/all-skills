@@ -3,19 +3,16 @@ name: cloudish
 description: "Deploy a Dockerfile, source folder, or existing image to Cloudish as a running container at a live URL, built server-side with no local Docker, with confirmation before spending credits."
 category: devops
 risk: critical
-source: "cloudishai/skills"
+source: "https://github.com/cloudishai/skills"
 source_repo: "cloudishai/skills"
 source_type: official
 date_added: "2026-10-03"
 license: "MIT"
-license_source: "cloudishai/skills/blob/main/LICENSE"
+license_source: "https://github.com/cloudishai/skills/blob/main/LICENSE"
 author: cloudishai
 tags: [deploy, docker, containers, hosting, persistent-storage]
 tools: [claude, codex, cursor]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Cloudish
 

@@ -3,7 +3,7 @@ name: creature-artist
 description: AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow, bone structure, and animation-ready creature assets in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -120,7 +120,3 @@ Mechanical + organic:
 | stylized-style | Exaggerated features; bold shapes |
 | lowpoly-style | Minimal surface; texture detail |
 | horror-style | Uncanny proportions; exposed anatomy |
-
-
----
-Source: arjun988/blender-skills (skill `creature-artist`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

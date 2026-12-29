@@ -9,12 +9,9 @@ author: digitamaz
 tags: [mcp, aeo, tool-quality, agent-readiness, api-scoring, clarvia]
 tools: [claude, cursor, windsurf, cline]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2a8b1121919ce111f31413fbcf5f0eef6b4882ff/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2a8b1121919ce111f31413fbcf5f0eef6b4882ff/LICENSE-CONTENT"
 license_attribution: "Guide submitted by digitamaz in PR #402. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Clarvia AEO Check
 
@@ -51,7 +48,7 @@ Add Clarvia MCP server to your config:
 Ask Claude to score any tool by URL or name:
 
 ```
-Score example/my-mcp-server for agent-readiness
+Score https://github.com/example/my-mcp-server for agent-readiness
 ```
 
 Clarvia returns a 0-100 AEO score with breakdown across four dimensions.
@@ -84,7 +81,7 @@ Show me the top 10 MCP servers for authentication using Clarvia
 
 ```
 Before I add this MCP server to my config, score it:
-example/new-tool
+https://github.com/example/new-tool
 
 Use the clarvia aeo_score tool and tell me if it's agent-ready.
 ```

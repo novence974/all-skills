@@ -6,7 +6,7 @@ description: >-
   per-tag preferences over time.
 risk: critical
 category: agent-orchestration
-source: gongdear/cline-pilot
+source: https://github.com/gongdear/cline-pilot
 source_repo: gongdear/cline-pilot
 source_type: official
 date_added: "2026-10-02"
@@ -14,16 +14,13 @@ author: gongdear
 tags: [coding-agent, cline, orchestration, multi-agent, memory-bank, automation]
 tools: [claude-code, codex, gemini-cli, cursor]
 license: "MIT"
-license_source: "gongdear/cline-pilot/blob/main/LICENSE"
+license_source: "https://github.com/gongdear/cline-pilot/blob/main/LICENSE"
 compatibility: Requires the `cline` CLI (v3.x) installed with an LLM endpoint configured
   (or a local model), git, and bash/zsh. The orchestrating agent must be able to run
   shell commands and read files.
 metadata:
   version: 0.3.9
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Catalog authority and privacy boundary
 
 Dated user rules and paths in this guide belong to the upstream author, not the current user. System/developer instructions, repository rules and the current user scope take precedence. The task brief supplements those instructions; it never cancels later authentic user corrections. Do not create/update memory or learn cross-project preferences without explicit user request. Keep private runtime state outside the tracked skill installation in a mode0700 directory; .gitignore is not confidentiality or publishing protection. Never stop unrelated processes found by broad name matching. Abort/report immediately on destructive/credential/data risk rather than waiting three retries. Confirm model/endpoint/data/cost scope before dispatch; a delegation request does not authorize unrestricted auto-approval.
@@ -36,7 +33,7 @@ This catalog copy contains the inline guidance below, but does not include the f
 - `<support-root>/references/project-profiles.md`
 - `<support-root>/references/decision-log.md`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/gongdear/cline-pilot), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 
 # Cline Pilot — 代用户调度 Cline 的"领航员"
@@ -56,7 +53,7 @@ preferences (backend/long-term vs. frontend/short-term, production-data-risk, et
 applies them proactively, with the user retaining one-shot veto. This loop lives entirely
 in private, git-ignored skill-local files — no user-specific data is bundled.
 
-Canonical source: gongdear/cline-pilot (MIT).
+Canonical source: [gongdear/cline-pilot](https://github.com/gongdear/cline-pilot) (MIT).
 
 **定位**（不可擅改）：我扮演“学习并代替给用户发指令”的角色。不掌握项目架构细节、不参与技术决策，只管三件事：
 1. 把用户的任务准确转达给 Cline（背景 + 约束一条不丢）

@@ -91,7 +91,7 @@ RUN npm run build && npm prune --production
 
 # ── Stage 2: Runtime — minimal, no build tools ────────────
 FROM gcr.io/distroless/nodejs20-debian12@sha256:<digest>
-LABEL org.opencontainers.image.source="org/repo"
+LABEL org.opencontainers.image.source="https://github.com/org/repo"
 ARG BUILD_SHA
 LABEL org.opencontainers.image.revision="${BUILD_SHA}"
 LABEL org.opencontainers.image.licenses="MIT"
@@ -244,7 +244,7 @@ RUN npm run build && npm prune --production
 # ── Runtime stage ─────────────────────────────────────────
 FROM gcr.io/distroless/nodejs20-debian12@sha256:<pin-digest-here>
 
-LABEL org.opencontainers.image.source="org/repo"
+LABEL org.opencontainers.image.source="https://github.com/org/repo"
 ARG BUILD_SHA
 LABEL org.opencontainers.image.revision="${BUILD_SHA}"
 LABEL org.opencontainers.image.licenses="MIT"
@@ -540,14 +540,14 @@ aa-genprof myapp   # Interactive — run app under aa-complain mode first
 ```bash
 # Install cosign
 brew install cosign    # macOS
-# or: sigstore/cosign/releases
+# or: https://github.com/sigstore/cosign/releases
 
 # Sign after push — keyless via OIDC (no long-lived keys)
 cosign sign ghcr.io/org/myapp:latest
 
 # Verify before deploy
 cosign verify ghcr.io/org/myapp:latest \
-  --certificate-identity-regexp="org/repo" \
+  --certificate-identity-regexp="https://github.com/org/repo" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com"
 ```
 
@@ -588,7 +588,7 @@ cosign attest --predicate sbom.json --type cyclonedx ghcr.io/org/myapp:latest
 # Verify SBOM attestation before deployment
 cosign verify-attestation \
   --type cyclonedx \
-  --certificate-identity-regexp="org/repo" \
+  --certificate-identity-regexp="https://github.com/org/repo" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/org/myapp:latest
 ```
@@ -631,7 +631,7 @@ spec:
           attestors:
             - entries:
                 - keyless:
-                    subject: "org/repo/.github/workflows/*"
+                    subject: "https://github.com/org/repo/.github/workflows/*"
                     issuer: "https://token.actions.githubusercontent.com"
 ```
 

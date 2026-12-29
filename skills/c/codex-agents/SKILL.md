@@ -2,19 +2,16 @@
 name: codex-agents
 description: '''Ask Codex'', ''check with Codex'', handing Codex a build or review, or stuck between two framings: the Codex CLI as peer, builder or fresh reviewer.'
 risk: critical
-source: phuryn/product-engineering
+source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official
 license: MIT
-license_source: phuryn/product-engineering/blob/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md
+license_source: https://github.com/phuryn/product-engineering/blob/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md
 author: Pawel Huryn
 upstream_commit: 8ebb50bb1b28dc9e8bc669199493e6020b808cc6
 date_added: '2026-11-21'
 category: development
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Codex agents — the Codex CLI as peer, builder and reviewer
 
@@ -156,4 +153,4 @@ The installed CLI comes first because you install and update it; the extension s
 
 CLI features, sandbox behavior and permissions depend on the version and host. Keep provider and authorization checks in the parent workflow and verify changes independently.
 
-Adapted from Pawel Huryn’s upstream skill.
+Adapted from [Pawel Huryn’s upstream skill](https://github.com/phuryn/product-engineering/tree/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/agent-teams/skills/codex-agents).

@@ -168,6 +168,6 @@ The brief sets *intent*; two sibling skills turn that intent into motion directi
 
 ## Reference files
 
-- `references/clarifying-questions.md` — the full bank of send-ready clarifying questions, one set per dimension, plus the consolidated intake email template.
-- `references/vague-translator.md` — vague-adjective → concrete-question lookup table and the bounded-choice question patterns.
-- `references/worked-example.md` — a real vague ask turned into a completed brief, start to finish.
+- [`references/clarifying-questions.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/creative-brief/references/clarifying-questions.md) — the full bank of send-ready clarifying questions, one set per dimension, plus the consolidated intake email template.
+- [`references/vague-translator.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/creative-brief/references/vague-translator.md) — vague-adjective → concrete-question lookup table and the bounded-choice question patterns.
+- [`references/worked-example.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/creative-brief/references/worked-example.md) — a real vague ask turned into a completed brief, start to finish.

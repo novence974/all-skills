@@ -3,7 +3,7 @@ name: coupler-marketing-analytics
 description: "Analyze cross-channel marketing performance from live Coupler.io data through its hosted MCP server: channel and campaign comparison, ROI, anomalies and budget insights."
 category: marketing
 risk: critical
-source: "coupler-io/skills/tree/d25f3b33c62682049577af3e2e96e3efcdf7867b/marketing-and-ads/marketing-analytics"
+source: "https://github.com/coupler-io/skills/tree/d25f3b33c62682049577af3e2e96e3efcdf7867b/marketing-and-ads/marketing-analytics"
 source_repo: coupler-io/skills
 source_type: official
 date_added: "2026-10-27"
@@ -11,11 +11,8 @@ author: coupler-io
 tags: [marketing, analytics, ppc, google-ads, meta-ads, ga4, mcp, reporting]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "coupler-io/skills/blob/d25f3b33c62682049577af3e2e96e3efcdf7867b/LICENSE"
+license_source: "https://github.com/coupler-io/skills/blob/d25f3b33c62682049577af3e2e96e3efcdf7867b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Coupler.io Marketing Analytics
 
@@ -36,7 +33,7 @@ Claude Code:
 claude mcp add coupler-io --transport http https://mcp.coupler.io/mcp
 ```
 
-Then run `/mcp`, select coupler-io, choose Authenticate and sign in to Coupler.io in the browser. Other clients are covered in the MCP server README.
+Then run `/mcp`, select coupler-io, choose Authenticate and sign in to Coupler.io in the browser. Other clients are covered in the [MCP server README](https://github.com/coupler-io/coupler-io-mcp-server).
 
 Only data flows whose destination is set to the connected AI tool are visible to it. If none exist, ask the user to create and run one in Coupler.io first.
 
@@ -116,4 +113,4 @@ and lists likely causes to check (landing page, keywords, conversion tracking).
 
 ## Source
 
-Adapted from the official Coupler.io marketing-analytics skill (MIT); the upstream license is retained in `LICENSE`.
+Adapted from the official [Coupler.io marketing-analytics skill](https://github.com/coupler-io/skills/tree/d25f3b33c62682049577af3e2e96e3efcdf7867b/marketing-and-ads/marketing-analytics) (MIT); the upstream license is retained in `LICENSE`.

@@ -1,5 +1,5 @@
 # Private runtime state — must never be committed (mirrors cline-pilot upstream .gitignore)
-# See: gongdear/cline-pilot/blob/main/.gitignore
+# See: https://github.com/gongdear/cline-pilot/blob/main/.gitignore
 
 # Skill-private runtime archives (per-device, learned prefs, scratch state)
 references/local-config.md

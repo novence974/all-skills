@@ -10,7 +10,7 @@ decisions for them**.
 
 Follows the [Agent Skills open specification](https://agentskills.io/specification).
 Works with any agent that supports the standard: Hermes, Cline, Claude Code, Codex,
-Cursor, OpenCode, and more. (Chinese docs: README.zh.md)
+Cursor, OpenCode, and more. (Chinese docs: [README.zh.md](https://github.com/gongdear/cline-pilot/blob/main/README.zh.md))
 
 ## What it does / does NOT do
 
@@ -27,7 +27,7 @@ Cursor, OpenCode, and more. (Chinese docs: README.zh.md)
 
 ```bash
 # Option 1: npx skills CLI (generic)
-npx skills add gongdear/cline-pilot
+npx skills add https://github.com/gongdear/cline-pilot
 
 # Option 2: copy the skill folder into your agent's skills dir
 #   Hermes:      ~/.hermes/skills/
@@ -138,4 +138,4 @@ python3 scripts/session_report.py 5 /path/to/repo
 
 ## License
 
-MIT — see LICENSE
+MIT — see [LICENSE](https://github.com/gongdear/cline-pilot/blob/main/LICENSE)

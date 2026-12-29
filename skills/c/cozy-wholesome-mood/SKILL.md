@@ -3,7 +3,7 @@ name: cozy-wholesome-mood
 description: Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -21,7 +21,3 @@ Warm light. Soft shapes. Safe clutter. Low threat.
 3. Clutter = comfort, not hazard
 4. Gentle palettes
 5. Cameras at friendly eye height
-
-
----
-Source: arjun988/blender-skills (skill `cozy-wholesome-mood`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

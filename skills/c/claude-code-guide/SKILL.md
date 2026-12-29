@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "zebbern/claude-code-guide/blob/2e18e72e9c159c8df2ae3846e271618d5e7db9c8/LICENSE"
+license_source: "https://github.com/zebbern/claude-code-guide/blob/2e18e72e9c159c8df2ae3846e271618d5e7db9c8/LICENSE"
 license_attribution: "Adapted for AAS from zebbern/claude-code-guide as credited in the original guide. Retain LICENSE for the cited material. AAS additions and the Claude Code product have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Claude Code Guide
 
@@ -78,7 +75,7 @@ Inspect the resulting diff and confirm the intended instructions actually load i
 
 ## Reference
 
-Based on Claude Code Guide by zebbern.
+Based on [Claude Code Guide by zebbern](https://github.com/zebbern/claude-code-guide).
 
 ## When to Use
 Use when configuring project instructions, diagnosing conflicting Claude Code guidance, or defining verified build/test workflows.

@@ -30,4 +30,4 @@ active domain costs 0.01 credits a day. Adding one needs a positive
 balance; at most 10 can be added per hour and 20 be pending at once. A
 `409` means another project already holds that host.
 
-Adapted from Cloudish's public skill (cloudishai/skills, MIT).
+Adapted from Cloudish's public skill (https://github.com/cloudishai/skills, MIT).

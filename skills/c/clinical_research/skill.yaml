@@ -1,5 +1,0 @@
-name: "clinical_research"
-title: "Clinical Research"
-description: "Clinical study operations: computes sample size and power for simple parallel designs, audits a protocol outline against ICH E6 sections, and tests whether a site network can hit an enrolment target Use when this method fits the requested task."
-category: "research-ops"
-include_in_prompt: false

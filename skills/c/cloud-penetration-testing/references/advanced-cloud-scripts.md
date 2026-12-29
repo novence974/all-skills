@@ -1,6 +1,6 @@
 # Advanced Cloud Pentesting Scripts
 
-Reference: Cloud Pentesting Cheatsheet by Beau Bullock
+Reference: [Cloud Pentesting Cheatsheet by Beau Bullock](https://github.com/dafthack/CloudPentestCheatsheets)
 
 ## Scope and handling
 
@@ -269,26 +269,26 @@ az rest --method POST --uri https://graph.microsoft.com/v1.0/roleManagement/dire
 
 | Tool | URL | Purpose |
 |------|-----|---------|
-| MicroBurst | NetSPI/MicroBurst | Azure security assessment |
-| PowerZure | hausec/PowerZure | Azure post-exploitation |
-| ROADTools | dirkjanm/ROADtools | Azure AD enumeration |
-| Stormspotter | Azure/Stormspotter | Azure attack path graphing |
-| MSOLSpray | dafthack | O365 password spraying |
-| AzureHound | BloodHoundAD/AzureHound | Azure AD attack paths |
-| WeirdAAL | carnal0wnage/weirdAAL | AWS enumeration |
-| Pacu | RhinoSecurityLabs/pacu | AWS exploitation |
-| ScoutSuite | nccgroup/ScoutSuite | Multi-cloud auditing |
-| cloud_enum | initstring/cloud_enum | Public resource discovery |
-| GitLeaks | zricethezav/gitleaks | Secret scanning |
-| TruffleHog | dxa4481/truffleHog | Git secret scanning |
-| ip2Provider | oldrho/ip2provider | Cloud IP identification |
-| FireProx | ustayready/fireprox | IP rotation via AWS API Gateway |
+| MicroBurst | github.com/NetSPI/MicroBurst | Azure security assessment |
+| PowerZure | github.com/hausec/PowerZure | Azure post-exploitation |
+| ROADTools | github.com/dirkjanm/ROADtools | Azure AD enumeration |
+| Stormspotter | github.com/Azure/Stormspotter | Azure attack path graphing |
+| MSOLSpray | github.com/dafthack | O365 password spraying |
+| AzureHound | github.com/BloodHoundAD/AzureHound | Azure AD attack paths |
+| WeirdAAL | github.com/carnal0wnage/weirdAAL | AWS enumeration |
+| Pacu | github.com/RhinoSecurityLabs/pacu | AWS exploitation |
+| ScoutSuite | github.com/nccgroup/ScoutSuite | Multi-cloud auditing |
+| cloud_enum | github.com/initstring/cloud_enum | Public resource discovery |
+| GitLeaks | github.com/zricethezav/gitleaks | Secret scanning |
+| TruffleHog | github.com/dxa4481/truffleHog | Git secret scanning |
+| ip2Provider | github.com/oldrho/ip2provider | Cloud IP identification |
+| FireProx | github.com/ustayready/fireprox | IP rotation via AWS API Gateway |
 
 ## Vulnerable Training Environments
 
 | Platform | URL | Purpose |
 |----------|-----|---------|
-| CloudGoat | RhinoSecurityLabs/cloudgoat | AWS vulnerable lab |
-| SadCloud | nccgroup/sadcloud | Terraform misconfigs |
+| CloudGoat | github.com/RhinoSecurityLabs/cloudgoat | AWS vulnerable lab |
+| SadCloud | github.com/nccgroup/sadcloud | Terraform misconfigs |
 | Flaws Cloud | flaws.cloud | AWS CTF challenges |
 | Thunder CTF | thunder-ctf.cloud | GCP CTF challenges |

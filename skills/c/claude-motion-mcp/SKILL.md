@@ -9,13 +9,10 @@ source_type: official
 date_added: "2026-12-21"
 author: tengbot
 license: MIT
-license_source: "tengbot/claude-motion-mcp/blob/5c07371/LICENSE"
+license_source: "https://github.com/tengbot/claude-motion-mcp/blob/5c07371/LICENSE"
 license_attribution: "Authored for this catalog from the upstream bridge documentation for tengbot/claude-motion-mcp (commit 5c07371) and tengbot/claude-motion-mcp-starter, which carry no SKILL.md of their own. Upstream code is MIT licensed; see LICENSE for MIT terms."
 tags: [mcp, motion-graphics, video, storyboard, claude-code, canvas, webm, mp4]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Claude Motion MCP
 
@@ -35,7 +32,7 @@ Local programmatic video stacks such as Remotion or Motion Canvas require mainta
 ## Prerequisites
 
 - Network access to `https://mcp.nene.video/mcp` (public Streamable HTTP endpoint; `auth: "none"`, `readOnly: true`, no API key required).
-- Optional local stdio bridge from `tengbot/claude-motion-mcp` (Node.js `>=18`). The npm package `@nene-video/claude-motion-mcp` is unpinned here: no published version could be read from the registry at the time of writing, so it must not be installed without first reviewing the version the publisher actually ships. This bridge is a local stdio wrapper only and requires the user's explicit approval before installing it. The recommended zero-install path is the remote endpoint: `claude mcp add --transport http nene-video https://mcp.nene.video/mcp`.
+- Optional local stdio bridge from `https://github.com/tengbot/claude-motion-mcp` (Node.js `>=18`). The npm package `@nene-video/claude-motion-mcp` is unpinned here: no published version could be read from the registry at the time of writing, so it must not be installed without first reviewing the version the publisher actually ships. This bridge is a local stdio wrapper only and requires the user's explicit approval before installing it. The recommended zero-install path is the remote endpoint: `claude mcp add --transport http nene-video https://mcp.nene.video/mcp`.
 - Read-only MCP tool calls (`list_nene_templates`, `preview_motion_storyboard`, `generate_motion_snippet`, `remake_from_videomd`, and `generate_free_preview_image` rate-limited to `3/hr` per IP) incur `$0` cost. Paid cloud exports in the browser studio are optional and require explicit user action outside the MCP server.
 
 ## How It Works
@@ -109,7 +106,7 @@ Expected result: A 4-shot storyboard JSON with contiguous 0-10s beats, a self-co
 
 ## Sources and related skills
 
-- Upstream repository, MIT: tengbot/claude-motion-mcp — the optional local stdio bridge; the remote endpoint it wraps is `https://mcp.nene.video/mcp`.
+- Upstream repository, MIT: https://github.com/tengbot/claude-motion-mcp — the optional local stdio bridge; the remote endpoint it wraps is `https://mcp.nene.video/mcp`.
 - `ai-storyboard-generator` — the nearest analogue in this catalog: a hosted storyboard MCP. This skill still adds value because it is zero-auth and returns editable motion snippets (HTML/CSS/JS) alongside the storyboard, not storyboard text alone.
 - `remotion` — local React-based rendering. This skill still adds value because it needs no Node/Chromium/FFmpeg install and returns motion snippets rather than rendering locally, so the first pass costs nothing.
 - `motion-canvas` — local TypeScript canvas animation. This skill still adds value for the same reason: zero-auth planning and snippets that can be reviewed before committing to a local render toolchain.

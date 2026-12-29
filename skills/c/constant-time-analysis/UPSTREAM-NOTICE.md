@@ -1,10 +1,10 @@
 # Upstream helpers for constant-time-analysis
 
-The files listed below were recovered from trailofbits/skills at commit `695119c312e0eadbd953c30b9e051b7dfa4163dd`. The repository ID is `1134447175`.
+The files listed below were recovered from [trailofbits/skills](https://github.com/trailofbits/skills) at commit `695119c312e0eadbd953c30b9e051b7dfa4163dd`. The repository ID is `1134447175`.
 
 They retain the upstream **CC-BY-SA-4.0** license reproduced in [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt). This notice applies to the listed support files; it does not replace the license metadata of other catalog files. Preserve the upstream license and this attribution when redistributing them.
 
-License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: trailofbits/skills/blob/695119c312e0eadbd953c30b9e051b7dfa4163dd/LICENSE
+License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: https://github.com/trailofbits/skills/blob/695119c312e0eadbd953c30b9e051b7dfa4163dd/LICENSE
 
 | Local file | Original upstream path | Original Git blob SHA | Import changes |
 | --- | --- | --- | --- |

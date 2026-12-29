@@ -1,16 +1,14 @@
 ---
 name: code-review-checklist
-description: "Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability"
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: Comprehensive checklist for conducting thorough code reviews covering functionality, security, performance, and maintainability
 license: MIT
-license_source: "vudovn/ag-kit/blob/d64d2fcf56908aaf76ed86e124c7616397ea72f5/LICENSE"
-license_attribution: "Adapted for AAS from vudovn/ag-kit (.agent/skills/code-review-checklist/SKILL.md)."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/vudovn/ag-kit/blob/d64d2fcf56908aaf76ed86e124c7616397ea72f5/LICENSE
+  aas-license-attribution: Adapted for AAS from vudovn/ag-kit (.agent/skills/code-review-checklist/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Code Review Checklist
 
@@ -448,7 +446,7 @@ This is great because [explain why]
 
 - [Google Code Review Guidelines](https://google.github.io/eng-practices/review/)
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- Code Review Best Practices
+- [Code Review Best Practices](https://github.com/thoughtbot/guides/tree/main/code-review)
 - [How to Review Code](https://www.kevinlondon.com/2015/05/05/code-review-best-practices.html)
 
 ---

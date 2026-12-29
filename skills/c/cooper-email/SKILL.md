@@ -3,7 +3,7 @@ name: cooper-email
 description: "Give an AI agent its own email inbox with Cooper Email: send, receive, reply, and wait for replies or verification codes over MCP or HTTP."
 category: communication
 risk: critical
-source: "cooper-email/cooper-email"
+source: "https://github.com/cooper-email/cooper-email"
 source_repo: "cooper-email/cooper-email"
 source_type: official
 date_added: "2026-10-20"
@@ -11,11 +11,8 @@ author: Avatar 8 LLC
 tags: [email, inbox, agents, mcp, otp]
 tools: [claude, cursor, codex, gemini]
 license: "MIT"
-license_source: "cooper-email/cooper-email/blob/main/LICENSE"
+license_source: "https://github.com/cooper-email/cooper-email/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Cooper Email
 
@@ -82,4 +79,4 @@ This hosted service and the selected AI host process message contents and codes.
 
 - Agent docs: https://cooperemail.com/llms.txt
 - Full reference: https://cooperemail.com/docs.md
-- Skills and plugins: cooper-email/cooper-email
+- Skills and plugins: https://github.com/cooper-email/cooper-email

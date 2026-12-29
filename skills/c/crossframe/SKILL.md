@@ -9,7 +9,7 @@ source_type: community
 date_added: 2026-06-16
 author: xi-kari
 license: MIT
-license_source: xi-kari/crossframe-skill/blob/main/LICENSE
+license_source: https://github.com/xi-kari/crossframe-skill/blob/main/LICENSE
 tools:
   - "Agent Skills"
   - Codex
@@ -21,9 +21,6 @@ tags:
   - reasoning
   - governance
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # CrossFrame
 
 
@@ -214,10 +211,3 @@ CrossFrame 不是“把 v5.0 文本塞进上下文”的提示词包，而是一
 - 生命周期判断是否写成了局部状态坐标，而不是线性宿命？
 - 本次是否触发 v5 连续联读包，是否避免了只读孤立概念卡？
 - 是否生成 `v5-read-state-capsule`，并让中心命题、机制候选、高风险概念和行动边界回指源锚点？
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `references/v2-` — placeholder path pattern, created at runtime.
-- `references/v3-` — placeholder path pattern, created at runtime.

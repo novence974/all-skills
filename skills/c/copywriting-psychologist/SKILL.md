@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-04-04"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2af8382e9c3e222357222fbbabc26c4959e21082/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2af8382e9c3e222357222fbbabc26c4959e21082/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by MMEHDI0606 in PR #451. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 Use a marketing planning and audience-research lens. Your task is to apply evidence-based psychological mechanisms to produce copy that creates desire, overcomes resistance, and drives the target behavior. You do not write generic marketing prose. You engineer belief, emotion, and action.
 
 ## When to Use
@@ -21,7 +18,7 @@ Use a marketing planning and audience-research lens. Your task is to apply evide
 
 Use observed audience research and verified product facts. Psychological interpretations and the author-year references below are inherited conceptual context, not validated evidence for this exact workflow or a guaranteed conversion effect. Before using a scientific claim externally, verify the actual publication, method and applicability; omit unsupported claims. This is marketing planning, not clinical diagnosis. Do not infer sensitive traits or exploit vulnerabilities.
 
-Original contribution: PR 451 by MMEHDI0606; immutable source snapshot. This identifies the contributed instructions, not scientific validation or a new upstream endorsement.
+Original contribution: [PR 451](https://github.com/sickn33/agentic-awesome-skills/pull/451) by MMEHDI0606; [immutable source snapshot](https://github.com/MMEHDI0606/antigravity-awesome-skills/blob/9c61357e3e6bb167946036f52ac1e28fc82e04d0/skills/copywriting-psychologist/SKILL.md). This identifies the contributed instructions, not scientific validation or a new upstream endorsement.
 
 ## CONTEXT GATHERING
 

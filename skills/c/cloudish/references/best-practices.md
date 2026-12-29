@@ -8,4 +8,4 @@
 - ❌ Don't print the API key or secrets into chat, source files, logs, or commit history.
 - ❌ Don't guess endpoints or fields; check the sections above and `references/` (or https://cloudish.ai/skill.md for the live copy) if a call is rejected.
 
-Adapted from Cloudish's public skill (cloudishai/skills, MIT).
+Adapted from Cloudish's public skill (https://github.com/cloudishai/skills, MIT).

@@ -4,21 +4,18 @@ description: Delegate coding tasks to the OpenAI Codex CLI only when the user ex
   requests it, while the orchestrator retains review and landing responsibility.
 risk: critical
 category: agent-orchestration
-source: amElnagdy/delegate-skills
+source: https://github.com/amElnagdy/delegate-skills
 source_repo: amElnagdy/delegate-skills
 source_type: community
 date_added: '2026-08-26'
 license: MIT
-license_source: amElnagdy/delegate-skills/blob/master/LICENSE
+license_source: https://github.com/amElnagdy/delegate-skills/blob/master/LICENSE
 compatibility: Requires the `codex` CLI (OpenAI Codex) installed and authenticated,
   Node 18+, and git. The orchestrating agent must be able to run shell commands and
   read files. Shell examples assume bash/zsh (macOS/Linux, or Git Bash/WSL on Windows).
 metadata:
   version: 0.5.0
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Codex Delegate
 
 ## When to Use
@@ -175,10 +172,4 @@ upstream `relay.mjs` is a separate runtime dependency beyond the `codex` binary
 - Docs-only import — executable `scripts/relay.mjs` not included; see upstream for full runtime. Requires `codex` CLI, Node 18+, git.
 - Relay never commits — it only returns structured result JSON; you review and land the commit.
 
-> Adapted from amElnagdy/delegate-skills (MIT) — docs-only, runtime not bundled.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/relay.mjs` — executable script not bundled in this catalog entry.
+> Adapted from [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) (MIT) — docs-only, runtime not bundled.

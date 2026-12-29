@@ -1,5 +1,0 @@
-name: "codebase_design"
-title: "Modular Codebase Design Principles"
-description: "Design scalable, decoupled codebases with clear dependency flow, ports & adapters, and clean interfaces. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

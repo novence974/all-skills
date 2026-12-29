@@ -3,18 +3,15 @@ name: computer-use-mini
 description: "Drive a real signed-in Chrome browser, background desktop GUI, persistent PTY shells, and local files via the computer-use-mini (mini-mcpd) Streamable HTTP MCP server."
 category: development
 risk: critical
-source: joenayer/computer-use-mini/tree/c7673ba12a5f5db692b744a889d8ef167e654c6f
+source: https://github.com/joenayer/computer-use-mini/tree/c7673ba12a5f5db692b744a889d8ef167e654c6f
 source_repo: joenayer/computer-use-mini
 source_type: community
 license: MIT
-license_source: joenayer/computer-use-mini/blob/c7673ba12a5f5db692b744a889d8ef167e654c6f/LICENSE
+license_source: https://github.com/joenayer/computer-use-mini/blob/c7673ba12a5f5db692b744a889d8ef167e654c6f/LICENSE
 date_added: "2026-12-16"
 author: joenayer
 tags: [computer-use, mcp, browser-automation, chrome-extension, desktop-automation, rust]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Computer Use Mini
 

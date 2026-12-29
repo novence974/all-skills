@@ -3,18 +3,15 @@ name: clearprose-editorial
 description: "Review English prose with ClearProse MCP, compare paragraph edits and verify names, numbers, dates and quotes against the original."
 category: productivity
 risk: critical
-source: "crazyleg/clearprose-mcp"
+source: "https://github.com/crazyleg/clearprose-mcp"
 source_repo: crazyleg/clearprose-mcp
 source_type: official
 license: MIT
-license_source: "crazyleg/clearprose-mcp/blob/aa51aa04d737a29a5eaed60cd697dba22343ced6/LICENSE"
+license_source: "https://github.com/crazyleg/clearprose-mcp/blob/aa51aa04d737a29a5eaed60cd697dba22343ced6/LICENSE"
 date_added: "2026-12-12"
 author: crazyleg
 tags: [writing, editorial, ai-detection, fact-preservation, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ClearProse editorial review
 
@@ -44,4 +41,4 @@ A classifier score cannot establish who wrote a passage. Remote processing consu
 
 ## Source
 
-Adapted from ClearProse MCP by the catalog maintainers. The contributor maintains ClearProse. MIT notice retained.
+Adapted from [ClearProse MCP](https://github.com/crazyleg/clearprose-mcp/tree/aa51aa04d737a29a5eaed60cd697dba22343ced6) by the catalog maintainers. The contributor maintains ClearProse. MIT notice retained.

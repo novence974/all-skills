@@ -3,7 +3,7 @@ name: collision-proxy
 description: Collision proxy authoring for games including UCX/UHX naming, convex hulls, capsules, and simple collider meshes in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -87,7 +87,3 @@ UCX_SM_Asset_02
 |-------|-----------|----------|
 | Collider Recipes | `references/collider-recipes.md` | When needed |
 | Engine Naming | `references/engine-naming.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `collision-proxy`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -229,7 +229,7 @@ LANE 2 — External Signal (deep + deeper):
 LANE 3 — Public Benchmarks (deeper only):
   Run these searches:
     browse cloud search "{competitor} benchmark"
-    browse cloud search "site: {competitor} benchmark"
+    browse cloud search "site:github.com {competitor} benchmark"
     browse cloud search "{category} benchmark {competitor}"
 
   Record each hit in ## Benchmarks with: title, source, URL, one-line key finding.

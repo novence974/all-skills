@@ -415,8 +415,8 @@ Esta skill e ativada automaticamente quando o usuario quer:
 - Documentacao principal: https://docs.anthropic.com/claude-code
 - Referencia de hooks: https://docs.anthropic.com/claude-code/hooks
 - Referencia de settings: https://docs.anthropic.com/claude-code/settings
-- MCP SDK e exemplos: modelcontextprotocol/sdk
-- Repositorio oficial: anthropics/claude-code
+- MCP SDK e exemplos: https://github.com/modelcontextprotocol/sdk
+- Repositorio oficial: https://github.com/anthropics/claude-code
 - Release notes: https://docs.anthropic.com/claude-code/changelog
 
 ## Best Practices

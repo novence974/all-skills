@@ -16,4 +16,4 @@ curl -X POST https://cloudish.ai/api/v1/projects \
 
 It polls the build, then reports the URL and that the database lives on the volume.
 
-Adapted from Cloudish's public skill (cloudishai/skills, MIT).
+Adapted from Cloudish's public skill (https://github.com/cloudishai/skills, MIT).

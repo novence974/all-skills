@@ -3,7 +3,7 @@ name: compile-knowledge
 description: "Compile durable, non-obvious findings into an interlinked markdown knowledge store — atomic files, [[wiki-links]], a maintained index — so an agent gets smarter across sessions instead of relearning the same facts."
 category: productivity
 risk: safe
-source: 5dive-ai/skills/tree/main/compile-knowledge
+source: https://github.com/5dive-ai/skills/tree/main/compile-knowledge
 source_repo: 5dive-ai/skills
 source_type: community
 date_added: "2026-08-16"
@@ -11,11 +11,8 @@ author: 5dive-ai
 tags: [knowledge-management, memory, documentation, wiki, notes]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "5dive-ai/skills/blob/main/LICENSE"
+license_source: "https://github.com/5dive-ai/skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Compile Knowledge
 

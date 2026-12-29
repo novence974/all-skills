@@ -3,18 +3,15 @@ name: compare-ai-chats
 description: "Compare the same prompt and files across signed-in AI web chats with OpenCLI, or check saved answers offline. Use for browser-level comparisons, not direct model API benchmarks."
 category: development
 risk: critical
-source: maaduukaar/opencli-ai-chats/tree/bbd160313efd1e5d9f357f4d05ea152ecefd473a/skills/compare-ai-chats
+source: https://github.com/maaduukaar/opencli-ai-chats/tree/bbd160313efd1e5d9f357f4d05ea152ecefd473a/skills/compare-ai-chats
 source_repo: maaduukaar/opencli-ai-chats
 source_type: community
 license: Apache-2.0
-license_source: maaduukaar/opencli-ai-chats/blob/bbd160313efd1e5d9f357f4d05ea152ecefd473a/LICENSE
+license_source: https://github.com/maaduukaar/opencli-ai-chats/blob/bbd160313efd1e5d9f357f4d05ea152ecefd473a/LICENSE
 date_added: "2026-12-22"
 author: maaduukaar
 tags: [opencli, web-chat, evaluation, browser-automation, benchmarking]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Compare AI web chats
 
@@ -83,10 +80,4 @@ Live runs send text and attachments to third parties, create chat history and ma
 
 ## Sources and related skills
 
-Adapted from OpenCLI AI Chats under Apache-2.0; the original license is included. See the runner reference and OpenCLI. Related catalog skills: `llm-evaluation` for evaluation design and `agent-evals` for agent test suites.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/replay` — runtime or user-project path, created during use.
+Adapted from [OpenCLI AI Chats](https://github.com/maaduukaar/opencli-ai-chats/tree/bbd160313efd1e5d9f357f4d05ea152ecefd473a) under Apache-2.0; the original license is included. See the [runner reference](https://github.com/maaduukaar/opencli-ai-chats/blob/bbd160313efd1e5d9f357f4d05ea152ecefd473a/benchmark/README.md) and [OpenCLI](https://github.com/jackwener/OpenCLI). Related catalog skills: `llm-evaluation` for evaluation design and `agent-evals` for agent test suites.

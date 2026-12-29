@@ -1,5 +1,0 @@
-name: "code_simplification"
-title: "Code Simplification & Pruning"
-description: "Refactor convoluted code into clean, readable, single-responsibility functions without changing behavior. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

@@ -3,19 +3,16 @@ name: code-review-gate
 description: "Run an evidence-based pull request review gate with a P0-P3 severity rubric, DB migration and flaky-test checks, and an APPROVE or REQUEST_CHANGES verdict."
 category: development
 risk: safe
-source: zorizavod/agent-team-skills/tree/804a5f56a07062083a7c5881da30100aee04ee06/skills/code-review-gate
+source: https://github.com/zorizavod/agent-team-skills/tree/804a5f56a07062083a7c5881da30100aee04ee06/skills/code-review-gate
 source_repo: zorizavod/agent-team-skills
 source_type: community
 upstream_commit: 804a5f56a07062083a7c5881da30100aee04ee06
 license: MIT
-license_source: zorizavod/agent-team-skills/blob/804a5f56a07062083a7c5881da30100aee04ee06/LICENSE
+license_source: https://github.com/zorizavod/agent-team-skills/blob/804a5f56a07062083a7c5881da30100aee04ee06/LICENSE
 date_added: "2026-12-20"
 author: zorizavod
 tags: [code-review, pull-request, quality-gate, migrations, security]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Code Review Gate
 
@@ -148,5 +145,5 @@ Illustrative expected result:
 
 ## Sources and Related Skills
 
-- **Upstream source:** `zorizavod/agent-team-skills` (`skills/code-review-gate`), pinned to commit `804a5f56a07062083a7c5881da30100aee04ee06` (`MIT`, retained `LICENSE` bundled in this folder).
+- **Upstream source:** [`zorizavod/agent-team-skills` (`skills/code-review-gate`)](https://github.com/zorizavod/agent-team-skills/tree/804a5f56a07062083a7c5881da30100aee04ee06/skills/code-review-gate), pinned to commit `804a5f56a07062083a7c5881da30100aee04ee06` (`MIT`, retained `LICENSE` bundled in this folder).
 - **Related catalog skills:** `code-review`, `code-review-checklist`, `code-review-excellence`, `five-axis-code-review`, `pre-ship-gate`.

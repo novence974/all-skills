@@ -11,12 +11,9 @@ author: "Alex Chen (@nocodealex)"
 tags: [decision-making, critical-thinking, feedback, subagents, multi-agent]
 tools: [claude]
 license: "MIT"
-license_source: "alexyc9381/court-skill/blob/main/LICENSE"
+license_source: "https://github.com/alexyc9381/court-skill/blob/main/LICENSE"
 argument-hint: "[--jury N | --quick] [--seed S] <the idea, plan or claim>"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # court
 
@@ -138,7 +135,7 @@ Rules for you, the clerk:
 
 ## Source
 
-By Alex Chen ([@nocodealex](https://instagram.com/nocodealex)). Original repo with tests and a real example run: alexyc9381/court-skill
+By Alex Chen ([@nocodealex](https://instagram.com/nocodealex)). Original repo with tests and a real example run: https://github.com/alexyc9381/court-skill
 
 ## Independence, privacy and bookkeeping limits
 

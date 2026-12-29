@@ -3,23 +3,20 @@ name: compose-migration-preflight
 description: "Compare two secret-stripped normalized Docker Compose JSON snapshots before moving a service, renaming a project, or splitting a stack."
 category: devops
 risk: safe
-source: motsell/compose-check/tree/1105c094a9c107dcfdcc55bf6dd0729330001221/skills/compose-migration-preflight
+source: https://github.com/motsell/compose-check/tree/1105c094a9c107dcfdcc55bf6dd0729330001221/skills/compose-migration-preflight
 source_repo: motsell/compose-check
 source_type: community
 license: MIT
-license_source: motsell/compose-check/blob/1105c094a9c107dcfdcc55bf6dd0729330001221/LICENSE
+license_source: https://github.com/motsell/compose-check/blob/1105c094a9c107dcfdcc55bf6dd0729330001221/LICENSE
 author: MOTSELL
 upstream_commit: 1105c094a9c107dcfdcc55bf6dd0729330001221
 date_added: "2026-12-18"
 tags: [docker, docker-compose, migration, postgresql, preflight]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Docker Compose Migration Preflight
 
-Adapted from motsell/compose-check under the [MIT License](LICENSE).
+Adapted from [motsell/compose-check](https://github.com/motsell/compose-check/tree/1105c094a9c107dcfdcc55bf6dd0729330001221/skills/compose-migration-preflight) under the [MIT License](LICENSE).
 
 ## Overview
 
@@ -89,7 +86,7 @@ Expected result: Checklist flags `PROJECT_NAME_CHANGED`, `VOLUME_PHYSICAL_NAME_C
 
 ## Sources and related skills
 
-- Upstream skill and license: motsell/compose-check ([MIT License](LICENSE))
+- Upstream skill and license: [motsell/compose-check](https://github.com/motsell/compose-check/tree/1105c094a9c107dcfdcc55bf6dd0729330001221/skills/compose-migration-preflight) ([MIT License](LICENSE))
 - Compose project-name and volume behavior: [Docker project names](https://docs.docker.com/compose/how-tos/project-name/) and [Docker volume configuration](https://docs.docker.com/reference/compose-file/volumes/)
-- Related restore drill: motsell/compose-migration-lab
+- Related restore drill: [motsell/compose-migration-lab](https://github.com/motsell/compose-migration-lab)
 - Related catalog skills: `docker-compose`, `docker-expert`

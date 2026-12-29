@@ -3,7 +3,7 @@ name: cloth-sim
 description: Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and props in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -83,7 +83,3 @@ Tune mass and air viscosity for scale. Always run a settle pre-roll.
 | Cloth Settings Presets | `references/cloth-settings-presets.md` | When needed |
 | Pin And Collide | `references/pin-and-collide.md` | When needed |
 | Bake Targets | `references/bake-targets.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `cloth-sim`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

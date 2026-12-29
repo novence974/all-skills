@@ -10,12 +10,9 @@ author: "community"
 tags: []
 tools: []
 license: MIT
-license_source: "cloudflare/security-audit-skill/blob/8bac42001ddd90a4dcd8d5a5045199283a8eba75/LICENSE"
-license_attribution: "Guide adapted for AAS from cloudflare/security-audit-skill. Original: cloudflare/security-audit-skill/blob/8bac42001ddd90a4dcd8d5a5045199283a8eba75/skills/security-audit/SKILL.md. See LICENSE. The upstream MIT notice covers the original guide. Confirm separate terms for additions before redistribution."
+license_source: "https://github.com/cloudflare/security-audit-skill/blob/8bac42001ddd90a4dcd8d5a5045199283a8eba75/LICENSE"
+license_attribution: "Guide adapted for AAS from cloudflare/security-audit-skill. Original: https://github.com/cloudflare/security-audit-skill/blob/8bac42001ddd90a4dcd8d5a5045199283a8eba75/skills/security-audit/SKILL.md. See LICENSE. The upstream MIT notice covers the original guide. Confirm separate terms for additions before redistribution."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.

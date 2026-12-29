@@ -3,7 +3,7 @@ name: cocomem
 description: "Search and read past coding-agent sessions (Claude Code, Codex, Gemini CLI, opencode, Cursor) on this machine with the cocomem CLI: earlier instructions, fixes, decisions and unfinished work."
 category: workflow-automation
 risk: critical
-source: "cocoindex-io/cocomem/tree/e54e0162c886a6059ac1f39d25e04828297c26c2/skills/cocomem"
+source: "https://github.com/cocoindex-io/cocomem/tree/e54e0162c886a6059ac1f39d25e04828297c26c2/skills/cocomem"
 source_repo: cocoindex-io/cocomem
 source_type: official
 date_added: "2026-12-10"
@@ -11,11 +11,8 @@ author: CocoIndex
 tags: [agent-memory, session-history, recall, claude-code, codex, gemini-cli, cursor, opencode, mcp, cli, sqlite]
 tools: [claude-code, codex, gemini, cursor, opencode]
 license: "Apache-2.0"
-license_source: "cocoindex-io/cocomem/blob/e54e0162c886a6059ac1f39d25e04828297c26c2/LICENSE"
+license_source: "https://github.com/cocoindex-io/cocomem/blob/e54e0162c886a6059ac1f39d25e04828297c26c2/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 <!-- AAS modified the scope and authorization guidance on 2026-12-12. -->
 

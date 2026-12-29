@@ -118,8 +118,8 @@ Goal: find third-party benchmarks that measured this competitor's product.
 ```
 "{competitor} benchmark"
 "{competitor} performance test"
-"site: {competitor} benchmark"
-"site: {competitor} vs"
+"site:github.com {competitor} benchmark"
+"site:github.com {competitor} vs"
 "{competitor} vs {seed_competitor} benchmark"   # pairwise, use another known competitor as the seed
 "{category} benchmark {competitor}"             # e.g. "web search api benchmark {competitor}"
 ```

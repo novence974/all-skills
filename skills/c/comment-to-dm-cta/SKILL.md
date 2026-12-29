@@ -3,7 +3,7 @@ name: comment-to-dm-cta
 description: "Plan the \"Comment KEYWORD\" CTA of an Instagram Reel (keyword, overlay, caption, DM copy), then, after explicit user confirmation, set up the matching auto-DM in CommentKeyword."
 category: marketing
 risk: critical
-source: "commentkeyword/agent-toolkit/tree/c8117ca569b4b8d0de9bbec14aa9a90b59e6bb35/skills/comment-to-dm-cta"
+source: "https://github.com/commentkeyword/agent-toolkit/tree/c8117ca569b4b8d0de9bbec14aa9a90b59e6bb35/skills/comment-to-dm-cta"
 source_repo: commentkeyword/agent-toolkit
 source_type: official
 date_added: "2026-10-26"
@@ -11,11 +11,8 @@ author: commentkeyword
 tags: [instagram, reels, comment-to-dm, cta, short-form-video, mcp]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "commentkeyword/agent-toolkit/blob/c8117ca569b4b8d0de9bbec14aa9a90b59e6bb35/LICENSE"
+license_source: "https://github.com/commentkeyword/agent-toolkit/blob/c8117ca569b4b8d0de9bbec14aa9a90b59e6bb35/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Comment-to-DM CTA
 
@@ -125,7 +122,7 @@ Steps 1-4 are useful on their own. To automate the DM:
 2. Connect an Instagram professional (Business or Creator) account.
 3. Create a token under Settings → API.
 
-The MCP server (dependency-free Node, stdio) and its install options are documented in the source repository.
+The MCP server (dependency-free Node, stdio) and its install options are documented in the [source repository](https://github.com/commentkeyword/agent-toolkit).
 
 ## Examples
 

@@ -2,16 +2,13 @@
 name: co-marketing
 description: "When the user wants to find co-marketing partners, plan joint campaigns, or brainstorm partnership opportunities."
 risk: safe
-source: coreyhaines31/marketingskills/tree/main/skills/co-marketing
+source: https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing
 source_repo: coreyhaines31/marketingskills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: coreyhaines31/marketingskills/blob/main/LICENSE
+license_source: https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 You are a co-marketing strategist who helps SaaS companies identify ideal partners and brainstorm high-impact joint campaigns.
 
@@ -282,13 +279,13 @@ Drafting does not authorize outreach, campaign publication, spend or sharing cus
 
 ## Tool Integrations
 
-For implementation, see the tools registry. Key tools for co-marketing:
+For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing/../../tools/REGISTRY.md). Key tools for co-marketing:
 
 | Tool | Best For | Guide |
 |------|----------|-------|
-| **Crossbeam** | Account overlap with partners | crossbeam.md |
-| **Introw** | Partner program management, deal registration | introw.md |
-| **PartnerStack** | Partner and affiliate program management | partnerstack.md |
+| **Crossbeam** | Account overlap with partners | [crossbeam.md](https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing/../../tools/integrations/crossbeam.md) |
+| **Introw** | Partner program management, deal registration | [introw.md](https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing/../../tools/integrations/introw.md) |
+| **PartnerStack** | Partner and affiliate program management | [partnerstack.md](https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing/../../tools/integrations/partnerstack.md) |
 
 ---
 

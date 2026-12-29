@@ -3,18 +3,15 @@ name: cross-border-landed-cost-2026
 description: "Estimate parcel landed cost and DDP price from dated duty, handling and tax inputs. Compare thresholds and flag infeasible margins."
 category: business
 risk: safe
-source: "folkkey/agent-commerce-compliance-skills/tree/27069217450e256be36df1dc2b824ee4cd8bdde6/skills/cross-border-landed-cost-2026"
+source: "https://github.com/folkkey/agent-commerce-compliance-skills/tree/27069217450e256be36df1dc2b824ee4cd8bdde6/skills/cross-border-landed-cost-2026"
 source_repo: folkkey/agent-commerce-compliance-skills
 source_type: community
 date_added: "2026-12-13"
 author: folkkey
 tags: [ecommerce, tariffs, landed-cost, customs, ddp, ioss, shopify]
 license: "MIT"
-license_source: "folkkey/agent-commerce-compliance-skills/blob/27069217450e256be36df1dc2b824ee4cd8bdde6/LICENSE"
+license_source: "https://github.com/folkkey/agent-commerce-compliance-skills/blob/27069217450e256be36df1dc2b824ee4cd8bdde6/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Cross-border parcel costs and DDP pricing
 
@@ -45,4 +42,4 @@ This worksheet supplies no live rates, legal determination or filing. Keep invoi
 
 ## Sources
 
-Adapted from FolkKey's worksheet under the included MIT license. Consult the supplied destination schedules, for example [CBP fee tables](https://www.cbp.gov/trade/basic-import-export/user-fee-table) or [UK import guidance](https://www.gov.uk/goods-sent-from-abroad/tax-and-duty).
+Adapted from [FolkKey's worksheet](https://github.com/folkkey/agent-commerce-compliance-skills/tree/27069217450e256be36df1dc2b824ee4cd8bdde6/skills/cross-border-landed-cost-2026) under the included MIT license. Consult the supplied destination schedules, for example [CBP fee tables](https://www.cbp.gov/trade/basic-import-export/user-fee-table) or [UK import guidance](https://www.gov.uk/goods-sent-from-abroad/tax-and-duty).

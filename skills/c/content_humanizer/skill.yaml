@@ -1,5 +1,0 @@
-name: "content_humanizer"
-title: "Content Humanizer"
-description: "Transform AI-generated content into human-sounding writing via AI pattern detection, rhythm restoration, and authenticity scoring Use when this method fits the requested task."
-category: "marketing"
-include_in_prompt: false

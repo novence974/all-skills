@@ -7,4 +7,4 @@
 - **Problem:** A second run creates a new key and an empty project.
   **Solution:** The key was not saved. Use the project’s approved secret store after creating a key.
 
-Adapted from Cloudish's public skill (cloudishai/skills, MIT).
+Adapted from Cloudish's public skill (https://github.com/cloudishai/skills, MIT).

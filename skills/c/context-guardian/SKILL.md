@@ -17,12 +17,9 @@ tools:
 - gemini-cli
 - codex-cli
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/61ec71c5c7b9b9eaa12504452deda8da8677ba48/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/61ec71c5c7b9b9eaa12504452deda8da8677ba48/LICENSE"
 license_attribution: "Guide submitted by ProgramadorBrasil in PR #217. Credited to renat. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Context Guardian
 
@@ -343,11 +340,3 @@ O proximo assistente pode continuar com mais contexto, mas precisa verificar lac
   aprovacao para o caminho exato e preserve um backup recuperavel.
 - Pare e peca esclarecimentos quando faltarem entradas, permissoes, limites de
   seguranca ou criterios de sucesso.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/snapshot-` — placeholder path pattern, created at runtime.
-- `data/snapshot-YYYYMMDD-HHMMSS.md` — placeholder path pattern, created at runtime.
-- `scripts/context_manager.py` — executable script not bundled in this catalog entry.

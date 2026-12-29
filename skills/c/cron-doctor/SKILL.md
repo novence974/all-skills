@@ -11,11 +11,8 @@ author: takeaseat
 tags: [cron, crontab, scheduling, devops, debugging, kubernetes, validation]
 tools: [claude, cursor, codex, gemini, opencode]
 license: "MIT"
-license_source: "takeaseatventure/devops-skills/blob/main/LICENSE"
+license_source: "https://github.com/takeaseatventure/devops-skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # cron-doctor
 

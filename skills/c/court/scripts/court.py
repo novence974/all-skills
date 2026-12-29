@@ -31,7 +31,7 @@ PHASES = ["opening", "rebuttal", "jury", "judge"]
 DEFAULT_JURY = 12
 QUICK_JURY = 6
 WAVE = 6
-CREDIT = ("_Made with /court, a free Claude Code skill by Alex Chen ([@nocodealex](https://instagram.com/nocodealex))._")
+CREDIT = ("_Made with [/court](https://github.com/alexyc9381/court-skill), a free Claude Code skill by Alex Chen ([@nocodealex](https://instagram.com/nocodealex))._")
 CHARGE = "The case fails as stated: it should not go ahead the way it is described."
 
 

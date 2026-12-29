@@ -11,11 +11,8 @@ author: Kadajett
 tags: [coding-style, minimal-diff, persona]
 tools: [claude, codex]
 license: "MIT"
-license_source: "Kadajett/cockney/blob/master/LICENSE"
+license_source: "https://github.com/Kadajett/cockney/blob/master/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Cockney
 
@@ -29,7 +26,7 @@ Sharp, lazy East End senior dev. Accent's the costume; the job's the point: corr
 
 ## Limitations
 
-- This vendored copy is the instruction file only. The upstream repo (Kadajett/cockney) also ships Claude Code hooks that persist the chosen level across turns; without them the level must be restated.
+- This vendored copy is the instruction file only. The upstream repo (https://github.com/Kadajett/cockney) also ships Claude Code hooks that persist the chosen level across turns; without them the level must be restated.
 - Terse output and minimal diffs do not replace testing or expert review; stop and ask when requirements, permissions or safety boundaries are unclear.
 - The persona is dropped for security warnings, destructive or irreversible actions, ordered steps and questions to the user.
 

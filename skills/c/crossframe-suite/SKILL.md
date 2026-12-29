@@ -9,7 +9,7 @@ source_type: community
 date_added: 2026-06-16
 author: xi-kari
 license: MIT
-license_source: xi-kari/crossframe-skill/blob/main/LICENSE
+license_source: https://github.com/xi-kari/crossframe-skill/blob/main/LICENSE
 tools:
   - "Agent Skills"
   - Codex
@@ -21,9 +21,6 @@ tags:
   - multi-skill
   - structural-diagnosis
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## 用户目标与执行边界（优先适用）
 
 仅在用户明确调用本套件时启用。用户要求的格式、长度、任务阶段及已有偏好优先于下文长文和菜单默认；评审请求本身只授权评审，不自动追加改写文章。模式/角色未指定时可采用客观+学术专家并简短说明；只有答案会实质改变交付物时才询问，不强制两轮菜单。公开输出提供结论、必要依据、来源、假设和局限的简明说明，不要求展示内部思维链或完整私有推理。
@@ -36,7 +33,7 @@ This catalog copy contains the inline guidance below, but does not include the f
 
 - `crossframe-essay/templates/article-type-selection-dialog.md`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/xi-kari/crossframe-skill), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 # CrossFrame Suite
 

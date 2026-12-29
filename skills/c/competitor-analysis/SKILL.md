@@ -14,7 +14,7 @@ source_repo: "browserbase/skills"
 source_type: "official"
 date_added: "2026-06-19"
 author: "Browserbase"
-license_source: "browserbase/skills/blob/main/skills/competitor-analysis/LICENSE.txt"
+license_source: "https://github.com/browserbase/skills/blob/main/skills/competitor-analysis/LICENSE.txt"
 tags:
   - competitor-analysis
   - browserbase
@@ -26,16 +26,13 @@ tools:
   - cursor
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Competitor Analysis
 
 ## When to Use
 
 Use for a cited comparison of a defined company and a user-approved competitor set, with per-company research, a feature/pricing matrix, screenshots when authorized, and a local HTML/CSV report.
 
-_Source: browserbase/skills, MIT; see LICENSE.txt. Locally revised for scope, uncertainty and file safety._
+_Source: [browserbase/skills](https://github.com/browserbase/skills), MIT; see LICENSE.txt. Locally revised for scope, uncertainty and file safety._
 
 ## Authority, privacy and setup
 

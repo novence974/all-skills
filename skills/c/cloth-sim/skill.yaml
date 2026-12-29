@@ -1,5 +1,0 @@
-name: cloth-sim
-description: "Garment blockout, cloth simulation, pin groups, and bake to shape keys or caches for characters and props in Blender via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

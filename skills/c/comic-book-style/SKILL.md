@@ -3,7 +3,7 @@ name: comic-book-style
 description: Comic book and graphic-novel art direction for Blender with ink-line emphasis, halftone cues, and high-contrast framing.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -26,7 +26,3 @@ Ink-ready contrast. Panel-friendly staging. Halftone optional.
 | Topic | Reference |
 |-------|-----------|
 | Ink & tone | `references/ink-tone.md` |
-
-
----
-Source: arjun988/blender-skills (skill `comic-book-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

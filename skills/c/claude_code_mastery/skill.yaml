@@ -1,5 +1,0 @@
-name: "claude_code_mastery"
-title: "Claude Code Mastery"
-description: "Optimizes CLAUDE.md files, scaffolds skills and subagents, wires hooks and measures context budget for Claude Code Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

@@ -3,20 +3,17 @@ name: creative-psychology-hooks
 description: "Generate and grade ad hooks, angles and video openers with a creative psychology framework when paid social ideas need a clear mechanism instead of generic brainstorming."
 category: marketing
 risk: safe
-source: gomarble-ai/marketing-agent/tree/3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd/skills/creative-psychology-hooks
+source: https://github.com/gomarble-ai/marketing-agent/tree/3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd/skills/creative-psychology-hooks
 source_repo: gomarble-ai/marketing-agent
 source_type: community
 license: MIT
-license_source: gomarble-ai/marketing-agent/blob/3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd/LICENSE
+license_source: https://github.com/gomarble-ai/marketing-agent/blob/3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd/LICENSE
 author: gomarble-ai
 upstream_commit: 3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd
 date_added: "2026-11-14"
 tags: [ads, creative-strategy, hooks, copywriting, meta-ads, tiktok-ads, marketing]
 tools: [claude, codex]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Creative Psychology Hooks
 
@@ -119,6 +116,6 @@ Pure text reasoning by default: no files, commands or network calls. With the op
 
 ## Sources and related skills
 
-- Upstream: `skills/creative-psychology-hooks/SKILL.md` in gomarble-ai/marketing-agent at commit `3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd` (MIT, notice retained in `LICENSE`). Adapted to this repository's template: sections restructured, references to upstream sibling skills replaced, and prerequisites, examples, limitations and safety notes added.
+- Upstream: `skills/creative-psychology-hooks/SKILL.md` in [gomarble-ai/marketing-agent](https://github.com/gomarble-ai/marketing-agent) at commit `3e58349a6d29076c474a3c3b32b5afe2a3b8cdcd` (MIT, notice retained in `LICENSE`). Adapted to this repository's template: sections restructured, references to upstream sibling skills replaced, and prerequisites, examples, limitations and safety notes added.
 - GoMarble MCP connector: https://www.gomarble.ai/mcp
 - Related skills in this collection: `ad-creative`, `headline-psychologist`, `copywriting-psychologist`, `marketing-psychology`, `competitor-ad-intelligence`.

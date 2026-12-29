@@ -10,7 +10,7 @@ SDK/CLI APIs and minimum runtimes evolve: choose a supported pinned SDK+CLI pair
 |----------|---------|---------|
 | Node.js | `@github/copilot-sdk` | `npm install @github/copilot-sdk` |
 | Python | `github-copilot-sdk` | `pip install github-copilot-sdk` |
-| Go | `github/copilot-sdk/go` | `go get github/copilot-sdk/go` |
+| Go | `github.com/github/copilot-sdk/go` | `go get github.com/github/copilot-sdk/go` |
 | .NET | `GitHub.Copilot.SDK` | `dotnet add package GitHub.Copilot.SDK` |
 
 ---
@@ -514,6 +514,6 @@ const client = new CopilotClient({ logLevel: "debug" });
 
 ## References
 
-- GitHub Copilot SDK
-- Copilot CLI Installation
+- [GitHub Copilot SDK](https://github.com/github/copilot-sdk)
+- [Copilot CLI Installation](https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-cli)
 - [MCP Protocol Specification](https://modelcontextprotocol.io)

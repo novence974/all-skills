@@ -2,16 +2,13 @@
 name: cowork-to-code-bridge
 description: "Use an already-installed, independently verified cowork-to-code bridge to run narrowly approved actions on the user's own macOS, Linux, or WSL2 machine through a local file queue."
 risk: critical
-source: abhinaykrupa/cowork-to-code-bridge/tree/97f515d425df587c281effb02cda9ad0fd470790
+source: https://github.com/abhinaykrupa/cowork-to-code-bridge/tree/97f515d425df587c281effb02cda9ad0fd470790
 source_repo: abhinaykrupa/cowork-to-code-bridge
 source_type: community
 license: MIT
-license_source: abhinaykrupa/cowork-to-code-bridge/blob/97f515d425df587c281effb02cda9ad0fd470790/LICENSE
+license_source: https://github.com/abhinaykrupa/cowork-to-code-bridge/blob/97f515d425df587c281effb02cda9ad0fd470790/LICENSE
 date_added: "2026-07-30"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
@@ -19,7 +16,7 @@ This catalog copy contains the inline guidance below, but does not include the f
 - `<support-root>/scripts/git_status.sh`
 - `<support-root>/scripts/run_claude.sh`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/abhinaykrupa/cowork-to-code-bridge), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 
 # cowork-to-code-bridge
@@ -77,7 +74,7 @@ To inspect the reviewed snapshot without installing it:
 ```bash
 git init cowork-to-code-bridge-review
 cd cowork-to-code-bridge-review
-git remote add origin abhinaykrupa/cowork-to-code-bridge.git
+git remote add origin https://github.com/abhinaykrupa/cowork-to-code-bridge.git
 git fetch --depth=1 origin 97f515d425df587c281effb02cda9ad0fd470790
 git checkout --detach FETCH_HEAD
 test "$(git rev-parse HEAD)" = "97f515d425df587c281effb02cda9ad0fd470790"
@@ -253,10 +250,3 @@ state unknown; inspect the target before retrying.
   side effects that already occurred.
 - This skill does not install, upgrade, uninstall, or automatically repair the
   bridge.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/git_status.sh` — executable script not bundled in this catalog entry.
-- `scripts/run_claude.sh` — executable script not bundled in this catalog entry.

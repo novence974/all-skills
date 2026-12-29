@@ -10,12 +10,9 @@ author: siddanta-ar1
 tags: [security, secrets, owasp, reconnaissance, web, headers]
 tools: [claude, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/6f369937a581d84f89c9666c896135f2f5c00cce/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/6f369937a581d84f89c9666c896135f2f5c00cce/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1422. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Client-Side Secret & Sensitive-File Exposure Audit
 
@@ -226,9 +223,3 @@ A full worked report for this target is in [references/example-report.md](refere
   auth, and access-control testing this skill does not cover.
 - `@dependency-management-deps-audit` — pairs well for supply-chain/component risk
   once client exposure is triaged.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/path` — runtime or user-project path, created during use.
