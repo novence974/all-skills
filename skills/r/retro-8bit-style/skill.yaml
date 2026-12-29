@@ -1,0 +1,5 @@
+name: retro-8bit-style
+description: "Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

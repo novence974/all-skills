@@ -1,0 +1,5 @@
+name: "release_notes"
+title: "Release Notes"
+description: "Turn tickets, changelogs and git logs into user-facing notes grouped by type, breaking changes first Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

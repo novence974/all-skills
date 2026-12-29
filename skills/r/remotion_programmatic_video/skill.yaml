@@ -1,0 +1,5 @@
+name: "remotion_programmatic_video"
+title: "Remotion Programmatic Video"
+description: "Create programmatic videos with React and Remotion compositions. Use when this specific workflow fits the requested task."
+category: "Media"
+include_in_prompt: false

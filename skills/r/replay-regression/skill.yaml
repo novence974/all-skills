@@ -1,0 +1,5 @@
+name: "replay-regression"
+title: "Replay a Regression"
+description: "Replay a recorded failing scenario against other revisions to confirm scope."
+category: "Development"
+include_in_prompt: false

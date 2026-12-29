@@ -1,0 +1,5 @@
+name: "redis_patterns"
+title: "Redis Caching & Pub/Sub Patterns"
+description: "Production caching strategies, rate limiting, distributed locking, and Pub/Sub pipelines with Redis. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

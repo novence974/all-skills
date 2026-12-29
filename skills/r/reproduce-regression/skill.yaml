@@ -1,0 +1,5 @@
+name: "reproduce-regression"
+title: "Reproduce a Regression"
+description: "Turn a regression report into a deterministic reproduction."
+category: "Development"
+include_in_prompt: false

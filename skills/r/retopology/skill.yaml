@@ -1,0 +1,5 @@
+name: retopology
+description: "Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow. Use after sculpting or high-poly modeling before rigging and UV work in Ble"
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

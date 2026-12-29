@@ -1,0 +1,5 @@
+name: "release_manager"
+title: "Release Manager"
+description: "Turns conventional-commit logs into a changelog and SemVer bump, and scores a release plan for readiness, rollback and comms Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

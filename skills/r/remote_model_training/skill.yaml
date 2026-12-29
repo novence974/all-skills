@@ -1,0 +1,8 @@
+name: "remote_model_training"
+title: "Remote Model Training and Hosting"
+description: "Train or fine-tune a model on a remote GPU notebook service, convert and host the result, and keep exactly one authorised run consuming quota at a time."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

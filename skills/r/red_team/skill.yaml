@@ -1,0 +1,5 @@
+name: "red_team"
+title: "Red Team"
+description: "Builds an authorized-engagement plan (scope, rules of engagement, phases with dates, deliverables, compliance mapping) and flags gaps such as missing authorization Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

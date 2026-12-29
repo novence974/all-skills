@@ -1,0 +1,5 @@
+name: "resend_email_delivery"
+title: "Resend Email Delivery"
+description: "Send and manage transactional email via Resend with deliverability best practices. Use when this specific workflow fits the requested task."
+category: "Communication"
+include_in_prompt: false

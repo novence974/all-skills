@@ -1,0 +1,5 @@
+name: "research_finance"
+title: "Research Finance"
+description: "Research budgeting and funding operations: study budget construction, cost per participant and per insight, burn against milestones, and portfolio prioritisation by decision value Use when this method fits the requested task."
+category: "research-ops"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "requesting_code_review"
+title: "Requesting Code Review"
+description: "Checklist and guidelines to assemble self-explanatory pull requests with architectural rationales. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

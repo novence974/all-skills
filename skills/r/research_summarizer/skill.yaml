@@ -1,0 +1,5 @@
+name: "research_summarizer"
+title: "Research Summarizer"
+description: "Cluster tagged user research into themes, grade insights as keep / refine / demote, and build a linted findings brief Use when this method fits the requested task."
+category: "product-team"
+include_in_prompt: false

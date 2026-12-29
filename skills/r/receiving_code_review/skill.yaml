@@ -1,0 +1,5 @@
+name: "receiving_code_review"
+title: "Receiving & Applying Code Review"
+description: "Systematic approach to evaluating reviewer feedback constructively and making surgical revisions. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

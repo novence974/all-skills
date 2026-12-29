@@ -1,0 +1,5 @@
+name: "reproduce-bug"
+title: "Reproduce a Bug"
+description: "Build a minimal, deterministic reproduction for a reported bug."
+category: "Development"
+include_in_prompt: false

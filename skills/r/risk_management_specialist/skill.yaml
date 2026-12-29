@@ -1,0 +1,5 @@
+name: "risk_management_specialist"
+title: "Risk Management Specialist"
+description: "Medical device risk management per ISO 14971: risk analysis, evaluation, control, residual risk and post-production review Use when this method fits the requested task."
+category: "ra-qm-team"
+include_in_prompt: false
