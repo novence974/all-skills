@@ -11,11 +11,8 @@ author: mturac
 tags: [recommender-system, ranking, feed-algorithm, recsys, personalization, for-you-feed, rag-reranker, pipeline-architecture]
 tools: [claude, codex, cursor, gemini, opencode, cline, continue, windsurf]
 license: "MIT"
-license_source: "mturac/recsys-pipeline-architect/blob/main/LICENSE"
+license_source: "https://github.com/mturac/recsys-pipeline-architect/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Recsys Pipeline Architect
 
@@ -38,4 +35,4 @@ For a news feed, use eligible recent articles as the cold-start fallback and ver
 
 This workflow requires evidence for the system under review. Mark observations that remain unverified.
 
-Historical attribution: recsys-pipeline-architect.
+Historical attribution: [recsys-pipeline-architect](https://github.com/mturac/recsys-pipeline-architect).

@@ -399,7 +399,7 @@ npm install -g agent-browser
 ### OpenReverse
 
 ```powershell
-git clone zhexulong/openreverse.git
+git clone https://github.com/zhexulong/openreverse.git
 cd openreverse
 npm install
 npm run init:agents -- --target=all <项目路径>
@@ -420,7 +420,7 @@ npm run doctor:network
 | 资源 | 说明 | 链接 |
 |------|------|------|
 | Playwright 官方文档 | API 参考 | https://playwright.dev/docs/intro |
-| OpenReverse | 桌面自动化框架 | zhexulong/openreverse |
+| OpenReverse | 桌面自动化框架 | https://github.com/zhexulong/openreverse |
 | mitmproxy | HTTP/HTTPS 代理 | https://mitmproxy.org/ |
 | Windows UI Automation | UIA 文档 | https://learn.microsoft.com/en-us/windows/win32/winauto/entry-uiauto-win32 |
 

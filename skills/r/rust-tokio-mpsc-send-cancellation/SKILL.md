@@ -9,12 +9,9 @@ author: ShianMike
 date_added: "2026-12-03"
 tags: [rust, tokio, mpsc, cancellation, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/a6190422a70f7cdb7e84813ad3326812f9764d46/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/a6190422a70f7cdb7e84813ad3326812f9764d46/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3033. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Tokio mpsc send cancellation
 
@@ -56,7 +53,7 @@ Run [Keep the message on cancellation](references/keep-the-message-on-cancel.md)
 
 ## Related Skills and Documentation
 
-- Rust async patterns
-- Tokio cancellation-safe I/O
+- [Rust async patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md)
+- [Tokio cancellation-safe I/O](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-tokio-cancellation-safe-io/SKILL.md)
 - [Tokio mpsc send](https://docs.rs/tokio/latest/tokio/sync/mpsc/struct.Sender.html#method.send)
 - [Tokio mpsc reserve](https://docs.rs/tokio/latest/tokio/sync/mpsc/struct.Sender.html#method.reserve)

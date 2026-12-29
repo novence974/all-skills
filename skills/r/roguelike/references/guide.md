@@ -55,7 +55,7 @@ starves everyone after it: with two speed-100 actors the first acts every time.
 
 ## References
 
-- `references/run-seeds-fov.md`: read when writing floor acceptance checks, sub-seed and
+- [`references/run-seeds-fov.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/genres/roguelike/references/run-seeds-fov.md): read when writing floor acceptance checks, sub-seed and
   daily-seed code, symmetric shadowcasting, spawn budgets, per-run identification, or the
   run and profile save split.
 

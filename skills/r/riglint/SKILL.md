@@ -7,16 +7,13 @@ source: community
 source_repo: tony-sha/riglint
 source_type: community
 license: MIT
-license_source: tony-sha/riglint/blob/ddfa25c7a636f96205997ff734041266cd38e89f/LICENSE
+license_source: https://github.com/tony-sha/riglint/blob/ddfa25c7a636f96205997ff734041266cd38e89f/LICENSE
 upstream_commit: ddfa25c7a636f96205997ff734041266cd38e89f
 date_added: "2026-12-22"
 author: tony-sha
 tags: [ai-agents, context-tax, linting, mcp, claude-code, sarif]
 tools: [claude, cursor, codex, gemini, copilot]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # riglint
 
@@ -115,7 +112,7 @@ npx -y @tony-sha/riglint@0.1.1 mcp
 
 ## Sources and Related Skills
 
-- Source repository: `tony-sha/riglint` (MIT, pinned commit `ddfa25c7a636f96205997ff734041266cd38e89f`, `@tony-sha/riglint@0.1.1`)
+- Source repository: [`tony-sha/riglint`](https://github.com/tony-sha/riglint) (MIT, pinned commit `ddfa25c7a636f96205997ff734041266cd38e89f`, `@tony-sha/riglint@0.1.1`)
 - Live zero-backend Playground: https://tony-sha.github.io/riglint/
 - Full 18-rule catalog, scoring weights, CLI flags, and GitHub Actions SARIF recipe: [references/rules-catalog.md](references/rules-catalog.md)
 - Related skills: `agent-skill-guard` (pre-install security checks), `agent-instructions` (authoring `AGENTS.md`/`CLAUDE.md`)

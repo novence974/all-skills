@@ -10,11 +10,8 @@ author: morsechimwai
 tags: [cost-safety, finops, ai-apis, agents, retries, concurrency, wallet-invariant, gateway]
 tools: [claude-code, antigravity, cursor, gemini-cli, codex-cli]
 license: "Apache-2.0"
-license_source: "morsechimwai/lemmaly/blob/main/LICENSE"
+license_source: "https://github.com/morsechimwai/lemmaly/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # runaway-guard — $-Cost is the Third Complexity Dimension
 

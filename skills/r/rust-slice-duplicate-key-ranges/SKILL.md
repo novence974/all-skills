@@ -9,12 +9,9 @@ date_added: "2026-12-03"
 author: ShianMike
 tags: [rust, slice, binary-search, partition-point, bounds]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2773. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust sorted-slice duplicate-key ranges
 
@@ -67,6 +64,6 @@ The example tests synthetic records in memory. If production sorting changes, ev
 
 ## Related Skills and Documentation
 
-- Rust Pro describes general Rust engineering workflows.
+- [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md) describes general Rust engineering workflows.
 - [Rust slice binary search](https://doc.rust-lang.org/std/primitive.slice.html#method.binary_search_by_key) documents the successful and unsuccessful cases.
 - [Rust slice partition_point](https://doc.rust-lang.org/std/primitive.slice.html#method.partition_point) documents the partition requirement.

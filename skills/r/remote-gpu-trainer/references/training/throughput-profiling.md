@@ -241,7 +241,7 @@ raised" (https://docs.pytorch.org/docs/2.12/generated/torch.nn.functional.scaled
   extension compiles single-threaded ~2 h; with ninja ~3–5 min on a 64-core box. With many cores but
   `<96 GB` RAM ninja over-parallelizes and OOMs the build — cap `MAX_JOBS=4 pip install flash-attn
   --no-build-isolation`. Prefer a **prebuilt wheel** matching the `cuXX/torchYY/cpZZ` triple
-  (Dao-AILab/flash-attention/issues/1038, https://pypi.org/project/flash-attn/). A
+  (https://github.com/Dao-AILab/flash-attention/issues/1038, https://pypi.org/project/flash-attn/). A
   torch/CUDA mismatch is **gotchas_universal.md U28**. Whether the fused kernel changes outputs (causal-mask
   edge cases) is a numerics check → verifying-dl-experiments (**REQUIRED**).
 
@@ -276,7 +276,7 @@ Common with variable batch/seq-len, dynamic padding, or per-step changing shapes
 `cache_size_limit`) Dynamo **stops compiling that function and runs it eagerly** — paying all the compile
 cost and getting none of the benefit
 (https://docs.pytorch.org/docs/stable/compile/programming_model.recompilation.html,
-pytorch/pytorch/issues/93457).
+https://github.com/pytorch/pytorch/issues/93457).
 
 **Fix**:
 - **See it**: `TORCH_LOGS=recompiles python train.py` logs which function recompiled and the failed guard;
@@ -357,7 +357,7 @@ memcpy, NVTX ranges, OS-runtime — so it exposes launch-bound stalls and CPU↔
 (https://docs.lxp.lu/howto/pytorch-profiling-with-nsight/).
 
 **Fix — profile a bounded window on the box, view locally** (canonical PyTorch recipe,
-mcarilli/376821aa1a7182dfcf59928a7cde3223):
+https://gist.github.com/mcarilli/376821aa1a7182dfcf59928a7cde3223):
 ```bash
 nsys profile -w true -t cuda,nvtx,osrt,cudnn,cublas -s cpu \
   --capture-range=cudaProfilerApi -x true -o report python train.py
@@ -380,7 +380,7 @@ hours and might not reproduce.
 **Root cause**: a Python-side bottleneck or deadlock (a slow transform, a lock, a blocking collective) that
 needs inspection *in situ*.
 
-**Fix — attach by PID, zero instrumentation** (benfred/py-spy):
+**Fix — attach by PID, zero instrumentation** (https://github.com/benfred/py-spy):
 ```bash
 py-spy dump --pid <PID>            # one-shot stack of every thread → where it's hung RIGHT NOW
 py-spy top  --pid <PID>            # live "which functions burn time" (Unix top-style)
@@ -407,7 +407,7 @@ trace shows `all_reduce`/`all_gather` *not* overlapped with backward compute.
 
 **Root cause**: DDP overlaps gradient all-reduce with backward by bucketing gradients and launching each
 bucket's reduce on a separate CUDA stream as soon as it's ready
-(pytorch/pytorch/issues/67570). Overlap *breaks* when something forces a sync: an
+(https://github.com/pytorch/pytorch/issues/67570). Overlap *breaks* when something forces a sync: an
 unused-parameter recompute, an off-by-default `find_unused_parameters=True` can add traversal overhead but does not inherently disable overlap; a `.item()`/print/`.cpu()` in
 the step, or too-small/too-large buckets.
 

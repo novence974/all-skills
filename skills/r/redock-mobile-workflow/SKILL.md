@@ -3,18 +3,15 @@ name: redock-mobile-workflow
 description: "Hand off a live coding task to a phone over SSH or Mosh. Verify session continuity, catch wrong-project previews and give a short reconnect plan."
 category: development
 risk: critical
-source: ZhangShangyu/redock-skill/tree/b6b8f4f99ff69b1a929f1883b762826d66ca56f3/skills/redock-mobile-workflow
+source: https://github.com/ZhangShangyu/redock-skill/tree/b6b8f4f99ff69b1a929f1883b762826d66ca56f3/skills/redock-mobile-workflow
 source_repo: ZhangShangyu/redock-skill
 source_type: community
 license: MIT
-license_source: ZhangShangyu/redock-skill/blob/b6b8f4f99ff69b1a929f1883b762826d66ca56f3/LICENSE
+license_source: https://github.com/ZhangShangyu/redock-skill/blob/b6b8f4f99ff69b1a929f1883b762826d66ca56f3/LICENSE
 date_added: "2026-12-18"
 author: ZhangShangyu
 tags: [ssh, tmux, mobile, coding-agents, preview]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Hand a live coding task to a phone
 

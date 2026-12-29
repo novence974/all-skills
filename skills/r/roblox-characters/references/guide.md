@@ -106,7 +106,7 @@ is deprecated; always load through the `Animator`.
 
 ## Resources
 
-- Read `references/lifecycle-and-animation.md` when a system spans respawns, supports several
+- Read [`references/lifecycle-and-animation.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-characters/references/lifecycle-and-animation.md) when a system spans respawns, supports several
   rigs, or owns animation and tool resources: server binding, death vs removal, custom-character
   checklist, and the lifecycle stress matrix.
 

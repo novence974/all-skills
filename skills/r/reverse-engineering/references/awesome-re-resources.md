@@ -8,13 +8,13 @@
 
 | 项目 | Stars | 覆盖 | 链接 |
 |------|-------|------|------|
-| **awesome-reversing** (tylerha97) | 3k+ | 逆向工具/书籍/课程/练习 | tylerha97/awesome-reversing |
-| **awesome-reverse-engineering** (alphaSeclab) | 4k+ | 3500+ 工具 + 2300 文章，全平台 | alphaSeclab/awesome-reverse-engineering |
-| **Reverse-Engineering** (mytechnotalent) | 10k+ | 免费教程：x86/x64/ARM/AVR/RISC-V | mytechnotalent/Reverse-Engineering |
-| **awesome-malware-analysis** (rshipp) | 12k+ | 恶意软件分析工具/资源 | rshipp/awesome-malware-analysis |
-| **reversingBits** | — | 逆向/二进制分析速查表合集 | mohitmishra786/reversingBits |
-| **awesome-arm-exploitation** | — | ARM 利用资源（视频/文章/书籍） | HenryHoggard/awesome-arm-exploitation |
-| **Binary-Analysis-Automation** | — | 自动化二进制分析（ML/脚本/静态/动态） | user1342/Awesome-Binary-Analysis-Automation |
+| **awesome-reversing** (tylerha97) | 3k+ | 逆向工具/书籍/课程/练习 | https://github.com/tylerha97/awesome-reversing |
+| **awesome-reverse-engineering** (alphaSeclab) | 4k+ | 3500+ 工具 + 2300 文章，全平台 | https://github.com/alphaSeclab/awesome-reverse-engineering |
+| **Reverse-Engineering** (mytechnotalent) | 10k+ | 免费教程：x86/x64/ARM/AVR/RISC-V | https://github.com/mytechnotalent/Reverse-Engineering |
+| **awesome-malware-analysis** (rshipp) | 12k+ | 恶意软件分析工具/资源 | https://github.com/rshipp/awesome-malware-analysis |
+| **reversingBits** | — | 逆向/二进制分析速查表合集 | https://github.com/mohitmishra786/reversingBits |
+| **awesome-arm-exploitation** | — | ARM 利用资源（视频/文章/书籍） | https://github.com/HenryHoggard/awesome-arm-exploitation |
+| **Binary-Analysis-Automation** | — | 自动化二进制分析（ML/脚本/静态/动态） | https://github.com/user1342/Awesome-Binary-Analysis-Automation |
 
 ---
 
@@ -22,7 +22,7 @@
 
 | 资源 | 说明 | 链接 |
 |------|------|------|
-| **libelfmaster** | 安全 ELF 解析库（取证/恶意软件重建） | elfmaster/libelfmaster |
+| **libelfmaster** | 安全 ELF 解析库（取证/恶意软件重建） | https://github.com/elfmaster/libelfmaster |
 | **ELF 规范** | 官方 ELF 格式文档 | https://refspecs.linuxfoundation.org/elf/elf.pdf |
 | **Linux Internals** | /proc 文件系统、内存布局、syscall | https://0xax.gitbooks.io/linux-insides/ |
 | **Compiler Explorer** | 在线看 C/C++/Rust/Go 编译成什么汇编 | https://godbolt.org/ |
@@ -44,13 +44,13 @@
 
 | 资源 | 说明 | 链接 |
 |------|------|------|
-| **YARA** | 恶意软件特征匹配规则 | VirusTotal/yara |
-| **Volatility 3** | 内存取证框架 | volatilityfoundation/volatility3 |
-| **FLOSS** | 自动提取混淆字符串 | mandiant/flare-floss |
-| **Detect It Easy (DiE)** | 文件类型/壳/编译器识别 | horsicq/Detect-It-Easy |
-| **PE-bear** | PE 文件分析器 | hasherezade/pe-bear |
-| **Capa** | 自动识别二进制能力（网络/文件/加密等） | mandiant/capa |
-| **Unpacker** | 通用脱壳框架 | malwaretech/UnpackerFramework |
+| **YARA** | 恶意软件特征匹配规则 | https://github.com/VirusTotal/yara |
+| **Volatility 3** | 内存取证框架 | https://github.com/volatilityfoundation/volatility3 |
+| **FLOSS** | 自动提取混淆字符串 | https://github.com/mandiant/flare-floss |
+| **Detect It Easy (DiE)** | 文件类型/壳/编译器识别 | https://github.com/horsicq/Detect-It-Easy |
+| **PE-bear** | PE 文件分析器 | https://github.com/hasherezade/pe-bear |
+| **Capa** | 自动识别二进制能力（网络/文件/加密等） | https://github.com/mandiant/capa |
+| **Unpacker** | 通用脱壳框架 | https://github.com/malwaretech/UnpackerFramework |
 
 ---
 
@@ -74,11 +74,11 @@
 | 资源 | 说明 | 链接 |
 |------|------|------|
 | **UPX** | 最常见的壳，`upx -d` 脱壳 | https://upx.github.io/ |
-| **unipacker** | 通用 PE 脱壳器 | unipacker/unipacker |
-| **de4dot** | .NET 反混淆 | de4dot/de4dot |
-| **JADX** | Android DEX 反混淆 | skylot/jadx |
+| **unipacker** | 通用 PE 脱壳器 | https://github.com/unipacker/unipacker |
+| **de4dot** | .NET 反混淆 | https://github.com/de4dot/de4dot |
+| **JADX** | Android DEX 反混淆 | https://github.com/skylot/jadx |
 | **JEB** | 商业 Android/ARM 反编译器 | https://www.pnfsoftware.com/ |
-| **Miasm** | 逆向工程框架（IR/符号执行/反混淆） | cea-sec/miasm |
+| **Miasm** | 逆向工程框架（IR/符号执行/反混淆） | https://github.com/cea-sec/miasm |
 | **OLLVM 反混淆** | 控制流平坦化/虚假控制流对抗 | 用 angr/Triton 符号执行恢复 |
 
 ---
@@ -114,7 +114,7 @@
 
 ### 高级
 
-1. Modern Binary Exploitation — RPI 课程
+1. [Modern Binary Exploitation](https://github.com/RPISEC/MBE) — RPI 课程
 2. [How to Hack Like a Ghost](https://nostarch.com/how-hack-ghost) — 高级渗透
 3. [Windows Internals](https://docs.microsoft.com/en-us/sysinternals/) — Windows 内核
 4. 实战：分析真实恶意软件样本（MalwareBazaar）

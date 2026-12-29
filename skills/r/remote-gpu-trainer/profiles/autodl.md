@@ -125,7 +125,7 @@ blocks agent-inferred irreversible deletes).
 ## 3. NETWORK
 
 **Egress proxy — `source /etc/network_turbo` is MANDATORY (AD1).** Instances start with no proxy; direct
-egress to `api.wandb.ai` / `huggingface.co` / `` / `pypi.org` is unreliable (0.5 s … 300 s …
+egress to `api.wandb.ai` / `huggingface.co` / `github.com` / `pypi.org` is unreliable (0.5 s … 300 s …
 blocked). Every shell that calls wandb / HF / pip / git must `source /etc/network_turbo` first
 (`source /etc/network_turbo 2>/dev/null || true` at the top of every wrapper). It exports
 `http_proxy` / `https_proxy` pointing at the in-DC academic proxy (`http://<proxy-ip>:<port>`), a

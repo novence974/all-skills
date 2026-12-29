@@ -313,7 +313,7 @@ none                 : ignored
 
 If you are familiar with configuring systemd unit files, you can also configure
 the each rclone mount into a systemd units file.
-various examples in git search: search?l=Shell&q=rclone+unit&type=Code
+various examples in git search: <https://github.com/search?l=Shell&q=rclone+unit&type=Code>
 
 ```console
 sudo tee "/etc/systemd/system/rclonebucketa.service" > /dev/null <<'EOF'

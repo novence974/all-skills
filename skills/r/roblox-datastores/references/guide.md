@@ -29,7 +29,7 @@ end)
 ### Save with UpdateAsync (session ownership still required)
 
 This callback ignores `old`, so on its own it can overwrite newer progress from another server.
-Before shipping, add the session check from `references/sessions-and-limits.md` inside the
+Before shipping, add the session check from [`references/sessions-and-limits.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-datastores/references/sessions-and-limits.md) inside the
 callback, or use a vetted profile library.
 
 ```lua
@@ -136,7 +136,7 @@ reads up to 100 keys in one request instead of paging the whole board.
 
 ## Resources
 
-- Read `references/sessions-and-limits.md` before shipping save code or when debugging rollbacks,
+- Read [`references/sessions-and-limits.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-datastores/references/sessions-and-limits.md) before shipping save code or when debugging rollbacks,
   duplication, or throttling: session locking, versioning and metadata, pagination, request
   budgets, storage limits, Right to be Forgotten, and Open Cloud.
 

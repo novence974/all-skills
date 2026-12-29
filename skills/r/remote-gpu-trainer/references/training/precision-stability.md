@@ -60,7 +60,7 @@ torch.backends.cudnn.allow_tf32 = True
 ```
 `"high"` = TF32; `"highest"` = true fp32 (default); `"medium"` = even coarser. HF Trainer exposes `--tf32 1`.
 Most nets converge identically with TF32 as with fp32. URLs:
-pytorch/pytorch/pull/76509 ·
+https://github.com/pytorch/pytorch/pull/76509 ·
 https://docs.pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html ·
 https://docs.pytorch.org/docs/2.12/notes/numerical_accuracy.html
 
@@ -131,7 +131,7 @@ for x, y in loader:
 ```
 Early-training "skipped step" warnings as the scaler calibrates are **normal**; *persistent* skips every
 step = a real overflow (go to P10). URLs:
-pytorch/pytorch/blob/main/docs/source/notes/amp_examples.rst ·
+https://github.com/pytorch/pytorch/blob/main/docs/source/notes/amp_examples.rst ·
 https://docs.pytorch.org/docs/2.12/amp.html
 
 ### P6 — bf16 needs NO GradScaler (adding one is pointless, not harmful)
@@ -159,7 +159,7 @@ torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
 scaler.step(optimizer); scaler.update()
 ```
 Call `unscale_` at most once per optimizer per step; repeated calls can raise an error. For bf16, just `clip_grad_norm_` directly — no unscale.
-URL: pytorch/pytorch/blob/main/docs/source/notes/amp_examples.rst
+URL: https://github.com/pytorch/pytorch/blob/main/docs/source/notes/amp_examples.rst
 
 ---
 

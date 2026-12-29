@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "chriswiles/claude-code-showcase/blob/a95518f0cb67e86230119da40429169bc4c35a6f/README.md"
+license_source: "https://github.com/chriswiles/claude-code-showcase/blob/a95518f0cb67e86230119da40429169bc4c35a6f/README.md"
 license_attribution: "Adapted from chriswiles/claude-code-showcase (.claude/skills/react-ui-patterns/SKILL.md). License declared in the upstream README."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # React UI Patterns
 

@@ -126,7 +126,7 @@ per-context divergence.
 
 ## Resources
 
-- Read `references/client-server.md` when you need the replication timing details,
+- Read [`references/client-server.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-luau/references/client-server.md) when you need the replication timing details,
   `WaitForChild` behavior, Bindables, Attributes and CollectionService tags, or Studio test modes.
 
 ## Related skills

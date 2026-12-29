@@ -3,7 +3,7 @@ name: retro-8bit-style
 description: Retro 8-bit art direction for Blender-assisted pixel/low-res aesthetics inspired by NES-era constraints.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -17,7 +17,3 @@ Severe palette limits. Chunky read. Sprite logic.
 
 ## Constraints
 Very low color count, high contrast characters, simple props, avoid gradients unless dithered.
-
-
----
-Source: arjun988/blender-skills (skill `retro-8bit-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

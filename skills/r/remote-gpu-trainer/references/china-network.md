@@ -47,7 +47,7 @@ proxy if the box is offline), and mirror just the stable channels.
 
 Source: HF-Mirror `https://hf-mirror.com/`; TUNA PyPI `https://mirrors.tuna.tsinghua.edu.cn/help/pypi/`;
 TUNA Anaconda `https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/`; ModelScope client
-`modelscope/modelscope_hub`.
+`https://github.com/modelscope/modelscope_hub`.
 
 ---
 
@@ -86,7 +86,7 @@ persistent data disk. Left at defaults, `~/.cache/huggingface` lands on the syst
 disk-budget discipline as checkpoints (principle #5; survival matrix in each profile).
 
 Source: HF-Mirror `https://hf-mirror.com/`; ModelScope client
-`modelscope/modelscope_hub`.
+`https://github.com/modelscope/modelscope_hub`.
 
 ---
 
@@ -141,8 +141,8 @@ hang-with-no-error** in exactly the unstable-bandwidth conditions CN ops hit —
 progress and no exception, defeating every retry loop above. Leave it **off** by default on any CN box;
 only enable it once a route is verified fast and stable.
 
-Source: hf CLI resume `huggingface/huggingface_hub/issues/3580`; hf_transfer hang
-`huggingface/hf_transfer/issues/30`; ModelScope download
+Source: hf CLI resume `https://github.com/huggingface/huggingface_hub/issues/3580`; hf_transfer hang
+`https://github.com/huggingface/hf_transfer/issues/30`; ModelScope download
 `https://deepwiki.com/modelscope/modelscope/3.1-model-download-and-caching`.
 
 ---
@@ -182,9 +182,9 @@ set. On a freshly rented box with no `http_proxy`/`https_proxy` exported, adding
 add it **only** in the same breath as exporting a proxy (§5's "real overseas proxy" branch), and clear it
 when the proxy is unset.
 
-Source: requests `no_proxy` `psf/requests/issues/4871`; no_proxy guide
+Source: requests `no_proxy` `https://github.com/psf/requests/issues/4871`; no_proxy guide
 `https://www.browserstack.com/guide/no_proxy-environment-variable`; Clash pip ProxyError
-`clash-verge-rev/clash-verge-rev/issues/2607`.
+`https://github.com/clash-verge-rev/clash-verge-rev/issues/2607`.
 
 ---
 
@@ -211,4 +211,4 @@ proxy block commented out (added only on the rare proxy branch). Author it with 
 `set -u`, forward-slash paths, and **no unquoted `|` inside any `grep`** (an unquoted pipe in a regex reads
 stdin and hangs the setup forever).
 
-Source: HF-Mirror `https://hf-mirror.com/`; ModelScope `modelscope/modelscope_hub`.
+Source: HF-Mirror `https://hf-mirror.com/`; ModelScope `https://github.com/modelscope/modelscope_hub`.

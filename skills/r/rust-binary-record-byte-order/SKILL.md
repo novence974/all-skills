@@ -9,12 +9,9 @@ date_added: "2026-12-03"
 author: ShianMike
 tags: [rust, bytemuck, byte-order, alignment, binary-format]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2773. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust binary record byte order and alignment
 
@@ -67,7 +64,7 @@ Use safe decoding for external record formats and keep example data synthetic. T
 
 ## Related Skills and Documentation
 
-- Rust Pro covers broader Rust engineering practices.
-- Systems Programming Rust Project covers general Rust project workflows.
+- [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md) covers broader Rust engineering practices.
+- [Systems Programming Rust Project](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/systems-programming-rust-project/SKILL.md) covers general Rust project workflows.
 - [Bytemuck try_cast_slice](https://docs.rs/bytemuck/1.25.2/bytemuck/fn.try_cast_slice.html) documents alignment and slice size constraints.
 - [Rust u32 byte conversions](https://doc.rust-lang.org/std/primitive.u32.html#method.from_be_bytes) describe explicit byte order.

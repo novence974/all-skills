@@ -9,12 +9,9 @@ date_added: "2026-12-03"
 author: ShianMike
 tags: [rust, serde, serde-json, compatibility, field-alias]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2773. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Serde field alias conflicts
 
@@ -67,7 +64,7 @@ Keep examples synthetic and compare raw fixtures before altering the reader or w
 
 ## Related Skills and Documentation
 
-- Rust Pro gives general Rust engineering guidance.
-- Robius State Management covers application state and persistence.
+- [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md) gives general Rust engineering guidance.
+- [Robius State Management](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-state-management/SKILL.md) covers application state and persistence.
 - [Serde field attributes](https://serde.rs/field-attrs.html) describes input aliases and per-field defaults.
 - [Serde container attributes](https://serde.rs/container-attrs.html#try_from) describes fallible conversion.

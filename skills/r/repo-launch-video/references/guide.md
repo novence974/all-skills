@@ -28,7 +28,7 @@ Deliver:
 
 ## 5. Check before you hand it over
 
-> **Packaged helper** (`scripts/`): tile stills with `scripts/contact-sheet.sh sheet.png f-*.png`, then assert the encode with `scripts/probe-mp4.sh out/launch.mp4 1920x1080 30`. See `scripts/README.md`.
+> **Packaged helper** (`scripts/`): tile stills with `scripts/contact-sheet.sh sheet.png f-*.png`, then assert the encode with `scripts/probe-mp4.sh out/launch.mp4 1920x1080 30`. See [`scripts/README.md`](https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/repo-launch-video/scripts/README.md).
 
 1. Render a still inside every beat and tile them into one contact sheet. Look at it.
 2. **Fact pass:** every string on the contact sheet is in `facts.md` with a source. Remove anything that is not.

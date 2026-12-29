@@ -3,7 +3,7 @@ name: rigging
 description: Production rigging in Blender with armatures, IK/FK, constraints, weight painting, mechanical rigs, facial rigs, and drivers. Use before animation on deforming assets via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -141,7 +141,3 @@ Minimum game facial: jaw open, blink L/R, brow up/down.
 |-------|-----------|-----------|
 | Humanoid rig | `references/humanoid-rig.md` | Characters |
 | Mechanical rig | `references/mechanical-rig.md` | Props, vehicles |
-
-
----
-Source: arjun988/blender-skills (skill `rigging`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

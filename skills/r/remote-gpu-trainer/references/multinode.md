@@ -69,7 +69,7 @@ job either never connects (unroutable) or runs over the wrong, slow path.
 - Confirm the chosen interface with `NCCL_DEBUG=INFO` — the `NET/Socket` or `NET/IB` line names the bound device;
   verify it is the fast data-plane NIC, not the bridge.
 
-URL: NVIDIA/nccl/issues/1580
+URL: https://github.com/NVIDIA/nccl/issues/1580
 
 ---
 
@@ -117,7 +117,7 @@ lands. Classic on containerized rentals where the container MTU and the host bri
 - If the host bridge MTU cannot be changed on the rental, set the container interface **down** to 1500 to match — a
   uniform-but-smaller MTU works; a mismatch does not.
 
-URL: moby/moby/issues/4378
+URL: https://github.com/moby/moby/issues/4378
 
 ---
 

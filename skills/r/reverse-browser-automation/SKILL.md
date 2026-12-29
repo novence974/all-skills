@@ -2,16 +2,13 @@
 name: reverse-browser-automation
 description: "Automate browsers (Playwright) and Windows desktop applications (UI automation) for reverse-engineering evidence collection, UI-driven workflows, and network observation during analysis."
 risk: offensive
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -129,7 +126,7 @@ agent-browser wait --load networkidle
 
 ### 概述
 
-OpenReverse 是面向 AI Agent 的桌面交互与证据采集框架，支持：
+[OpenReverse](https://github.com/zhexulong/openreverse) 是面向 AI Agent 的桌面交互与证据采集框架，支持：
 - **UIA 模式**：Windows UI Automation，结构化桌面控件操作
 - **CUA 模式**：视觉驱动交互（Computer Use Agent），适合复杂 GUI
 - **网络观察**：内置 mitmproxy 代理 + 本地抓取
@@ -152,7 +149,7 @@ OpenReverse 是面向 AI Agent 的桌面交互与证据采集框架，支持：
 
 ```bash
 # 1. Clone 项目
-git clone zhexulong/openreverse.git
+git clone https://github.com/zhexulong/openreverse.git
 cd openreverse
 
 # 2. 安装依赖
@@ -227,7 +224,7 @@ npm run doctor:network
 ⚠️ **需要 OpenReverse 进行桌面应用自动化**
 
 **安装步骤**：
-1. `git clone zhexulong/openreverse.git`
+1. `git clone https://github.com/zhexulong/openreverse.git`
 2. `cd openreverse && npm install`
 3. `npm run init:agents -- --target=<authorized-host> <你的项目路径>`
 4. 如需视觉模式：`npm run install:cua-runtime`
@@ -263,7 +260,7 @@ npm run doctor:network
 - UI selectors break on application updates; scripts need maintenance.
 - Windows desktop automation requires an OS with the matching accessibility stack.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).
 
 ## Execution boundaries
 

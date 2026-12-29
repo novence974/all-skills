@@ -58,7 +58,7 @@ Go embeds rich type and function information even in stripped binaries:
 
 ```bash
 # GoReSym - recovers function names, types, interfaces from Go binaries
-# mandiant/GoReSym
+# https://github.com/mandiant/GoReSym
 ./GoReSym -d binary > symbols.json
 
 # Parse output
@@ -74,13 +74,13 @@ for fn in data.get('UserFunctions', []):
 **Ghidra with golang-loader:**
 ```bash
 # Install: Ghidra → Window → Script Manager → search "golang"
-# Or use: getCUJO/ThreatFox/tree/main/ghidra-golang
+# Or use: https://github.com/getCUJO/ThreatFox/tree/main/ghidra-golang
 # Recovers function names, string references, interface tables
 ```
 
 **redress (Go binary analysis):**
 ```bash
-# goretk/redress
+# https://github.com/goretk/redress
 redress -src binary         # Reconstruct source tree
 redress -pkg binary         # List packages
 redress -type binary        # List types and methods
@@ -291,7 +291,7 @@ cargo install cargo-bloat
 cargo bloat --release -n 50
 
 # Ghidra Rust helper scripts
-# AmateursCTF/ghidra-rust (community scripts for Rust RE)
+# https://github.com/AmateursCTF/ghidra-rust (community scripts for Rust RE)
 ```
 
 **Key insight:** Rust panic messages are goldmines — they contain source file paths, line numbers, and descriptive error strings even in release builds. Always `strings binary | grep "panicked"` first. Rust's monomorphization means generic functions get duplicated per type — expect many similar-looking functions.
@@ -434,7 +434,7 @@ Closures are structs where the first qword points to the info table/code. The in
 readelf -d ./binary | grep libHS  # static dependency records, no target execution
 readelf -s ./binary | grep hs_main
 
-# Decompile with hsdecomp (gereeter/hsdecomp)
+# Decompile with hsdecomp (github.com/gereeter/hsdecomp)
 # Recovers closure structure and pattern matching into pseudo-Haskell
 python2 hsdecomp ./binary
 

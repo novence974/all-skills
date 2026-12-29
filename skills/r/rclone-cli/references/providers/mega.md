@@ -134,7 +134,7 @@ couldn't login: Object (typically, node or user) not found
 
 The diagnostic steps often recommended in the [rclone forum](https://forum.rclone.org/search?q=mega)
 start with the **MEGAcmd** utility. Note that this refers to
-the official C++ command from meganz/MEGAcmd
+the official C++ command from <https://github.com/meganz/MEGAcmd>
 and not the go language built command from t3rm1n4l/megacmd
 that is no longer maintained.
 
@@ -351,10 +351,10 @@ the commands. Look [at this issue](https://forum.rclone.org/t/rclone-with-mega-a
 
 ## Limitations
 
-This backend uses the go-mega go library
+This backend uses the [go-mega go library](https://github.com/t3rm1n4l/go-mega)
 which is an opensource
 go library implementing the Mega API. There doesn't appear to be any
-documentation for the mega protocol beyond the mega C++ SDK
+documentation for the mega protocol beyond the [mega C++ SDK](https://github.com/meganz/sdk)
 source code so there are likely quite a few errors still remaining in this library.
 
 Mega allows duplicate files which may confuse rclone.

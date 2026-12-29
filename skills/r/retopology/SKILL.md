@@ -3,7 +3,7 @@ name: retopology
 description: Production retopology for animation-ready, low-poly, quad-dominant meshes with proper edge loops and efficient polygon flow. Use after sculpting or high-poly modeling before rigging and UV work in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -119,7 +119,3 @@ See `../references/polycount-budgets.md`. Retopo is where budget is enforced.
 |-------|-----------|-----------|
 | Facial retopo | `references/facial-retopo.md` | Character faces |
 | Game vs cinematic | `references/game-cinematic-topo.md` | Budget decisions |
-
-
----
-Source: arjun988/blender-skills (skill `retopology`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -2,16 +2,13 @@
 name: resolving-merge-conflicts
 description: Use when you need to resolve an in-progress git merge/rebase conflict.
 risk: critical
-source: mattpocock/skills/tree/main/skills/engineering/resolving-merge-conflicts
+source: https://github.com/mattpocock/skills/tree/main/skills/engineering/resolving-merge-conflicts
 source_repo: mattpocock/skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: mattpocock/skills/blob/main/LICENSE
+license_source: https://github.com/mattpocock/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 
 ## When to Use

@@ -148,7 +148,7 @@ the `\\?\`. This is why you will see that your paths, for instance
 as `\\?\UNC\server\share`.
 
 However, in rare cases this may cause problems with buggy file
-system drivers like EncFS.
+system drivers like [EncFS](https://github.com/rclone/rclone/issues/261).
 To disable UNC conversion globally, add this to your `.rclone.conf` file:
 
 ```ini
@@ -464,7 +464,7 @@ are being uploaded and aborts with a message which starts "can't copy -
 source file is being updated" if the file changes during upload.
 
 However on some file systems this modification time check may fail (e.g.
-Glusterfs #2206) so this
+[Glusterfs #2206](https://github.com/rclone/rclone/issues/2206)) so this
 check can be disabled with this flag.
 
 If this flag is set, rclone will use its best efforts to transfer a
@@ -692,7 +692,7 @@ Depending on which OS is in use the local backend may return only some
 of the system metadata. Setting system metadata is supported on all
 OSes but setting user metadata is only supported on linux, freebsd,
 netbsd, macOS and Solaris. It is **not** supported on Windows yet
-(see pkg/attrs#47).
+([see pkg/attrs#47](https://github.com/pkg/xattr/issues/47)).
 
 User metadata is stored as extended attributes (which may not be
 supported by all file systems) under the "user.*" prefix.

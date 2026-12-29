@@ -9,12 +9,9 @@ date_added: "2026-12-03"
 author: ShianMike
 tags: [rust, reqwest, http, etag, revalidation]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/a5cb0585de4a20c854776586f5ba5ee6d527949e/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/a5cb0585de4a20c854776586f5ba5ee6d527949e/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2775. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust reqwest ETag revalidation
 
@@ -68,7 +65,7 @@ The example opens one loopback listener on an ephemeral port and sends only synt
 
 ## Related Skills and Documentation
 
-- API Design Principles covers the server-side status and header contract.
+- [API Design Principles](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/api-design-principles/SKILL.md) covers the server-side status and header contract.
 - [RFC 9110 section 15.4.5](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.4.5) defines 304 response semantics.
 - [RFC 9111 section 4.3.4](https://www.rfc-editor.org/rfc/rfc9111.html#section-4.3.4) describes updating stored entries after validation.
 - [reqwest Response](https://docs.rs/reqwest/latest/reqwest/struct.Response.html) documents status and body handling.

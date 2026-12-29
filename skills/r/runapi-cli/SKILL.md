@@ -11,11 +11,8 @@ author: runapi-ai
 tags: [runapi, cli, models, automation, codex, claude, gemini]
 tools: [claude, codex, gemini, cursor, antigravity]
 license: "Apache-2.0"
-license_source: "runapi-ai/cli-skill/blob/main/LICENSE"
+license_source: "https://github.com/runapi-ai/cli-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # RunAPI CLI
 
@@ -23,7 +20,7 @@ license_source: "runapi-ai/cli-skill/blob/main/LICENSE"
 
 The `runapi` CLI is the execution layer for RunAPI model tasks. Use it when an agent needs to generate AI images, videos, or music/audio, run a one-off model job, pass a JSON request body, wait for an async task, or script RunAPI from a terminal, server, or CI job.
 
-Source repository: runapi-ai/cli-skill (Apache-2.0)
+Source repository: [github.com/runapi-ai/cli-skill](https://github.com/runapi-ai/cli-skill) (Apache-2.0)
 
 ## When to Use This Skill
 
@@ -138,12 +135,6 @@ runapi agent install-skill --target-dir <path>
 
 ## References
 
-- RunAPI CLI skill: runapi-ai/cli-skill
-- RunAPI CLI repository: runapi-ai/cli
+- RunAPI CLI skill: https://github.com/runapi-ai/cli-skill
+- RunAPI CLI repository: https://github.com/runapi-ai/cli
 - RunAPI model catalog: https://runapi.ai/models.md
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `prompts/media` — runtime or user-project path, created during use.

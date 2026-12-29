@@ -1,5 +1,0 @@
-name: "reflect"
-title: "Reflect"
-description: "Scores a prediction log for calibration (Brier score, per-bucket and per-domain gaps with corrected confidences) and turns a commitment log into cadence-specific reflection prompts with chronic-carry decisions Use when this method fits the requested task."
-category: "personal-productivity"
-include_in_prompt: false

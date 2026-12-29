@@ -2,15 +2,12 @@
 name: returns-reverse-logistics
 description: Codified expertise for returns authorisation, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management.
 risk: safe
-source: ai-evos/agent-skills
+source: https://github.com/ai-evos/agent-skills
 date_added: '2026-02-27'
 license: Apache-2.0
-license_source: "sickn33/agentic-awesome-skills/blob/2534c2207a40758aa6f01ddcf57760bc1bb43102/skills/returns-reverse-logistics/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2534c2207a40758aa6f01ddcf57760bc1bb43102/skills/returns-reverse-logistics/SKILL.md"
 license_attribution: "Adapted for AAS from ai-evos/agent-skills. See the original skill declaration."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Returns & Reverse Logistics
 

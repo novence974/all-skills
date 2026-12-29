@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: ShianMike
 tags: [rust, sqlx, sqlite, migrations, checksums]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2773. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust SQLx Migration Checksums
 
@@ -67,8 +64,8 @@ Run [Restore migration history and add a version](references/restore-history-and
 
 ## Related Skills and Documentation
 
-- SQLx SQLite transactions
-- SQL database migration strategy
+- [SQLx SQLite transactions](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sqlx-sqlite-transactions/SKILL.md)
+- [SQL database migration strategy](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/database-migrations-sql-migrations/SKILL.md)
 - [SQLx Migrator](https://docs.rs/sqlx/latest/sqlx/migrate/struct.Migrator.html)
 - [SQLx MigrateError](https://docs.rs/sqlx/latest/sqlx/migrate/enum.MigrateError.html#variant.VersionMismatch)
-- SQLx CLI migration workflow
+- [SQLx CLI migration workflow](https://github.com/transact-rs/sqlx/blob/main/sqlx-cli/README.md#create-and-run-migrations)

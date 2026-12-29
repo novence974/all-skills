@@ -1,5 +1,0 @@
-name: "review-walkthrough"
-title: "Review Walkthrough"
-description: "Generate an interactive walkthrough of branch changes with ordered diffs and anchored findings."
-category: "Development"
-include_in_prompt: false

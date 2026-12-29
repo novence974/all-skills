@@ -195,7 +195,7 @@ Capabilities:
 - PlugX (Hodur) 恶意软件专用 MBA 模式
 
 Installation: clone → 复制到 IDA plugins 目录 → Ctrl-Shift-D 加载
-Source: w00tzenheimer/d810-ng
+Source: https://github.com/w00tzenheimer/d810-ng
 ```
 
 ### obpo-plugin (IDA) — 效果最强，云插件
@@ -208,7 +208,7 @@ Source: w00tzenheimer/d810-ng
 - 云插件：目标函数上传 obpo-server 处理（核心闭源，插件免费）
 - ⚠️ 敏感样本慎用（二进制上传云服务）
 - 用法：右键 dispatcher → OBPO → Mark and process function
-Source: obpo-project/obpo-plugin
+Source: https://github.com/obpo-project/obpo-plugin
 ```
 
 ### ollvm-unflattener — Miasm 纯脚本
@@ -216,7 +216,7 @@ Source: obpo-project/obpo-plugin
 无 IDA 依赖，基于 Miasm 符号执行，BFS 多层处理，支持 x86/x64 Win/Linux。
 
 ```bash
-git clone cdong1012/ollvm-unflattener
+git clone https://github.com/cdong1012/ollvm-unflattener
 pip install -r requirements.txt   # miasm, graphviz, keystone-engine
 python unflattener -i <input> -o <output> -t <func_addr> -a   # -a 自动多层
 ```
@@ -420,7 +420,7 @@ LLVM-based decompiler supporting many architectures. Free and open-source.
 
 ```bash
 # Install
-# Install a verified release from avast/retdec; not an assumed PyPI package.
+# Install a verified release from https://github.com/avast/retdec; not an assumed PyPI package.
 # Or use web: https://retdec.com/decompilation/
 
 # CLI
@@ -570,8 +570,8 @@ rr replay
 
 ```bash
 # pwndbg (most popular for CTF)
-# pwndbg/pwndbg
-git clone pwndbg/pwndbg && cd pwndbg && ./setup.sh
+# https://github.com/pwndbg/pwndbg
+git clone https://github.com/pwndbg/pwndbg && cd pwndbg && ./setup.sh
 
 # Key pwndbg commands:
 pwndbg> context           # Show registers, stack, code, backtrace
@@ -584,8 +584,8 @@ pwndbg> got               # Show GOT entries
 pwndbg> plt               # Show PLT entries
 
 # GEF (alternative)
-# hugsy/gef
-# Download and inspect a pinned GEF release from hugsy/gef before sourcing it.
+# https://github.com/hugsy/gef
+# Download and inspect a pinned GEF release from https://github.com/hugsy/gef before sourcing it.
 
 # Key GEF commands:
 gef> xinfo $rdi           # Detailed info about address

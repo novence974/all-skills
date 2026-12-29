@@ -233,7 +233,7 @@ exact location of a specific file.
 
 ## Ideas for improvements
 
-It would be possible to add ISO support fairly easily as the library we use (go-diskfs) supports it. We could also add `ext4` and `fat32` the same way, however in my experience these are not very common as files so probably not worth it. Go-diskfs can also read partitions which we could potentially take advantage of.
+It would be possible to add ISO support fairly easily as the library we use ([go-diskfs](https://github.com/diskfs/go-diskfs/)) supports it. We could also add `ext4` and `fat32` the same way, however in my experience these are not very common as files so probably not worth it. Go-diskfs can also read partitions which we could potentially take advantage of.
 
 It would be possible to add write support, but this would only be for creating new archives, not for updating existing archives.
 

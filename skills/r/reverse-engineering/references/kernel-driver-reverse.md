@@ -64,7 +64,7 @@ decode_ioctl(0x80002034)
 
 | 插件 | 用途 | 链接 |
 |------|------|------|
-| **Driver Buddy Reloaded** | 自动识别 IOCTL、Dispatch、设备名 | VoidSec/DriverBuddyReloaded |
+| **Driver Buddy Reloaded** | 自动识别 IOCTL、Dispatch、设备名 | https://github.com/VoidSec/DriverBuddyReloaded |
 | **WinDbg + IDA** | 内核调试 + 静态分析配合 | 内置 |
 | **FLIRT/Lumina** | 识别 WDK 库函数 | IDA 内置 |
 
@@ -291,9 +291,9 @@ lx-dmesg             # 内核日志
 |------|------|------|
 | VoidSec 驱动逆向方法论 | Windows WDM 驱动完整分析流程 | https://voidsec.com/windows-drivers-reverse-engineering-methodology/ |
 | Elastic Rootkit 系列 | Linux Rootkit 分类+检测 | https://security-labs.elastic.co/security-labs/linux-rootkits-1-hooked-on-linux |
-| Driver Buddy Reloaded | IDA 驱动分析插件 | VoidSec/DriverBuddyReloaded |
+| Driver Buddy Reloaded | IDA 驱动分析插件 | https://github.com/VoidSec/DriverBuddyReloaded |
 | LOLDrivers | 已知漏洞驱动列表 | https://www.loldrivers.io/ |
-| Windows Driver Samples | 微软官方驱动示例 | microsoft/Windows-driver-samples |
+| Windows Driver Samples | 微软官方驱动示例 | https://github.com/microsoft/Windows-driver-samples |
 | Linux Kernel Module Programming | 内核模块开发教程 | https://sysprog21.github.io/lkmpg/ |
 | Trail of Bits - Devirtualizing C++ | vtable 逆向方法 | https://blog.trailofbits.com/2017/02/13/devirtualizing-c-with-binary-ninja/ |
 

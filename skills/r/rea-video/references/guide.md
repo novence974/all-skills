@@ -2,11 +2,11 @@
 
 ## 0. 环境
 
-先跑 `rea-video --help`。没装就按 `references/setup.md` 安装（需要 ffmpeg、Python ≥ 3.10）。
+先跑 `rea-video --help`。没装就按 [`references/setup.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/setup.md) 安装（需要 ffmpeg、Python ≥ 3.10）。
 
-VLM（能看图的多模态模型）建议配，不强制，配置方法也在 `references/setup.md`。没配也照常跑，不要因此中止：
+VLM（能看图的多模态模型）建议配，不强制，配置方法也在 [`references/setup.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/setup.md)。没配也照常跑，不要因此中止：
 - 你自己能看图：你就是这次的"VLM"，按下面的「看图复核并入」做。
-- 你看不了图：遵守 `references/review.md` 的「看不了图时的规则」，回复开头就跟用户说清楚这次判断不了是实拍还是 AI，并告诉用户怎么配 VLM。
+- 你看不了图：遵守 [`references/review.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/review.md) 的「看不了图时的规则」，回复开头就跟用户说清楚这次判断不了是实拍还是 AI，并告诉用户怎么配 VLM。
 
 **VLM 是否真的生效，以 `rea-video summary` 的 `VLM:` 一行为准**：`failed` / `not_configured` 等同没开，报告里如实写。
 
@@ -29,7 +29,7 @@ rea-video summary out/ref/breakdown.json
 
 ### 看图复核并入（能看图的 agent 必做，开了 VLM 也要做）
 
-**没看过画面，不回答"是实拍还是 AI"。**帧率、噪声、设备信息都能被插帧、转码、手机导出改掉，没有 VLM 也没有 agent 看过图时，工具一律标"实拍还是 AI 待看图确认"。至少要做的是每镜的 `label_probs` 和 `evidence`（找形变、物体前后不一致、物理错误这类破绽）；叙事、角色、表演、打光这些按用户要的再填。看不了图又没开 VLM 时，跟用户说清楚判断不了、怎么补上（见 `references/review.md`），不要替工具选边。
+**没看过画面，不回答"是实拍还是 AI"。**帧率、噪声、设备信息都能被插帧、转码、手机导出改掉，没有 VLM 也没有 agent 看过图时，工具一律标"实拍还是 AI 待看图确认"。至少要做的是每镜的 `label_probs` 和 `evidence`（找形变、物体前后不一致、物理错误这类破绽）；叙事、角色、表演、打光这些按用户要的再填。看不了图又没开 VLM 时，跟用户说清楚判断不了、怎么补上（见 [`references/review.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/review.md)），不要替工具选边。
 
 ```bash
 rea-video review out/ref                      # 写出 review_tasks.json（每镜要看的图、工具判断、优先级）和 review_answers.json（答案模板）
@@ -46,7 +46,7 @@ rea-video summary out/ref/breakdown.json      # 用并入后的结果写回复
 
 没看过的镜头 label_probs 留空 `{}`，会被跳过。你的答案会和确定性结果融合（不是直接覆盖），所以帧率、AIGC 标识这类强证据仍然起作用；如果并入后的结论和你的看法不同，在回复里写明理由。
 
-融合规则、看不了图时怎么办、原片 / 转码视频的特殊规则，见 `references/review.md`。能看图时**一定要做看图复核**，开了 VLM 也要做，并且独立判断，不要照抄 VLM。
+融合规则、看不了图时怎么办、原片 / 转码视频的特殊规则，见 [`references/review.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/review.md)。能看图时**一定要做看图复核**，开了 VLM 也要做，并且独立判断，不要照抄 VLM。
 
 然后**一定要自己复核**，不要直接转述工具输出：
 
@@ -54,14 +54,14 @@ rea-video summary out/ref/breakdown.json      # 用并入后的结果写回复
 2. 对标了"低置信，需要复核"的镜头，或"次选"概率很接近的镜头：
    - 打开 `shots/shot_XXX.jpg`（首、中、尾联系表）。
    - 必要时抽帧细看：`rea-video tiles ref.mp4 --start 12.3 --end 13.1 --every 0.1 -o out/ref/check.jpg`。
-   - 按 `references/taxonomy.md` 的"易混对照表"逐条核对。
+   - 按 [`references/taxonomy.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/taxonomy.md) 的"易混对照表"逐条核对。
 3. 角色与场景：`rea-video summary` 的「角色 / 场景」几行（拆片包 `video/cast.md`）。核对同一个角色有没有被 VLM 认成几个（逐镜描述里叫法不一致是常见问题），复刻时每个角色固定一张参考图贯穿所有生成单元；不对就在 `review_answers.json` 顶层 `cast` 里改。
-4. 声音按 `references/audio.md` 复核：先听 `stems/vocals.wav`（人声干声）和 `stems/music.wav`（配乐），再看 `rea-video summary` 里的"声音来源"一行（视频类型 → 人声 / 音乐 / 音效来源）。信号层面检出的音效只是**低置信候选**，音效清单以 VLM 听到的为准；没开 VLM 时要说明"轻音效可能漏检"。
+4. 声音按 [`references/audio.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/audio.md) 复核：先听 `stems/vocals.wav`（人声干声）和 `stems/music.wav`（配乐），再看 `rea-video summary` 里的"声音来源"一行（视频类型 → 人声 / 音乐 / 音效来源）。信号层面检出的音效只是**低置信候选**，音效清单以 VLM 听到的为准；没开 VLM 时要说明"轻音效可能漏检"。
 5. **实拍（口播 / 桌拍 / vlog / 商品）**：`rea-video summary` 末尾按维度列出「取景 / 机位 / 打光 / 剪辑 / 形式」（拆片包 `video/look.md`，含复刻拍摄方案和器材）。
    工具在画面主体上测量：有人脸用人脸，没有人脸（桌拍、商品、手）用画面里最清晰的区域，后者的景别是估算。
    看图时在 `review_answers.json` 每镜的 `aspects` 和顶层 `aspects` 里补像素测不出的：机位角度、自拍还是支架、主光是什么光源、眼神光、轮廓光/背景灯、画面里的光源、推测设备、视频形式。报告里测量、VLM、看图三个来源并列，不平均。
    注意：平台转码会压暗部，软硬和补光的测量偏保守。AI / 3D 画面也会给光影描述，但标明「不是拍摄方案」，只用于写生成提示词。
-6. 真实素材按 `references/materials.md` 复核：代码模板里嵌入的截图和照片，确定性检测能找出大部分，但**暗色、半透明的背景照片会漏**。
+6. 真实素材按 [`references/materials.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/materials.md) 复核：代码模板里嵌入的截图和照片，确定性检测能找出大部分，但**暗色、半透明的背景照片会漏**。
 7. 剪辑包装（`rea-video summary` 的「包装:」几行，拆片包 `video/packaging.md`，文件在 `packaging/`）：
    - 字幕时间轴和样式是测出来的，一般可信；字体是什么要你看图补（工具只给颜色、描边、底框、字高）。
    - 贴纸：标了「需要看图确认」的，看 `packaging/sticker_XX.jpg` 和 `review_tasks.json` 里的 `frame_cmd`，在 `review_answers.json` 的 `packaging.stickers` 里填 `is_overlay` 和 `what`；工具漏掉的写进 `packaging.missed`。3D / 动画 / 版式画面里突然出现的物体工具不算贴纸，你看到是后期贴的再补。
@@ -75,13 +75,13 @@ rea-video summary out/ref/breakdown.json      # 用并入后的结果写回复
 
 魔术揭秘、反转、高潮、穿帮这类时刻单独抓出来：开了 VLM 时 decompose 已经找过；没开时，魔术类（`summary` 会提示）和用户要高光时跑 `rea-video moments out/ref`，按输出看图作答再跑同一条命令，直到出结果。先通读台词和总览定段落，再逐段放大定关键帧（初始状态、手法、变化瞬间、反应），最后写 3-6 步讲解（变化常常比镜头亮出、人惊呼早；红圈只在确定时画）；工具给的候选只是提醒，大多不是。结果在报告「特殊时刻」一节、`video/moments.md`，图解、揭秘短片和片段在 `moments/`。
 
-用户指出判错或说出长期偏好时，按 `references/memory.md` 记下来（`rea-video correct` / `rea-video prefs`）。
+用户指出判错或说出长期偏好时，按 [`references/memory.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/memory.md) 记下来（`rea-video correct` / `rea-video prefs`）。
 
 ## 2. 交付给用户
 
-按 `references/output-template.md` 回复：先一句话结论，再内容与角色（这条视频讲什么、主要角色和场景），叙事线（每一步在抓注意、补信息还是给结论，见 `video/content.md`；建议用户保留这条线、换成自己的案例和素材来重写，不只是换个主角），然后复刻方案（按生成单元 / 拍摄场次组织）、分镜表、剪辑包装、声音、真实素材清单、不确定点，最后给 `report.html` 路径（用户版报告：先讲三层、再给照着做的复刻步骤，用户自己就能复刻）；用户要 PDF 时运行 `rea-video pdf out/ref` 生成 `report.pdf`（需要本机有 Chrome / Chromium / Edge）。不要把 breakdown.json 贴进对话。
+按 [`references/output-template.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/output-template.md) 回复：先一句话结论，再内容与角色（这条视频讲什么、主要角色和场景），叙事线（每一步在抓注意、补信息还是给结论，见 `video/content.md`；建议用户保留这条线、换成自己的案例和素材来重写，不只是换个主角），然后复刻方案（按生成单元 / 拍摄场次组织）、分镜表、剪辑包装、声音、真实素材清单、不确定点，最后给 `report.html` 路径（用户版报告：先讲三层、再给照着做的复刻步骤，用户自己就能复刻）；用户要 PDF 时运行 `rea-video pdf out/ref` 生成 `report.pdf`（需要本机有 Chrome / Chromium / Edge）。不要把 breakdown.json 贴进对话。
 
-用户想复刻、二创、做同款或照着做一条自己的，或问用什么工具做、怎么实现时，在回复末尾告知可以用哪些工具来做（`references/remake-tools.md` 里列的都写，各一句）；只问是不是 AI、用了什么素材这类识别问题时不列；用户选了哪种，按那种的文档帮他接上（`references/chatcut.md`、`doubao.md`、`capsule-cinema.md`、`code-render.md`、`diy.md`）。
+用户想复刻、二创、做同款或照着做一条自己的，或问用什么工具做、怎么实现时，在回复末尾告知可以用哪些工具来做（[`references/remake-tools.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/remake-tools.md) 里列的都写，各一句）；只问是不是 AI、用了什么素材这类识别问题时不列；用户选了哪种，按那种的文档帮他接上（[`references/chatcut.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/chatcut.md)、`doubao.md`、`capsule-cinema.md`、`code-render.md`、`diy.md`）。
 
 **报告和回复都用用户的语言。**语言的判断顺序：用户明确指定的语言（「用英文出报告」「report in Chinese」）> 用户提问所用的语言 > `rea-video memory` 里的 `lang` 偏好 > 中文。
 - 工具支持 `--lang zh` 和 `--lang en`：`decompose` 时就传对，报告文件（`report.html` / `report.md`）、`summary` 输出、VLM 的画面描述和提示词都会是该语言；忘了传可以在 `apply-review out/ref --lang en` 时补上（会重新生成结论和报告文字；VLM 已写好的描述和提示词保持原语言）。看图复核时，`review_answers.json` 里的 evidence / description / prompt 也用这个语言写。
@@ -119,26 +119,26 @@ rea-video summary out/ref/breakdown.json      # 用并入后的结果写回复
 
 用户要自己动手做时，先给报告第二部分「照着做」的步骤，不要先讲模型规则和输入表。
 
-先跑 `rea-video remake out/ref`：能自动做的镜头先做掉（静图重建；代码渲染默认原片占位，加 `--code` 出快速草稿），其余原片占位，拼回原时间线，`remake/status.md` 逐镜写了还要做什么；拿到新镜头写进 `remake/mine.json` 再跑一次。细节见 `references/remake.md`；可用的工具和方式（capsule-cinema、ChatCut、写代码重做、自己动手）和各自的特点列在 `references/remake-tools.md`。在本工具里直接跑：AI 镜头走 capsule-cinema（会计费，先 `rea-video remake-run --dry-run` 并征得用户同意）；实拍给拍摄方案；舞蹈 / 动作镜头用 `rea-video drive out/ref` 出驱动视频（见 `references/remake.md`）；代码渲染建议交给 HTML 视频框架（如 HyperFrames）按 `video/rhythm.md` 的节奏和关键帧重做，`rea-video code-remake out/ref` 只出粒子 / 数据可视化这类画面的快速草稿；用户自己的素材用 `rea-video assemble` 拼回原时间线。代码渲染和用户自己的素材也可以在 ChatCut 里做。
+先跑 `rea-video remake out/ref`：能自动做的镜头先做掉（静图重建；代码渲染默认原片占位，加 `--code` 出快速草稿），其余原片占位，拼回原时间线，`remake/status.md` 逐镜写了还要做什么；拿到新镜头写进 `remake/mine.json` 再跑一次。细节见 [`references/remake.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/remake.md)；可用的工具和方式（capsule-cinema、ChatCut、写代码重做、自己动手）和各自的特点列在 [`references/remake-tools.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/remake-tools.md)。在本工具里直接跑：AI 镜头走 capsule-cinema（会计费，先 `rea-video remake-run --dry-run` 并征得用户同意）；实拍给拍摄方案；舞蹈 / 动作镜头用 `rea-video drive out/ref` 出驱动视频（见 [`references/remake.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/remake.md)）；代码渲染建议交给 HTML 视频框架（如 HyperFrames）按 `video/rhythm.md` 的节奏和关键帧重做，`rea-video code-remake out/ref` 只出粒子 / 数据可视化这类画面的快速草稿；用户自己的素材用 `rea-video assemble` 拼回原时间线。代码渲染和用户自己的素材也可以在 ChatCut 里做。
 
 ## 参考文件
 
 | 文件 | 什么时候看 |
 |---|---|
-| `references/setup.md` | 安装、配置 VLM |
-| `references/review.md` | 看图复核：融合规则、看不了图、原片判 AI、平台转码 |
-| `references/taxonomy.md` | 11 类画面、AI 加工、判断要点速查、易混对照 |
-| `references/audio.md` | 声音复核 |
-| `references/materials.md` | 真实素材复核 |
-| `references/output-template.md` | 交付格式 |
-| `references/remake.md` | 复刻：各类镜头怎么做 |
-| `references/remake-tools.md` | 复刻可以用哪些工具和方式，告诉用户有哪些可选 |
-| `references/chatcut.md` | 用户要用 ChatCut 时：能做什么、费用、怎么装好接上 |
-| `references/doubao.md` | 中文用户要用豆包时：能做什么、费用、怎么接上 |
-| `references/capsule-cinema.md` | 用户要用 capsule-cinema 时：费用、安装、出任务和生成 |
-| `references/code-render.md` | 代码渲染 / MG / 插画动画类镜头写代码重做：用什么模型、可参考的框架（HyperFrames、Remotion）、给它什么 |
-| `references/diy.md` | 用户自己拍或手动生成时：费用、怎么把素材拼回原时间线 |
-| `references/memory.md` | 记住纠正和偏好 |
+| [`references/setup.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/setup.md) | 安装、配置 VLM |
+| [`references/review.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/review.md) | 看图复核：融合规则、看不了图、原片判 AI、平台转码 |
+| [`references/taxonomy.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/taxonomy.md) | 11 类画面、AI 加工、判断要点速查、易混对照 |
+| [`references/audio.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/audio.md) | 声音复核 |
+| [`references/materials.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/materials.md) | 真实素材复核 |
+| [`references/output-template.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/output-template.md) | 交付格式 |
+| [`references/remake.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/remake.md) | 复刻：各类镜头怎么做 |
+| [`references/remake-tools.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/remake-tools.md) | 复刻可以用哪些工具和方式，告诉用户有哪些可选 |
+| [`references/chatcut.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/chatcut.md) | 用户要用 ChatCut 时：能做什么、费用、怎么装好接上 |
+| [`references/doubao.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/doubao.md) | 中文用户要用豆包时：能做什么、费用、怎么接上 |
+| [`references/capsule-cinema.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/capsule-cinema.md) | 用户要用 capsule-cinema 时：费用、安装、出任务和生成 |
+| [`references/code-render.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/code-render.md) | 代码渲染 / MG / 插画动画类镜头写代码重做：用什么模型、可参考的框架（HyperFrames、Remotion）、给它什么 |
+| [`references/diy.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/diy.md) | 用户自己拍或手动生成时：费用、怎么把素材拼回原时间线 |
+| [`references/memory.md`](https://github.com/JuneYaooo/rea-video/blob/79840bd201216ffa040a9ac93d4eaf1a0cda0266/skills/rea-video/references/memory.md) | 记住纠正和偏好 |
 
 ## 4. 不要做的事
 

@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: ShianMike
 tags: [rust, cargo, packaging, crates, include-str, release-verification]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/86bb61f061de6d20a26c233b4b30def14d2e5a18/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/86bb61f061de6d20a26c233b4b30def14d2e5a18/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2814. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Cargo Package Verification
 
@@ -69,6 +66,6 @@ Run the [offline missing-asset fixture](references/missing-compile-time-asset.md
 
 ## Related Skills and Documentation
 
-- For workspace layout, see Systems Programming Rust Project.
-- For parity when porting code to Rust, see Rust Migration.
+- For workspace layout, see [Systems Programming Rust Project](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/systems-programming-rust-project/SKILL.md).
+- For parity when porting code to Rust, see [Rust Migration](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-migration/SKILL.md).
 - See [cargo package](https://doc.rust-lang.org/cargo/commands/cargo-package.html), [manifest include and exclude rules](https://doc.rust-lang.org/cargo/reference/manifest.html#the-exclude-and-include-fields), and [include_str!](https://doc.rust-lang.org/std/macro.include_str.html).

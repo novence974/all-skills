@@ -34,18 +34,18 @@ rabin2 -z binary | grep -i "runtime"
 
 | 工具 | 用途 | 链接 |
 |------|------|------|
-| **GoReSym** | Mandiant 出品，解析 Go 符号信息（pclntab/moduledata） | mandiant/GoReSym |
-| **GoResolver** | Volexity 出品，用 CFG 相似度自动去混淆 Garble 二进制 | volexity/GoResolver |
-| **redress** | 分析 stripped Go 二进制，恢复类型/接口/包结构 | goretk/redress |
-| **GoStringUngarbler** | Google 出品，专门恢复 Garble 混淆的字符串 | mandiant/GoStringUngarbler |
+| **GoReSym** | Mandiant 出品，解析 Go 符号信息（pclntab/moduledata） | https://github.com/mandiant/GoReSym |
+| **GoResolver** | Volexity 出品，用 CFG 相似度自动去混淆 Garble 二进制 | https://github.com/volexity/GoResolver |
+| **redress** | 分析 stripped Go 二进制，恢复类型/接口/包结构 | https://github.com/goretk/redress |
+| **GoStringUngarbler** | Google 出品，专门恢复 Garble 混淆的字符串 | https://github.com/mandiant/GoStringUngarbler |
 
 ### IDA 插件
 
 | 工具 | 用途 | 链接 |
 |------|------|------|
-| **go_parser** | IDA 插件，解析 moduledata/pclntab/类型信息 | 0xjiayu/go_parser |
-| **IDAGolangHelper** | IDA 脚本集，解析 Go 类型信息 | sibears/IDAGolangHelper |
-| **AlphaGolang** | SentinelLabs 的 IDAPython 脚本集 | SentineLabs/AlphaGolang |
+| **go_parser** | IDA 插件，解析 moduledata/pclntab/类型信息 | https://github.com/0xjiayu/go_parser |
+| **IDAGolangHelper** | IDA 脚本集，解析 Go 类型信息 | https://github.com/sibears/IDAGolangHelper |
+| **AlphaGolang** | SentinelLabs 的 IDAPython 脚本集 | https://github.com/SentineLabs/AlphaGolang |
 | **IDA 9.2+ 原生支持** | Hex-Rays 官方 Go 反编译改进 | https://hex-rays.com/blog/stop-guessing-and-start-going |
 
 ### Ghidra 插件
@@ -59,8 +59,8 @@ rabin2 -z binary | grep -i "runtime"
 
 | 工具 | 用途 | 链接 |
 |------|------|------|
-| **gore** | Go 逆向工程库（redress 的底层） | goretk/gore |
-| **garble** | Go 混淆工具（了解它才能对抗它） | burrowers/garble |
+| **gore** | Go 逆向工程库（redress 的底层） | https://github.com/goretk/gore |
+| **garble** | Go 混淆工具（了解它才能对抗它） | https://github.com/burrowers/garble |
 
 ---
 
@@ -241,4 +241,4 @@ GoReSym -p binary | grep "Version"
 
 ## Verified references and limits
 
-[Go pclntab parser](https://go.googlesource.com/go/+/refs/heads/release-branch.go1.24/src/debug/gosym/pclntab.go), GoReSym flags, GoStringUngarbler. Recovery is version dependent; the last tool documents particular Garble/Go ranges and is not an officially supported Google product. Check the selected release; no universal recovery guarantee.
+[Go pclntab parser](https://go.googlesource.com/go/+/refs/heads/release-branch.go1.24/src/debug/gosym/pclntab.go), [GoReSym flags](https://github.com/mandiant/GoReSym/blob/master/README.md), [GoStringUngarbler](https://github.com/mandiant/gostringungarbler). Recovery is version dependent; the last tool documents particular Garble/Go ranges and is not an officially supported Google product. Check the selected release; no universal recovery guarantee.

@@ -9,12 +9,9 @@ author: ShianMike
 date_added: "2026-12-02"
 tags: [rust, dashmap, concurrency, locks, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8473c8cb559a530b2ce2455c5ebc232a44c2517f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8473c8cb559a530b2ce2455c5ebc232a44c2517f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2772. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust DashMap guard scope
 
@@ -56,7 +53,7 @@ Run [Release the shard guard](references/release-the-shard-guard.md). It determi
 
 ## Related Skills and Documentation
 
-- Rust Pro
-- Rust async patterns
+- [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md)
+- [Rust async patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md)
 - [DashMap::try_get_mut](https://docs.rs/dashmap/latest/dashmap/struct.DashMap.html#method.try_get_mut)
 - [DashMap::entry](https://docs.rs/dashmap/latest/dashmap/struct.DashMap.html#method.entry)

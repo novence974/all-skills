@@ -8,14 +8,14 @@ Do not judge a motion reference from a handful of frames. Fifteen samples of a f
 python3 scripts/study_reference.py ref.mp4 study/ --every 2
 ```
 
-Look at every `sheet_*.jpg` and at `timeline.png`, then write a beat sheet: for each shot, its start and end, its look, what the camera does (and whether it speeds up or slows down), what changes inside the shot, and how it hands over to the next. The printed `pace` column is a hint (an `accelerates into the cut` shot is a push-in ramp); the sheets are the truth. Cut detection finds hard cuts only, so builds, wipes, dissolves and flashes have to be read off the sheets. If the reference only plays on a web page, read `references/reading-a-reference.md` for pulling its frames in a browser, and for the worked beat sheet this skill was built from.
+Look at every `sheet_*.jpg` and at `timeline.png`, then write a beat sheet: for each shot, its start and end, its look, what the camera does (and whether it speeds up or slows down), what changes inside the shot, and how it hands over to the next. The printed `pace` column is a hint (an `accelerates into the cut` shot is a push-in ramp); the sheets are the truth. Cut detection finds hard cuts only, so builds, wipes, dissolves and flashes have to be read off the sheets. If the reference only plays on a web page, read [`references/reading-a-reference.md`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/references/reading-a-reference.md) for pulling its frames in a browser, and for the worked beat sheet this skill was built from.
 
 Tell the person what you found in a few lines before you build. "It's four looks" is the shallow read; "each shot ramps into its cut, and the middle 1.6 s is a configurator" is the one that leads to a good result.
 
 ### 2. Prepare the subject
 
 - Put it on the floor (lowest point at y = 0), long axis on x, front (nose, drive end, lens) towards +x. The kit's sweeps and clips run along `axis` (default x) and the build-on runs from `from` (default top down).
-- Know its size. Camera distances, light-box size, tile size, grid spacing and point size all scale with it; `references/looks.md` gives working values for a 2.6 m vehicle and a 0.6 m machine.
+- Know its size. Camera distances, light-box size, tile size, grid spacing and point size all scale with it; [`references/looks.md`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/references/looks.md) gives working values for a 2.6 m vehicle and a 0.6 m machine.
 - Name meshes that should draw as a dense mesh in the wireframe (tyres) `tyre` or `tire`.
 - Keep the paint or bodywork in its own materials, so a finish swap repaints it and nothing else.
 
@@ -28,7 +28,7 @@ Tell the person what you found in a few lines before you build. "It's four looks
 | Finishes | the mono studio, saturation back to 1, `finishSweep` on the paint, `slabStack` with section drawings and specs | |
 | Breakdown | black background, `wireframe` (x-ray, occluder off) and `pointCloud`, strong bloom, typed code, one red accent | saturation 0 |
 
-`references/looks.md` has the values, and the traps that make each look fail.
+[`references/looks.md`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/references/looks.md) has the values, and the traps that make each look fail.
 
 ### 4. Write the timeline as one function
 
@@ -72,7 +72,7 @@ python3 ../frame-capture/scripts/record.py http://localhost:8000/demo/ reel.mp4 
 
 The page defines `window.__recordFrame = (t) => render(t)`, so the recorder owns time. **Do not also run a requestAnimationFrame loop while `window.__recording` is true**: it repaints after `__recordFrame` with its own clock, which includes the recorder's warm-up, and shifts the whole reel by a few frames.
 
-Then run `scripts/study_reference.py` on your own render and compare it with the reference's beats: cuts within a frame or two, the same pace shape per shot. The chart makes a static shot obvious (a flat white line where the reference ramps).
+Then run [`scripts/study_reference.py`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/scripts/study_reference.py) on your own render and compare it with the reference's beats: cuts within a frame or two, the same pace shape per shot. The chart makes a static shot obvious (a flat white line where the reference ramps).
 
 ## Checks before showing anyone
 

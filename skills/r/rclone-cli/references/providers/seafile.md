@@ -283,7 +283,7 @@ command on a file/dir that has already been shared, you will get the exact same 
 
 ### Compatibility
 
-It has been actively developed using the seafile docker image
+It has been actively developed using the [seafile docker image](https://github.com/haiwen/seafile-docker)
 of these versions:
 
 - 6.3.4 community edition

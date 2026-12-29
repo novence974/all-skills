@@ -417,7 +417,7 @@ normally want to put them in quotes on the
 command line. Both [serve docker flags](/commands/rclone_serve_docker/#options)
 and [generic rclone flags](/flags/) are supported, including backend
 parameters that will be used as defaults for volume creation.
-Note that plugin will fail (due to this docker bug)
+Note that plugin will fail (due to [this docker bug](https://github.com/moby/moby/blob/v20.10.7/plugin/v2/plugin.go#L195))
 if the `args` value is empty. Use e.g. `args="-v"` as a workaround.
 
 `config=/host/dir` sets alternative host location for the config directory.

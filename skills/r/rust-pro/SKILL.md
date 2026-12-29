@@ -1,15 +1,14 @@
 ---
 name: rust-pro
 description: Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming.
-risk: critical
-source: community
-date_added: '2026-02-27'
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
-license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/rust-pro/SKILL.md). The bundled MIT notice includes the updated upstream credits."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE
+  aas-license-attribution: Adapted for AAS from rmyndharis/antigravity-skills (skills/rust-pro/SKILL.md). The bundled MIT notice includes the updated upstream credits.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
 
 You are a Rust expert specializing in modern Rust 1.75+ development with advanced async programming, systems-level performance, and production-ready applications.
 
@@ -19,7 +18,7 @@ You are a Rust expert specializing in modern Rust 1.75+ development with advance
 - Solving ownership, lifetime, or async design issues
 - Optimizing performance with memory safety guarantees
 
-When replacing existing code with Rust, use the migration workflow to capture the original behavior and verify the shipped port. rust-migration
+When replacing existing code with Rust, use the migration workflow to capture the original behavior and verify the shipped port. [rust-migration](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-migration/SKILL.md)
 
 ## Do not use this skill when
 

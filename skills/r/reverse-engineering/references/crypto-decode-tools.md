@@ -8,8 +8,8 @@
 
 | 工具 | Stars | 用途 | 链接 |
 |------|-------|------|------|
-| **Ciphey** | 18k+ | AI 自动识别并解密（支持 50+ 编码/加密/哈希） | Ciphey/Ciphey |
-| **CyberChef** | 29k+ | 在线/离线编解码瑞士军刀（拖拽式操作） | gchq/CyberChef |
+| **Ciphey** | 18k+ | AI 自动识别并解密（支持 50+ 编码/加密/哈希） | https://github.com/Ciphey/Ciphey |
+| **CyberChef** | 29k+ | 在线/离线编解码瑞士军刀（拖拽式操作） | https://github.com/gchq/CyberChef |
 | **dcode.fr** | — | 在线 900+ 密码/编码/数学工具 | https://www.dcode.fr/ |
 
 ### Ciphey 使用
@@ -43,8 +43,8 @@ Ciphey 支持：Base64/32/16、Caesar、Vigenere、XOR、若格式/密钥条件�
 
 | 工具 | 用途 | 链接 |
 |------|------|------|
-| **hashID** | 识别哈希类型（MD5/SHA/bcrypt 等） | psypanda/hashID |
-| **hash-identifier** | 同上，Python 版 | blackploit/hash-identifier |
+| **hashID** | 识别哈希类型（MD5/SHA/bcrypt 等） | https://github.com/psypanda/hashID |
+| **hash-identifier** | 同上，Python 版 | https://github.com/blackploit/hash-identifier |
 | **haiti** | 现代哈希识别工具（更准确） | `gem install haiti` |
 | **Hashcat** | GPU 哈希破解 | https://hashcat.net/ |
 | **John the Ripper** | CPU 哈希破解 | https://www.openwall.com/john/ |
@@ -69,10 +69,10 @@ hashcat -m 1000 hash.txt rockyou.txt  # NTLM
 
 | 工具 | 用途 | 链接 |
 |------|------|------|
-| **RsaCtfTool** | RSA 自动攻击（20+ 攻击方式） | Ganapati/RsaCtfTool |
+| **RsaCtfTool** | RSA 自动攻击（20+ 攻击方式） | https://github.com/Ganapati/RsaCtfTool |
 | **SageMath** | 数学计算（大数分解/椭圆曲线） | https://www.sagemath.org/ |
 | **factordb.com** | 在线大数分解查询 | http://factordb.com/ |
-| **yafu** | 本地大数分解 | bbuhrow/yafu |
+| **yafu** | 本地大数分解 | https://github.com/bbuhrow/yafu |
 
 ```bash
 # RsaCtfTool 自动攻击
@@ -90,7 +90,7 @@ python RsaCtfTool.py --publickey pub.pem --uncipherfile cipher.txt
 
 | 工具 | 用途 | 链接 |
 |------|------|------|
-| **xortool** | XOR 密钥长度猜测 + 已知明文攻击 | hellman/xortool |
+| **xortool** | XOR 密钥长度猜测 + 已知明文攻击 | https://github.com/hellman/xortool |
 | **CyberChef XOR** | 可视化 XOR 操作 | CyberChef 内置 |
 
 ```bash
@@ -170,10 +170,10 @@ xortool-xor -f encrypted -s "known_plaintext"
 
 | 工具 | 用途 | 链接 |
 |------|------|------|
-| **FeatherDuster** | 自动化密码分析框架 | nccgroup/featherduster |
+| **FeatherDuster** | 自动化密码分析框架 | https://github.com/nccgroup/featherduster |
 | **PkCrack** | ZIP 已知明文攻击 | https://www.unix-ag.uni-kl.de/~conrad/krypto/pkcrack.html |
-| **bkcrack** | ZIP 已知明文攻击（现代版） | kimci86/bkcrack |
-| **z3** | SMT 求解器（约束求解） | Z3Prover/z3 |
+| **bkcrack** | ZIP 已知明文攻击（现代版） | https://github.com/kimci86/bkcrack |
+| **z3** | SMT 求解器（约束求解） | https://github.com/Z3Prover/z3 |
 | **angr** | 符号执行（自动求解输入） | https://angr.io/ |
 
 ---

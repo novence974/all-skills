@@ -2,16 +2,13 @@
 name: rclone-cli
 description: "Use when working with rclone to compare storage backends, interpret flags or plan a transfer. Verify endpoints, direction and deletion risks before running a command."
 risk: critical
-source: chaunsin/agent-skills/tree/master/skills/rclone-cli
+source: https://github.com/chaunsin/agent-skills/tree/master/skills/rclone-cli
 source_repo: chaunsin/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: chaunsin/agent-skills/blob/master/LICENSE
+license_source: https://github.com/chaunsin/agent-skills/blob/master/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # rclone — The Swiss Army Knife of Cloud Storage
 ## When to Use
@@ -23,7 +20,7 @@ Rclone is a command-line program to manage files on cloud storage. It is a featu
 
 Rclone has powerful cloud equivalents to the unix commands rsync, cp, mv, mount, ls, ncdu, tree, rm, and cat. Timestamp preservation and checksum verification depend on backend capabilities and transfer options; they are not guaranteed for every transfer. Transfers can be restarted from the last good file.
 
-**Official resources:** [rclone.org](https://rclone.org/) | [Docs](https://rclone.org/docs/) | [Commands](https://rclone.org/commands/) | [Install](https://rclone.org/install/) | [Forum](https://forum.rclone.org/) | GitHub
+**Official resources:** [rclone.org](https://rclone.org/) | [Docs](https://rclone.org/docs/) | [Commands](https://rclone.org/commands/) | [Install](https://rclone.org/install/) | [Forum](https://forum.rclone.org/) | [GitHub](https://github.com/rclone/rclone)
 
 ## Prerequisites
 

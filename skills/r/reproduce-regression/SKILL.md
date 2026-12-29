@@ -1,21 +1,48 @@
 ---
-name: "reproduce-regression"
-description: "Turn a regression report into a deterministic reproduction."
+name: reproduce-regression
+description: Use when deploying before/after systems and building a live-system PoC for a regression candidate.
 ---
 
-# Reproduce a Regression
+# Reproduce a candidate
 
-## Purpose
-Turn a regression report into a deterministic reproduction.
+## When to Use
 
-## Method
-1. Reduce to minimal steps that fail on bad and pass on good revisions.
-2. Eliminate flakiness (timing, ordering, network) or document it.
-3. Pin data fixtures so the reproduction is stable.
-4. Hand over one command that demonstrates good vs bad.
+Input: sealed preparation/discovery packages, candidate and registry assignment.
+Follow [project guidance](../../references/evidence.md#project-guidance) before target work.
 
-## Safety adaptation
-Defensive, authorized use only: apply to code, contracts, apps and systems you own or have explicit written permission to test. Never use this to exploit third-party systems, extract other people's data, or bypass access controls. Never ask for or print secrets, private keys or tokens in chat; use secure entry or the owner's own settings. Get explicit approval before destructive, external or production-affecting actions, and report findings to the owner through responsible channels.
+## When NOT to Use
 
-## Source and attribution
-Adapted in original wording from the Trail of Bits skills marketplace (trailofbits/skills), licensed CC-BY-SA-4.0 by Trail of Bits. No repository scripts were run and no files were copied verbatim; method summarized and safety-adapted for Muse.
+Independent verification of an existing PoC; use replay.
+
+## Reproduce
+
+1. Read the [standard](../../docs/regression-definition.md) and
+   [file contract](../../references/evidence.md). Verify inputs; read security
+   guidance. Stop execution if prerequisites fail.
+2. Build and run actual S0/S1 with required services. Trace the candidate to a real
+   user/attacker entry point. Build/install CLIs and libraries; exercise supported
+   interfaces. For build findings, execute the supported build workflow.
+3. Create and execute a portable PoC against both live deployments with identical
+   input and comparable configuration. Record whether S0 behaves correctly and S1
+   exhibits the claimed failure. No mocks, extracted functions or simulated systems.
+4. Save setup, tool/dependency versions, sanitized configuration, input, PoC,
+   revisions, commands and separate logs. Record observations and false-positive
+   checks in `reproduce.json`. If blocked, retain attempted setup and exact prerequisites.
+   Build and deploy only inside your attempt directory, and list every build directory in `build_dirs`.
+5. Release temporary resources without deleting evidence. Record their disposition,
+   then seal the package.
+
+## Report Back
+
+Keep detailed evidence in the sealed package. Return only:
+
+- Status: `complete` or `blocked`, matching the record.
+- Record: sealed `reproduce.json` path, or why none was produced.
+- Result: one sentence describing observed S0/S1 behavior.
+- Blocker: missing prerequisite or required caller action, if blocked.
+
+Completion means the experiment finished, not that the regression is confirmed.
+
+## Rationalizations to Reject
+
+- “The unit test proves it”: synthetic tests cannot establish a regression.

@@ -12,7 +12,7 @@ the config and exported API keys, and use config encryption when required.
 
 ## Configuration
 The initial setup for Filen requires that you get an API key for your account,
-currently this is only possible using the Filen CLI.
+currently this is only possible using the [Filen CLI](https://github.com/FilenCloudDienste/filen-cli).
 This means you must first download the CLI, login, and then run the `export-api-key` command.
 
 **Note:** If you change your Filen account password, you will need to update your rclone configuration with the new password and a re-exported API key (via `export-api-key`).
@@ -59,7 +59,7 @@ password:
 Option API Key.
 An API Key for your Filen account
 Get this using the Filen CLI export-api-key command
-You can download the Filen CLI from FilenCloudDienste/filen-cli
+You can download the Filen CLI from https://github.com/FilenCloudDienste/filen-cli
 Choose an alternative below.
 y) Yes, type in my own password
 g) Generate random password
@@ -132,7 +132,7 @@ Properties:
 API Key for your Filen account
 
 Get this using the Filen CLI export-api-key command
-You can download the Filen CLI from FilenCloudDienste/filen-cli
+You can download the Filen CLI from https://github.com/FilenCloudDienste/filen-cli
 
 **NB** Input to this must be obscured - see [rclone obscure](/commands/rclone_obscure/).
 

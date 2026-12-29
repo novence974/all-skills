@@ -1,5 +1,0 @@
-name: "regression-hunt"
-title: "Regression Hunt Workflow"
-description: "Full workflow to find and validate regressions across history."
-category: "Development"
-include_in_prompt: false

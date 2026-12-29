@@ -5,19 +5,16 @@ description: Execute exactly one explicitly assigned YYLO Ledger task through th
   ralph-loop-yylo.
 category: agent-orchestration
 risk: critical
-source: yylo-dev/yylo-skills
+source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community
 date_added: '2026-09-19'
 license: MIT
-license_source: yylo-dev/yylo-skills/blob/main/LICENSE
+license_source: https://github.com/yylo-dev/yylo-skills/blob/main/LICENSE
 compatibility: Requires the `yy` CLI, git and bash. Executes one explicitly assigned
   Ledger task in its admitted worktree through `yy task start/finish` to a validated
   queued commit. Never pushes, deploys, merges, or releases.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Execute one assigned task in the Ralph loop
 
@@ -55,10 +52,4 @@ yy task preflight TASK_ID
 yy task finish TASK_ID
 ```
 
-> Adapted from yylo-dev/yylo-skills (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: `scripts/kanban.sh` runtime not bundled.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/kanban.sh` — executable script not bundled in this catalog entry.
+> Adapted from [yylo-dev/yylo-skills](https://github.com/yylo-dev/yylo-skills) (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: `scripts/kanban.sh` runtime not bundled.

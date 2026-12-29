@@ -49,7 +49,7 @@ Two product families, with opposite operating models:
 - **Core / Machines** — raw Linux/Windows VMs with a persistent block disk, full root/SSH. OS templates
   include **ML-in-a-Box** (preinstalled CUDA + PyTorch/TensorFlow/RAPIDS/Jupyter; **terminal/SSH-only**,
   home `/home/paperspace`, shell `/bin/bash`). **Ubuntu 22.04 is required for H100 and recommended for
-  A100; Ubuntu 20.04 is recommended for any other machine type** (verified Paperspace/ml-in-a-box
+  A100; Ubuntu 20.04 is recommended for any other machine type** (verified github.com/Paperspace/ml-in-a-box
   README + DO machines docs 2026-06). This is the family that maps cleanly onto the AutoDL
   tmux-resilient-training pattern.
 
@@ -61,13 +61,13 @@ reproduces it. **On Notebooks, a plain `pip install` does NOT survive a restart*
 `/usr/local/lib`, ephemeral) — see §2 / `PS3`.
 
 **The three-CLI mess (gates ALL automation).** The tooling fragmented across the DigitalOcean acquisition;
-the draft's "migrate to the current API/CLI" understates the trap (verified Paperspace 2026-06):
+the draft's "migrate to the current API/CLI" understates the trap (verified github.com/Paperspace 2026-06):
 - The **legacy Gradient REST API endpoints were deprecated 15 Jul 2024** — stale calls 404 or no-op.
 - **`gradient-cli` v2 is deprecated**; do not install an unsupported old version just to preserve old scripts; migrate using current official documentation.
-- **`gradient-python` (digitalocean/gradient-python) is NOT the orchestration CLI** — it is the
+- **`gradient-python` (github.com/digitalocean/gradient-python) is NOT the orchestration CLI** — it is the
   new DigitalOcean *Gradient AI / GenAI inference* SDK. **Name collision** — do not install it expecting
   notebook/machine control.
-- The **recommended tool for new work is the streamlined `pspace` CLI** (Paperspace/cli,
+- The **recommended tool for new work is the streamlined `pspace` CLI** (github.com/Paperspace/cli,
   releases ongoing into 2026; e.g. `pspace public-ip release <ip>`). Pin and verify the CLI binary +
   version in any automation; do not assume `gradient` ⇒ `pspace` command parity.
 
@@ -248,8 +248,8 @@ If `tmux` is absent on a minimal image, fall back to `nohup <cmd> </dev/null >lo
   an inference SDK with no notebook/machine commands.
   Root cause: **legacy Gradient REST endpoints deprecated 15 Jul 2024**; **`gradient-cli` v2 deprecated**;
   **`gradient-python` v3 is the DigitalOcean Gradient AI inference SDK — a name collision**, not the
-  orchestration CLI (verified Paperspace/gradient-cli + digitalocean/gradient-python 2026-06).
-  Fix: for new work use the **`pspace` CLI** (Paperspace/cli); migrate old scripts against the currently supported API; do not pin unsupported legacy tooling as a workaround. Pin and verify the CLI binary + version in any automation.
+  orchestration CLI (verified github.com/Paperspace/gradient-cli + digitalocean/gradient-python 2026-06).
+  Fix: for new work use the **`pspace` CLI** (github.com/Paperspace/cli); migrate old scripts against the currently supported API; do not pin unsupported legacy tooling as a workaround. Pin and verify the CLI binary + version in any automation.
 
 - **PS5 — Custom template / storage / volume "not found" in a different datacenter.**
   Symptom: a saved template or block volume is unavailable when launching elsewhere; block-storage resize
@@ -299,7 +299,7 @@ If `tmux` is absent on a minimal image, fall back to `nohup <cmd> </dev/null >lo
   Symptom: `The NVIDIA driver on your system is too old (found version 110xx). Please update your GPU
   driver`, or `no kernel image is available for execution` on a fresh card.
   Root cause: the template's **host driver/CUDA stack lags newer PyTorch wheels**; on a rental the host
-  driver is host-global and a tenant usually cannot upgrade it (verified Paperspace/ml-in-a-box
+  driver is host-global and a tenant usually cannot upgrade it (verified github.com/Paperspace/ml-in-a-box
   issue #13 2026-06). This is the platform-pinned face of the universal CUDA-triangle (U28).
   Fix: install a torch build matching the box's CUDA (do not force-upgrade the host driver on a rental);
   pick a template whose Ubuntu/driver matches the GPU (22.04 for H100/A100). Full triangle → U28 in

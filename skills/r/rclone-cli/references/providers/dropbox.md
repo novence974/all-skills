@@ -625,7 +625,7 @@ non-personal account otherwise the visibility may not be correct.
 (Note that `--expire` isn't supported on personal accounts). See the
 [forum discussion](https://forum.rclone.org/t/rclone-link-dropbox-permissions/23211)
 and the
-dropbox SDK issue.
+[dropbox SDK issue](https://github.com/dropbox/dropbox-sdk-go-unofficial/issues/75).
 
 Modification times for Dropbox Paper documents are not exact, and
 may  not change for some period after the document is edited.

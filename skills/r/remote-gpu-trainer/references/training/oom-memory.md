@@ -204,7 +204,7 @@ for the adapter (a tiny fraction of params), so the 18 B/param cost nearly vanis
 **QLoRA** goes further: quantize the **frozen base to 4-bit NF4** (+ double quantization + paged
 optimizers), train fp16/bf16 adapters on top — reported to finetune a **65B model on a single 48 GB GPU**
 with no accuracy degradation vs 16-bit. Source: QLoRA paper
-(https://arxiv.org/abs/2305.14314) and repo (artidoro/qlora). Note: LoRA *changes model
+(https://arxiv.org/abs/2305.14314) and repo (https://github.com/artidoro/qlora). Note: LoRA *changes model
 capacity* — it is a different optimization target, not a free OOM trick. Whether the LoRA result matches
 full-finetune is a science claim → **verifying-dl-experiments** (REQUIRED).
 

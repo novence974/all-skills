@@ -2,19 +2,16 @@
 name: release-gate
 description: 'Before ''push it'', ''ship it'', a deploy, release or go-live, or calling a stage done: the gate, the owner''s preview, go/no-go, promote, prove it serves, roll back.'
 risk: critical
-source: phuryn/product-engineering
+source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official
 license: MIT
-license_source: phuryn/product-engineering/blob/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md
+license_source: https://github.com/phuryn/product-engineering/blob/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md
 author: Pawel Huryn
 upstream_commit: 8ebb50bb1b28dc9e8bc669199493e6020b808cc6
 date_added: '2026-11-21'
 category: development
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Release gate — how a change ships
 
@@ -224,4 +221,4 @@ Related skills:
 
 Treat upstream examples as patterns. Validate scope and results against current project constraints, available tools and decisions recorded by the owner.
 
-Adapted from Pawel Huryn’s upstream skill.
+Adapted from [Pawel Huryn’s upstream skill](https://github.com/phuryn/product-engineering/tree/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/ai-shipping/skills/release-gate).

@@ -1,16 +1,14 @@
 ---
 name: react-patterns
-description: "Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices."
-risk: safe
-source: community
-date_added: "2026-02-27"
+description: Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.
 license: MIT
-license_source: "vudovn/ag-kit/blob/d64d2fcf56908aaf76ed86e124c7616397ea72f5/LICENSE"
-license_attribution: "Adapted for AAS from vudovn/ag-kit (.agent/skills/react-patterns/SKILL.md)."
+metadata:
+  aas-risk: safe
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/vudovn/ag-kit/blob/d64d2fcf56908aaf76ed86e124c7616397ea72f5/LICENSE
+  aas-license-attribution: Adapted for AAS from vudovn/ag-kit (.agent/skills/react-patterns/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # React Patterns
 
@@ -207,7 +205,7 @@ These apply when React Compiler is installed and enabled in the build, not autom
 
 ## 11. File Structure
 
-<img width="1150" height="1438" alt="image" src="user-attachments/assets/10369698-472c-4695-a494-2c0672103aa1" />
+<img width="1150" height="1438" alt="image" src="https://github.com/user-attachments/assets/10369698-472c-4695-a494-2c0672103aa1" />
 
 Use this image as a reference for a better file structure of the project
 

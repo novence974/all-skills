@@ -130,7 +130,7 @@ exceeds that GPU's VRAM.
 offloading each to CPU on rank 0, so peak GPU memory stays bounded and non-rank-0 workers skip the GPU→CPU
 copy entirely
 ([HF Accelerate FSDP guide](https://huggingface.co/docs/accelerate/en/usage_guides/fsdp),
-Lightning issue #11207). The full dict
+[Lightning issue #11207](https://github.com/Lightning-AI/pytorch-lightning/issues/11207)). The full dict
 is only viable when it fits in CPU RAM; past that, use sharded (C6). Save a full dict only at the **end**
 for a portable single-file artifact; checkpoint *during* training as sharded.
 
@@ -281,7 +281,7 @@ resume), hurting convergence or leaking.
 batches. (b) `DistributedSampler` seeds its shuffle from an internal epoch that defaults to 0 forever
 unless `sampler.set_epoch(epoch)` is called each epoch — so every epoch (and every resume) produces the
 **identical** order
-(PyTorch #31771,
+([PyTorch #31771](https://github.com/pytorch/pytorch/issues/31771),
 [DistributedSampler docs](https://docs.pytorch.org/docs/stable/data.html#torch.utils.data.distributed.DistributedSampler)).
 
 **Fix**: call `train_sampler.set_epoch(epoch)` at the top of every epoch (restore the epoch counter on

@@ -2,16 +2,13 @@
 name: "roblox-ui"
 description: "Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls."
 risk: "safe"
-source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-ui/SKILL.md"
+source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-ui/SKILL.md"
 source_repo: "gamedev-skills/awesome-gamedev-agent-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "Apache-2.0"
-license_source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
+license_source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Roblox UI
 
@@ -21,7 +18,7 @@ Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UI
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Match the project’s engine version. Test the smallest playable case before integrating.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-ui/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-ui). Match the project’s engine version. Test the smallest playable case before integrating.
 
 Build editable Roblox interfaces that keep the experience's visual language and work on every
 supported device. This skill owns the Roblox Instances and APIs; `game-ui-ux` owns the design
@@ -54,7 +51,7 @@ rules, so load both for menu and HUD work.
    `AbsoluteSize` of the root and scroll canvas, then `screen_capture`; Studio's built-in
    `rbx-device-simulator-lua` skill (through the `skill` tool) switches device presets for the
    viewport matrix. Without MCP, ask the user to check the matrix in
-   `references/responsive-layout.md` with Device Simulator and Controller Emulator and report
+   [`references/responsive-layout.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-ui/references/responsive-layout.md) with Device Simulator and Controller Emulator and report
    clipping, overlap, focus path, and respawn behavior.
 
 ## Continue the workflow

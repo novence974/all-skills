@@ -127,7 +127,7 @@ differs and is recorded here (verified per-platform docs 2026-06):
   `export https_proxy=http://turbo.gpushare.com:<PORT> http_proxy=http://turbo.gpushare.com:<PORT>`
   (a `turbo2.gpushare.com:<PORT>` backup host also exists). Two critical differences from AutoDL: (a) it is
   **per-session export**, NOT auto-sourced — re-run it in every new terminal/tmux pane; (b) it **whitelists
-  only `*.`, `*.github.io`, `*.githubusercontent.com`, `*.githubassets.com`, `*.huggingface.co`,
+  only `*.github.com`, `*.github.io`, `*.githubusercontent.com`, `*.githubassets.com`, `*.huggingface.co`,
   `*.pytorch.org`, `*.kaggle.com` and *restricts every other host*** — so
   `unset http_proxy https_proxy` (or `unset http_proxy && unset https_proxy`) the moment the accelerated pull
   finishes, or `pip`/`apt`/domestic mirrors mystery-fail (gotcha GS2). This is exactly the

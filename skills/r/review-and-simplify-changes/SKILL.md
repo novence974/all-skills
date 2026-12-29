@@ -2,16 +2,13 @@
 name: review-and-simplify-changes
 description: "Review a git diff or explicit file scope for reuse, code quality, efficiency, clarity, and standards issues, then optionally apply safe Codex-driven fixes."
 risk: critical
-source: Dimillian/Skills/tree/main/review-and-simplify-changes
+source: https://github.com/Dimillian/Skills/tree/main/review-and-simplify-changes
 source_repo: Dimillian/Skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: Dimillian/Skills/blob/main/LICENSE
+license_source: https://github.com/Dimillian/Skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Review and Simplify Changes
 ## When to Use

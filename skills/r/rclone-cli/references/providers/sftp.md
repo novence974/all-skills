@@ -1263,8 +1263,8 @@ the configuration file to `true`. Further details on the insecurity of
 this cipher can be found
 [in this paper](http://www.isg.rhul.ac.uk/~kp/SandPfinal.pdf).
 
-SFTP isn't supported under plan9 until this
-issue is fixed.
+SFTP isn't supported under plan9 until [this
+issue](https://github.com/pkg/sftp/issues/156) is fixed.
 
 Note that since SFTP isn't HTTP based the following flags don't work
 with it: `--dump-headers`, `--dump-bodies`, `--dump-auth`.

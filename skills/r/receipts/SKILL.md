@@ -7,14 +7,11 @@ source: community
 source_repo: ARYAN007H/agent-skills
 source_type: community
 license: MIT
-license_source: ARYAN007H/agent-skills/blob/main/LICENSE
+license_source: https://github.com/ARYAN007H/agent-skills/blob/main/LICENSE
 date_added: "2026-12-15"
 author: ARYAN007H
 tags: [agent-workflows, project-assessment, estimates]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Receipts
 
@@ -232,7 +229,7 @@ separated, remaining agent-time as a range with assumptions, a ranked
 project-specific hell zone, sequenced next steps with verification
 methods, and explicit unknowns. Illustrative expected shape only - a
 real static-audit receipt produced with this skill is published at
-ARYAN007H/agent-skills/blob/main/examples/receipts/music0-receipt.md
+https://github.com/ARYAN007H/agent-skills/blob/main/examples/receipts/music0-receipt.md
 ```
 
 ## Limitations
@@ -288,7 +285,7 @@ ARYAN007H/agent-skills/blob/main/examples/receipts/music0-receipt.md
 ## Sources and related skills
 
 - Upstream skill and worked example: ARYAN007H/agent-skills (MIT),
-  ARYAN007H/agent-skills - the example receipt was
+  https://github.com/ARYAN007H/agent-skills - the example receipt was
   produced by following this skill in a static audit of Music0 v1.0.3.
   This catalog copy retains the upstream LICENSE (see `LICENSE` beside
   this file).
@@ -302,10 +299,3 @@ ARYAN007H/agent-skills/blob/main/examples/receipts/music0-receipt.md
   agreed bar, demo-ready vs finished, calibrated remaining agent-time,
   hell zone, and sequenced next steps - for when the whole project's
   done-ness is the question.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/storage/migration` — runtime or user-project path, created during use.
-- `docs/status` — runtime or user-project path, created during use.

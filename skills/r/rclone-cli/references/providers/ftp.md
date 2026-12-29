@@ -8,7 +8,7 @@ versionIntroduced: "v1.37"
 # FTP
 
 FTP is the File Transfer Protocol. Rclone FTP support is provided using the
-[jlaffaye/ftp](https://godoc.org/jlaffaye/ftp)
+[github.com/jlaffaye/ftp](https://godoc.org/github.com/jlaffaye/ftp)
 package.
 
 [Limitations of Rclone's FTP backend](#limitations)
@@ -577,7 +577,7 @@ Properties:
 FTP servers acting as rclone remotes must support `passive` mode.
 The mode cannot be configured as `passive` is the only supported one.
 Rclone's FTP implementation is not compatible with `active` mode
-as the library it uses doesn't support it.
+as [the library it uses doesn't support it](https://github.com/jlaffaye/ftp/issues/29).
 This will likely never be supported due to security concerns.
 
 Rclone's FTP backend does not support any checksums but can compare

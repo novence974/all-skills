@@ -2,16 +2,13 @@
 name: redis-cli
 description: "Redis command-line interface (redis-cli) reference and usage guide. Use this skill whenever the user mentions redis-cli, Redis CLI, or any task involving querying, inspecting, debugging, or managing Redis from the command line."
 risk: critical
-source: chaunsin/agent-skills/tree/master/skills/redis-cli
+source: https://github.com/chaunsin/agent-skills/tree/master/skills/redis-cli
 source_repo: chaunsin/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: chaunsin/agent-skills/blob/master/LICENSE
+license_source: https://github.com/chaunsin/agent-skills/blob/master/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # redis-cli — Redis Command Line Interface
 ## When to Use

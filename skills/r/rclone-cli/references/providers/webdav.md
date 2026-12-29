@@ -381,7 +381,7 @@ ownCloud supports modified times using the `X-OC-Mtime` header.
 
 This is configured in an identical way to ownCloud.  Note that
 Nextcloud initially did not support streaming of files (`rcat`) whereas
-ownCloud did, but this
+ownCloud did, but [this](https://github.com/nextcloud/nextcloud-snap/issues/365)
 seems to be fixed as of 2020-11-27 (tested with rclone v1.53.1 and Nextcloud
 Server v19).
 
@@ -400,7 +400,7 @@ Rclone can be used with Sharepoint provided by OneDrive for Business
 or Office365 Education Accounts.
 This feature is only needed for a few of these Accounts,
 mostly Office365 Education ones. These accounts are sometimes not
-verified by the domain owner github#1975
+verified by the domain owner [github#1975](https://github.com/rclone/rclone/issues/1975)
 
 This means that these accounts can't be added using the official
 API (other Accounts should work with the "onedrive" option). However,
@@ -519,7 +519,7 @@ pass =
 bearer_token = your-macaroon
 ```
 
-There is a script
+There is a [script](https://github.com/sara-nl/GridScripts/blob/master/get-macaroon)
 that obtains a Macaroon from a dCache WebDAV endpoint, and creates an rclone config
 file.
 
@@ -534,7 +534,7 @@ to identify users who have authenticated with some central service.
 
 Support for OpenID-Connect in rclone is currently achieved using
 another software package called
-oidc-agent.  This is a
+[oidc-agent](https://github.com/indigo-dc/oidc-agent).  This is a
 command-line tool that facilitates obtaining an access token.  Once
 installed and configured, an access token is obtained by running the
 `oidc-token` command.  The following example shows a (shortened)

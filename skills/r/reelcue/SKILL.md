@@ -7,15 +7,12 @@ source: self
 source_repo: bmz404/ReelCue
 source_type: self
 license: MIT
-license_source: "bmz404/ReelCue/blob/2c9d6ee8d9437f2b598494eef338c49398809f21/LICENSE"
+license_source: "https://github.com/bmz404/ReelCue/blob/2c9d6ee8d9437f2b598494eef338c49398809f21/LICENSE"
 date_added: "2026-12-09"
 author: bmz404
 tags: [video-scoring, music-composition, sound-effects, dialogue, ffmpeg, python, agent-skill, media]
 tools: [claude, codex, antigravity, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ReelCue
 
@@ -40,7 +37,7 @@ Confirm rights to use both the footage and the reference. Describe tempo, instru
 
 - A target video and, optionally, a reference video whose music should guide the style. If there is no reference, ReelCue scores from the footage.
 - An assistant host that can read files, inspect video frames, write and run Python and invoke FFmpeg (for example Claude Code, Codex, Antigravity or Gemini CLI). Individual clients have not all been tested upstream.
-- Python 3.10+ and an FFmpeg build with ffprobe. The ReelCue CLI scripts and requirements.txt are not included in this bundle: they live in the upstream repository bmz404/ReelCue (release v1.0.1), which the user must clone separately. In an activated virtual environment, run 'python -m pip install -r requirements.txt' from that upstream clone and use the same environment for the assistant.
+- Python 3.10+ and an FFmpeg build with ffprobe. The ReelCue CLI scripts and requirements.txt are not included in this bundle: they live in the upstream repository https://github.com/bmz404/ReelCue (release v1.0.1), which the user must clone separately. In an activated virtual environment, run 'python -m pip install -r requirements.txt' from that upstream clone and use the same environment for the assistant.
 - Changing the tempo or pitch of recorded phrases requires an FFmpeg build with the rubberband filter; check with 'ffmpeg -filters'.
 - Optional, installed separately and possibly downloading model weights: Demucs for source separation and faster-whisper for speech timing. A clean dialogue track avoids the need for separation.
 - Network access is needed only to retrieve indexed samples; media processing runs locally. No account, connector or API key is required and nothing is paid.
@@ -79,11 +76,11 @@ Expected result (illustrative, not a measured test): full.mp4/full.wav and music
 
 ## Safety and side effects
 
-The upstream ReelCue scripts, run from a separate clone of bmz404/ReelCue (release v1.0.1), process media locally; retrieving samples requires network access. How the host platform handles supplied footage depends on that platform, so keep project files, source footage, caches and history private; the cross-project duplicate check stores hashes only. The skill writes rendered media and project files into the project directory and runs Python and FFmpeg commands, so the declared risk label is critical. No credentials are involved and none should appear in outputs or tracked files. Credit existing performance phrases and describe how they were adapted; do not claim their melodies were newly written.
+The upstream ReelCue scripts, run from a separate clone of https://github.com/bmz404/ReelCue (release v1.0.1), process media locally; retrieving samples requires network access. How the host platform handles supplied footage depends on that platform, so keep project files, source footage, caches and history private; the cross-project duplicate check stores hashes only. The skill writes rendered media and project files into the project directory and runs Python and FFmpeg commands, so the declared risk label is critical. No credentials are involved and none should appear in outputs or tracked files. Credit existing performance phrases and describe how they were adapted; do not claim their melodies were newly written.
 
 ## Sources and related skills
 
-- Upstream skill and documentation: bmz404/ReelCue (MIT), release v1.0.1; the MIT notice is retained at skills/reelcue/LICENSE.
+- Upstream skill and documentation: https://github.com/bmz404/ReelCue (MIT), release v1.0.1; the MIT notice is retained at skills/reelcue/LICENSE.
 - Upstream production guidance (musical decisions) and tool instructions (commands, stem formats, local history).
 - Related skills: media and media-processing skills for audio conversion, trimming and loudness work.
 - Affiliation: the author of this skill entry is the author of the upstream repository.

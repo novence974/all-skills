@@ -3,19 +3,16 @@ name: rayden-use
 description: Build and maintain Rayden UI components and screens in Figma via Figma MCP with full design token enforcement
 category: design
 risk: safe
-source: playbookTV/rayden-ui-design-skill
+source: https://github.com/playbookTV/rayden-ui-design-skill
 source_type: community
 date_added: 2026-04-10
 author: Leslie Williams
 tags: figma, design-system, ui, components, mcp, rayden, rayna-ui
 tools: mcp__claude_ai_Figma__use_figma, mcp__claude_ai_Figma__get_screenshot, mcp__claude_ai_Figma__whoami, Read
 license: MIT
-license_source: "playbooktv/rayden-ui-design-skill/blob/61dc6de41a6a8f13f2fdd0c4acbad83a95fc6199/LICENSE"
-license_attribution: "Guide adapted for AAS from playbooktv/rayden-ui-design-skill. Original: playbooktv/rayden-ui-design-skill/blob/61dc6de41a6a8f13f2fdd0c4acbad83a95fc6199/antigravity-submission/rayden-use/SKILL.md. See LICENSE."
+license_source: "https://github.com/playbooktv/rayden-ui-design-skill/blob/61dc6de41a6a8f13f2fdd0c4acbad83a95fc6199/LICENSE"
+license_attribution: "Guide adapted for AAS from playbooktv/rayden-ui-design-skill. Original: https://github.com/playbooktv/rayden-ui-design-skill/blob/61dc6de41a6a8f13f2fdd0c4acbad83a95fc6199/antigravity-submission/rayden-use/SKILL.md. See LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rayden UI Design Skill
 

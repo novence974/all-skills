@@ -113,7 +113,7 @@ The SHA1 hash algorithm is supported.
 ### Restricted filename characters
 
 Invalid UTF-8 bytes will be [replaced](/overview/#invalid-utf8), also left and
-right spaces will be removed (code reference)
+right spaces will be removed ([code reference](https://github.com/ProtonMail/WebClients/blob/b4eba99d241af4fdae06ff7138bd651a40ef5d3c/applications/drive/src/app/store/_links/validation.ts#L51))
 
 ### Duplicated files
 
@@ -376,16 +376,16 @@ Properties:
 ## Limitations
 
 This backend uses the
-Proton-API-Bridge, which
-is based on go-proton-api, a
-fork of the official repo.
+[Proton-API-Bridge](https://github.com/henrybear327/Proton-API-Bridge), which
+is based on [go-proton-api](https://github.com/henrybear327/go-proton-api), a
+fork of the [official repo](https://github.com/ProtonMail/go-proton-api).
 
 There is no official API documentation available from Proton Drive. But, thanks
-to Proton open sourcing proton-go-api
+to Proton open sourcing [proton-go-api](https://github.com/ProtonMail/go-proton-api)
 and the web, iOS, and Android client codebases, we don't need to completely
 reverse engineer the APIs by observing the web client traffic!
 
-proton-go-api provides the basic
+[proton-go-api](https://github.com/ProtonMail/go-proton-api) provides the basic
 building blocks of API calls and error handling, such as 429 exponential
 back-off, but it is pretty much just a barebone interface to the Proton API.
 For example, the encryption and decryption of the Proton Drive file are not

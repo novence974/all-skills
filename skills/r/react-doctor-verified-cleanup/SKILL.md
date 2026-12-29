@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: ShianMike
 tags: [react, react-doctor, performance, effects, dead-code]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ee3b8862177639b465e9f0474e9299e616b04931/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ee3b8862177639b465e9f0474e9299e616b04931/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2716. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # React Doctor Verified Cleanup
 
@@ -77,8 +74,8 @@ Run [Verify an effect fix and remove an orphan](references/verify-then-remove.md
 
 ## Related Skills and Documentation
 
-- React best practices
-- React component performance
+- [React best practices](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/react-best-practices/SKILL.md)
+- [React component performance](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/react-component-performance/SKILL.md)
 - [React Doctor CLI reference](https://www.react.doctor/docs/reference/cli-reference)
 - [React Doctor maintainability and graph rules](https://www.react.doctor/docs/overview/react-maintainability)
 - [React guide to unnecessary effects](https://react.dev/learn/you-might-not-need-an-effect)

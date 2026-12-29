@@ -564,7 +564,7 @@ Qiling emulates binaries with OS-level support (syscalls, filesystem, registry).
 ```bash
 pip install qiling
 # Download rootfs for target OS:
-git clone qilingframework/rootfs
+git clone https://github.com/qilingframework/rootfs
 ```
 
 ### Basic Usage

@@ -33,7 +33,7 @@ due to memory constraints or because you want to share single daemon between
 several rclone and Sia-UI instances, you'll need to make a few more provisions:
 
 - Ensure you have *Sia daemon* installed directly or in
-  a docker container
+  a [docker container](https://github.com/SiaFoundation/siad/pkgs/container/siad)
   because Sia-UI does not support this mode natively.
 - Keep the daemon API on loopback and use an authenticated SSH tunnel or
   another protected private transport. Do not expose the wallet-capable API

@@ -195,7 +195,7 @@ When you run through the config, make sure you choose `true` for
 rclone will then set any empty config parameters from the environment
 using standard OpenStack environment variables.  There is [a list of
 the
-variables](https://godoc.org/ncw/swift#Connection.ApplyEnvironment)
+variables](https://godoc.org/github.com/ncw/swift#Connection.ApplyEnvironment)
 in the docs for the swift library.
 
 ### Using an alternate authentication method

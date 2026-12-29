@@ -121,7 +121,7 @@ rclone copy C:\source remote:source
 
 ### Behavior / Policies
 
-The behavior of union backend is inspired by trapexit/mergerfs.
+The behavior of union backend is inspired by [trapexit/mergerfs](https://github.com/trapexit/mergerfs).
 All functions are grouped into 3 categories: **action**, **create** and **search**.
 These functions and categories can be assigned a policy which dictates what file
 or directory is chosen when performing that behavior. Any policy can be assigned
@@ -183,7 +183,7 @@ If all remotes are filtered an error will be returned.
 
 ### Policy descriptions
 
-The policies definition are inspired by trapexit/mergerfs
+The policies definition are inspired by [trapexit/mergerfs](https://github.com/trapexit/mergerfs)
 but not exactly the same. Some policy definition could be different due to the
 much larger latency of remote file systems.
 

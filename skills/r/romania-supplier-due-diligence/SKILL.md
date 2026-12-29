@@ -9,11 +9,8 @@ date_added: "2026-12-18"
 author: nocturntools
 tags: [romania, anaf, cui, supplier-due-diligence, kyb, e-factura, insolvency, apify]
 license: MIT
-license_source: "nocturntools/romania-supplier-checks/blob/509478e4bd5e87321ebe74981ec77d132b776bb9/LICENSE"
+license_source: "https://github.com/nocturntools/romania-supplier-checks/blob/509478e4bd5e87321ebe74981ec77d132b776bb9/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Romanian supplier due diligence by CUI
 

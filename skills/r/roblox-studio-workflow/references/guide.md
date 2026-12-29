@@ -8,7 +8,7 @@ inventory, edit with `multi_edit`, run with `start_stop_play` and `execute_luau`
 evidence with `get_console_output` and `screen_capture` from both server and client. For live
 debugging, unit tests, device capture and profiling, call Studio's built-in skills (`rbx-debug`,
 `rbx-unit-test`, `rbx-device-simulator-lua`, `rbx-perf-profiling`) through the `skill` tool.
-Read `references/studio-mcp.md` for the tool map, limits, and safety rules.
+Read [`references/studio-mcp.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-studio-workflow/references/studio-mcp.md) for the tool map, limits, and safety rules.
 
 When the tools are absent, the manual Studio and Rojo path is the full default; nothing here
 requires MCP. If the user wants it connected, Roblox's official `roblox-get-started` skill handles
@@ -90,9 +90,9 @@ Output, or script it with `StudioTestService` from a plugin.
 
 ## Resources
 
-- Read `references/studio-verification.md` before reporting Studio validation, or when choosing
+- Read [`references/studio-verification.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-studio-workflow/references/studio-verification.md) before reporting Studio validation, or when choosing
   test modes, building a temporary harness, or documenting an automation gap.
-- Read `references/studio-mcp.md` when Studio MCP tools are available or you plan to use them.
+- Read [`references/studio-mcp.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-studio-workflow/references/studio-mcp.md) when Studio MCP tools are available or you plan to use them.
 
 ## Related skills
 
@@ -105,7 +105,7 @@ Output, or script it with `StudioTestService` from a plugin.
 Last verified: 2026-11-30.
 
 - Studio MCP tool names and the built-in `rbx-` skills change with Studio releases; the dated list
-  is in `references/studio-mcp.md`.
+  is in [`references/studio-mcp.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/roblox-studio-workflow/references/studio-mcp.md).
 - Server & Clients and `StudioTestService:ExecuteMultiplayerTestAsync()` both allow up to eight
   clients.
 - The Device Simulator toolbar and its Network Simulator left Studio beta on 2026-10-16
@@ -122,4 +122,4 @@ Sources: `https://create.roblox.com/docs/studio/testing-modes`,
 `https://create.roblox.com/docs/reference/engine/classes/TestService`,
 `https://devforum.roblox.com/t/full-release-new-device-simulator-toolbar-and-network-simulator/4861695`,
 `https://devforum.roblox.com/t/test-graphics-and-memory-on-lower-end-devices-with-the-performance-simulator/4979313`,
-`Roblox/roblox-studio-agent-plugin`.
+`https://github.com/Roblox/roblox-studio-agent-plugin`.

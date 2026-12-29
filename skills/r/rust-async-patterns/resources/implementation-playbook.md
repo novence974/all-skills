@@ -514,6 +514,6 @@ tokio::spawn(async move {
 
 - [Tokio Tutorial](https://tokio.rs/tokio/tutorial)
 - [Async Book](https://rust-lang.github.io/async-book/)
-- Tokio Console
+- [Tokio Console](https://github.com/tokio-rs/console)
 
 Fragments omit application types and dependencies (including thiserror, reqwest, sqlx, tokio-util and async-stream); they are not a complete compilable crate. The pool uses a short synchronous mutex section with no await to avoid a borrowed non-static reference in spawned Drop and a permit/connection return race; production pools need poisoning, closure, health and cancellation handling. Retain task handles and await shutdown with a bounded timeout rather than assuming a sleep joins workers. JoinSet example currently logs failures and returns partial results: expose that partial-success contract or propagate errors. select/timeout drop losing futures but may not undo external effects or stop spawn_blocking work. Async mutex guards may intentionally span await under carefully designed ownership; this is not universally a deadlock.

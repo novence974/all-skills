@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: ShianMike
 tags: [datasets, research, science, weather, climate, open-data, stac, datacite, zenodo]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/03be34ae9e08822f6ba5b3df3daf4198945129b0/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/03be34ae9e08822f6ba5b3df3daf4198945129b0/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2666. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Research Dataset Discovery
 
@@ -137,7 +134,7 @@ Note: The example above is an illustrative selection summary; execute live API p
 
 ## Related Skills and Documentation
 
-- Weather retrieval and reproducibility: Weather Model Run Discovery, Weather Model Data Fetching, Weather Observation Fetching, NOAA Radar and Satellite Fetching, NEXRAD Mosaic Access, and Weather Data Reproducibility.
-- Downstream alignment and analysis: Xarray Coordinate Alignment and Data Scientist.
-- Domain catalogs and research workflows: Hugging Face Dataset Viewer, Hugging Face Datasets, PubMed Database, UniProt Database, and Multi-Source Search.
-- Official registry documentation: [DataCite REST API](https://support.datacite.org/docs/api), [Zenodo REST API](https://developers.zenodo.org/), [NASA CMR Search API](https://cmr.earthdata.nasa.gov/search/site/docs/search/api.html), STAC API Specification, [GBIF Registry API](https://techdocs.gbif.org/en/openapi/v1/registry), [OpenAlex API](https://docs.openalex.org/), [AWS Registry of Open Data](https://registry.opendata.aws/), [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/), and [US Data.gov Catalog API Guide](https://resources.data.gov/).
+- Weather retrieval and reproducibility: [Weather Model Run Discovery](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weather-model-run-discovery/SKILL.md), [Weather Model Data Fetching](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weather-model-data-fetching/SKILL.md), [Weather Observation Fetching](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weather-observation-fetching/SKILL.md), [NOAA Radar and Satellite Fetching](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/noaa-radar-satellite-fetching/SKILL.md), [NEXRAD Mosaic Access](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/nexrad-mosaic-access/SKILL.md), and [Weather Data Reproducibility](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/weather-data-reproducibility/SKILL.md).
+- Downstream alignment and analysis: [Xarray Coordinate Alignment](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/xarray-coordinate-alignment/SKILL.md) and [Data Scientist](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/data-scientist/SKILL.md).
+- Domain catalogs and research workflows: [Hugging Face Dataset Viewer](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-dataset-viewer/SKILL.md), [Hugging Face Datasets](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/hugging-face-datasets/SKILL.md), [PubMed Database](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/pubmed-database/SKILL.md), [UniProt Database](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/uniprot-database/SKILL.md), and [Multi-Source Search](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/multi-source-search/SKILL.md).
+- Official registry documentation: [DataCite REST API](https://support.datacite.org/docs/api), [Zenodo REST API](https://developers.zenodo.org/), [NASA CMR Search API](https://cmr.earthdata.nasa.gov/search/site/docs/search/api.html), [STAC API Specification](https://github.com/radiantearth/stac-api-spec), [GBIF Registry API](https://techdocs.gbif.org/en/openapi/v1/registry), [OpenAlex API](https://docs.openalex.org/), [AWS Registry of Open Data](https://registry.opendata.aws/), [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/), and [US Data.gov Catalog API Guide](https://resources.data.gov/).

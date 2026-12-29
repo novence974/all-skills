@@ -410,7 +410,7 @@ or API compatibility; verify downloaded files before relying on them.
 
 This runs a headless browser in the background.
 
-Download the software from gphotosdl
+Download the software from [gphotosdl](https://github.com/rclone/gphotosdl)
 
 First run with
 

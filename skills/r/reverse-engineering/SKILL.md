@@ -2,16 +2,13 @@
 name: reverse-engineering
 description: "General reverse-engineering methodology for compiled, obfuscated, packed, or virtualized targets: GDB, Frida, angr, Unicorn, and Qiling workflows across languages and platforms, with anti-analysis countermeasures."
 risk: critical
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Reverse Engineering
 ## When to Use
 
@@ -33,7 +30,7 @@ Quick reference for RE challenges. For detailed techniques, see supporting files
 ```bash
 pip install frida-tools angr qiling uncompyle6 capstone lief z3-solver
 # For Python 3.9+ bytecode: build pycdc from source
-git clone zrax/pycdc && cd pycdc && cmake . && make
+git clone https://github.com/zrax/pycdc && cd pycdc && cmake . && make
 ```
 
 **Linux (apt):**
@@ -52,7 +49,7 @@ r2pm -ci r2ghidra   # Native Ghidra decompiler for radare2
 ```
 
 **Manual install:**
-- pwndbg — Linux: GitHub, macOS: `brew install pwndbg/tap/pwndbg-gdb`
+- pwndbg — Linux: [GitHub](https://github.com/pwndbg/pwndbg), macOS: `brew install pwndbg/tap/pwndbg-gdb`
 
 ## Additional Resources
 
@@ -204,4 +201,4 @@ Use [field-notes.md](references/field-notes.md) after the first round of triage 
 - Packers and virtualized code protect against casual analysis; expect long sessions.
 - Legal restrictions apply to reversing third-party software; know your jurisdiction.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).

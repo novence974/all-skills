@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: ShianMike
 tags: [rust, cargo, cargo-features, workspace, dependency-resolution, ci]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/c9b410870da61f7036cdabc83189335c0e6c0d7a/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c9b410870da61f7036cdabc83189335c0e6c0d7a/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2698. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Cargo Feature Unification
 
@@ -71,6 +68,6 @@ Run the [three-package workspace fixture](references/workspace-masks-missing-fea
 
 ## Related Skills and Documentation
 
-- For project layout and manifests, see Systems Programming Rust Project.
-- For Rust development workflows, see Rust Pro.
+- For project layout and manifests, see [Systems Programming Rust Project](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/systems-programming-rust-project/SKILL.md).
+- For Rust development workflows, see [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md).
 - The Cargo Book documents [feature unification](https://doc.rust-lang.org/cargo/reference/features.html#feature-unification), [resolver behavior](https://doc.rust-lang.org/cargo/reference/resolver.html#features), and [build JSON messages](https://doc.rust-lang.org/cargo/reference/external-tools.html#json-messages).

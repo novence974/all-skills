@@ -233,7 +233,7 @@ wrap `srun` *inside* an `sbatch` script for long runs.
   works most of the time, then intermittently writes a corrupt `hpc_ckpt` and the requeued job won't
   load. → Root cause: a Python signal handler can fire **after any bytecode instruction** — including
   mid-backward-pass — so checkpointing directly in the handler races with training (verified
-  Lightning-AI/pytorch-lightning#21406 2026-06). → Fix: the handler does the **minimum** —
+  github.com/Lightning-AI/pytorch-lightning#21406 2026-06). → Fix: the handler does the **minimum** —
   set a flag; poll the flag in the training loop and checkpoint at a **safe point** (end of step), then
   `scontrol requeue $SLURM_JOB_ID` then explicitly request requeue if allowed by site policy; ordinary process exit does not automatically requeue a job.
 - **SLURM2 — Warning signal arrives too late; the SIGKILL lands mid-write.** Symptom: the
@@ -383,7 +383,7 @@ the baseline — the work cannot be kept alive long enough.
   can be denied or downgraded (verified research.google.com/colaboratory/faq.html 2026-06).
 - **Free tier does not guarantee unattended background execution** — *(verified — corrects the draft's "anti-idle
   tricks are unreliable" framing)*: **background execution is a Pro+ paid feature**; on free tier closing
-  the tab stops the runtime shortly after (verified googlecolab/colabtools#4151 + community
+  the tab stops the runtime shortly after (verified github.com/googlecolab/colabtools#4151 + community
   reports 2026-06). So keep-alive hacks aren't merely *unreliable* — there is **no supported headless
   background run at all** on free Colab. Design for the disconnect, do not fight it.
 - **Only survival mechanism:** mount Google Drive and **checkpoint every epoch to Drive**; make the
@@ -406,7 +406,7 @@ the baseline — the work cannot be kept alive long enough.
   `saved best.pth to /content/drive/...`, the runtime disconnects an hour later, and the file is **0 bytes
   or absent** in Drive. → Root cause: writes to mounted Drive are **buffered and sync asynchronously** —
   large files can take up to ~30 min to actually land, and an unmount/disconnect before the flush loses
-  them (verified googlecolab/colabtools#2607 + #4426 2026-06). → Fix: save an atomic local checkpoint, copy it to Drive, and verify the remote artifact by checksum and load. `os.fsync` alone does not establish remote Drive durability; `drive.flush_and_unmount()` is an end-of-session operation and requires remounting before more writes.
+  them (verified github.com/googlecolab/colabtools#2607 + #4426 2026-06). → Fix: save an atomic local checkpoint, copy it to Drive, and verify the remote artifact by checksum and load. `os.fsync` alone does not establish remote Drive durability; `drive.flush_and_unmount()` is an end-of-session operation and requires remounting before more writes.
 - **NB2 — Kaggle commit fails if any cell errors → the whole output is lost.** Symptom: "Save & Run All"
   shows `committing…` forever or fails with a non-zero/`Code 0` error, and **nothing** in `/kaggle/working`
   is saved. → Root cause: a commit re-runs the notebook **top-to-bottom on a fresh machine**; one failing

@@ -3,7 +3,7 @@ name: realistic-style
 description: Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA game realism.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -138,7 +138,3 @@ Use photographic reference for albedo; never guess saturated colors.
 ## Related
 - Photoreal path stays here; for era crunch use `visual-console-eras` or `lowpoly-style`.
 
-
-
----
-Source: arjun988/blender-skills (skill `realistic-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

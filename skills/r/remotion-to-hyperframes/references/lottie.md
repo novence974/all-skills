@@ -1,7 +1,7 @@
 # Lottie translation: @remotion/lottie → HF lottie adapter
 
 Lottie animations are a clean translation case — HF has a built-in
-Lottie adapter
+[Lottie adapter](https://github.com/heygen-com/hyperframes/blob/main/packages/core/src/runtime/adapters/lottie.ts)
 that supports both `lottie-web` and `@lottiefiles/dotlottie-web`. The
 adapter auto-discovers animations registered on `window.__hfLottie`
 and seeks lottie-web via `goToAndStop` and current dotLottie players via `setFrame`.
@@ -112,7 +112,7 @@ Multiply, luma mattes, and most 3D parameters are not supported. If the
 Remotion composition uses a Lottie file that depends on these, the
 animation will break in BOTH Remotion and HF — this isn't a translation
 problem, it's a Lottie limitation. See
-airbnb/lottie/after-effects.md
+[airbnb/lottie/after-effects.md](https://github.com/airbnb/lottie/blob/master/after-effects.md)
 for the full supported feature list.
 
 ## Loop behavior
@@ -125,7 +125,7 @@ Lottie asset and verify the rendered output.
 
 ## Performance note
 
-Per the Lottie adapter
+Per the [Lottie adapter](https://github.com/heygen-com/hyperframes/blob/main/packages/core/src/runtime/adapters/lottie.ts)
 docs: lottie-web's `goToAndStop(time, isFrame=false)` takes time in ms;
 the adapter passes `time * 1000` for precision. This is more accurate
 than passing frame numbers (especially for animations whose internal

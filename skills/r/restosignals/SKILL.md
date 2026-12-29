@@ -11,11 +11,8 @@ author: paperandbeyond23-gif
 tags: [mcp, restaurants, leads, public-records, liquor-license, prospecting]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "paperandbeyond23-gif/restosignals-mcp/blob/main/LICENSE"
+license_source: "https://github.com/paperandbeyond23-gif/restosignals-mcp/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # RestoSignals
 
@@ -128,4 +125,4 @@ Full REST docs: https://restosignals.com/docs/
 - [RestoSignals](https://restosignals.com)
 - [API docs](https://restosignals.com/docs/)
 - [RestoAPI](https://restosignals.com/restoapi/)
-- GitHub repository
+- [GitHub repository](https://github.com/paperandbeyond23-gif/restosignals-mcp)

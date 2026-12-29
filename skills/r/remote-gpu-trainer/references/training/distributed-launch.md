@@ -92,7 +92,7 @@ selects the *physical GPU*.
 `errno 98: Address already in use`.
 
 **Root cause**: both jobs default to `MASTER_PORT=29500`; the c10d TCP store can't bind a port the
-first job holds (pytorch#85604).
+first job holds ([pytorch#85604](https://github.com/pytorch/pytorch/issues/85604)).
 
 **Fix**: give each co-located job a unique port **and** disjoint GPUs:
 ```bash
@@ -139,7 +139,7 @@ via `--config_file` and let it spawn the workers — don't mix both launchers.
 - **Model fits on one GPU, just want more throughput** → **DDP** (`torchrun`), simplest, fastest. Each rank holds a full replica.
 - **Model does NOT fit (params+optim+grads ≈ 18 B/param, see oom-memory.md M1)** → shard it: **FSDP** (PyTorch-native) or **DeepSpeed ZeRO** (richer offload). Sharding-to-fit ladder → `references/training/oom-memory.md` M9.
 - **HF ecosystem / Trainer** → **Accelerate** as the launcher; flip a config field to choose DDP/FSDP/ZeRO.
-- **Need CPU/NVMe offload of params *and* optimizer separately, or ZeRO-Infinity** → **DeepSpeed** (FSDP1 offload is all-or-nothing; HF concept guide).
+- **Need CPU/NVMe offload of params *and* optimizer separately, or ZeRO-Infinity** → **DeepSpeed** (FSDP1 offload is all-or-nothing; [HF concept guide](https://github.com/huggingface/accelerate/blob/main/docs/source/concept_guides/fsdp_and_deepspeed.md)).
 
 ---
 
@@ -253,7 +253,7 @@ the wrong dtype.
 reduce_dtype, buffer_dtype)` — not a single AMP flag. Setting `param_dtype=bf16` but leaving
 `reduce_dtype=fp32` (or vice versa) changes gradient-reduction precision; FSDP keeps fp32 master
 weights and casts to bf16 for forward
-(pytorch#146114).
+([pytorch#146114](https://github.com/pytorch/pytorch/issues/146114)).
 
 **Fix**: set all three deliberately — a safe default is `param_dtype=bf16, reduce_dtype=fp32` (keep
 reductions in fp32 for stability), and set `buffer_dtype` explicitly so buffers don't drift. Prefer
@@ -326,7 +326,7 @@ set them there, not in two places.
 
 **Root cause**: two traps. (a) Conflicting accumulation settings can be rejected or overridden by the integration; they do not inherently multiply. Double accumulation arises when a custom loop adds another accumulation layer around the engine. (b) With DeepSpeed's own AMP, gradient
 scaling lives inside the engine — calling bare `loss.backward()` instead of `model_engine.backward(loss)`
-skips scaling (DeepSpeed engine).
+skips scaling ([DeepSpeed engine](https://github.com/microsoft/DeepSpeed/blob/master/deepspeed/runtime/engine.py)).
 
 **Fix**: set accumulation in **one** place (use `"auto"` in the JSON and let HF fill it); in a manual
 loop call `model_engine.backward(loss); model_engine.step()` — never `loss.backward()` /
@@ -376,7 +376,7 @@ NaN from LR/precision. Don't lower batch size to "fix" a hang that was actually 
 **Root cause**: a collective (or a `dist.barrier()`, or an op that *implies* one like `all_gather`,
 SyncBN, or a metric `all_reduce`) placed inside a rank-conditional branch. Rank 0 calls it; others
 skip it; everyone deadlocks. The classic is "save/log on rank 0 only" where the save path triggers a
-collective (Lightning#19604).
+collective ([Lightning#19604](https://github.com/Lightning-AI/pytorch-lightning/issues/19604)).
 
 **Fix**: collectives must run on **all ranks unconditionally**. Gate only the *side effect*, not the
 collective: compute the metric's `all_reduce` on every rank, then `if rank == 0: log(value)`. A

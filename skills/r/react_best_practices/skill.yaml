@@ -1,5 +1,0 @@
-name: "react_best_practices"
-title: "React Modern Best Practices"
-description: "State management, custom hooks, Server Components, and memory leak prevention in React 18/19. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

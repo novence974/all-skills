@@ -8,7 +8,7 @@ source_repo: Hanyuyuan6/remote-gpu-trainer
 date_added: "2026-06-20"
 category: ml-ops
 license: "MIT"
-license_source: "Hanyuyuan6/remote-gpu-trainer/blob/main/LICENSE"
+license_source: "https://github.com/Hanyuyuan6/remote-gpu-trainer/blob/main/LICENSE"
 compatibility: |
   Any Agent-Skills (SKILL.md)-compatible agent — Claude Code, Codex, Cursor, Trae, Gemini CLI, etc.
   Needs a shell + SSH (or a platform CLI/API) to drive the remote box; scripts are bash/python. A few
@@ -16,9 +16,6 @@ compatibility: |
   agent's equivalents (references/monitoring_patterns.md §7). Companion skills (verifying-dl-experiments,
   superpowers:*, huggingface-skills:*) are optional separate installs.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # remote-gpu-trainer — Remote GPU Job Orchestration
 

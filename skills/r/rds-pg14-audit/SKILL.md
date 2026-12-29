@@ -9,12 +9,9 @@ date_added: "2026-12-16"
 author: stephanet88
 tags: [aws, rds, postgresql, extended-support, finops, terraform, cost-estimation]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ce1d8a488187bc434a7cb2d3896a9eac60ac973d/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ce1d8a488187bc434a7cb2d3896a9eac60ac973d/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3313. External tools and code have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # RDS PostgreSQL 14 Extended Support Audit
 
@@ -22,7 +19,7 @@ license_attribution: "Original AAS prose contributed in PR #3313. External tools
 
 RDS for PostgreSQL 14 leaves standard support on 28 February 2027. From 1 March 2027 AWS charges an Extended Support fee per vCPU-hour for instances still on it. PostgreSQL 11, 12 and 13 are already past that point.
 
-This skill finds the affected instances and reports the estimated surcharge per month, per year and over three years. It runs the MIT licensed rds-pg14-audit CLI, pinned to a full commit SHA. It is read-only and does not plan or perform an upgrade.
+This skill finds the affected instances and reports the estimated surcharge per month, per year and over three years. It runs the MIT licensed [rds-pg14-audit](https://github.com/stephanet88/rds-pg14-audit) CLI, pinned to a full commit SHA. It is read-only and does not plan or perform an upgrade.
 
 Unlike `aws-cost-optimizer`, which works from current spend, this skill estimates a charge that may not have appeared on a bill yet. Unlike `aws-rds`, it never creates or changes a database.
 
@@ -72,7 +69,7 @@ To read the source before running it, clone to a temporary directory instead:
 
 ```bash
 review_dir="$(mktemp -d)"
-git clone stephanet88/rds-pg14-audit.git "$review_dir"
+git clone https://github.com/stephanet88/rds-pg14-audit.git "$review_dir"
 git -C "$review_dir" checkout --detach 11c23da1f72493f845497b52240f88863148a3e3
 # Inspect cli.js and package.json, then:
 node "$review_dir/cli.js" --repo ./infra --region us-east-1 --json
@@ -134,5 +131,5 @@ The arithmetic is 8 vCPUs x $0.100 x 8,760 hours = $7,008 per year. The year 3 r
 
 - [RDS for PostgreSQL release calendar](https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-release-calendar.html) for support and pricing start dates.
 - [Amazon RDS for PostgreSQL pricing](https://aws.amazon.com/rds/postgresql/pricing/) for current Extended Support rates.
-- rds-pg14-audit source at the pinned commit, MIT licensed, by the author of this skill.
+- [rds-pg14-audit source at the pinned commit](https://github.com/stephanet88/rds-pg14-audit/tree/11c23da1f72493f845497b52240f88863148a3e3), MIT licensed, by the author of this skill.
 - Related skills: `aws-rds`, `aws-cost-optimizer`, `postgresql-optimization`.

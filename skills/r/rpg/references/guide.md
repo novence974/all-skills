@@ -61,7 +61,7 @@ same rule everywhere; otherwise swapping gear becomes a free heal.
 
 ## References
 
-- `references/stats-combat-quests.md`: read when writing the stat block and modifier layers,
+- [`references/stats-combat-quests.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/genres/rpg/references/stats-combat-quests.md): read when writing the stat block and modifier layers,
   the two damage families in code, XP curve variants, turn-based versus ATB timelines, item and
   equipment data shapes, or the quest state model.
 

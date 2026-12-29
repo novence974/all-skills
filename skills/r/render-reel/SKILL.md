@@ -2,16 +2,13 @@
 name: "render-reel"
 description: "Render a product turntable or short showcase reel with controlled lighting, floor reflections and timed callouts."
 risk: "safe"
-source: "Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/SKILL.md"
+source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/SKILL.md"
 source_repo: "Moh4696/open-3d-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE"
+license_source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Render reel
 
@@ -21,7 +18,7 @@ Makes short "3D motion in process" product reels in three.js, where one code-bui
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/Moh4696/open-3d-skills/tree/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel).
 
 A render reel shows one object the way a 3D studio's work-in-progress would: the same model in several render passes, cut together fast. The looks are easy to copy; what makes the good ones good is how they move: shots that speed up into their cuts, a camera that holds while the product changes finish, lines that draw themselves on, a solid that grows out of its wireframe. This skill builds all of it from one `render(t)` function, so every frame is exact and repeatable.
 
@@ -29,8 +26,8 @@ A render reel shows one object the way a 3D studio's work-in-progress would: the
 
 | File | What it does |
 | --- | --- |
-| `scripts/study_reference.py` | Reads a reference video: contact sheets of every Nth frame, detected cuts, a chart of motion, brightness and colour over time, and a beat table with each shot's pace |
-| `assets/reel.js` | The kit: `CameraTrack` (orbit keys, speed ramps, cuts), `studioEnv`, `Mirror` (blurred planar reflection), `studioTiles`, `gridLines`, `lightBox` (stepped coral box that can build), `wireframe`, `pointCloud`, `finishSweep`, `materialize`, `slabStack`, `drawingTexture`, `reelComposer` (bloom and grade) |
+| [`scripts/study_reference.py`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/scripts/study_reference.py) | Reads a reference video: contact sheets of every Nth frame, detected cuts, a chart of motion, brightness and colour over time, and a beat table with each shot's pace |
+| [`assets/reel.js`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/render-reel/assets/reel.js) | The kit: `CameraTrack` (orbit keys, speed ramps, cuts), `studioEnv`, `Mirror` (blurred planar reflection), `studioTiles`, `gridLines`, `lightBox` (stepped coral box that can build), `wireframe`, `pointCloud`, `finishSweep`, `materialize`, `slabStack`, `drawingTexture`, `reelComposer` (bloom and grade) |
 | `assets/demo/` | A complete 4.64 s reel of a code-built induction motor on the kit. `?t=2.2` freezes it, `?still=coral`, `mono`, `finish` or `wire` holds a pose |
 
 Requires three.js r169 (the demo loads it from a CDN import map). Model the subject with `threejs-scene` or load a GLB. Record with `frame-capture`.
@@ -42,10 +39,3 @@ Requires three.js r169 (the demo loads it from a CDN import map). Model the subj
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Checks before showing anyone
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/demo` — runtime or user-project path, created during use.
-- `scripts/study_reference.py` — executable script not bundled in this catalog entry.

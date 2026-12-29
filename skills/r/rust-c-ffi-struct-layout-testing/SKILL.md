@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [rust, ffi, abi]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust and C FFI Struct Layout Testing
 
@@ -64,5 +61,5 @@ The harness reads numeric evidence only. Compile and run probes separately only 
 - [ISO WG14 N1570 C11 committee draft, structure layout and offsetof](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
 - [Rust 1.85.0 C representation](https://doc.rust-lang.org/1.85.0/reference/type-layout.html#the-c-representation)
 - [Rust 1.85.0 core::mem::offset_of](https://doc.rust-lang.org/1.85.0/core/mem/macro.offset_of.html)
-- rust-pro
-- c-pro
+- [rust-pro](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/rust-pro/SKILL.md)
+- [c-pro](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/c-pro/SKILL.md)

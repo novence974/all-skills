@@ -8,16 +8,13 @@ source_type: community
 source_repo: heygen-com/hyperframes
 author: HeyGen
 license: Apache-2.0
-license_source: heygen-com/hyperframes/blob/6b3e7a7a95e11d5d290123ea821b53109d6103c9/LICENSE
+license_source: https://github.com/heygen-com/hyperframes/blob/6b3e7a7a95e11d5d290123ea821b53109d6103c9/LICENSE
 date_added: "2026-11-01"
 metadata:
   internal: true
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
-Modified by AAS on 2026-11-01 from heygen-com/hyperframes at `6b3e7a7a95e11d5d290123ea821b53109d6103c9`. Apache-2.0 license retained in LICENSE; operational boundaries and examples are AAS adaptations.
+Modified by AAS on 2026-11-01 from [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/tree/6b3e7a7a95e11d5d290123ea821b53109d6103c9/skills/reverse-any-video) at `6b3e7a7a95e11d5d290123ea821b53109d6103c9`. Apache-2.0 license retained in LICENSE; operational boundaries and examples are AAS adaptations.
 
 ## Operational boundaries (AAS adaptation)
 
@@ -25,7 +22,7 @@ These rules govern the upstream workflow and bundled references below. Work only
 
 Set `HYPERFRAMES_NO_TELEMETRY=1`, `HYPERFRAMES_SKIP_SKILLS=1` and `HYPERFRAMES_NO_UPDATE_CHECK=1` for CLI/helper invocations by default. Do not upgrade a working project pin automatically. Upstream analytics can link usage to an account and send email/username to PostHog; enable only when the user explicitly wants that. Feedback and issue reports are external messages and require a user request; telemetry consent alone is insufficient. Paid generation, cloud rendering/deployment, publishing, provider uploads, billing and avatar/voice recreation require authorization already covering that action and payer; ask only when it is missing. Honor the user's budget, disclose known costs and limitations, and never hide usage or infer unlimited permission from a host credential. Do not bypass a provider refusal. Obtain rights and consent for source footage, likeness and cloned voices; label recreated material accurately. Keep credentials in the existing secret store or ignored environment files, never chat, output or tracked files.
 
-**Plugin installs:** Before setup or freshness commands, follow the sibling `../hyperframes/references/plugin-installation.md` (pinned upstream plugin rules) when this skill is inside a HyperFrames plugin.
+**Plugin installs:** Before setup or freshness commands, follow the sibling `../hyperframes/references/plugin-installation.md` ([pinned upstream plugin rules](https://github.com/heygen-com/hyperframes/blob/6b3e7a7a95e11d5d290123ea821b53109d6103c9/skills/hyperframes/references/plugin-installation.md)) when this skill is inside a HyperFrames plugin.
 
 # Reverse a video
 

@@ -11,12 +11,9 @@ author: davidondrej
 tags: [benchmark, deepswe, openrouter, evaluation]
 tools: [claude, codex]
 license: "MIT"
-license_source: "davidondrej/skills/blob/main/LICENSE"
+license_source: "https://github.com/davidondrej/skills/blob/main/LICENSE"
 disable-model-invocation: true
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Run DeepSWE via OpenRouter
 
@@ -44,9 +41,9 @@ shell startup files, print secrets, or invent a key.
 ## Setup
 
 ```bash
-git clone datacurve-ai/deep-swe && cd deep-swe
+git clone https://github.com/datacurve-ai/deep-swe && cd deep-swe
 uv tool install datacurve-pier            # PyPI (preferred)
-# or: uv tool install git+datacurve-ai/pier
+# or: uv tool install git+https://github.com/datacurve-ai/pier
 # pier bundles mini-swe-agent as the --agent driver
 ```
 

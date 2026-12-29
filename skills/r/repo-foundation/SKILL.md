@@ -3,7 +3,7 @@ name: repo-foundation
 description: "Implement features, fixes, modules, contract migrations, and resumed work while preserving user edits and authorized public contracts."
 category: development
 risk: critical
-source: Natchannnn/repository-engineering-skills
+source: https://github.com/Natchannnn/repository-engineering-skills
 source_repo: Natchannnn/repository-engineering-skills
 source_type: community
 date_added: "2026-09-30"
@@ -11,14 +11,11 @@ author: Natchannnn
 tags: [repository-engineering, feature-development, contract-migration, continuity]
 tools: [codex]
 license: MIT
-license_source: Natchannnn/repository-engineering-skills/blob/e55b378158d5134a77af3b8dace4a2a1b17e41e2/LICENSE
+license_source: https://github.com/Natchannnn/repository-engineering-skills/blob/e55b378158d5134a77af3b8dace4a2a1b17e41e2/LICENSE
 metadata:
   version: "0.3.0"
   license: "MIT"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Repo foundation
 
@@ -164,6 +161,6 @@ changing branch protection, installing system hooks, or purchases.
 
 ## Source & License
 
-Adapted from Natchannnn/repository-engineering-skills.
+Adapted from [Natchannnn/repository-engineering-skills](https://github.com/Natchannnn/repository-engineering-skills/tree/e55b378158d5134a77af3b8dace4a2a1b17e41e2).
 The original MIT copyright notice and license are retained in [references/LICENSE.md](references/LICENSE.md).
 Collection adaptations add metadata, explicit triggers, interaction examples, limitations, and safety notes; the core workflow and supporting reference instructions are retained.

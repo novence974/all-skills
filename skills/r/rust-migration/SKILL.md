@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [rust, migration, compatibility, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d46044e6a3a4bc87233afcd42865c76d42c414b1/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d46044e6a3a4bc87233afcd42865c76d42c414b1/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2640. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Migration
 
@@ -74,7 +71,7 @@ Audit through inspection and authorized tests in an isolated checkout. Apply sou
 
 ## Related Skills and Documentation
 
-- For idiomatic Rust APIs, ownership, and error handling, see rust-pro.
-- For implementing async I/O, tasks, and channels in a port, see rust-async-patterns.
-- For a larger framework or platform transition that includes a Rust port, see Code Migration Assistant.
+- For idiomatic Rust APIs, ownership, and error handling, see [rust-pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md).
+- For implementing async I/O, tasks, and channels in a port, see [rust-async-patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md).
+- For a larger framework or platform transition that includes a Rust port, see [Code Migration Assistant](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/framework-migration-code-migrate/SKILL.md).
 - For native boundary requirements and compiler compatibility, see [The Rustonomicon's FFI guide](https://doc.rust-lang.org/nomicon/ffi.html) and [Cargo's Rust version documentation](https://doc.rust-lang.org/cargo/reference/rust-version.html).

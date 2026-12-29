@@ -11,17 +11,14 @@ author: ThreadFox (AMF Indiana)
 tags: [reddit, community, marketing, launch, disclosure]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "amflimited/threadfox-lite/blob/03ad965a3f92afed5b2af41714c7c37562be89bb/LICENSE"
+license_source: "https://github.com/amflimited/threadfox-lite/blob/03ad965a3f92afed5b2af41714c7c37562be89bb/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Reddit, rules first
 
 ## Overview
 
-Most Reddit promotion fails for the same reasons: the post ignores the community's rules, the same text goes to many subreddits, or nobody checks whether it was removed. This skill gives an agent a short, repeatable workflow for sharing, launching or promoting something on Reddit in a way communities accept. It is adapted from the `reddit-rules-first` skill in amflimited/threadfox-lite (MIT).
+Most Reddit promotion fails for the same reasons: the post ignores the community's rules, the same text goes to many subreddits, or nobody checks whether it was removed. This skill gives an agent a short, repeatable workflow for sharing, launching or promoting something on Reddit in a way communities accept. It is adapted from the `reddit-rules-first` skill in [amflimited/threadfox-lite](https://github.com/amflimited/threadfox-lite) (MIT).
 
 ## When to Use This Skill
 

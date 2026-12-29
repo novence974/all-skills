@@ -3,18 +3,15 @@ name: rexphone
 description: "Open, view, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud phone panes inside Superlogical Rex on macOS with the rexphone CLI."
 category: automation
 risk: critical
-source: lusor-ai/rexphone/tree/deb0cecfbc591968aa73d93a28fb3dba0a3d9408/skills/rexphone
+source: https://github.com/lusor-ai/rexphone/tree/deb0cecfbc591968aa73d93a28fb3dba0a3d9408/skills/rexphone
 source_repo: lusor-ai/rexphone
 source_type: official
 license: MIT
-license_source: lusor-ai/rexphone/blob/deb0cecfbc591968aa73d93a28fb3dba0a3d9408/LICENSE
+license_source: https://github.com/lusor-ai/rexphone/blob/deb0cecfbc591968aa73d93a28fb3dba0a3d9408/LICENSE
 date_added: "2026-12-19"
 author: lusor-ai
 tags: [macos, rex, android, iphone, simulator, emulator, mobile]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # RexPhone
 
@@ -36,7 +33,7 @@ It differs from `lusor-phone`, which calls the hosted Lusor MCP server to read a
 
 - macOS with Xcode Command Line Tools (`xcode-select --install`) and [Superlogical Rex](https://www.superlogical.com/rex) installed, with the `rex` CLI available.
 - Node.js 22 or later and `jq`.
-- RexPhone installed by running `./install.sh` from a clone of `lusor-ai/rexphone` checked out at `deb0cecfbc591968aa73d93a28fb3dba0a3d9408`. Show the user that clone-and-install step first and wait for explicit approval: the installer downloads dependencies, builds and signs `RexPhone.app`, links the `rexphone` CLI, and wires the Rex Lua module.
+- RexPhone installed by running `./install.sh` from a clone of `https://github.com/lusor-ai/rexphone` checked out at `deb0cecfbc591968aa73d93a28fb3dba0a3d9408`. Show the user that clone-and-install step first and wait for explicit approval: the installer downloads dependencies, builds and signs `RexPhone.app`, links the `rexphone` CLI, and wires the Rex Lua module.
 - Optional: Android `adb` for local Android phones and emulators; `ffmpeg` for H.264 playback; `iproxy` for USB iPhones; the separate Lusor iOS runner for local iPhones and Simulators.
 - Paired remote phones and Lusor Cloud Phones need a `LUSOR_API_KEY` or a direct session `liveViewUrl`. Cloud connections send requests to `lusor.ai` and can consume credits. Local Android and local iPhone panes do not require a Lusor account or API key.
 - Opening, splitting, focusing, and closing panes changes the Rex workspace. Screenshots write PNG files to disk. Run `rexphone doctor --json` if the installation or tools are uncertain.
@@ -158,6 +155,6 @@ These examples are illustrative commands, not a measured test of a specific host
 
 ## Sources and related skills
 
-- Upstream skill: `skills/rexphone/SKILL.md` in lusor-ai/rexphone, pinned at commit `deb0cecfbc591968aa73d93a28fb3dba0a3d9408`.
-- Installation and connection details: rexphone README.
+- Upstream skill: `skills/rexphone/SKILL.md` in [lusor-ai/rexphone](https://github.com/lusor-ai/rexphone), pinned at commit `deb0cecfbc591968aa73d93a28fb3dba0a3d9408`.
+- Installation and connection details: [rexphone README](https://github.com/lusor-ai/rexphone/blob/deb0cecfbc591968aa73d93a28fb3dba0a3d9408/README.md).
 - Related skills: `lusor-phone` for Lusor MCP phone tools and agent tasks; `appium-skill` for Appium test scripts; `android-cli` for ADB operations; `mobilebox-cloud-phones` for creating and deleting cloud phones.

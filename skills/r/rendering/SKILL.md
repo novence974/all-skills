@@ -3,7 +3,7 @@ name: rendering
 description: Blender rendering with Cycles and Eevee including sampling, denoising, camera setup, render passes, color management, and render optimization. Use for final output and look validation via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -115,7 +115,7 @@ When matching a photo/concept (`../references/reference-image-match.md`):
 | Exposure | 0.15–0.45 typical; hull must read, not clip white |
 | Preview playback | EEVEE, motion blur off, `taa_samples` 1–8 |
 | Final still | Render at hero `CAM_*` — compare to reference |
-| Compare tool | `get_viewport_screenshot` or bpy render still |
+| Compare tool | Verified camera preview (see `../references/mcp-tools.md`) or bpy render still |
 
 Run `../references/visual-match-checklist.md` before delivery.
 
@@ -152,7 +152,3 @@ Run `../references/visual-match-checklist.md` before delivery.
 | NPR/stylized render | `references/npr-rendering.md` | Stylized-style projects |
 | Reference image match | `../references/reference-image-match.md` | Photo/concept attached |
 | Visual match validation | `../references/visual-match-checklist.md` | Before delivery |
-
-
----
-Source: arjun988/blender-skills (skill `rendering`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -145,13 +145,13 @@ skill's `name:` field.
 **Claude Code**
 
 ```bash
-git clone Hanyuyuan6/remote-gpu-trainer.git ~/.claude/skills/remote-gpu-trainer
+git clone https://github.com/Hanyuyuan6/remote-gpu-trainer.git ~/.claude/skills/remote-gpu-trainer
 ```
 
 **OpenAI Codex**
 
 ```bash
-git clone Hanyuyuan6/remote-gpu-trainer.git ~/.agents/skills/remote-gpu-trainer
+git clone https://github.com/Hanyuyuan6/remote-gpu-trainer.git ~/.agents/skills/remote-gpu-trainer
 ```
 
 **Cursor · Trae · Gemini CLI · VS Code / Copilot · Goose · Kiro · other compatible agents**
@@ -160,7 +160,7 @@ Clone the same folder into that agent's skills directory (each agent's docs, or
 [agentskills.io](https://agentskills.io), give the exact location). Because they all read the same open
 `SKILL.md` standard, the folder works unchanged across every one of them.
 
-**Verify the install (optional).** With uv:
+**Verify the install (optional).** With [uv](https://github.com/astral-sh/uv):
 
 ```bash
 uvx --from skills-ref agentskills validate ~/.claude/skills/remote-gpu-trainer   # → "Valid skill"
@@ -262,6 +262,6 @@ A link back is plenty. If you need a formal reference:
   author = {Han, Yuyuan},
   title  = {remote-gpu-trainer: an Agent Skill for long GPU jobs on rented instances},
   year   = {2026},
-  url    = {Hanyuyuan6/remote-gpu-trainer}
+  url    = {https://github.com/Hanyuyuan6/remote-gpu-trainer}
 }
 ```

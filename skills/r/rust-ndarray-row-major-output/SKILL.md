@@ -9,12 +9,9 @@ date_added: "2026-12-03"
 author: ShianMike
 tags: [rust, ndarray, array-layout, row-major, strides]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2032119624285a23a297a7813fc84e07bb47bc77/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2773. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust ndarray row-major output
 
@@ -67,6 +64,6 @@ The example uses a small in-memory matrix. Before changing a serialized layout, 
 
 ## Related Skills and Documentation
 
-- Rust Pro covers general Rust practices.
-- Systems Programming Rust Project covers Rust integration and systems workflows.
+- [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md) covers general Rust practices.
+- [Systems Programming Rust Project](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/systems-programming-rust-project/SKILL.md) covers Rust integration and systems workflows.
 - [ndarray standard layout](https://docs.rs/ndarray/0.17.2/ndarray/struct.ArrayBase.html#method.as_standard_layout) and [ndarray memory-order slice](https://docs.rs/ndarray/0.17.2/ndarray/struct.ArrayBase.html#method.as_slice_memory_order) describe the relevant interfaces.

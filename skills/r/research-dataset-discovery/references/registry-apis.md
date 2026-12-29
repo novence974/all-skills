@@ -44,7 +44,7 @@ curl -G "https://api.datacite.org/dois" \
   - `hits.hits[].doi` (immutable version DOI — pin this for reproducibility)
   - `hits.hits[].conceptdoi` (all-versions concept DOI — track separately)
   - `hits.hits[].metadata.title`, `publication_date`, `license.id`, `resource_type.type`
-  - For observation datasets, inspect collection intervals in `metadata.dates[]`. The legacy API uses `Collected` with `start` and `end`. InvenioRDM uses `type.id: collected` with a `date` interval. Verify that the interval describes the observations. [Zenodo date fields](https://developers.zenodo.org/#deposit-metadata) · InvenioRDM date fields
+  - For observation datasets, inspect collection intervals in `metadata.dates[]`. The legacy API uses `Collected` with `start` and `end`. InvenioRDM uses `type.id: collected` with a `date` interval. Verify that the interval describes the observations. [Zenodo date fields](https://developers.zenodo.org/#deposit-metadata) · [InvenioRDM date fields](https://github.com/inveniosoftware/docs-invenio-rdm/blob/master/docs/reference/metadata.md#dates-0-n)
   - `hits.hits[].files[]` (file sizes and checksums; inspect before downloading)
 
 ### OpenAlex, Harvard Dataverse, and Dryad

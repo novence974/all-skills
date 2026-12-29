@@ -10,12 +10,9 @@ author: vadim-runware
 tags: [runware, image-generation, video-generation, audio-generation, media-api]
 tools: [claude, codex, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/1e95a8d9abf30b4b3e0756e706e0b14a66bb2de0/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1e95a8d9abf30b4b3e0756e706e0b14a66bb2de0/LICENSE-CONTENT"
 license_attribution: "Original guide by vadim-runware in PR #3224, integrated in PR #3272. Applies to AAS prose. External services and software have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Runware Media Generation
 
@@ -271,4 +268,4 @@ These are illustrative; prices and durations depend on the model and settings.
   [pricing](https://runware.ai/docs/models-api/pricing),
   [task polling](https://runware.ai/docs/models-api/task-polling),
   [errors](https://runware.ai/docs/models-api/errors)
-- Official skills for many specific tasks: Runware/runware-skills
+- Official skills for many specific tasks: [Runware/runware-skills](https://github.com/Runware/runware-skills)

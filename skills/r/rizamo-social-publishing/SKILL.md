@@ -9,12 +9,9 @@ date_added: "2026-12-16"
 author: rizamohq
 tags: [social-media, publishing, scheduling, analytics, mcp, rest-api]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/3284"
-license_attribution: "Author declaration in PR #3284. AAS adaptation of the guide from rizamohq/rizamo-mcp. See LICENSE from rizamohq/rizamo-mcp/blob/c3e328438ceb4f491e263e4d93ff8e5c9937eac7/LICENSE."
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/3284"
+license_attribution: "Author declaration in PR #3284. AAS adaptation of the guide from rizamohq/rizamo-mcp. See LICENSE from https://github.com/rizamohq/rizamo-mcp/blob/c3e328438ceb4f491e263e4d93ff8e5c9937eac7/LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rizamo Social Publishing
 
@@ -114,5 +111,5 @@ Illustrative validation answer for a text-only post to Threads and Instagram:
 
 - API reference: https://docs.rizamo.com/api
 - Connect an agent: https://docs.rizamo.com/connect-an-agent
-- Rizamo's own skill and MCP setup: rizamohq/rizamo-mcp (MIT)
+- Rizamo's own skill and MCP setup: https://github.com/rizamohq/rizamo-mcp (MIT)
 - Related: `boring-marketing-social-content` for drafting X and LinkedIn copy.

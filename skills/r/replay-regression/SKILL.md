@@ -1,21 +1,46 @@
 ---
-name: "replay-regression"
-description: "Replay a recorded failing scenario against other revisions to confirm scope."
+name: replay-regression
+description: Use when independently verifying a supplied PoC against fresh live before/after deployments.
 ---
 
-# Replay a Regression
+# Independently replay a PoC
 
-## Purpose
-Replay a recorded failing scenario against other revisions to confirm scope.
+## When to Use
 
-## Method
-1. Replay identical inputs at good, bad and fixed revisions.
-2. Keep environment and data identical across replays.
-3. Record outputs verbatim for comparison.
-4. Confirm the fix revision passes the same replay.
+Input: candidate, frozen source records, complete sealed reproduction package
+and registry assignment. Use a fresh context distinct from the reproducer.
+Follow [project guidance](../../references/evidence.md#project-guidance) before target work.
 
-## Safety adaptation
-Defensive, authorized use only: apply to code, contracts, apps and systems you own or have explicit written permission to test. Never use this to exploit third-party systems, extract other people's data, or bypass access controls. Never ask for or print secrets, private keys or tokens in chat; use secure entry or the owner's own settings. Get explicit approval before destructive, external or production-affecting actions, and report findings to the owner through responsible channels.
+## When NOT to Use
 
-## Source and attribution
-Adapted in original wording from the Trail of Bits skills marketplace (trailofbits/skills), licensed CC-BY-SA-4.0 by Trail of Bits. No repository scripts were run and no files were copied verbatim; method summarized and safety-adapted for Muse.
+Authoring or repairing the PoC. Return changes to the caller for reproduction;
+changed PoCs require new reproduction and replay.
+
+## Replay
+
+1. Read the [standard](../../docs/regression-definition.md) and
+   [file contract](../../references/evidence.md). Verify the package; read setup
+   and security guidance. Stop execution if prerequisites fail.
+2. Independently build and run actual S0/S1 only inside your attempt directory; never reuse another attempt's build output. List every build directory in `build_dirs`. Execute the
+   unchanged PoC with the same input against both. Record whether S0 behaves
+   correctly and S1 exhibits the claimed failure.
+3. Check real interface reachability using only the claimed user's/attacker's access.
+   Save setup, versions, commands, observations and separate logs.
+4. Write and seal `replay.json`, referencing the reproduction record and original
+   PoC/input. Record divergence or blockers; uncertainty stays unresolved.
+   Release temporary resources without deleting evidence.
+
+## Report Back
+
+Keep detailed evidence in the sealed package. Return only:
+
+- Status: `complete` or `blocked`, matching the record.
+- Record: sealed `replay.json` path, or why none was produced.
+- Result: one sentence describing observed agreement or divergence.
+- Blocker: missing prerequisite or required caller action, if blocked.
+
+Completion means the replay attempt finished, not that the regression is confirmed.
+
+## Rationalizations to Reject
+
+- “The previous logs look right”: replay requires your own execution.

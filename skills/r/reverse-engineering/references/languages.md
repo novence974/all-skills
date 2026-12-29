@@ -72,7 +72,7 @@ Decompiler fails with opcode errors.
 
 **Shortcut (Hack.lu CTF 2013):** If the challenge bundles its own modified Python interpreter (e.g., a custom `./py` binary), install `uncompyle2`/`uncompyle6` into that interpreter's environment and decompile using the challenge's own runtime. The modified interpreter understands its own opcode mapping, so standard decompilation tools work without manual opcode recovery.
 
-**Tool selection by Python version:** `uncompyle6` supports Python 2.x–3.8. For Python 3.9+ bytecode, use `pycdc` (compile from source: `git clone && cmake . && make`).
+**Tool selection by Python version:** `uncompyle6` supports Python 2.x–3.8. For Python 3.9+ bytecode, use [`pycdc`](https://github.com/zrax/pycdc) (compile from source: `git clone && cmake . && make`).
 
 **Key insight:** Opcode remapping breaks all standard decompilers. The fastest fix is to find the modified `opcode.pyc` in the PyInstaller bundle, diff it against the stock Python opcodes, and patch the target `.pyc` back to standard opcodes before decompiling.
 
@@ -125,7 +125,7 @@ PE files can hide code in DOS stub:
 ## HarmonyOS HAP/ABC Reverse (abc-decompiler)
 
 - Target files: `.hap` package and embedded `.abc` bytecode
-- Tool: `ohos-decompiler/abc-decompiler`
+- Tool: `https://github.com/ohos-decompiler/abc-decompiler`
 - Download `jadx-dev-all.jar` from releases
 
 Critical startup note:

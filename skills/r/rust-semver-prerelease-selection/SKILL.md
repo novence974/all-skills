@@ -9,12 +9,9 @@ date_added: "2026-12-03"
 author: ShianMike
 tags: [rust, semver, versionreq, prerelease, version-selection]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/a5cb0585de4a20c854776586f5ba5ee6d527949e/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/a5cb0585de4a20c854776586f5ba5ee6d527949e/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2775. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust semver prerelease selection
 
@@ -67,7 +64,7 @@ The sample uses only local, synthetic version strings. Changes to update policy 
 
 ## Related Skills and Documentation
 
-- Rust Cargo Feature Unification covers a separate Cargo dependency selection behavior.
-- Rust Pro covers general Rust engineering.
+- [Rust Cargo Feature Unification](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-cargo-feature-unification/SKILL.md) covers a separate Cargo dependency selection behavior.
+- [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md) covers general Rust engineering.
 - [semver VersionReq](https://docs.rs/semver/1.0.28/semver/struct.VersionReq.html#associatedconstant.STAR) documents the prerelease admission rule.
 - [semver Version::cmp_precedence](https://docs.rs/semver/1.0.28/semver/struct.Version.html#method.cmp_precedence) documents ranking independent of build metadata.

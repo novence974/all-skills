@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: ShianMike
 tags: [rust, criterion, benchmarking, performance]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/197436a6645a1e73837e8ac130fabd9b5d0666ca/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/197436a6645a1e73837e8ac130fabd9b5d0666ca/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2822. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Criterion Fresh Inputs
 
@@ -67,8 +64,8 @@ Run [Verify a fresh input for each sort](references/verify-fresh-sort-input.md).
 
 ## Related Skills and Documentation
 
-- Rust Pro
-- Performance Engineer
+- [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md)
+- [Performance Engineer](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/performance-engineer/SKILL.md)
 - [Criterion Bencher timing methods](https://docs.rs/criterion/0.8.2/criterion/struct.Bencher.html)
 - [Criterion BatchSize](https://docs.rs/criterion/0.8.2/criterion/enum.BatchSize.html)
 - [Criterion timing loops guide](https://bheisler.github.io/criterion.rs/book/user_guide/timing_loops.html)

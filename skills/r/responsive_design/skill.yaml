@@ -1,5 +1,0 @@
-name: "responsive_design"
-title: "Fluid Responsive Web Design"
-description: "Modern mobile-first CSS architecture using container queries, CSS Grid, clamp() scaling, and subgrid. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

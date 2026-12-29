@@ -6,12 +6,9 @@ source: community
 tags: "remotion, video, react, animation, composition"
 date_added: "2026-02-27"
 license: NOASSERTION
-license_source: "remotion-dev/skills/blob/9550e1643dd451d3f8c131579d8ae827b2ce3eea/skills/remotion/SKILL.md"
+license_source: "https://github.com/remotion-dev/skills/blob/9550e1643dd451d3f8c131579d8ae827b2ce3eea/skills/remotion/SKILL.md"
 license_attribution: "The source is remotion-dev/skills. Upstream issue #31 requests license clarification. Verify redistribution rights for this guide and the bundled files separately from video creation rights."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use
 Use this skills whenever you are dealing with Remotion code to obtain the domain-specific knowledge.

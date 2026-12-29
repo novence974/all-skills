@@ -1,5 +1,0 @@
-name: "runbook_generator"
-title: "Runbook Generator"
-description: "Drafts, validates and ages operational runbooks (deploy, incident, database, scaling, monitoring) with stack-specific commands, VERIFY steps and rollback Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

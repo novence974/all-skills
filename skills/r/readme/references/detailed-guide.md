@@ -148,7 +148,7 @@ The complete local development guide:
 ### 1. Clone the Repository
 
 \`\`\`bash
-git clone user/repo.git
+git clone https://github.com/user/repo.git
 cd repo
 \`\`\`
 

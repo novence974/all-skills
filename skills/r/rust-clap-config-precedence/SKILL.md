@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: ShianMike
 tags: [rust, clap, cli, configuration]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/a5cb0585de4a20c854776586f5ba5ee6d527949e/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/a5cb0585de4a20c854776586f5ba5ee6d527949e/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2775. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Clap Configuration Precedence
 
@@ -68,8 +65,8 @@ Run [Keep file values unless overridden](references/keep-file-values-unless-over
 
 ## Related Skills and Documentation
 
-- Rust systems programming project introduces Clap commands and subcommands.
-- Rust Pro
+- [Rust systems programming project](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/systems-programming-rust-project/SKILL.md) introduces Clap commands and subcommands.
+- [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md)
 - [Clap ArgMatches::value_source](https://docs.rs/clap/latest/clap/struct.ArgMatches.html#method.value_source)
 - [Clap ValueSource](https://docs.rs/clap/latest/clap/parser/enum.ValueSource.html)
 - [Clap argument defaults](https://docs.rs/clap/latest/clap/struct.Arg.html#method.default_value)

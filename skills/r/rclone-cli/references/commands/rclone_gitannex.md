@@ -65,7 +65,7 @@ users.
    > verbatim without renaming them. Check parameter synonyms with `--whatelse`
    > as shown above.
    >
-   > [git-annex-remote-rclone]: git-annex-remote-rclone/git-annex-remote-rclone
+   > [git-annex-remote-rclone]: https://github.com/git-annex-remote-rclone/git-annex-remote-rclone
 
    The following example creates a new git-annex remote named "MyRemote" that
    will use the rclone remote named "SomeRcloneRemote". That rclone remote must

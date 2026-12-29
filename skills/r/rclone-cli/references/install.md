@@ -90,7 +90,7 @@ brew install rclone
 ```
 
 NOTE: This version of rclone will not support `mount` any more (see
-#5373). If mounting is wanted
+[#5373](https://github.com/rclone/rclone/issues/5373)). If mounting is wanted
 on macOS, either install a precompiled binary or enable the relevant option
 when [installing from source](#source).
 
@@ -312,7 +312,7 @@ from the rclone image.
 - It is possible to use `rclone mount` inside a userspace Docker container, and expose
   the resulting fuse mount to the host. The exact `docker run` options to do that
   might vary slightly between hosts. See, e.g. the discussion in this
-  thread.
+  [thread](https://github.com/moby/moby/issues/9448).
 
   You also need to mount the host `/etc/passwd` and `/etc/group` for fuse to work
   inside the container.
@@ -372,7 +372,7 @@ Note: Due to the strict confinement of Snap, `rclone mount` feature is `not` sup
 If mounting is wanted, either install a precompiled binary or enable the relevant
 option when [installing from source](#source).
 
-Note that this is controlled by community maintainer
+Note that this is controlled by [community maintainer](https://github.com/boukendesho/rclone-snap)
 not the rclone developers so it may be out of date. Its current version is as below.
 
 [![rclone](https://snapcraft.io/rclone/badge.svg)](https://snapcraft.io/rclone)
@@ -385,7 +385,7 @@ You can get it from your package manager, or download it from
 [golang.org/dl](https://golang.org/dl/). Then you can run the following:
 
 ```console
-git clone rclone/rclone.git
+git clone https://github.com/rclone/rclone.git
 cd rclone
 go build
 ```
@@ -404,9 +404,9 @@ go build -tags cmount
 
 This assumes you have a GCC compatible C compiler (GCC or Clang) in your PATH,
 as it uses [cgo](https://pkg.go.dev/cmd/cgo). But on Windows, the
-cgofuse library that the cmount
+[cgofuse](https://github.com/winfsp/cgofuse) library that the cmount
 implementation is based on, also supports building
-without cgo, i.e. by setting
+[without cgo](https://github.com/golang/go/wiki/WindowsDLLs), i.e. by setting
 environment variable CGO_ENABLED to value 0 (static linking). This is how the
 official Windows release of rclone is being built, starting with version 1.59.
 It is still possible to build with cgo on Windows as well, by using the MinGW
@@ -436,7 +436,7 @@ This can be done from the build command, by adding to the `-ldflags`
 argument value as shown below.
 
 ```console
-go build -trimpath -ldflags "-s -X rclone/rclone/fs.Version=v9.9.9-test" -tags cmount
+go build -trimpath -ldflags "-s -X github.com/rclone/rclone/fs.Version=v9.9.9-test" -tags cmount
 ```
 
 On Windows, the official executables also have the version information,
@@ -481,8 +481,8 @@ make GOTAGS=cmount
 There are other make targets that can be used for more advanced builds,
 such as cross-compiling for all supported os/architectures, and packaging
 results into release artifacts.
-See Makefile
-and cross-compile.go
+See [Makefile](https://github.com/rclone/rclone/blob/master/Makefile)
+and [cross-compile.go](https://github.com/rclone/rclone/blob/master/bin/cross-compile.go)
 for details.
 
 Another alternative method for source installation is to download the source,
@@ -492,7 +492,7 @@ executable will be in your GOPATH bin folder (`$(go env GOPATH)/bin`,
 which corresponds to `~/go/bin/rclone` by default).
 
 ```console
-go install rclone/rclone@latest
+go install github.com/rclone/rclone@latest
 ```
 
 In some situations, rclone executable size might be too big for deployment
@@ -502,12 +502,12 @@ and unused commands in `cmd/all/all.go` before building with `go build` or `make
 
 ## Ansible installation {#ansible}
 
-This can be done with Stefan Weichinger's ansible
-role.
+This can be done with [Stefan Weichinger's ansible
+role](https://github.com/stefangweichinger/ansible-rclone).
 
 Instructions
 
-1. `git clone stefangweichinger/ansible-rclone.git` into
+1. `git clone https://github.com/stefangweichinger/ansible-rclone.git` into
    your local roles-directory
 2. add the role to the hosts you want rclone installed to:
 
@@ -642,13 +642,13 @@ running as the local system account):
 New-Service -Name Rclone -BinaryPathName 'c:\rclone\rclone.exe mount remote:/files X: --config c:\rclone\config\rclone.conf --log-file c:\rclone\logs\mount.txt'
 ```
 
-The WinFsp service infrastructure
+The [WinFsp service infrastructure](https://github.com/billziss-gh/winfsp/wiki/WinFsp-Service-Architecture)
 supports incorporating services for file system implementations, such as rclone,
 into its own launcher service, as kind of "child services". This has the additional
 advantage that it also implements a network provider that integrates into
 Windows standard methods for managing network drives. This is currently not
 officially supported by Rclone, but with WinFsp version 2019.3 B2 / v1.5B2 or later
-it should be possible through path rewriting as described in #3340.
+it should be possible through path rewriting as described in [#3340](https://github.com/rclone/rclone/issues/3340).
 
 ##### Third-party service integration
 
@@ -660,7 +660,7 @@ customized response to different exit codes, with a GUI to configure everything 
 (although it can also be used from command line ).
 
 There are also several other alternatives. To mention one more,
-WinSW, "Windows Service Wrapper", is worth checking
+[WinSW](https://github.com/winsw/winsw), "Windows Service Wrapper", is worth checking
 out. It requires .NET Framework, but it is preinstalled on newer versions of Windows,
 and it also provides alternative standalone distributions which includes necessary
 runtime (.NET 5). WinSW is a command-line only utility, where you have to manually

@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: ShianMike
 tags: [rust, tokio, async-io, cancellation, select, framing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/4ffe863568239c99acd5600a7e3e01ca4552c2fd/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2699. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Tokio Cancellation-Safe I/O
 
@@ -72,6 +69,6 @@ Expected frames   ABCD and EFGH
 
 ## Related Skills and Documentation
 
-- For task and channel patterns, see Rust Async Patterns.
-- For general Rust development, see Rust Pro.
+- For task and channel patterns, see [Rust Async Patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md).
+- For general Rust development, see [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md).
 - Tokio documents [select! cancellation safety](https://docs.rs/tokio/latest/tokio/macro.select.html#cancellation-safety), [AsyncReadExt](https://docs.rs/tokio/latest/tokio/io/trait.AsyncReadExt.html), and [duplex streams](https://docs.rs/tokio/latest/tokio/io/fn.duplex.html).

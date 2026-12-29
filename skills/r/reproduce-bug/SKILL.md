@@ -1,21 +1,64 @@
 ---
-name: "reproduce-bug"
-description: "Build a minimal, deterministic reproduction for a reported bug."
+name: reproduce-bug
+description: Use when a named runtime or compiler bug in a local repository needs independent reproduction.
 ---
 
-# Reproduce a Bug
+# Reproduce Bug
 
-## Purpose
-Build a minimal, deterministic reproduction for a reported bug.
+## When to Use
 
-## Method
-1. Reduce the report to the smallest input/state that triggers it.
-2. Pin versions and environment so others can reproduce identically.
-3. Distinguish the bug from setup errors by testing a known-good baseline.
-4. Hand over a single command or script that demonstrates it.
+Use for the reproduction step of `patching-bugs` with one `finding.json` and a local
+baseline checkout. Read the [record contract](../../references/records.md).
+Before target commands, follow its [project guidance](../../references/records.md#project-guidance).
 
-## Safety adaptation
-Defensive, authorized use only: apply to code, contracts, apps and systems you own or have explicit written permission to test. Never use this to exploit third-party systems, extract other people's data, or bypass access controls. Never ask for or print secrets, private keys or tokens in chat; use secure entry or the owner's own settings. Get explicit approval before destructive, external or production-affecting actions, and report findings to the owner through responsible channels.
+## When NOT to Use
 
-## Source and attribution
-Adapted in original wording from the Trail of Bits skills marketplace (trailofbits/skills), licensed CC-BY-SA-4.0 by Trail of Bits. No repository scripts were run and no files were copied verbatim; method summarized and safety-adapted for Muse.
+Do not use for bug discovery, patching, or a claim that cannot be exercised locally.
+Report a blocker when the build or environment cannot exercise the claim.
+
+## Procedure
+
+1. Select `failure_type` from the record contract. Build the current baseline with the
+   project's own command. Exercise the planned scoped inputs before any edit and
+   retain their observations, including valid controls. Save raw stdout, stderr,
+   exit status, and timing. If the behavior is absent with trustworthy evidence,
+   report `not_reproduced`; if setup or observations are unreliable, report `blocked`.
+2. Runtime: exercise the built `target_artifact` with a PoC that records `PATCH_LOADED`
+   as defined in the contract, then prints `PATCH_REACHED` immediately before the assertion.
+   Exit nonzero for the bug, zero otherwise; a setup crash is inconclusive.
+   Compile: record the target `expected_diagnostic` from the failed compiler invocation;
+   use empty `poc_argv` and null `target_artifact`.
+3. Save any unchanged PoC source under `reproduce/poc/` and raw receipts
+   under `reproduce/receipts/`. Write `reproduce.json` with the baseline commit,
+   command argument arrays, artifact path, observed result, outcome, and your agent
+   identity. Set `finding.status` to `reproduced` or `not_reproduced` from the result.
+   If reproduction is `blocked`, leave `finding.status` as `hypothesis`.
+
+   [Reproduce record schema](../../schemas/reproduce.schema.json):
+```json
+{
+  "schema_version": 1,
+  "failure_type": "runtime",
+  "outcome": "reproduced",
+  "baseline_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "build_argv": ["python", "build.py"],
+  "poc_argv": ["python", "poc.py"],
+  "target_artifact": "dist/app.py",
+  "observed": "The PoC wrote outside uploads after PATCH_REACHED.",
+  "blocker": null,
+  "agent": "reproducer-1"
+}
+```
+
+4. Manifest the complete `reproduce/` directory, including the PoC and record, using
+   the [record helper](../../scripts/records.py): run
+   `uv run --no-project <script> manifest <reproduce-step-dir>`. Then check the
+   record before handoff. State `blocked` with the actual failure when build or setup
+   prevents a valid run.
+
+## Rationalizations to Reject
+
+| Shortcut | Required action |
+| --- | --- |
+| A unit test imitates the bug. | Exercise the target compiler or built runtime artifact. |
+| A nonzero exit proves reproduction. | Require the target diagnostic, or runtime marker and assertion. |

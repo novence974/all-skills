@@ -13,7 +13,7 @@ The optional `include_debugger_context` facet adds mapping candidates through
 caller-supplied GDB/pwndbg in an owned core-only session. Display names do not
 establish current file identity; zero reported flags leave permissions unknown.
 Requested unavailable context fails with setup guidance. See
-recorded crashes
+[recorded crashes](https://github.com/morluto/rea/blob/main/docs/recorded-crashes.md)
 for exact upstream profiles, bounds and verification coverage.
 
 ## Offline ELF layout
@@ -93,7 +93,7 @@ the exact contained image identity. PDB, ELF debug, or dSYM sidecars are
 additional evidence only when the provider accepts and matches them.
 
 For deeper type recovery, the optional third-party
-Ghidra NativeAOT analyzer
+[Ghidra NativeAOT analyzer](https://github.com/Washi1337/ghidra-nativeaot)
 rehydrates ReadyToRun metadata and can recover method tables, type relationships,
 frozen objects, and strings. This is a Ghidra extension with its own install and
 interactive workflow; it is not currently part of REA's managed parser or
@@ -139,7 +139,7 @@ separate filesystem-writing operation.
 For headerless DOS COM, explicitly open with `format: "dos-com"` (CLI
 `--target-format dos-com`). Inspect the load image before trusting function
 analysis: the entry is `0x10100`, file offset zero, with imposed real-mode segment
-context. PSP/stack/device state remains unmodeled. See DOS guide.
+context. PSP/stack/device state remains unmodeled. See [DOS guide](https://github.com/morluto/rea/blob/main/docs/ghidra-dos.md).
 
 ### Function annotations in Ghidra
 

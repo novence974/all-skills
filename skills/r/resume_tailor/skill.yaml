@@ -1,5 +1,0 @@
-name: "resume_tailor"
-title: "Resume Tailor"
-description: "Tailor a resume to a job description: report keyword coverage, quote the JD line behind each missing keyword and give a fix, then rewrite bullets for impact Use when this method fits the requested task."
-category: "personal-productivity"
-include_in_prompt: false

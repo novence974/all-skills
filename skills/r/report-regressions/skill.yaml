@@ -1,5 +1,0 @@
-name: "report-regressions"
-title: "Report Regressions"
-description: "Write regression reports with reproduction, introducing commit and impact."
-category: "Development"
-include_in_prompt: false

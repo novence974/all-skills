@@ -122,7 +122,7 @@ a - b  →  a + (~b) + 1
 
 ### 3.1 obpo-plugin — 效果未作比较验证，云插件
 
-> obpo-project/obpo-plugin · 629⭐ · 2026-06 活跃
+> [obpo-project/obpo-plugin](https://github.com/obpo-project/obpo-plugin) · 629⭐ · 2026-06 活跃
 
 基于 Hex-Rays **microcode** 的伪代码优化器，使用**数据流跟踪 + 程序切片 + 混合执行（concolic）**重建平坦化控制流。效果是未附可复核比较实验。
 
@@ -153,7 +153,7 @@ a - b  →  a + (~b) + 1
 
 ### 3.2 d810-ng — 本地一站式首选
 
-> w00tzenheimer/d810-ng · 223⭐ · 2026-06-26 更新
+> [w00tzenheimer/d810-ng](https://github.com/w00tzenheimer/d810-ng) · 223⭐ · 2026-06-26 更新
 
 D-810 的现代维护/重构版（Next Generation）。本地运行、开源、集成 **Z3 SMT** 求解器，覆盖范围须对照当前版本。
 
@@ -199,7 +199,7 @@ D-810 的现代维护/重构版（Next Generation）。本地运行、开源、�
 
 ### 3.3 ollvm-unflattener — Miasm 符号执行，纯脚本
 
-> cdong1012/ollvm-unflattener · 265⭐ · 2026-06 活跃
+> [cdong1012/ollvm-unflattener](https://github.com/cdong1012/ollvm-unflattener) · 265⭐ · 2026-06 活跃
 
 基于 **Miasm** 符号执行引擎，不依赖 IDA/BN，纯 Python 命令行。
 
@@ -211,7 +211,7 @@ D-810 的现代维护/重构版（Next Generation）。本地运行、开源、�
 
 **安装与使用：**
 ```bash
-git clone cdong1012/ollvm-unflattener.git
+git clone https://github.com/cdong1012/ollvm-unflattener.git
 cd ollvm-unflattener
 pip install -r requirements.txt   # miasm, graphviz, keystone-engine
 
@@ -224,7 +224,7 @@ python unflattener -i <input.bin> -o <output.bin> -t <function_addr> -a
 
 ### 3.4 ollvm-breaker — Binary Ninja 实战
 
-> amimo/ollvm-breaker · 441⭐
+> [amimo/ollvm-breaker](https://github.com/amimo/ollvm-breaker) · 441⭐
 
 使用 **Binary Ninja** 去平坦化，仓库自带 Android 加固样本 `libvdog.so` 作为测试用例，已修复 JNI_OnLoad、crazy::GetPackageName、prevent_attach_one 等函数。
 
@@ -232,13 +232,13 @@ python unflattener -i <input.bin> -o <output.bin> -t <function_addr> -a
 
 ### 3.5 deollvm — ARM64 Unicorn
 
-> GeT1t/deollvm · 34⭐ · 2026-04
+> [GeT1t/deollvm](https://github.com/GeT1t/deollvm) · 34⭐ · 2026-04
 
 基于 **Unicorn** 的 ARM64 OLLVM deflat。无 IDA 时处理 ARM64 .so 的备选。
 
 ### 3.6 DeObfBR — BR 混淆专项
 
-> Mrack/DeObfBR · 96⭐ · 2026-06-25
+> [Mrack/DeObfBR](https://github.com/Mrack/DeObfBR) · 96⭐ · 2026-06-25
 
 专门去除 **BR 混淆**（间接分支混淆，Goron/Arkari 风格）。
 
@@ -473,30 +473,30 @@ echo "[PLAN ONLY] 此脚本仅打印建议，未执行反混淆或验证。"
 ## 9. 参考链接
 
 **混淆器（用于理解对抗目标）：**
-- obfuscator-llvm/obfuscator — 原始 OLLVM
-- HikariObfuscator/Hikari — Hikari
-- komimoe/Hikari — Arkari (基于 goron, LLVM 14+)
-- amimo/goron — goron
-- bluesadi/Pluto — Pluto
-- za233/Polaris-Obfuscator — Polaris (原 Pluto)
-- open-obfuscator/o-mvll — O-MVLL
-- fuqiuluo/amice — Rust 实现 OLLVM passes
-- lich4/awesome-ollvm — **变种生态总览（强烈推荐先读）**
+- [obfuscator-llvm/obfuscator](https://github.com/obfuscator-llvm/obfuscator) — 原始 OLLVM
+- [HikariObfuscator/Hikari](https://github.com/HikariObfuscator/Hikari) — Hikari
+- [komimoe/Hikari](https://github.com/komimoe/Hikari) — Arkari (基于 goron, LLVM 14+)
+- [amimo/goron](https://github.com/amimo/goron) — goron
+- [bluesadi/Pluto](https://github.com/bluesadi/Pluto) — Pluto
+- [za233/Polaris-Obfuscator](https://github.com/za233/Polaris-Obfuscator) — Polaris (原 Pluto)
+- [open-obfuscator/o-mvll](https://github.com/open-obfuscator/o-mvll) — O-MVLL
+- [fuqiuluo/amice](https://github.com/fuqiuluo/amice) — Rust 实现 OLLVM passes
+- [lich4/awesome-ollvm](https://github.com/lich4/awesome-ollvm) — **变种生态总览（强烈推荐先读）**
 
 **反混淆工具：**
-- obpo-project/obpo-plugin — 最强云插件
-- w00tzenheimer/d810-ng — 本地首选
-- cdong1012/ollvm-unflattener — Miasm 纯脚本
-- amimo/ollvm-breaker — Binary Ninja
-- GeT1t/deollvm — ARM64 Unicorn
-- Mrack/DeObfBR — BR 混淆专项
-- maskelihileci/IDA_Ollvm-unflattener — IDA 插件版
+- [obpo-project/obpo-plugin](https://github.com/obpo-project/obpo-plugin) — 最强云插件
+- [w00tzenheimer/d810-ng](https://github.com/w00tzenheimer/d810-ng) — 本地首选
+- [cdong1012/ollvm-unflattener](https://github.com/cdong1012/ollvm-unflattener) — Miasm 纯脚本
+- [amimo/ollvm-breaker](https://github.com/amimo/ollvm-breaker) — Binary Ninja
+- [GeT1t/deollvm](https://github.com/GeT1t/deollvm) — ARM64 Unicorn
+- [Mrack/DeObfBR](https://github.com/Mrack/DeObfBR) — BR 混淆专项
+- [maskelihileci/IDA_Ollvm-unflattener](https://github.com/maskelihileci/IDA_Ollvm-unflattener) — IDA 插件版
 - [angr](https://angr.io/) — 符号执行框架
-- SiMBA — MBA 化简
+- [SiMBA](https://github.com/tech-srl/simba) — MBA 化简
 
 **学术/博客：**
 - [Quarkslab: Deobfuscation: Recovering an OLLVM-protected program](https://blog.quarkslab.com/deobfuscation-recovering-an-ollvm-protected-program.html) — deflat 经典原理
-- MODeflattener — 静态 deflat（ollvm-unflattener 的对照）
+- [MODeflattener](https://github.com/mrT4ntr4/MODeflattener) — 静态 deflat（ollvm-unflattener 的对照）
 
 > 关联文档：[[anti-analysis.md]] (反调试/反分析总表)、[[tools-advanced.md]] (高级工具集)、[[elf-analysis.md]] (ELF 文件分析)、[[ai-assisted-re.md]] (AI 辅助逆向)
 

@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: ShianMike
 tags: [rust, loom, atomics, concurrency, memory-ordering, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/68c4c31de2b6617e08c7094dcc97bc9163e910de/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/68c4c31de2b6617e08c7094dcc97bc9163e910de/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2818. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Loom Atomic Publication
 
@@ -70,6 +67,6 @@ Run the [one-shot publication fixture](references/stale-value-after-ready.md). I
 
 ## Related Skills and Documentation
 
-- For general Rust development, see Rust Pro.
-- For Tokio tasks and async concurrency patterns, see Rust Async Patterns.
+- For general Rust development, see [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md).
+- For Tokio tasks and async concurrency patterns, see [Rust Async Patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md).
 - See [Loom test guidance](https://docs.rs/loom/latest/loom/), [Loom model bounds](https://docs.rs/loom/latest/loom/model/struct.Builder.html), and Rust's [atomic ordering documentation](https://doc.rust-lang.org/std/sync/atomic/enum.Ordering.html).

@@ -9,12 +9,9 @@ author: christopherlhammer11-ai
 tags: [memory, context, rag, summarization, compression, long-context, agent-infrastructure]
 tools: [claude, cursor, codex, gemini, copilot, windsurf, antigravity, grok]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/bbfc66fe61e8b6ced7d38481c47600e8ac9b8eea/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/bbfc66fe61e8b6ced7d38481c47600e8ac9b8eea/LICENSE-CONTENT"
 license_attribution: "Original AAS prose in the revised guide, PR #2089. Earlier material, software and supporting files are outside this declaration."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # RecallMax — Conversation Handoff
 
@@ -78,6 +75,6 @@ Next: inspect the supplied sources, report prices and uncertainty, then revise.
 
 ## Declared source links
 
-- christopherlhammer11-ai/recallmax
+- https://github.com/christopherlhammer11-ai/recallmax
 - https://genesis-node-api.vercel.app
 - https://genesis-marketplace.vercel.app

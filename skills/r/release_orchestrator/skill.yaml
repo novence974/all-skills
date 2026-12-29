@@ -1,5 +1,0 @@
-name: "release_orchestrator"
-title: "Release Orchestrator"
-description: "Gates a release from a live git checkout: preflight checks, secret scan, tag-based SemVer bump, changelog and GO/NO-GO score Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false
