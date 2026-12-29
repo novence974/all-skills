@@ -1,0 +1,5 @@
+name: "agentic_evaluation_framework"
+title: "Agentic Evaluation Framework"
+description: "Builds LLM and agent evals: weighted rubrics, LLM-as-judge design, inter-rater agreement and pairwise ranking (Elo, Bradley-Terry) from scores you collect Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

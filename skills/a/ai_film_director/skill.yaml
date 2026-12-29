@@ -1,0 +1,5 @@
+name: "ai_film_director"
+title: "AI Film Director Process"
+description: "Direct an AI film/video through gated stages: idea lock, script lock, shot design, generation, edit. Use when making a short film or ad with AI generation tools."
+category: "Creation"
+include_in_prompt: false

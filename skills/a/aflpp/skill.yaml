@@ -1,0 +1,5 @@
+name: "aflpp"
+title: "AFL++ Fuzzing"
+description: "Set up AFL++ coverage-guided fuzzing for native targets you own."
+category: "Development"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "ai_content_disclosure"
+title: "Ai Content Disclosure"
+description: "Check AI-generated marketing content and reviews for required disclosures under the EU AI Act, FTC rules and platform AI-label policies Use when this method fits the requested task."
+category: "marketing"
+include_in_prompt: false

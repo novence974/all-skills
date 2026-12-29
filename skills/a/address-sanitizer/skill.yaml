@@ -1,0 +1,5 @@
+name: "address-sanitizer"
+title: "AddressSanitizer"
+description: "Use AddressSanitizer to find memory errors in native code you build."
+category: "Security"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "agent_harness"
+title: "Agent Harness"
+description: "Test and evaluation harness for AI agents — scenario suites, deterministic replay, regression diffing, cost and latency budgets. Scores recorded transcripts; never calls a model Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

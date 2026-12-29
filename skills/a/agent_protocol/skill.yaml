@@ -1,0 +1,5 @@
+name: "agent_protocol"
+title: "Agent Protocol"
+description: "Design AI agent communication protocols: MCP tool schemas, A2A, function calling, and inter- agent messaging Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

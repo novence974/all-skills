@@ -1,0 +1,5 @@
+name: "agile_product_owner"
+title: "Agile Product Owner"
+description: "Agile product ownership for backlog management and sprint execution Use when this method fits the requested task."
+category: "product-team"
+include_in_prompt: false

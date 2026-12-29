@@ -1,0 +1,5 @@
+name: "academic_paper_writer"
+title: "Academic Paper & LaTeX Author"
+description: "Author scholarly papers with IEEE/ACM LaTeX formatting, KaTeX equations, and BibTeX citations. Use when this method fits the requested task."
+category: "Learning and customization"
+include_in_prompt: false

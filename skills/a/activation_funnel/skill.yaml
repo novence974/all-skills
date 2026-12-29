@@ -1,0 +1,5 @@
+name: "activation_funnel"
+title: "Activation Funnel"
+description: "Designs and analyzes activation funnels from a JSON of stage counts: conversion, drop-off, bottlenecks, grounded findings with fixes Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "agents_in_the_team"
+title: "Agents In The Team"
+description: "Score backlog tickets for AI-agent eligibility, check planned agent work against review capacity, and compare agent vs human delivery metrics Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

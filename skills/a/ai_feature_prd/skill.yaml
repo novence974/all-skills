@@ -1,0 +1,5 @@
+name: "ai_feature_prd"
+title: "Ai Feature Prd"
+description: "Extends a PRD with model choice, eval and safety plan, guardrails, cost model and rollout gates for an AI or ML feature Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false
