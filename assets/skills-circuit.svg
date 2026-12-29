@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" fill="none">
+  <defs>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3d82bf" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#5fd7c5" stop-opacity=".09"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#4291d6" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#4291d6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="1192" cy="169" r="280" fill="url(#glow)"/>
+  <circle cx="159" cy="710" r="260" fill="url(#glow)"/>
+  <g stroke="url(#trace)" stroke-width="1">
+    <path d="M-36 166h126l44 44h132l45-45h92l48 48h132"/>
+    <path d="M-22 190h126l34 34h118l55-55h95l43 43h157"/>
+    <path d="M964 86h114l35 35h106l46-46h221"/>
+    <path d="M1008 112h90l42 42h111l45-45h191"/>
+    <path d="M1120 398h94l39-39h99l55 55h76"/>
+    <path d="M1167 428h62l42-42h86l44 44h79"/>
+    <path d="M-19 606h144l47-47h91l61 61h110l48-48h151"/>
+    <path d="M-13 635h128l54-54h85l59 59h118l47-47h142"/>
+    <path d="M900 733h127l46-46h92l51 51h244"/>
+    <path d="M926 763h94l53-53h90l52 52h226"/>
+    <path d="M303 902h122l48-48h111l42 42h113"/>
+    <path d="M111 374v-76l43-43v-79M189 560v-85l49-49v-91M1332 362v-74l-43-43v-79M1251 682v-95l-45-45v-83"/>
+  </g>
+  <g fill="#66a6da" fill-opacity=".38">
+    <circle cx="90" cy="166" r="3"/><circle cx="265" cy="210" r="3"/><circle cx="450" cy="165" r="3"/>
+    <circle cx="964" cy="86" r="3"/><circle cx="1223" cy="121" r="3"/><circle cx="1309" cy="359" r="3"/>
+    <circle cx="125" cy="606" r="3"/><circle cx="323" cy="620" r="3"/><circle cx="607" cy="572" r="3"/>
+    <circle cx="1027" cy="733" r="3"/><circle cx="1165" cy="738" r="3"/><circle cx="1370" cy="788" r="3"/>
+    <circle cx="154" cy="210" r="2"/><circle cx="1120" cy="154" r="2"/><circle cx="238" cy="475" r="2"/>
+    <circle cx="1206" cy="542" r="2"/><circle cx="473" cy="854" r="2"/><circle cx="626" cy="896" r="2"/>
+  </g>
+  <g stroke="#62a7d8" stroke-opacity=".14" stroke-width="1">
+    <path d="M720 0v960M0 480h1440" stroke-dasharray="2 18"/>
+    <path d="M0 320h1440M0 640h1440" stroke-dasharray="1 34"/>
+  </g>
+</svg>
