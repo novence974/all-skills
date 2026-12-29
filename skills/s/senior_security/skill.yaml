@@ -1,0 +1,5 @@
+name: "senior_security"
+title: "Senior Security"
+description: "STRIDE threat modeling from a JSON data-flow model, DREAD risk scoring, hardcoded-secret scanning, and secure architecture guidance Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

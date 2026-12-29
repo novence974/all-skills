@@ -1,0 +1,5 @@
+name: "sanity_content_modeling"
+title: "Sanity Content Modeling"
+description: "Design scalable Sanity content models and Studio workflows. Use when this specific workflow fits the requested task."
+category: "Content"
+include_in_prompt: false

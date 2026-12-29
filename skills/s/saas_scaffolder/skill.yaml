@@ -1,0 +1,5 @@
+name: "saas_scaffolder"
+title: "Saas Scaffolder"
+description: "Lays down a Next.js SaaS skeleton (provider-specific deps, env, Drizzle tenancy schema, middleware) and guides auth, billing and tenant isolation Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

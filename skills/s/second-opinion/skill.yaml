@@ -1,0 +1,5 @@
+name: "second-opinion"
+title: "Second Opinion Review"
+description: "Get an independent review of changes from a different model/tool and reconcile disagreements."
+category: "Development"
+include_in_prompt: false

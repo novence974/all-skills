@@ -1,0 +1,5 @@
+name: "senior_ml_engineer"
+title: "Senior Ml Engineer"
+description: "Productionize ML models and LLM features: Dockerfile and Kubernetes manifests from a deployment spec, PSI/KS drift reports between two CSVs, and RAG pipeline plans from a corpus spec Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

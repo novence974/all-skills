@@ -1,0 +1,5 @@
+name: "senior_qa"
+title: "Senior Qa"
+description: "Generates Jest + React Testing Library stubs, gates Istanbul/LCOV coverage by threshold with per-file gaps, and scaffolds Playwright specs from Next.js routes Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

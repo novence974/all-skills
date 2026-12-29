@@ -1,0 +1,5 @@
+name: "senior_cloud_architect"
+title: "Senior Cloud Architect"
+description: "Cloud architecture decisions across AWS, GCP and Azure: topology, DR tier by RTO/RPO, commitment mix, IAM and network posture Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

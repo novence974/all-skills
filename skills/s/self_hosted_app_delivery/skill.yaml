@@ -1,0 +1,8 @@
+name: "self_hosted_app_delivery"
+title: "Self-Hosted and Deployed App Delivery"
+description: "Build, test and deliver an installable web app package or a deployed site with a background worker or bot, matching the approved design and colours on the live pages with production headers and cache, and proving the live loop repeats on its own before calling it working."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

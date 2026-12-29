@@ -1,0 +1,5 @@
+name: "senior_architect"
+title: "Senior Architect"
+description: "Makes and records architecture decisions (pattern, database, monolith vs services) as ADRs, backed by coupling and diagram tools Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

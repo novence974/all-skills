@@ -1,0 +1,5 @@
+name: "senior_data_engineer"
+title: "Senior Data Engineer"
+description: "Data engineering for batch and streaming pipelines with Airflow, dbt, Spark, and Kafka: validates CSV/JSON data against a schema or contract, reviews SQL and Spark job metrics, and generates and checks Airflow/Prefect/Dagster code Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

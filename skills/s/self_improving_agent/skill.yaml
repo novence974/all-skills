@@ -1,0 +1,5 @@
+name: "self_improving_agent"
+title: "Self Improving Agent"
+description: "Curates agent memory and turns repeated lessons into reviewed rules: memory health checks, pattern extraction, feedback and regression analysis Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

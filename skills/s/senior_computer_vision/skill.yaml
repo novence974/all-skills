@@ -1,0 +1,5 @@
+name: "senior_computer_vision"
+title: "Senior Computer Vision"
+description: "Computer vision engineering for object detection, segmentation, and visual AI, covering CNN and Vision Transformer architectures and ONNX/TensorRT deployment Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

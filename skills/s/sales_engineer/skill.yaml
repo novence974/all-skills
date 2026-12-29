@@ -1,0 +1,5 @@
+name: "sales_engineer"
+title: "Sales Engineer"
+description: "Scores RFP/RFI requirement coverage with a bid/no-bid call, builds a competitive feature matrix with battlecard, and plans proof-of-concept engagements from a JSON brief Use when this method fits the requested task."
+category: "business-growth"
+include_in_prompt: false

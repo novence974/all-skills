@@ -1,0 +1,5 @@
+name: "senior_fullstack"
+title: "Senior Fullstack"
+description: "Scaffolds Next.js, FastAPI+React, MERN or Django+React projects and statically scans a codebase for secrets, injection patterns, vulnerable dependencies, missing tests and oversized functions, with a fix per finding Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

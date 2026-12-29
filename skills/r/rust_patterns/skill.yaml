@@ -1,0 +1,5 @@
+name: "rust_patterns"
+title: "Rust Idiomatic Systems Patterns"
+description: "Zero-cost abstractions, memory-safe lifetimes, trait architectures, and error propagation in Rust. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: sculpting
+description: "Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology "
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

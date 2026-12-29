@@ -1,0 +1,5 @@
+name: "safe_encryption_modern"
+title: "Modern Safe Encryption"
+description: "Use modern encryption alternatives to GPG/PGP with post-quantum support where appropriate. Use when this specific workflow fits the requested task."
+category: "Security"
+include_in_prompt: false

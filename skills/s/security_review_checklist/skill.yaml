@@ -1,0 +1,5 @@
+name: "security_review_checklist"
+title: "Comprehensive Security Review"
+description: "Rigorous pre-deployment security review covering secret leaks, injection risks, and dependency CVEs. Use when this method fits the requested task."
+category: "Privacy"
+include_in_prompt: false

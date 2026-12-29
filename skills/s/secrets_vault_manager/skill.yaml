@@ -1,0 +1,5 @@
+name: "secrets_vault_manager"
+title: "Secrets Vault Manager"
+description: "Generates HashiCorp Vault configs, plans secret rotation from an inventory, and flags suspicious access in Vault audit logs Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

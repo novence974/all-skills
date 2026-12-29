@@ -1,0 +1,5 @@
+name: "rust-review"
+title: "Rust Security Review"
+description: "Comprehensive Rust security review: unsafe boundary, memory safety, concurrency, panic-DoS, FFI, async."
+category: "Development"
+include_in_prompt: false
