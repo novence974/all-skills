@@ -1,3 +1,8 @@
+---
+name: "hr_business_partner"
+description: "HR business partnership across talent strategy, org development, and employee relations, with scripts that check department health metrics, pay bands and pay gaps, and HRIS exports. Use when building workforce plans, preparing calibration, reviewing compensation or offers, resolving employee relatio"
+---
+
 # Hr Business Partner
 
 ## Purpose

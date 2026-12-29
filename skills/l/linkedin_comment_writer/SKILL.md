@@ -1,3 +1,8 @@
+---
+name: "linkedin_comment_writer"
+description: "Drafts comments on other people's LinkedIn posts that add a specific the post lacked, then gates them offline. Use when commenting on a post, engaging with a prospect or peer, or checking a comment before pasting it."
+---
+
 # Linkedin Comment Writer
 
 ## Purpose

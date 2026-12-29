@@ -1,3 +1,8 @@
+---
+name: "finishing_development_branch"
+description: "finishing development branch"
+---
+
 # Finishing Development Branches
 
 ## Apply the method

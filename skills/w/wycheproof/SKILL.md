@@ -1,3 +1,8 @@
+---
+name: "wycheproof"
+description: "Test cryptographic implementations against Wycheproof vectors."
+---
+
 # Wycheproof Crypto Tests
 
 ## Purpose

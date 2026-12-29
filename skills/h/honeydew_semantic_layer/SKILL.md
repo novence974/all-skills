@@ -1,3 +1,8 @@
+---
+name: "honeydew_semantic_layer"
+description: "Build and query a governed semantic layer over Snowflake, Databricks and BigQuery."
+---
+
 # Honeydew Semantic Layer
 
 Build and query a governed semantic layer over Snowflake, Databricks and BigQuery.

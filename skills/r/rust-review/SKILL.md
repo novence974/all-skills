@@ -1,3 +1,8 @@
+---
+name: "rust-review"
+description: "Comprehensive Rust security review: unsafe boundary, memory safety, concurrency, panic-DoS, FFI, async."
+---
+
 # Rust Security Review
 
 ## Purpose

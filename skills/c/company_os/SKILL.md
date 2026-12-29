@@ -1,3 +1,8 @@
+---
+name: "company_os"
+description: "Meta-framework for how a company runs -- the connective tissue between C-suite roles (EOS, Scaling Up, OKR-native). Use when setting up company operations, selecting a management framework, designing meeting rhythms, or implementing OKRs. Also audits your weekly scorecard, 90-day rocks and meeting i"
+---
+
 # Company Os
 
 ## Purpose

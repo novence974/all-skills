@@ -1,3 +1,8 @@
+---
+name: "agentic_evaluation_framework"
+description: "Builds LLM and agent evals: weighted rubrics, LLM-as-judge design, inter-rater agreement and pairwise ranking (Elo, Bradley-Terry) from scores you collect. Use when setting up a judge, scoring outputs, or comparing model or prompt variants."
+---
+
 # Agentic Evaluation Framework
 
 ## Purpose

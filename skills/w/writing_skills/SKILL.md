@@ -1,3 +1,8 @@
+---
+name: "writing_skills"
+description: "writing skills"
+---
+
 # Agent Skill Authoring & Formatting
 
 ## Apply the method

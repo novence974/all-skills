@@ -1,3 +1,8 @@
+---
+name: "mutation-testing"
+description: "Configure mutation testing, analyze surviving mutants and strengthen weak tests."
+---
+
 # Mutation Testing
 
 ## Purpose

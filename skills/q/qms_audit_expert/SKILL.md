@@ -1,3 +1,8 @@
+---
+name: "qms_audit_expert"
+description: "ISO 13485 internal audit expertise for medical device QMS, with a script that checks an audit program (overdue, never-audited, repeat-finding and uncovered clauses) and builds a risk-based schedule. Use when planning an internal audit program, classifying nonconformities, verifying CAPA closure, or "
+---
+
 # Qms Audit Expert
 
 ## Purpose

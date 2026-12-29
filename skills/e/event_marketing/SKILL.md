@@ -1,3 +1,8 @@
+---
+name: "event_marketing"
+description: "Judge an event by pipeline math before committing, then run it as a campaign with follow-up built in."
+---
+
 # Event Marketing
 
 ## Purpose

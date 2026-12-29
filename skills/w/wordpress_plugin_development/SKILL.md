@@ -1,3 +1,8 @@
+---
+name: "wordpress_plugin_development"
+description: "Build WordPress plugins with hooks, settings API and security best practices."
+---
+
 # WordPress Plugin Development
 
 Build WordPress plugins with hooks, settings API and security best practices.

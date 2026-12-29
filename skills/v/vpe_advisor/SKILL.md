@@ -1,3 +1,8 @@
+---
+name: "vpe_advisor"
+description: "VP of Engineering advisor with three offline tools: score engineering org health from your own state file, classify teams by DORA band, and project engineering capacity against demand. Use when a VPE or founder asks about org health, slowing delivery, hiring and capacity plans, attrition, org shape,"
+---
+
 # Vpe Advisor
 
 ## Purpose

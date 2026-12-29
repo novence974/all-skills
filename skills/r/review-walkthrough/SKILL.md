@@ -1,3 +1,8 @@
+---
+name: "review-walkthrough"
+description: "Generate an interactive walkthrough of branch changes with ordered diffs and anchored findings."
+---
+
 # Review Walkthrough
 
 ## Purpose

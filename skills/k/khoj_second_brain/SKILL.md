@@ -1,3 +1,8 @@
+---
+name: "khoj_second_brain"
+description: "Use a self-hostable Khoj knowledge base for deep research, semantic search, custom agents and automation over personal documents."
+---
+
 # Khoj Second Brain
 
 Use a self-hostable Khoj knowledge base for deep research, semantic search, custom agents and automation over personal documents.

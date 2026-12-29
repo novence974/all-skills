@@ -1,3 +1,8 @@
+---
+name: "aria_icons_search"
+description: "Search open-source icons and add them to a project as source files with license awareness."
+---
+
 # Aria Icons Search
 
 Search open-source icons and add them to a project as source files with license awareness.

@@ -1,3 +1,8 @@
+---
+name: "agents_in_the_team"
+description: "Score backlog tickets for AI-agent eligibility, check planned agent work against review capacity, and compare agent vs human delivery metrics. Use when setting agent delegation policy, writing agent-ready tickets, planning review capacity, measuring agent vs human delivery, or rolling agents out saf"
+---
+
 # Agents In The Team
 
 ## Purpose

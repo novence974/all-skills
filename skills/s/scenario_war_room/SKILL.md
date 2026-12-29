@@ -1,3 +1,8 @@
+---
+name: "scenario_war_room"
+description: "Cross-functional what-if modeling for compound adversity -- shows how one problem cascades into the next, with scripts that compute runway impact, compound risk and option expected value from your numbers. Use when facing complex risk scenarios, strategic decisions with major downside, or multi-vari"
+---
+
 # Scenario War Room
 
 ## Purpose

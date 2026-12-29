@@ -1,3 +1,8 @@
+---
+name: "interview_me"
+description: "interview me"
+---
+
 # Requirements Discovery Interviewer
 
 ## Apply the method

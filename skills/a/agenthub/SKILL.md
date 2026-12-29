@@ -1,3 +1,8 @@
+---
+name: "agenthub"
+description: "Runs a multi-agent job as a dependency graph: validates the DAG, tracks each agent's state on a board, then ranks and merges their outputs. Use when spawning parallel agents, validating a workflow DAG before a run, monitoring a run, or merging results."
+---
+
 # Agenthub
 
 ## Purpose

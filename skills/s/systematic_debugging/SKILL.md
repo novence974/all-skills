@@ -1,3 +1,8 @@
+---
+name: "systematic_debugging"
+description: "systematic debugging"
+---
+
 # Systematic Debugging
 
 ## Apply the method

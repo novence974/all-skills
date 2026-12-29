@@ -1,3 +1,8 @@
+---
+name: "risk_management_specialist"
+description: "Medical device risk management per ISO 14971: risk analysis, evaluation, control, residual risk and post-production review. Use when you have a hazard register (CSV/JSON) to check for unacceptable or unreduced risks, need a P x S or FMEA RPN rating, or are planning an ISO 14971 risk file."
+---
+
 # Risk Management Specialist
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "ideal_customer_profile"
+description: "Defines which accounts to sell to across eight dimensions with explicit exclusions, audits the definition for gaps, and scores real accounts 0-3 per criterion into strong / workable / marginal / disqualify bands. Use when defining or refining an ICP, building a qualification rubric, ranking an accou"
+---
+
 # Ideal Customer Profile
 
 ## Purpose

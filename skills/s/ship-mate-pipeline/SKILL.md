@@ -1,3 +1,8 @@
+---
+name: "ship-mate-pipeline"
+description: "Master pipeline entry point. Routes requirements from a story file through scan → orchestrate → architect → implement → review → QA → playwright stages. Use /ship stories/foo.md to start, /ship status to check progress, /ship resume to continue."
+---
+
 # Ship Mate Pipeline
 
 ## Purpose

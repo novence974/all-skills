@@ -1,3 +1,8 @@
+---
+name: "brand_guidelines"
+description: "brand guidelines"
+---
+
 # Brand Guidelines & Identity System
 
 ## Apply the method

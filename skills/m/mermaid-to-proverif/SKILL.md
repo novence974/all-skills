@@ -1,3 +1,8 @@
+---
+name: "mermaid-to-proverif"
+description: "Translate protocol diagrams (Mermaid) into ProVerif models for verification."
+---
+
 # Mermaid to ProVerif
 
 ## Purpose

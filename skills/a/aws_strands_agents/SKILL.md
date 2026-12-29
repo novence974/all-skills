@@ -1,3 +1,8 @@
+---
+name: "aws_strands_agents"
+description: "Design agent logic with Strands: one agent, its tools, and only as much multi-agent structure as the task earns."
+---
+
 # AWS Strands Agents SDK
 
 ## Purpose

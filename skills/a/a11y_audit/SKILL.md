@@ -1,3 +1,8 @@
+---
+name: "a11y_audit"
+description: "Static WCAG scan of HTML files (alt text, headings, labels, ARIA, lang, landmarks) and colour contrast checks for colour pairs or CSS. Use when auditing templates for accessibility, checking whether a colour pair or stylesheet meets AA contrast, or adding an a11y gate to CI."
+---
+
 # A11Y Audit
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "cargo-fuzz"
+description: "Fuzz Rust targets with cargo-fuzz/libFuzzer."
+---
+
 # cargo-fuzz
 
 ## Purpose

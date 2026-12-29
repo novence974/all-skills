@@ -1,3 +1,8 @@
+---
+name: "github_trending"
+description: "Report what is trending on GitHub for a language/period and why it matters, without hype."
+---
+
 # GitHub Trending Discovery
 
 ## Purpose

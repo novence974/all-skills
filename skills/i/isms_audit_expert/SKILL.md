@@ -1,3 +1,8 @@
+---
+name: "isms_audit_expert"
+description: "ISMS auditing for ISO 27001 compliance, control assessment, and certification support, with a scheduler that turns a control risk CSV into an annual audit plan and checks Annex A coverage. Use when planning an ISMS audit programme, scheduling internal audits by control risk, testing ISO 27002 Annex "
+---
+
 # Isms Audit Expert
 
 ## Purpose

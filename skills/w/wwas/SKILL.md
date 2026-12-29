@@ -1,3 +1,8 @@
+---
+name: "wwas"
+description: "Writes and grades Why-What-Acceptance backlog items so each one traces to an OKR and passes INVEST before a sprint. Use when writing backlog items, checking sprint readiness from a backlog JSON, or finding work that serves no objective."
+---
+
 # Wwas
 
 ## Purpose

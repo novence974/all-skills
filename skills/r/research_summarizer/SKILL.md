@@ -1,3 +1,8 @@
+---
+name: "research_summarizer"
+description: "Cluster tagged user research into themes, grade insights as keep / refine / demote, and build a linted findings brief. Use when synthesizing user interviews, survey comments or tickets, checking whether an insight has enough evidence, or writing a research readout for stakeholders."
+---
+
 # Research Summarizer
 
 ## Purpose

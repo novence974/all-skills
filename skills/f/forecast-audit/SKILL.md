@@ -1,3 +1,8 @@
+---
+name: "forecast-audit"
+description: "Audit matched forecast backtests when changing the history window may change which origins get scored. Use when comparing forecast runs, backtest revisions, or forecast error reports after a data or history change."
+---
+
 # Forecast Audit
 
 ## Purpose

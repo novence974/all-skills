@@ -1,3 +1,8 @@
+---
+name: "general_counsel_advisor"
+description: "Legal leadership advisor on legal strategy, risk, contract governance, and regulatory tracking, with three scripts that check your own risk, contract and deadline data. Use when defining a legal strategy, scoring legal risk, auditing the contract portfolio for uncapped liability, concentration or mi"
+---
+
 # General Counsel Advisor
 
 ## Purpose

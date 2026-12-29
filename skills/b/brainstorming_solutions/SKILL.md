@@ -1,3 +1,8 @@
+---
+name: "brainstorming_solutions"
+description: "brainstorming solutions"
+---
+
 # Architectural Solution Brainstorming
 
 ## Apply the method

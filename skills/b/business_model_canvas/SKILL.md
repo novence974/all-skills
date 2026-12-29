@@ -1,3 +1,8 @@
+---
+name: "business_model_canvas"
+description: "Builds and audits a nine-block Business Model Canvas, tracing each segment through value, channel and revenue and naming the riskiest assumptions. Use when designing, refreshing or stress-testing a business model."
+---
+
 # Business Model Canvas
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "campaign_analytics"
+description: "Attribution, funnel and ROI analysis from your own campaign data. Use when you need to split conversion credit across channels, find the funnel step that loses the most users, or check whether campaigns beat break-even and your own CPA/ROAS targets. Every finding quotes your input and gives a fix."
+---
+
 # Campaign Analytics
 
 ## Purpose

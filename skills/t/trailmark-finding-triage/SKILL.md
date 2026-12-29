@@ -1,3 +1,8 @@
+---
+name: "trailmark-finding-triage"
+description: "Triage code-graph findings into confirmed, duplicate or false positive."
+---
+
 # Trailmark Finding Triage
 
 ## Purpose

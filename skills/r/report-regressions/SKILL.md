@@ -1,3 +1,8 @@
+---
+name: "report-regressions"
+description: "Write regression reports with reproduction, introducing commit and impact."
+---
+
 # Report Regressions
 
 ## Purpose

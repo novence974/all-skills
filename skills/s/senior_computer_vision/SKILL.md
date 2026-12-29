@@ -1,3 +1,8 @@
+---
+name: "senior_computer_vision"
+description: "Computer vision engineering for object detection, segmentation, and visual AI, covering CNN and Vision Transformer architectures and ONNX/TensorRT deployment. Use when you have a COCO/YOLO dataset to validate, split, convert or turn into a training config, or a model file to size and plan optimisati"
+---
+
 # Senior Computer Vision
 
 ## Purpose

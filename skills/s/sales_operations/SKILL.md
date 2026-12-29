@@ -1,3 +1,8 @@
+---
+name: "sales_operations"
+description: "Sales operations toolkit: check forecast accuracy and bias from quarterly history, track quota attainment and pacing per rep, and assign accounts to balanced territories, plus frameworks for CRM hygiene, quota models and comp plans. Use when you have a forecast history, rep bookings or an account li"
+---
+
 # Sales Operations
 
 ## Purpose

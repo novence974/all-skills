@@ -1,3 +1,8 @@
+---
+name: "quarterly_planning"
+description: "Run the meetings around a quarter's OKRs: homework and kickoff, weekly check-ins, the week-6 carry/kill/pivot review and the close retro. Use when running any phase of that cadence; writing the OKRs is brainstorm-okrs."
+---
+
 # Quarterly Planning
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "gsap_scrolltrigger"
+description: "Build scroll-linked animation and pinning with GSAP ScrollTrigger."
+---
+
 # GSAP ScrollTrigger
 
 Build scroll-linked animation and pinning with GSAP ScrollTrigger.

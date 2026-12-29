@@ -1,3 +1,8 @@
+---
+name: "sanity_content_modeling"
+description: "Design scalable Sanity content models and Studio workflows."
+---
+
 # Sanity Content Modeling
 
 Design scalable Sanity content models and Studio workflows.

@@ -1,3 +1,8 @@
+---
+name: "regression-hunt"
+description: "Full workflow to find and validate regressions across history."
+---
+
 # Regression Hunt Workflow
 
 ## Purpose

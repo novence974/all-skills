@@ -1,3 +1,8 @@
+---
+name: "capture"
+description: "Triage a capture log (JSON or markdown bullets) into action / project / reference / someday / drop with a rewritten next action per item, and audit whether the capture habit works (staleness, unexecutable phrasing, leaky sources). Use when open loops keep slipping, an inbox has become a backlog, or "
+---
+
 # Capture
 
 ## Purpose

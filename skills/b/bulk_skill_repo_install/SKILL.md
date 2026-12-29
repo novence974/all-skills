@@ -1,3 +1,8 @@
+---
+name: "bulk_skill_repo_install"
+description: "bulk skill repo install"
+---
+
 # Bulk Skill Repository Install
 
 ## Inventory first, then classify the repository

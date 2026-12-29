@@ -1,3 +1,8 @@
+---
+name: "safe_encryption_modern"
+description: "Use modern encryption alternatives to GPG/PGP with post-quantum support where appropriate."
+---
+
 # Modern Safe Encryption
 
 Use modern encryption alternatives to GPG/PGP with post-quantum support where appropriate.

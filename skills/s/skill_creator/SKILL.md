@@ -1,3 +1,8 @@
+---
+name: "skill_creator"
+description: "skill creator"
+---
+
 # AI Skill Creator & Architect
 
 ## Apply the method

@@ -1,3 +1,8 @@
+---
+name: "ecommerce_advisor"
+description: "Strategic advisory for e-commerce founders on unit economics, fulfillment models, payments, and channel strategy, with a calculator that returns contribution margin, CAC payback and a fix per finding. Use when evaluating an ecommerce idea, modeling unit economics from real order costs, or when DTC, "
+---
+
 # Ecommerce Advisor
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "web_artifacts_builder"
+description: "web artifacts builder"
+---
+
 # Standalone Web Artifacts Builder
 
 ## Apply the method

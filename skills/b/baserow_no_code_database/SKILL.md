@@ -1,3 +1,8 @@
+---
+name: "baserow_no_code_database"
+description: "Build structured Baserow tables, views, automations and agent workflows without code, with privacy and access controls."
+---
+
 # Baserow No-Code Database & Automations
 
 Build structured Baserow tables, views, automations and agent workflows without code, with privacy and access controls.

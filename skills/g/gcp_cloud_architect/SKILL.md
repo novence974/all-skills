@@ -1,3 +1,8 @@
+---
+name: "gcp_cloud_architect"
+description: "Design, review, and validate Google Cloud (GCP) architectures: score a workload spec against the Cloud Architecture Framework, scan a spec or Terraform for anti-patterns, and estimate monthly cost. Use when choosing GCP compute, storage, networking, or identity services, reviewing a GCP workload bef"
+---
+
 # Gcp Cloud Architect
 
 ## Purpose

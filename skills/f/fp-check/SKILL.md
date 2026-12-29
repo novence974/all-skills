@@ -1,3 +1,8 @@
+---
+name: "fp-check"
+description: "Systematically verify whether a reported security bug is real before acting on it."
+---
+
 # False-Positive Verification
 
 ## Purpose

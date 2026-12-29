@@ -1,3 +1,8 @@
+---
+name: "epub_converter"
+description: "Convert Markdown documents and chat summaries into professional EPUB ebooks with metadata, chapters and validation."
+---
+
 # EPUB Converter
 
 Convert Markdown documents and chat summaries into professional EPUB ebooks with metadata, chapters and validation.

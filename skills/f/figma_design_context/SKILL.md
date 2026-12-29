@@ -1,3 +1,8 @@
+---
+name: "figma_design_context"
+description: "Fetch Figma design context through MCP to ground UI implementation in real frames, tokens and components."
+---
+
 # Figma Design Context
 
 Fetch Figma design context through MCP to ground UI implementation in real frames, tokens and components.

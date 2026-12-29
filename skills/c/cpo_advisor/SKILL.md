@@ -1,3 +1,8 @@
+---
+name: "cpo_advisor"
+description: "Strategic product leadership for scaling companies: product vision, portfolio strategy, and PMF measurement. Use when setting product vision, managing a product portfolio (BCG map, invest/maintain/harvest/kill), checking PMF from retention and Sean Ellis data, ranking a backlog with RICE/ICE, or des"
+---
+
 # Cpo Advisor
 
 ## Purpose

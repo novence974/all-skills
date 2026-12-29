@@ -1,3 +1,8 @@
+---
+name: "libfuzzer"
+description: "Use libFuzzer for in-process coverage-guided fuzzing of C/C++ targets."
+---
+
 # libFuzzer
 
 ## Purpose

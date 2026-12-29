@@ -1,3 +1,8 @@
+---
+name: "codebase_onboarding"
+description: "Gathers facts about a codebase (stack, layers, entry points, setup gaps) and turns them into onboarding docs: architecture overview, file map, setup guide, debugging guide. Use when onboarding engineers, re-documenting after a refactor, or checking whether a repo can be set up from its own files."
+---
+
 # Codebase Onboarding
 
 ## Purpose

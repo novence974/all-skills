@@ -1,3 +1,8 @@
+---
+name: "kaggle_competition_workflow"
+description: "Run Kaggle competition reports, dataset downloads and submissions reproducibly."
+---
+
 # Kaggle Competition Workflow
 
 Run Kaggle competition reports, dataset downloads and submissions reproducibly.

@@ -1,3 +1,8 @@
+---
+name: "invoice_organizer"
+description: "Categorize invoices and receipts by vendor, expense, and tax bucket, detect duplicates, and produce a tax-ready monthly summary. Use when you have a CSV export of receipts (date, vendor, amount) and need totals, a list of uncategorized vendors, or suspected double-entered charges during bookkeeping,"
+---
+
 # Invoice Organizer
 
 ## Purpose

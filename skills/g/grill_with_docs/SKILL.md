@@ -1,3 +1,8 @@
+---
+name: "grill_with_docs"
+description: "grill with docs"
+---
+
 # Documentation Stress-Testing
 
 ## Apply the method

@@ -1,3 +1,8 @@
+---
+name: "writing-lean-proofs"
+description: "Write structured Lean 4 proofs following Mathlib conventions."
+---
+
 # Writing Lean 4 Proofs
 
 ## Purpose

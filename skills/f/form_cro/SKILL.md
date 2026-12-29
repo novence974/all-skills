@@ -1,3 +1,8 @@
+---
+name: "form_cro"
+description: "Audits a form config for conversion friction (required-field count, high-friction and enrichable fields, generic CTA, mobile, trust, validation), estimates the abandonment cost of each field, and sizes an A/B test. Use when optimizing a lead capture, contact, demo request, application or checkout fo"
+---
+
 # Form Cro
 
 ## Purpose

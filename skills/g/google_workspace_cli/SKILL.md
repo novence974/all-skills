@@ -1,3 +1,8 @@
+---
+name: "google_workspace_cli"
+description: "Offline audit of an exported Google Workspace config: 2SV, passwords, sharing, apps, admins, email DNS. Writes API auth setup guides. Use when asked to audit Workspace security, check SPF/DKIM/DMARC, or set up Admin SDK access."
+---
+
 # Google Workspace Cli
 
 ## Purpose

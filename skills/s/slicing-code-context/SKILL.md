@@ -1,3 +1,8 @@
+---
+name: "slicing-code-context"
+description: "Slice minimal relevant code context for reviewing a function or finding."
+---
+
 # Slicing Code Context
 
 ## Purpose

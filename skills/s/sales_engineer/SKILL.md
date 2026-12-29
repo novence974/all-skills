@@ -1,3 +1,8 @@
+---
+name: "sales_engineer"
+description: "Scores RFP/RFI requirement coverage with a bid/no-bid call, builds a competitive feature matrix with battlecard, and plans proof-of-concept engagements from a JSON brief. Use when a pre-sales engineer must answer an RFP, prepare for a competitive deal, or scope a POC with measurable success criteria"
+---
+
 # Sales Engineer
 
 ## Purpose

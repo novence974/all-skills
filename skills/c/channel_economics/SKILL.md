@@ -1,3 +1,8 @@
+---
+name: "channel_economics"
+description: "Channel economics: model the net contribution of a deal per channel, check a partner tier ladder, and find over- or under-invested channels from revenue and cost data. Use when comparing direct vs reseller vs marketplace margin, designing partner tiers and rebates, rebalancing the channel mix, or an"
+---
+
 # Channel Economics
 
 ## Purpose

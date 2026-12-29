@@ -1,3 +1,8 @@
+---
+name: "product_manager_toolkit"
+description: "Product manager toolkit: RICE-scores a feature CSV and flags inputs that make the ranking untrustworthy (100% confidence with no evidence, effort 0, impact inflation), packs a capacity roadmap, analyses interview transcripts and rewrites leading or hypothetical questions, plus PRD templates and disc"
+---
+
 # Product Manager Toolkit
 
 ## Purpose

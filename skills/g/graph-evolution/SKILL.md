@@ -1,3 +1,8 @@
+---
+name: "graph-evolution"
+description: "Track how a codebase's structure/graph changes across versions."
+---
+
 # Code Graph Evolution
 
 ## Purpose

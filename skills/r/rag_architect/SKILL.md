@@ -1,3 +1,8 @@
+---
+name: "rag_architect"
+description: "Designs and evaluates RAG pipelines: chunking analysis, retrieval metrics on your queries, first-pass designs with costs. Use when building a RAG system, choosing chunking, embeddings or a vector store, or fixing poor retrieval."
+---
+
 # Rag Architect
 
 ## Purpose

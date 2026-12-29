@@ -1,3 +1,8 @@
+---
+name: "product_analytics"
+description: "Product analytics checks for metric trees, event taxonomies and retention cohorts. Use when reviewing a North Star and its input metrics, auditing an event inventory for naming, PII and gaps, or reading cohort retention tables for curve shape and trend. Reads your JSON, exits 0/1/2."
+---
+
 # Product Analytics
 
 ## Purpose

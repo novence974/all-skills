@@ -1,3 +1,8 @@
+---
+name: "trailmark-review-gate"
+description: "Gate merges on code-graph review of new sensitive paths."
+---
+
 # Trailmark Review Gate
 
 ## Purpose

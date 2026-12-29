@@ -1,3 +1,8 @@
+---
+name: "clickhouse_best_practices"
+description: "Work with ClickHouse analytics tables, ingestion and query optimization."
+---
+
 # ClickHouse Best Practices
 
 Work with ClickHouse analytics tables, ingestion and query optimization.

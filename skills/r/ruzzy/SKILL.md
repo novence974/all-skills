@@ -1,3 +1,8 @@
+---
+name: "ruzzy"
+description: "Fuzz Ruby code/extensions with Ruzzy."
+---
+
 # Ruzzy Ruby Fuzzing
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "cold_email"
+description: "Write, audit and fix B2B cold email: checks subject lines (unrendered merge tags, nonsense, generic wording, mobile length, spam phrases, caps), audits a full email or raw .eml against CAN-SPAM and the 2024 Gmail/Yahoo bulk-sender rules, diagnoses sequence send data, and returns rewrites built from "
+---
+
 # Cold Email
 
 ## Purpose

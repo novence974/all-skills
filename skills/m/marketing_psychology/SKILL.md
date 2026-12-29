@@ -1,3 +1,8 @@
+---
+name: "marketing_psychology"
+description: "Apply behavioral psychology, cognitive biases, and 70+ mental models to marketing copy, pricing and campaigns, and audit a page or pricing tiers for unverifiable urgency, unsourced proof and weak tier design. Use when copy or a pricing page underperforms, or before publishing persuasion-heavy copy."
+---
+
 # Marketing Psychology
 
 ## Purpose

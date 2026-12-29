@@ -1,3 +1,8 @@
+---
+name: "changedetection_monitoring"
+description: "Monitor competitor pages, industry news and policy or document changes as a research alerting layer."
+---
+
 # changedetection.io Monitoring
 
 Monitor competitor pages, industry news and policy or document changes as a research alerting layer.

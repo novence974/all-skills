@@ -1,3 +1,8 @@
+---
+name: "evaluation-methodology"
+description: "PluginEval quality methodology, covering dimensions, rubrics, and scoring formulas. Use this skill when understanding how plugin quality is measured, when interpreting a low score on a specific dimension, when deciding how to improve a skill's triggering accuracy or orchestration fitness, when setti"
+---
+
 # Evaluation Methodology
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "libafl"
+description: "Build custom fuzzers with LibAFL when off-the-shelf tools do not fit."
+---
+
 # LibAFL Fuzzing
 
 ## Purpose

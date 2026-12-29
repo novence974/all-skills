@@ -1,3 +1,8 @@
+---
+name: "product_designer"
+description: "Turns user research into design decisions: journey maps with gap checks, SUS and task scoring, design critique and flow critique. Use when mapping a journey, scoring a usability test, or critiquing a flow before it ships."
+---
+
 # Product Designer
 
 ## Purpose

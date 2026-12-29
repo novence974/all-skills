@@ -1,3 +1,8 @@
+---
+name: "dependency_map"
+description: "Track cross-team dependencies in one JSON file and get a risk-ranked blocker list, the longest hand-off chain and a Mermaid graph. Use when several teams depend on each other, a launch has cross-team hand-offs, or you need to know what to chase this week and who owns it."
+---
+
 # Dependency Map
 
 ## Purpose

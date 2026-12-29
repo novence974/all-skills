@@ -1,3 +1,8 @@
+---
+name: "business_intelligence"
+description: "Score KPIs against targets, validate metric definitions, lay out dashboards and review a finished dashboard spec for overload, chart misuse and conflicting definitions. Use when designing, reviewing or automating BI dashboards and KPIs."
+---
+
 # Business Intelligence
 
 ## Purpose

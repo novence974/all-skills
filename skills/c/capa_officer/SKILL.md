@@ -1,3 +1,8 @@
+---
+name: "capa_officer"
+description: "CAPA system management for medical device QMS: root cause analysis, corrective action planning, effectiveness verification, and a CAPA-log checker that flags overdue items and incomplete records. Use when investigating a CAPA (5-Why, fishbone), planning or verifying corrective actions, or auditing a"
+---
+
 # Capa Officer
 
 ## Purpose

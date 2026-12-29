@@ -1,3 +1,8 @@
+---
+name: "atlassian_admin"
+description: "Plans and audits Atlassian Cloud or Data Center administration: users, SSO, permissions, licences and instance health. Use when onboarding or offboarding users, auditing access, cutting licence cost or planning a DC exit."
+---
+
 # Atlassian Admin
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "referral_program"
+description: "Referral and affiliate program design: referral loop, incentive sizing, trigger moments, K-factor modeling, affiliate commission tiers, plus three scripts that check your own funnel, reward economics and commission tiers. Use when designing, launching or diagnosing a referral or affiliate program, o"
+---
+
 # Referral Program
 
 ## Purpose

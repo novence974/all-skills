@@ -1,3 +1,8 @@
+---
+name: "program_manager"
+description: "Runs multi-project programs: charters, governance, cross-project dependencies, benefits tracking and steering-committee reporting. Use when standing up a program, or when you have milestone, allocation or portfolio JSON and need overdue work, over-allocated people and RAG status with a fix for each."
+---
+
 # Program Manager
 
 ## Purpose

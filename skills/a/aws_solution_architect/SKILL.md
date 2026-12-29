@@ -1,3 +1,8 @@
+---
+name: "aws_solution_architect"
+description: "Recommends an AWS architecture pattern from requirements, checks it against budget and team, generates SAM/CDK/Terraform serverless templates, and finds cost savings in a resource inventory. Use when designing AWS architecture, writing CloudFormation/CDK/Terraform, or reducing an AWS bill."
+---
+
 # Aws Solution Architect
 
 ## Purpose

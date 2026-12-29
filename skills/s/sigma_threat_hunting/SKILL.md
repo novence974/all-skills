@@ -1,3 +1,8 @@
+---
+name: "sigma_threat_hunting"
+description: "Hunt threats using Sigma detection rules over security logs."
+---
+
 # Sigma Threat Hunting
 
 Hunt threats using Sigma detection rules over security logs.

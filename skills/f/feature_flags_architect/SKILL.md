@@ -1,3 +1,8 @@
+---
+name: "feature_flags_architect"
+description: "Feature flag strategy, lifecycle, and operations, with three scripts: audit flag debt against a control-plane export, simulate a rollout ramp, generate a kill-switch runbook. Use when designing a flag taxonomy, planning a gradual rollout, building kill switches, auditing stale or orphaned flags, def"
+---
+
 # Feature Flags Architect
 
 ## Purpose

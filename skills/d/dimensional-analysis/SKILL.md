@@ -1,3 +1,8 @@
+---
+name: "dimensional-analysis"
+description: "Annotate units/dimensions in formulas to detect unit mismatches and scaling bugs."
+---
+
 # Dimensional Analysis of Code
 
 ## Purpose

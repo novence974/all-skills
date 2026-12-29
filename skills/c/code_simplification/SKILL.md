@@ -1,3 +1,8 @@
+---
+name: "code_simplification"
+description: "code simplification"
+---
+
 # Code Simplification & Pruning
 
 ## Apply the method

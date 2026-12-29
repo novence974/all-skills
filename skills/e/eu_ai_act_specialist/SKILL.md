@@ -1,3 +1,8 @@
+---
+name: "eu_ai_act_specialist"
+description: "EU AI Act (Regulation EU 2024/1689) compliance specialist with three offline"
+---
+
 # Eu Ai Act Specialist
 
 ## Purpose

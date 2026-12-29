@@ -1,3 +1,8 @@
+---
+name: "free_tool_marketing"
+description: "Pick a free tool people search for, build the smallest useful version, and connect it to the product honestly."
+---
+
 # Free Tool Marketing
 
 ## Purpose

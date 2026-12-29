@@ -1,3 +1,8 @@
+---
+name: "chief_data_officer_advisor"
+description: "Data leadership advisor on data strategy, governance, quality, and platform decisions. Use when defining a data strategy, scoring data maturity from a self-reported JSON, auditing a governance program against 29 controls, ranking data platform options on your own 1-5 scores, or designing the data or"
+---
+
 # Chief Data Officer Advisor
 
 ## Purpose

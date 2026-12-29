@@ -1,3 +1,8 @@
+---
+name: "plugin-eval-eval"
+description: "Evaluate a plugin or skill for quality"
+---
+
 # Plugin Eval Eval
 
 ## Purpose

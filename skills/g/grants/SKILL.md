@@ -1,3 +1,8 @@
+---
+name: "grants"
+description: "Grant writing and proposal architecture: funder fit, proposal structure, budget design, and fit scoring from your own judgments. Use when deciding whether to apply to a funder, checking a proposal's section list and page limits, or auditing a budget for errors before submission."
+---
+
 # Grants
 
 ## Purpose

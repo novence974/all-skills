@@ -1,3 +1,8 @@
+---
+name: "figma_plugin_api"
+description: "Run Figma Plugin API scripts for canvas writes, inspections and bulk design operations."
+---
+
 # Figma Plugin API Operations
 
 Run Figma Plugin API scripts for canvas writes, inspections and bulk design operations.

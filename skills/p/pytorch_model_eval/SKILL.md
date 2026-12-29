@@ -1,3 +1,8 @@
+---
+name: "pytorch_model_eval"
+description: "pytorch model eval"
+---
+
 # PyTorch Model Evaluation & Metrics
 
 ## Apply the method

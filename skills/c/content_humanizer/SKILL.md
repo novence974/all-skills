@@ -1,3 +1,8 @@
+---
+name: "content_humanizer"
+description: "Transform AI-generated content into human-sounding writing via AI pattern detection, rhythm restoration, and authenticity scoring. Use when content sounds robotic, uses AI cliches, or the user wants to humanize or fix AI writing."
+---
+
 # Content Humanizer
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "design_system_agent_skills"
+description: "Use design-system and UI skills for designers working with AI agents."
+---
+
 # Design System Agent Skills
 
 Use design-system and UI skills for designers working with AI agents.

@@ -1,3 +1,8 @@
+---
+name: "marketing_analyst"
+description: "Marketing analytics covering campaign analysis, attribution and marketing mix modeling, ROI measurement, and performance reporting. Use when analyzing campaign ROI, comparing attribution models, judging channel efficiency from a spend/revenue file, checking cohort retention, or forecasting leads and"
+---
+
 # Marketing Analyst
 
 ## Purpose

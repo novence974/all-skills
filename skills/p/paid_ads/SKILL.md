@@ -1,3 +1,8 @@
+---
+name: "paid_ads"
+description: "Plan, check and optimize paid ad campaigns on Google, Meta, LinkedIn, X and TikTok: sizes an audience from the numbers you supply (with the arithmetic shown), checks budget fit, computes CPC/CPA/ROAS against your own targets, and checks ad copy against documented platform specs with rewrites from yo"
+---
+
 # Paid Ads
 
 ## Purpose

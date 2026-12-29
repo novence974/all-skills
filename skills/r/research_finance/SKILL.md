@@ -1,3 +1,8 @@
+---
+name: "research_finance"
+description: "Research budgeting and funding operations: study budget construction, cost per participant and per insight, burn against milestones, and portfolio prioritisation by decision value. Use when costing a study from unit costs, checking whether spend is buying delivery, or ranking studies against a budge"
+---
+
 # Research Finance
 
 ## Purpose

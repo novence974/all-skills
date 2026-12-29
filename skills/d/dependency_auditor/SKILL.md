@@ -1,3 +1,8 @@
+---
+name: "dependency_auditor"
+description: "Inventories project dependencies, flags license conflicts and unresolved licenses, and phases upgrades across Python, Node.js, Go, Rust and Ruby; its vulnerability table is a small offline sample. Use when auditing dependencies, checking licenses before distribution, planning upgrades, or adding a d"
+---
+
 # Dependency Auditor
 
 ## Purpose

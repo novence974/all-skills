@@ -1,3 +1,8 @@
+---
+name: "product_vision"
+description: "Write the 5-10 year product vision as a vision board, narrative or elevator pitch, and stress-test it. Use when setting or refreshing long-range direction, or when strategy decks lack a shared picture of where the product is going."
+---
+
 # Product Vision
 
 ## Purpose

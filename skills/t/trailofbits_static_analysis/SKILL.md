@@ -1,3 +1,8 @@
+---
+name: "trailofbits_static_analysis"
+description: "Run static analysis with CodeQL and Semgrep for security and correctness."
+---
+
 # Trail of Bits Static Analysis
 
 Run static analysis with CodeQL and Semgrep for security and correctness.

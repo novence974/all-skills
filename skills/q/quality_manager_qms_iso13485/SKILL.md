@@ -1,3 +1,8 @@
+---
+name: "quality_manager_qms_iso13485"
+description: "ISO 13485 Quality Management System implementation and maintenance for medical device organizations: QMS design, document control, internal audit, CAPA and certification support. Use when building or auditing an ISO 13485:2016 QMS, when you need an internal audit checklist by clause or process, or w"
+---
+
 # Quality Manager Qms Iso13485
 
 ## Purpose

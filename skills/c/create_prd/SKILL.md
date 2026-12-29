@@ -1,3 +1,8 @@
+---
+name: "create_prd"
+description: "Write an 8-section product requirements document, framing the problem before the solution. Use when specifying a new product or a large feature that needs engineering, design and business aligned on one document."
+---
+
 # Create Prd
 
 ## Purpose

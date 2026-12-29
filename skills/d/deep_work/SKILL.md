@@ -1,3 +1,8 @@
+---
+name: "deep_work"
+description: "Measures calendar fragmentation (longest free block, deep-work ratio, one proposed meeting move) and analyses a focus-session log (volume, interruptions, plan drift, trend). Use when the calendar is fragmented, focus blocks keep getting eaten, you need data to argue for protected time, or output has"
+---
+
 # Deep Work
 
 ## Purpose

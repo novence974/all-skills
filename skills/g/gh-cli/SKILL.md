@@ -1,3 +1,8 @@
+---
+name: "gh-cli"
+description: "Use the authenticated gh CLI instead of raw web fetches for GitHub data."
+---
+
 # Prefer gh CLI for GitHub
 
 ## Purpose

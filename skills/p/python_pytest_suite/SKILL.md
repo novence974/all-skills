@@ -1,3 +1,8 @@
+---
+name: "python_pytest_suite"
+description: "python pytest suite"
+---
+
 # Python Pytest Automation Suite
 
 ## Apply the method

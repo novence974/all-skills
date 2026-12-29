@@ -1,3 +1,8 @@
+---
+name: "marketing_context"
+description: "Create and maintain the foundational context doc (positioning, ICP, competitive landscape, brand voice, customer language) that other marketing skills read first. Use when setting up context, defining the ICP, or setting brand voice."
+---
+
 # Marketing Context
 
 ## Purpose

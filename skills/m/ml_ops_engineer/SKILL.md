@@ -1,3 +1,8 @@
+---
+name: "ml_ops_engineer"
+description: "MLOps across model deployment, ML pipelines, monitoring, and feature stores, with three offline tools: a PSI/KS drift check on two CSV files, a pipeline definition validator, and a local model registry with regression-aware version comparison. Use when deploying models to production, validating a tr"
+---
+
 # Ml Ops Engineer
 
 ## Purpose

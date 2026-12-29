@@ -1,3 +1,8 @@
+---
+name: "stitch_react_components"
+description: "Convert Stitch designs into maintainable React components."
+---
+
 # Stitch to React Components
 
 Convert Stitch designs into maintainable React components.

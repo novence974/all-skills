@@ -1,3 +1,8 @@
+---
+name: "ciso_advisor"
+description: "Security leadership for growth-stage companies. Use when building security programs, selecting compliance frameworks (SOC 2, ISO 27001, HIPAA, GDPR), managing incidents, or assessing vendor risk. Use when you have control maturities, a risk list or compliance control counts and need a scored posture"
+---
+
 # Ciso Advisor
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "roadmap_communicator"
+description: "Translate one internal roadmap into audience-appropriate formats with confidence-band discipline. Use when preparing a roadmap readout, tailoring it for an exec, customer, eng, sales or partner audience, checking whether a promised band is supported by readiness evidence, or writing a what-changed m"
+---
+
 # Roadmap Communicator
 
 ## Purpose

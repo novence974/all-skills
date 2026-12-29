@@ -1,3 +1,8 @@
+---
+name: "qdrant_vector_search"
+description: "Use Qdrant for vector search, scaling and performance tuning."
+---
+
 # Qdrant Vector Search
 
 Use Qdrant for vector search, scaling and performance tuning.

@@ -1,3 +1,8 @@
+---
+name: "redis_patterns"
+description: "redis patterns"
+---
+
 # Redis Caching & Pub/Sub Patterns
 
 ## Apply the method

@@ -1,3 +1,8 @@
+---
+name: "algorithmic_art"
+description: "algorithmic art"
+---
+
 # Algorithmic Art & Generative Patterns
 
 ## Apply the method

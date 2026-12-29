@@ -1,3 +1,8 @@
+---
+name: "procurement_optimizer"
+description: "Cut software spend through seat-utilisation analysis, redundant-tool detection and renewal-timing leverage, from a JSON spend inventory. Use when auditing SaaS spend, preparing a renewal negotiation, sizing how much of a savings target is actually available this cycle, or hunting a budget-reduction "
+---
+
 # Procurement Optimizer
 
 ## Purpose

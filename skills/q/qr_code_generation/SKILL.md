@@ -1,3 +1,8 @@
+---
+name: "qr_code_generation"
+description: "Generate styled QR codes as SVG, PNG, WebP or EPS with colors, frames and logos."
+---
+
 # Styled QR Code Generation
 
 Generate styled QR codes as SVG, PNG, WebP or EPS with colors, frames and logos.

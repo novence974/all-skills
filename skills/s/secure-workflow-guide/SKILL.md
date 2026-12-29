@@ -1,3 +1,8 @@
+---
+name: "secure-workflow-guide"
+description: "Run a secure development workflow for contracts: threat model, tests, static analysis, audit, deployment checks."
+---
+
 # Secure Contract Workflow
 
 ## Purpose

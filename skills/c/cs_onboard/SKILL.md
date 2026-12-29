@@ -1,3 +1,8 @@
+---
+name: "cs_onboard"
+description: "Structured C-suite onboarding via a founder interview that captures company context into a persistent file used by all advisory skills. Use when setting up advisory context, refreshing stale context, or onboarding a new executive."
+---
+
 # Cs Onboard
 
 ## Purpose

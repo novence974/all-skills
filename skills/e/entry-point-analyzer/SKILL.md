@@ -1,3 +1,8 @@
+---
+name: "entry-point-analyzer"
+description: "Identify state-changing entry points in smart contracts to scope a security audit."
+---
+
 # Contract Entry-Point Analysis
 
 ## Purpose

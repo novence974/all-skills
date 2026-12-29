@@ -1,3 +1,8 @@
+---
+name: "academic_paper_writer"
+description: "academic paper writer"
+---
+
 # Academic Paper & LaTeX Author
 
 ## Apply the method

@@ -1,3 +1,8 @@
+---
+name: "coo_advisor"
+description: "Operations leadership advisor with three checkers: KPIs against your targets, process bottlenecks and automation candidates, and quarterly headcount capacity. Use when designing operational processes, checking operational KPIs, planning headcount capacity, finding bottlenecks, or scaling operations."
+---
+
 # Coo Advisor
 
 ## Purpose

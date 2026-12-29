@@ -1,3 +1,8 @@
+---
+name: "azure_cloud_architect"
+description: "Design, review, and validate Azure cloud architectures: Well-Architected scoring of a YAML workload spec, anti-pattern checks on the spec and Bicep, and a list-price monthly estimate. Use when choosing Azure compute, data, networking or identity services, reviewing an Azure workload before productio"
+---
+
 # Azure Cloud Architect
 
 ## Purpose

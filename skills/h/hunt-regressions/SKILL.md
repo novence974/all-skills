@@ -1,3 +1,8 @@
+---
+name: "hunt-regressions"
+description: "Find regressions across PRs/commits using discovery, reproduction and replay."
+---
+
 # Hunt Regressions
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "stitch_design_md"
+description: "Create and manage DESIGN.md files that capture design tokens, components and rationale for agents."
+---
+
 # Stitch DESIGN.md
 
 Create and manage DESIGN.md files that capture design tokens, components and rationale for agents.

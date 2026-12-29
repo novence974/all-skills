@@ -1,3 +1,8 @@
+---
+name: "trailmark-structural"
+description: "Structural code analysis: components, coupling and boundary violations."
+---
+
 # Trailmark Structural Analysis
 
 ## Purpose

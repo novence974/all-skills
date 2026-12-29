@@ -1,3 +1,8 @@
+---
+name: "interview_system_designer"
+description: "Design interview loops, competency rubrics and question banks, and check interviewer calibration on exported interview results. Use when designing an interview process for a role and level, writing scorecards or questions, or when interviewers' scores or hire rates seem to drift or differ between gr"
+---
+
 # Interview System Designer
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "observability_designer"
+description: "Generate SLI/SLO frameworks with error budgets and burn-rate alerts, audit alert rules for noise, duplicates, coverage gaps and missing runbooks, and generate Grafana dashboard JSON. Use when instrumenting a production service, tuning or reviewing an alerts.json, defining SLOs and error budgets, bui"
+---
+
 # Observability Designer
 
 ## Purpose

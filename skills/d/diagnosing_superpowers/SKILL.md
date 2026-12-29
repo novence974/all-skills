@@ -1,3 +1,8 @@
+---
+name: "diagnosing_superpowers"
+description: "diagnosing superpowers"
+---
+
 # Superpowers Skill Diagnostics
 
 ## Apply the method

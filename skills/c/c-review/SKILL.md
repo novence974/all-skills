@@ -1,3 +1,8 @@
+---
+name: "c-review"
+description: "Comprehensive C/C++ security review with coverage checked against a parse of the source."
+---
+
 # C/C++ Security Code Review
 
 ## Purpose

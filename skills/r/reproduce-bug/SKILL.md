@@ -1,3 +1,8 @@
+---
+name: "reproduce-bug"
+description: "Build a minimal, deterministic reproduction for a reported bug."
+---
+
 # Reproduce a Bug
 
 ## Purpose

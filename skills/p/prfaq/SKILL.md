@@ -1,3 +1,8 @@
+---
+name: "prfaq"
+description: "Write a Working Backwards press release with internal and external FAQs before anything is built. Use when a funding or go/no-go decision needs the customer outcome made concrete first; write the PRD after it passes."
+---
+
 # Prfaq
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "clone_ui_verification"
+description: "Recreate UI pixel-faithfully from URL, screenshot or Figma with anti-hallucination verification."
+---
+
 # Clone UI Verification
 
 Recreate UI pixel-faithfully from URL, screenshot or Figma with anti-hallucination verification.

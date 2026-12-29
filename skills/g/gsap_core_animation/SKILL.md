@@ -1,3 +1,8 @@
+---
+name: "gsap_core_animation"
+description: "Create purposeful web animation with GSAP core: to, from, fromTo, easing, duration and stagger."
+---
+
 # GSAP Core Animation
 
 Create purposeful web animation with GSAP core: to, from, fromTo, easing, duration and stagger.

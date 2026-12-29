@@ -1,3 +1,8 @@
+---
+name: "fintech_advisor"
+description: "Strategic advisory for fintech founders on US/EU regulatory triggers, license-vs-partner, KYC/AML, and embedded finance. Use when scoping a fintech idea or regulatory exposure, or mentioning fintech, money transmitter, neobank, KYC, or PSD2."
+---
+
 # Fintech Advisor
 
 ## Purpose

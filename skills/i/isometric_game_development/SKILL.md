@@ -1,3 +1,8 @@
+---
+name: "isometric_game_development"
+description: "Build isometric games: art pipeline, terrain, sprites, renderer and pathfinding."
+---
+
 # Isometric Game Development
 
 Build isometric games: art pipeline, terrain, sprites, renderer and pathfinding.

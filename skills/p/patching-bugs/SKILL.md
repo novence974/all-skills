@@ -1,3 +1,8 @@
+---
+name: "patching-bugs"
+description: "Reproduce, patch and validate one known bug with reviewable proof."
+---
+
 # Patching Bugs End-to-End
 
 ## Purpose

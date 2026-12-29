@@ -1,3 +1,8 @@
+---
+name: "operations_manager"
+description: "Operations management: analyzes process-step CSVs for bottlenecks and flow efficiency, compares staffed hours with forecast demand, and checks ticket SLA compliance, with a concrete fix per finding. Use when you have process steps, team capacity and demand, or a ticket export to analyze, or when des"
+---
+
 # Operations Manager
 
 ## Purpose

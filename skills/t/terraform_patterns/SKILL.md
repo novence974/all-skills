@@ -1,3 +1,8 @@
+---
+name: "terraform_patterns"
+description: "Terraform module review: documentation, typing and version-pinning analysis plus an AWS-focused misconfiguration scan that quotes the offending line and the corrected setting. Use when writing or reviewing Terraform modules, checking a pull request that touches .tf files, or adding an IaC security g"
+---
+
 # Terraform Patterns
 
 ## Purpose

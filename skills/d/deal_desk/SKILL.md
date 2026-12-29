@@ -1,3 +1,8 @@
+---
+name: "deal_desk"
+description: "Deal desk: reviews, approves, and structures non-standard sales deals. Use when you need the required approvers for a specific deal, a deal-review packet built from a deal YAML, a velocity audit of a CRM export (time-to-decision, SLA breaches, bottleneck approvers), or when standing up a deal desk a"
+---
+
 # Deal Desk
 
 ## Purpose

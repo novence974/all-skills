@@ -1,3 +1,8 @@
+---
+name: "ccpa_cpra_privacy_expert"
+description: "Checks a self-reported CCPA/CPRA compliance profile and maps a personal information inventory, with a quoted finding and a fix for every gap. Use when assessing California privacy readiness, building a data inventory, reviewing opt-out/GPC and consumer-request handling, or preparing privacy policy d"
+---
+
 # Ccpa Cpra Privacy Expert
 
 ## Purpose

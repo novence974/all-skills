@@ -1,3 +1,8 @@
+---
+name: "setup_pre_commit"
+description: "setup pre commit"
+---
+
 # Pre-Commit Hooks & Lint Guardrails
 
 ## Apply the method

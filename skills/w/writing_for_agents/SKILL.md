@@ -1,3 +1,8 @@
+---
+name: "writing_for_agents"
+description: "writing for agents"
+---
+
 # Writing Instructions for AI Agents
 
 ## Apply the method

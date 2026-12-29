@@ -1,3 +1,8 @@
+---
+name: "data_scientist"
+description: "Experiment design and A/B readouts (sample size, sample-ratio and contamination checks, tests with intervals), feature screening for leakage, model evaluation against a no-skill baseline, and fair experiment comparison. Use when sizing or reading out an A/B test, choosing features, judging a model f"
+---
+
 # Data Scientist
 
 ## Purpose

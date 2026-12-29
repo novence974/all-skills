@@ -1,3 +1,8 @@
+---
+name: "vendor_management"
+description: "Vendor lifecycle: weighted selection scorecards, risk tiering, renewal and notice-deadline tracking, spend concentration, and SLA credits, run on your own JSON. Use when selecting a vendor, finding notice deadlines before a renewal, reviewing a vendor portfolio, or claiming SLA credits."
+---
+
 # Vendor Management
 
 ## Purpose

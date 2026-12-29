@@ -1,3 +1,8 @@
+---
+name: "statute_analysis"
+description: "Reads statute and regulation text: extracts obligations, prohibitions, exceptions, definitions and cross-references, flags and/or ambiguity, untargeted \"notwithstanding\" clauses and undefined standards, and classifies requirements by type, team and priority. Use when reading a statute, extracting co"
+---
+
 # Statute Analysis
 
 ## Purpose

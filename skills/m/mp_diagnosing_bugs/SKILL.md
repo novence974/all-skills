@@ -1,3 +1,8 @@
+---
+name: "mp_diagnosing_bugs"
+description: "mp diagnosing bugs"
+---
+
 # Diagnosing Engineering Bugs
 
 ## Apply the method

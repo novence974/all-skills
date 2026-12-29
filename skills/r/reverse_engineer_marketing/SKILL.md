@@ -1,3 +1,8 @@
+---
+name: "reverse_engineer_marketing"
+description: "Build a dated evidence log of a competitor's marketing moves and separate cause from coincidence."
+---
+
 # Reverse-Engineer Competitor Marketing
 
 ## Purpose

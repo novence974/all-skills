@@ -1,3 +1,8 @@
+---
+name: "eval_harness"
+description: "eval harness"
+---
+
 # AI Evaluation & Benchmarking Harness
 
 ## Apply the method

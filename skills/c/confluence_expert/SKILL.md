@@ -1,3 +1,8 @@
+---
+name: "confluence_expert"
+description: "Designs and audits Confluence spaces: page trees, labels, permissions, page ownership and stale content. Use when setting up or restructuring a space, a wiki has gone stale or duplicated, or labels are a mess. Runs three audit scripts on a JSON page export."
+---
+
 # Confluence Expert
 
 ## Purpose

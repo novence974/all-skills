@@ -1,3 +1,8 @@
+---
+name: "validate-bug"
+description: "Decide whether a reported bug is real, in scope and worth fixing."
+---
+
 # Validate a Bug Report
 
 ## Purpose

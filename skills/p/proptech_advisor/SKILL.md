@@ -1,3 +1,8 @@
+---
+name: "proptech_advisor"
+description: "Strategic advisory for proptech founders on real-estate segments, MLS/brokerage models, licensing, and business models. Classifies a product description into segments with regulatory notes. Use when scoping a proptech idea, choosing a segment, or when the user mentions proptech, MLS, brokerage, iBuy"
+---
+
 # Proptech Advisor
 
 ## Purpose

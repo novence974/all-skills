@@ -1,3 +1,8 @@
+---
+name: "idea_refine"
+description: "idea refine"
+---
+
 # Product Idea Refinement
 
 ## Apply the method

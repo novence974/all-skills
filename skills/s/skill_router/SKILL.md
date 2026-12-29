@@ -1,3 +1,8 @@
+---
+name: "skill_router"
+description: "Matches a free-text intent against the skills catalog and recommends the best-fit skill(s). Use when the user has a vague or cross-domain request and asks \"which skill should I use\", \"is there a skill for this\", \"find the right skill\", or \"route this to the best skill\" — it matches an intent against"
+---
+
 # Skill Router
 
 ## Purpose

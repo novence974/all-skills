@@ -1,3 +1,8 @@
+---
+name: "mcp_builder"
+description: "mcp builder"
+---
+
 # Model Context Protocol (MCP) Builder
 
 ## Apply the method

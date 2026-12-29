@@ -1,3 +1,8 @@
+---
+name: "stitch_enhance_prompt"
+description: "Improve UI generation prompts with precise design specs and UI/UX vocabulary."
+---
+
 # Stitch Prompt Enhancement
 
 Improve UI generation prompts with precise design specs and UI/UX vocabulary.

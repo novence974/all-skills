@@ -1,3 +1,8 @@
+---
+name: "data_quality_auditor"
+description: "Audit data quality across pipelines, warehouses, and stores. Use when designing a DQ program, defining DQ dimensions, building rule-based checks, detecting schema drift, monitoring freshness SLAs, or responding to a DQ incident."
+---
+
 # Data Quality Auditor
 
 ## Purpose

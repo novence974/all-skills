@@ -1,3 +1,8 @@
+---
+name: "local_llm_router"
+description: "Decide which local model answers which query when no cloud model is available, and pack context to fit small windows."
+---
+
 # Local LLM Router (Offline/Air-Gapped)
 
 ## Purpose

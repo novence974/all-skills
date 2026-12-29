@@ -1,3 +1,8 @@
+---
+name: "pm_interview_prep"
+description: "Plans PM interview prep across product sense, execution, strategy, behavioral and technical rounds, calibrated to level. Use when a PM loop is scheduled, you are running mock interviews, or you are moving up a level."
+---
+
 # Pm Interview Prep
 
 ## Purpose

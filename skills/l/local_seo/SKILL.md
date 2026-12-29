@@ -1,3 +1,8 @@
+---
+name: "local_seo"
+description: "Audits a local business from your exports: NAP consistency across listings, hours conflicts, primary category, stuffed names, review reply rate and trend. Use when checking a Google Business Profile or citations."
+---
+
 # Local Seo
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "prove-patch"
+description: "Produce reviewable proof that a patch fixes the bug without regressions."
+---
+
 # Prove a Patch
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "gdpr_audit_prep"
+description: "Scores GDPR audit readiness from a controls YAML and checks a ROPA against Article 30, quoting each gap with a concrete fix, plus 4/8/12-week sprint plans and a DPO playbook. Use when a supervisory authority inquiry, customer DPA audit or internal GDPR audit is 4-12 weeks away, when readiness gaps s"
+---
+
 # Gdpr Audit Prep
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "honest_agent_feedback_rules"
+description: "Write instruction-file rules that make coding agents report honestly: evidence, uncertainty, and no invented results."
+---
+
 # Honest Agent Feedback Rules
 
 ## Purpose

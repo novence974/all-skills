@@ -1,3 +1,8 @@
+---
+name: "team_communications"
+description: "Audit a team's recurring meetings (cost, KEEP/TRIM/ASYNC/KILL verdicts), route pending messages to sync, async or a written decision, and check a status update for progress, risk, decision and ask. Use when the calendar is full, updates go unread, blockers surface late, or a team goes distributed."
+---
+
 # Team Communications
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "django_security"
+description: "django security"
+---
+
 # Django Security Hardening
 
 ## Apply the method

@@ -1,3 +1,8 @@
+---
+name: "content_strategy"
+description: "Plan content strategy: content pillars, audience research, topic clustering, funnel mapping, and content audits; includes a calendar planner, headline checker and brief generator. Use when deciding what content to create, building a dated content calendar from a topic list, checking headlines, writi"
+---
+
 # Content Strategy
 
 ## Purpose

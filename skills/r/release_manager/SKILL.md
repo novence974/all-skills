@@ -1,3 +1,8 @@
+---
+name: "release_manager"
+description: "Turns conventional-commit logs into a changelog and SemVer bump, and scores a release plan for readiness, rollback and comms. Use when you have commit text or a plan JSON to turn into release notes, a version or a go/no-go."
+---
+
 # Release Manager
 
 ## Purpose

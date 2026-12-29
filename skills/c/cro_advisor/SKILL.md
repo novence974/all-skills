@@ -1,3 +1,8 @@
+---
+name: "cro_advisor"
+description: "Revenue leadership for B2B SaaS: forecasting, sales model design, pricing, and net revenue retention, plus three scripts that check an ARR waterfall, a pipeline export and sales-efficiency numbers. Use when you have revenue, pipeline or sales data to diagnose (NRR, coverage, Magic Number, CAC paybac"
+---
+
 # Cro Advisor
 
 ## Purpose

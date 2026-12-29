@@ -1,3 +1,8 @@
+---
+name: "marketing_strategy_pmm"
+description: "Product marketing toolkit for positioning, GTM planning, battlecards and win/loss analysis. Use when you need to size a go-to-market plan from ACV and funnel rates, build or audit a competitor battlecard, find where deals are lost from a CRM export, or work through April Dunford positioning, ICP, la"
+---
+
 # Marketing Strategy Pmm
 
 ## Purpose

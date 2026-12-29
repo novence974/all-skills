@@ -1,3 +1,8 @@
+---
+name: "plugin-eval-compare"
+description: "Compare two skills head-to-head"
+---
+
 # Plugin Eval Compare
 
 ## Purpose

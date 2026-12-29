@@ -1,3 +1,8 @@
+---
+name: "md_document"
+description: "Convert authored markdown into a polished self-contained HTML document with a table of contents, numbered figures and tables, cross-references, footnotes, and print-ready CSS. Use when publishing a report, whitepaper, or memo."
+---
+
 # Md Document
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "competitive_intel"
+description: "Systematic competitor tracking that feeds positioning, battlecards, and roadmap decisions, with three offline scripts that read your JSON: landscape tiers and gaps, snapshot-to-snapshot movement alerts, and SWOT ranking. Use when analyzing competitors, building battlecards, tracking market moves, ru"
+---
+
 # Competitive Intel
 
 ## Purpose

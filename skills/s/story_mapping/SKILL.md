@@ -1,3 +1,8 @@
+---
+name: "story_mapping"
+description: "Builds a user story map (journey backbone, ranked tasks, release lines) to agree an MVP and release order. Use when defining an MVP, slicing releases, or turning a flat backlog back into a user journey."
+---
+
 # Story Mapping
 
 ## Purpose

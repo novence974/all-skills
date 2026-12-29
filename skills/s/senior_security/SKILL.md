@@ -1,3 +1,8 @@
+---
+name: "senior_security"
+description: "STRIDE threat modeling from a JSON data-flow model, DREAD risk scoring, hardcoded-secret scanning, and secure architecture guidance. Use when threat-modeling your own system, scanning a repo for committed credentials, reviewing code for vulnerabilities, or designing defense-in-depth."
+---
+
 # Senior Security
 
 ## Purpose

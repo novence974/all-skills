@@ -1,3 +1,8 @@
+---
+name: "browser_testing_devtools"
+description: "browser testing devtools"
+---
+
 # Browser Testing with Chrome DevTools
 
 ## Apply the method

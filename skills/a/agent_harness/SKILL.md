@@ -1,3 +1,8 @@
+---
+name: "agent_harness"
+description: "Test and evaluation harness for AI agents — scenario suites, deterministic replay, regression diffing, cost and latency budgets. Scores recorded transcripts; never calls a model. Use when agent quality is vibe-checked, before shipping a prompt or model change, or when evals drift."
+---
+
 # Agent Harness
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "reflect"
+description: "Scores a prediction log for calibration (Brier score, per-bucket and per-domain gaps with corrected confidences) and turns a commitment log into cadence-specific reflection prompts with chronic-carry decisions. Use when running a weekly or quarterly review, checking whether your confidence can be tr"
+---
+
 # Reflect
 
 ## Purpose

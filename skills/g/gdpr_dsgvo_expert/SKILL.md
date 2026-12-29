@@ -1,3 +1,8 @@
+---
+name: "gdpr_dsgvo_expert"
+description: "GDPR and German DSGVO/BDSG compliance toolkit. Use when scanning a codebase for privacy findings (hardcoded personal data, secrets, logging of PII, tracking without consent), drafting a DPIA (Art. 35) from a processing-activity JSON, or tracking data subject requests (Art. 15-22) against the Art. 12"
+---
+
 # Gdpr Dsgvo Expert
 
 ## Purpose

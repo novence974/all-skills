@@ -1,3 +1,8 @@
+---
+name: "code-maturity-assessor"
+description: "Score a codebase's security maturity across testing, documentation, access control and operational readiness."
+---
+
 # Code Maturity Assessment
 
 ## Purpose

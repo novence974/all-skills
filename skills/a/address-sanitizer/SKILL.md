@@ -1,3 +1,8 @@
+---
+name: "address-sanitizer"
+description: "Use AddressSanitizer to find memory errors in native code you build."
+---
+
 # AddressSanitizer
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "senior_pm"
+description: "Scores portfolio health, risk exposure and resource capacity from a project JSON and frames board-ready status reports. Use when running a portfolio review, writing an executive RAG report, or rebalancing people across projects."
+---
+
 # Senior Pm
 
 ## Purpose

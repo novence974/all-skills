@@ -1,3 +1,8 @@
+---
+name: "incremental_implementation"
+description: "incremental implementation"
+---
+
 # Incremental Code Implementation
 
 ## Apply the method

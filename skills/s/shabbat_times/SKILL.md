@@ -1,3 +1,8 @@
+---
+name: "shabbat_times"
+description: "Answer Hebrew-calendar questions and power calendar features with Hebcal data, correctly localised."
+---
+
 # Shabbat and Hebrew Calendar Times
 
 ## Purpose

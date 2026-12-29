@@ -1,3 +1,8 @@
+---
+name: "edtech_advisor"
+description: "Strategic advisory for edtech founders on FERPA/COPPA compliance, K-12 vs higher-ed vs L&D dynamics, district sales, and pricing. Includes a scanner that checks a product description for FERPA/COPPA/GDPR-K/state-law exposure and missing safeguards. Use when scoping an edtech product, preparing a dis"
+---
+
 # Edtech Advisor
 
 ## Purpose

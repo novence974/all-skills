@@ -1,3 +1,8 @@
+---
+name: "outcome_roadmap"
+description: "Turn a feature-list roadmap into outcome statements placed in Now/Next/Later, and check each has a measure (metric with baseline and target). Use when converting a feature-list roadmap, reviewing a roadmap before it goes to leadership, or quarterly planning."
+---
+
 # Outcome Roadmap
 
 ## Purpose

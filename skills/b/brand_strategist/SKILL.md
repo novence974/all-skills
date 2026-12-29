@@ -1,3 +1,8 @@
+---
+name: "brand_strategist"
+description: "Brand strategy covering positioning, identity, brand architecture, messaging frameworks, and governance, with three offline checkers that read your own data: a positioning-map check, a brand-architecture naming check and a brand-tracking survey check. Use when developing brand positioning, creating "
+---
+
 # Brand Strategist
 
 ## Purpose

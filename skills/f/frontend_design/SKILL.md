@@ -1,3 +1,8 @@
+---
+name: "frontend_design"
+description: "frontend design"
+---
+
 # Frontend UI/UX Design System
 
 ## Apply the method

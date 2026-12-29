@@ -1,3 +1,8 @@
+---
+name: "decision_logger"
+description: "Two-layer memory for executive decisions, separating raw deliberation from approved decisions to prevent hallucinated consensus. Use when logging decisions, reviewing past decisions, or checking overdue action items. Use when you have a decisions JSON log to audit for overdue actions, stale or confl"
+---
+
 # Decision Logger
 
 ## Purpose

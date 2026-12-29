@@ -1,3 +1,8 @@
+---
+name: "weekly_review"
+description: "Turn a week's wins, learnings, blockers and OKR progress, gathered by hand from your calendar, tasks and journal, into a structured review with next-week priorities. Use for a Friday/Sunday weekly review, GTD review, or OKR check-in."
+---
+
 # Weekly Review
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "yara-rule-authoring"
+description: "Author YARA detection rules with linting, atom analysis and best practices for defensive detection."
+---
+
 # YARA Rule Authoring
 
 ## Purpose

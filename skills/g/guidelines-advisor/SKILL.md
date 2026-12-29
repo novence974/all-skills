@@ -1,3 +1,8 @@
+---
+name: "guidelines-advisor"
+description: "Apply chain-specific secure-development guidelines while writing or reviewing smart contracts."
+---
+
 # Secure Contract Guidelines Advisor
 
 ## Purpose

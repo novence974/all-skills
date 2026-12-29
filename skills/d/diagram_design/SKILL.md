@@ -1,3 +1,8 @@
+---
+name: "diagram_design"
+description: "diagram design"
+---
+
 # Editorial Architecture & Engineering Diagrams
 
 ## Apply the method

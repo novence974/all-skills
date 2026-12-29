@@ -1,3 +1,8 @@
+---
+name: "changelog_generator"
+description: "Generate changelogs and release notes from Conventional Commits with semver bump detection, Keep a Changelog formatting, and monorepo scopes. Use when preparing a release, turning git history into release notes, checking that commits are Conventional Commits, or finding undeclared breaking changes b"
+---
+
 # Changelog Generator
 
 ## Purpose

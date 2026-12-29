@@ -1,3 +1,8 @@
+---
+name: "coverage-analysis"
+description: "Analyze code coverage from fuzzing/tests to find unreached, risky code."
+---
+
 # Fuzzing Coverage Analysis
 
 ## Purpose

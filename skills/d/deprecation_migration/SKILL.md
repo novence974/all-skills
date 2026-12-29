@@ -1,3 +1,8 @@
+---
+name: "deprecation_migration"
+description: "deprecation migration"
+---
+
 # Deprecation & Version Migration
 
 ## Apply the method

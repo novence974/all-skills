@@ -1,3 +1,8 @@
+---
+name: "replay-regression"
+description: "Replay a recorded failing scenario against other revisions to confirm scope."
+---
+
 # Replay a Regression
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "programmatic_seo"
+description: "Programmatic page generation at scale using template-based SEO and data"
+---
+
 # Programmatic Seo
 
 ## Purpose

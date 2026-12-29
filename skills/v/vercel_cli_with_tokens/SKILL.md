@@ -1,3 +1,8 @@
+---
+name: "vercel_cli_with_tokens"
+description: "vercel cli with tokens"
+---
+
 # Vercel CLI & CI/CD Automation
 
 ## Apply the method

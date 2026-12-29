@@ -1,3 +1,8 @@
+---
+name: "cloudflare_web_perf"
+description: "Audit Core Web Vitals and render-blocking resources for web performance."
+---
+
 # Cloudflare Web Performance Audit
 
 Audit Core Web Vitals and render-blocking resources for web performance.

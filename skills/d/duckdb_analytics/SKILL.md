@@ -1,3 +1,8 @@
+---
+name: "duckdb_analytics"
+description: "Attach DuckDB databases and run SQL analytics over local files and tables."
+---
+
 # DuckDB Analytics
 
 Attach DuckDB databases and run SQL analytics over local files and tables.

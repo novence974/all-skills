@@ -1,3 +1,8 @@
+---
+name: "quality_manager_qmr"
+description: "Senior Quality Manager Responsible Person (QMR) for HealthTech and MedTech: management review readiness check, quality objectives and KPIs, quality culture, and inspection prep per ISO 13485 Clause 5.6. Use when preparing a management review, when you hold a review data file (inputs, actions, metric"
+---
+
 # Quality Manager Qmr
 
 ## Purpose

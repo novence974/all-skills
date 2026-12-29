@@ -1,3 +1,8 @@
+---
+name: "motion_design_skills"
+description: "Plan motion design across After Effects, logo animation, Remotion and beat-sync editing."
+---
+
 # Motion Design Skills
 
 Plan motion design across After Effects, logo animation, Remotion and beat-sync editing.

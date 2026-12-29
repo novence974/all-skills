@@ -1,3 +1,8 @@
+---
+name: "shot-sheet-qc"
+description: "Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished render against the sheet with a contact-sheet check before delivery."
+---
+
 # Shot Sheet Qc
 
 ## Purpose

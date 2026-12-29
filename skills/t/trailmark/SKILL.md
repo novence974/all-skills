@@ -1,3 +1,8 @@
+---
+name: "trailmark"
+description: "Code graph analysis for audits: structure, taint modeling, context slicing, diagrams."
+---
+
 # Trailmark Code Graph
 
 ## Purpose

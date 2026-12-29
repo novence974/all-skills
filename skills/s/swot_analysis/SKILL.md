@@ -1,3 +1,8 @@
+---
+name: "swot_analysis"
+description: "Builds and audits an evidence-backed SWOT with TOWS actions for one explicit strategic question. Use when assessing a market entry, pivot, competitive response or restructure, or as input to annual planning."
+---
+
 # Swot Analysis
 
 ## Purpose

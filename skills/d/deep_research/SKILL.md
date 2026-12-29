@@ -1,3 +1,8 @@
+---
+name: "deep_research"
+description: "deep research"
+---
+
 # Deep Literature & Fact Research
 
 ## Apply the method

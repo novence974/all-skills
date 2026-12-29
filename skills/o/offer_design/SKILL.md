@@ -1,3 +1,8 @@
+---
+name: "offer_design"
+description: "Build an offer from the buyer's obstacles: component stack, value drivers, an affordable guarantee and honest urgency, scored before launch. Use when buyers say no, packaging bonuses, choosing a guarantee, or naming an offer."
+---
+
 # Offer Design
 
 ## Purpose

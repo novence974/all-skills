@@ -1,3 +1,8 @@
+---
+name: "popup_cro"
+description: "Popup and modal optimization for conversion: format, trigger, frequency, targeting, consent compliance, A/B significance and ROI. Use when auditing an existing popup inventory (JSON), deciding whether a popup A/B test is ready to ship, estimating popup program ROI, or designing a new popup for lead "
+---
+
 # Popup Cro
 
 ## Purpose

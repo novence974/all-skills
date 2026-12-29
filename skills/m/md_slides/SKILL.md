@@ -1,3 +1,8 @@
+---
+name: "md_slides"
+description: "Converts markdown into a self-contained HTML slide deck, lints slides for density (words, bullets, tables, code, image alt text) and builds a timed runsheet from speaker notes. Use when building a deck from markdown, cutting an overloaded deck, or timing a talk against its slot."
+---
+
 # Md Slides
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "outbound_prospecting"
+description: "Build a qualified prospect list from fit and timing signals instead of blasting a scraped list."
+---
+
 # Outbound Prospecting and Qualification
 
 ## Purpose

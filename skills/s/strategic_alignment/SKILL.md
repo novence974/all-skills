@@ -1,3 +1,8 @@
+---
+name: "strategic_alignment"
+description: "Checks whether company strategy cascades into team OKRs: finds orphan goals, coverage gaps and likely cross-team conflicts, builds a balanced-scorecard strategy map, and scores alignment from five 1-10 self-ratings. Use when teams pull in different directions, OKRs don't connect, departments optimiz"
+---
+
 # Strategic Alignment
 
 ## Purpose

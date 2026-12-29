@@ -1,3 +1,8 @@
+---
+name: "paywall_upgrade_cro"
+description: "Audits in-app paywall and upgrade screens: checks trigger rules (cooldowns, frequency caps, value-first timing), paywall copy (headline, CTA, decline text, dark patterns) and upgrade-funnel drop-off from JSON files. Use when designing or reviewing a paywall, feature gate, usage-limit or trial-expira"
+---
+
 # Paywall Upgrade Cro
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "firecrawl_web_ingestion"
+description: "Turn websites into LLM-ready Markdown or structured data through search, scrape, crawl and extraction workflows."
+---
+
 # Firecrawl Web Ingestion
 
 Turn websites into LLM-ready Markdown or structured data through search, scrape, crawl and extraction workflows.

@@ -1,3 +1,8 @@
+---
+name: "linkedin_story_interviewer"
+description: "Interviews a person to surface what they actually have to say, and keeps the answers in a local story bank file that later LinkedIn drafts draw on. Use when someone has never posted, when drafts keep coming out generic, or when the story bank is thin or stale."
+---
+
 # Linkedin Story Interviewer
 
 ## Purpose

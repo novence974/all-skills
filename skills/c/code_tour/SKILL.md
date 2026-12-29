@@ -1,3 +1,8 @@
+---
+name: "code_tour"
+description: "Build ordered, annotated tours of an unfamiliar codebase and keep the anchors from"
+---
+
 # Code Tour
 
 ## Purpose

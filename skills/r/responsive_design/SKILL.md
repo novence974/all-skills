@@ -1,3 +1,8 @@
+---
+name: "responsive_design"
+description: "responsive design"
+---
+
 # Fluid Responsive Web Design
 
 ## Apply the method

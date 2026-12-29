@@ -1,3 +1,8 @@
+---
+name: "apple_hig_expert"
+description: "Apple Human Interface Guidelines expert across iOS, iPadOS, macOS, watchOS, tvOS, and visionOS. Use when designing or reviewing an Apple-platform app, auditing for HIG compliance, picking native components, or validating accessibility. Use when you have a screen inventory (JSON of true/false flags p"
+---
+
 # Apple Hig Expert
 
 ## Purpose

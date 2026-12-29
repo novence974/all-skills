@@ -1,3 +1,8 @@
+---
+name: "figma_generate_library"
+description: "Build or update a Figma design-system library from an existing codebase."
+---
+
 # Figma Design System Library
 
 Build or update a Figma design-system library from an existing codebase.

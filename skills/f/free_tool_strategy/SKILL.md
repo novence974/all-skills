@@ -1,3 +1,8 @@
+---
+name: "free_tool_strategy"
+description: "Evaluates and plans free marketing tools (calculators, generators, checkers, graders): scores and ranks tool ideas, models ROI and break-even from your own numbers, and generates a dated launch checklist. Use when deciding which free tool to build, whether it will pay back, or how to launch it."
+---
+
 # Free Tool Strategy
 
 ## Purpose

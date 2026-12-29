@@ -1,3 +1,8 @@
+---
+name: "evident_charts_critique"
+description: "Make and critique charts and check rendered images for errors."
+---
+
 # Evident Charts Critique
 
 Make and critique charts and check rendered images for errors.

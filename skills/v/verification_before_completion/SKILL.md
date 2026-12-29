@@ -1,3 +1,8 @@
+---
+name: "verification_before_completion"
+description: "verification before completion"
+---
+
 # Verification Before Completion
 
 ## Apply the method

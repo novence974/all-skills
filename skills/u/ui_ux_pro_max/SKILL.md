@@ -1,3 +1,8 @@
+---
+name: "ui_ux_pro_max"
+description: "Choose and justify a UI/UX direction from the product type, audience, platform,"
+---
+
 # UI/UX Pro Max — Product-Fit Design Intelligence
 
 ## Purpose

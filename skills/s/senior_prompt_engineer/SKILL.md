@@ -1,3 +1,8 @@
+---
+name: "senior_prompt_engineer"
+description: "Prompt engineering and LLM evaluation. Use when optimizing prompts, designing prompt templates, evaluating LLM outputs, building agentic systems, implementing RAG, creating few- shot examples, or designing structured-output workflows."
+---
+
 # Senior Prompt Engineer
 
 ## Purpose

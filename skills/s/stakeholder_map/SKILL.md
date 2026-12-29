@@ -1,3 +1,8 @@
+---
+name: "stakeholder_map"
+description: "Maps stakeholders by power, interest and stance, then plans engagement and blocker conversion so objections surface early. Use for a major initiative, an enterprise deal, a re-org or a contested roadmap change."
+---
+
 # Stakeholder Map
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "status_update_generator"
+description: "Renders a weekly executive status update (highlights, blockers, risks, asks, next) from Jira or Linear data and lints it for watermelon status, activity-led highlights and incomplete risks or asks. Use when preparing a sponsor or steering update, or checking a draft before it is sent."
+---
+
 # Status Update Generator
 
 ## Purpose

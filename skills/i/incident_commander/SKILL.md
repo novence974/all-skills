@@ -1,3 +1,8 @@
+---
+name: "incident_commander"
+description: "Runs production incident response and writes the review: classifies severity from impact data, rebuilds timelines with gap checks, and drafts postmortems and PIRs with findings that name each missing owner, deadline or cause. Use when an incident is declared or just closed, when you need a severity "
+---
+
 # Incident Commander
 
 ## Purpose

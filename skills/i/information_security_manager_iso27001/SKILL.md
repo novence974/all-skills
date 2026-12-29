@@ -1,3 +1,8 @@
+---
+name: "information_security_manager_iso27001"
+description: "ISO 27001:2022 ISMS implementation and cybersecurity governance for HealthTech and MedTech. Use when you need a Clause 6.1.2 risk register scored from your own asset list, a control-status gap check against Annex A, a Statement of Applicability, certification readiness, or an incident-response plan."
+---
+
 # Information Security Manager Iso27001
 
 ## Purpose

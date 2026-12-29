@@ -1,3 +1,8 @@
+---
+name: "crypto-protocol-diagram"
+description: "Diagram cryptographic protocols: parties, messages, keys and trust assumptions."
+---
+
 # Crypto Protocol Diagram
 
 ## Purpose

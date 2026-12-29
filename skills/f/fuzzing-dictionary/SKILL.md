@@ -1,3 +1,8 @@
+---
+name: "fuzzing-dictionary"
+description: "Build format dictionaries that help fuzzers reach deep parser states."
+---
+
 # Fuzzing Dictionaries
 
 ## Purpose

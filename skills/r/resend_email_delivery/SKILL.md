@@ -1,3 +1,8 @@
+---
+name: "resend_email_delivery"
+description: "Send and manage transactional email via Resend with deliverability best practices."
+---
+
 # Resend Email Delivery
 
 Send and manage transactional email via Resend with deliverability best practices.

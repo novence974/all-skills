@@ -1,3 +1,8 @@
+---
+name: "operating-kit-deploy-with-verification"
+description: "Use when deploying to production. Runs tests, builds, deploys, verifies live, and updates the state doc with the confirmed revision. Stops if tests fail; never reports shipped until the live system confirms the new build is serving traffic."
+---
+
 # Operating Kit Deploy With Verification
 
 ## Purpose

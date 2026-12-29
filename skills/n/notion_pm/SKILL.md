@@ -1,3 +1,8 @@
+---
+name: "notion_pm"
+description: "Designs Notion databases, views and page structure for PRDs, OKRs, roadmaps and decisions, and writes REST API calls. Use when asked to \"design a PRD database\", sync Notion with Jira or Linear, or script the Notion API."
+---
+
 # Notion Pm
 
 ## Purpose

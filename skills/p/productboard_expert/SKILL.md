@@ -1,3 +1,8 @@
+---
+name: "productboard_expert"
+description: "Sets up Productboard workspaces, insight triage, driver scoring, releases and roadmaps, and writes v2 REST API calls. Use when administering Productboard, scoring features, or scripting the Productboard API."
+---
+
 # Productboard Expert
 
 ## Purpose

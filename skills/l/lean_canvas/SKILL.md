@@ -1,3 +1,8 @@
+---
+name: "lean_canvas"
+description: "Sketches a one-page startup model as testable hypotheses: problem, early adopters, value proposition, unfair advantage, riskiest assumptions. Use when you are at the idea, pre-product-market-fit or pivot stage, or need a fast model."
+---
+
 # Lean Canvas
 
 ## Purpose

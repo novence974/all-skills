@@ -1,3 +1,8 @@
+---
+name: "business_investment_advisor"
+description: "Screens and ranks investment opportunities, analyzes portfolio concentration and liquidity, and generates or scores due diligence checklists. Use when the user wants to screen investments, analyze a portfolio, run due diligence, assess investment risk or check diversification, and can supply opportu"
+---
+
 # Business Investment Advisor
 
 ## Purpose

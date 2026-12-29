@@ -1,3 +1,8 @@
+---
+name: "focused_fix"
+description: "Constrain a bugfix to the smallest reviewable change: reproduce, patch, add a regression test, check the diff for scope creep. Use when asked for a minimal fix, hotfix or release-blocker; diagnose unknown causes with bug-diagnosis."
+---
+
 # Focused Fix
 
 ## Purpose

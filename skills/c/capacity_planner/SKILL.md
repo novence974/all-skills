@@ -1,3 +1,8 @@
+---
+name: "capacity_planner"
+description: "Turns a team roster JSON into effective delivery hours, finds the cut line where a prioritised roadmap stops fitting, and compares hire/contract/defer scenarios over several quarters. Use when planning a quarter, sizing a hiring ask, or testing whether a roadmap fits; needs roster, estimate or deman"
+---
+
 # Capacity Planner
 
 ## Purpose

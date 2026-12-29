@@ -1,3 +1,8 @@
+---
+name: "fuzzing-obstacles"
+description: "Diagnose why a fuzzer stalls: checksums, magic values, statefulness, slow targets."
+---
+
 # Fuzzing Obstacles
 
 ## Purpose

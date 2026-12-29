@@ -1,3 +1,8 @@
+---
+name: "knowledge_ops"
+description: "Audit and repair an internal knowledge base — staleness, ownership gaps, orphans, duplication, and findability. Use when the wiki is untrusted, docs are out of date, nobody owns pages, or search returns the wrong answer."
+---
+
 # Knowledge Ops
 
 ## Purpose

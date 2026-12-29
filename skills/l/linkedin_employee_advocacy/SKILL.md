@@ -1,3 +1,8 @@
+---
+name: "linkedin_employee_advocacy"
+description: "Designs and runs an employee advocacy programme: who posts what and how often, review rules, and what is never scripted. Checks a roster file for consent and governance gaps and sizes each person's cadence to their hours. Use when getting a team posting, writing an advocacy policy, gating a launch o"
+---
+
 # Linkedin Employee Advocacy
 
 ## Purpose

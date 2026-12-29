@@ -1,3 +1,8 @@
+---
+name: "culture_architect"
+description: "Build, measure, and evolve company culture as operational behavior, not wall posters. Use when building company values, scoring a culture survey, comparing stated values with behavior, tracking eNPS and engagement over quarters, designing rituals, writing a culture code, or handling culture clashes."
+---
+
 # Culture Architect
 
 ## Purpose

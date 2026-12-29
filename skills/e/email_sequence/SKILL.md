@@ -1,3 +1,8 @@
+---
+name: "email_sequence"
+description: "Design, check and diagnose lifecycle email sequences (welcome/onboarding, nurture, re-engagement, trial expiration, post-purchase) for SaaS and B2B: writes the copy and timing, checks a sequence definition before launch (gaps, dangling branches, missing exits, subject lines) and reads per-email metr"
+---
+
 # Email Sequence
 
 ## Purpose

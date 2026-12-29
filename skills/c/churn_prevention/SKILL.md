@@ -1,3 +1,8 @@
+---
+name: "churn_prevention"
+description: "SaaS churn reduction: cancel flow design, dynamic save offers, exit survey analysis, dunning sequences, payment recovery, win-back campaigns and churn impact modeling. Use when monthly churn is rising, when you have exit survey or failed-payment data to analyze, or when sizing the revenue value of a"
+---
+
 # Churn Prevention
 
 ## Purpose

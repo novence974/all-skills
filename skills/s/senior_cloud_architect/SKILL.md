@@ -1,3 +1,8 @@
+---
+name: "senior_cloud_architect"
+description: "Cloud architecture decisions across AWS, GCP and Azure: topology, DR tier by RTO/RPO, commitment mix, IAM and network posture. Use when designing, costing, migrating or auditing cloud infrastructure."
+---
+
 # Senior Cloud Architect
 
 ## Purpose

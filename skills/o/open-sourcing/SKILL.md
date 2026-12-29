@@ -1,3 +1,8 @@
+---
+name: "open-sourcing"
+description: "Prepare a repository for public release: secrets hygiene, licensing, CI and release automation."
+---
+
 # Open-Sourcing a Repository
 
 ## Purpose

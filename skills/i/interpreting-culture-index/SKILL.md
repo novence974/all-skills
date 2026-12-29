@@ -1,3 +1,8 @@
+---
+name: "interpreting-culture-index"
+description: "Interpret Culture Index survey patterns for individuals and teams without overclaiming."
+---
+
 # Culture Index Interpretation
 
 ## Purpose

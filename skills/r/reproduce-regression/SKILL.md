@@ -1,3 +1,8 @@
+---
+name: "reproduce-regression"
+description: "Turn a regression report into a deterministic reproduction."
+---
+
 # Reproduce a Regression
 
 ## Purpose

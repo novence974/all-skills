@@ -18,7 +18,13 @@ The skills are grouped inside `skills/` by their first letter: `skills/<letter>/
 
 ## Using them
 
-Copy the folder of the skill you need, from its letter folder, into your agent's skills directory. Want the whole set? Copy `skills/` as it is. Your agent picks each skill up from its `SKILL.md` and `skill.yaml`.
+Install a single skill directly by its path — the fastest route, since it does not download the whole repository:
+
+```bash
+npx skills add novence974/all-skills/skills/c/clone_ui_verification
+```
+
+Swap in the letter and skill name you need: `skills/<letter>/<name>`. Or copy the skill's folder, from its letter folder, into your agent's skills directory. Want the whole set? Copy `skills/` as it is, but note the repository is large (over 22,000 files), so cloning it in full takes a while. Your agent picks each skill up from its `SKILL.md` and `skill.yaml`.
 
 ## Before you run anything
 

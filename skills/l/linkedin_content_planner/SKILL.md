@@ -1,3 +1,8 @@
+---
+name: "linkedin_content_planner"
+description: "Builds a weekly or monthly LinkedIn publishing plan from content pillars, a posting cadence and a format mix, with a founder-oriented pillar set as an alternative to the general one. Use when planning a week, a month or a launch period of posts rather than drafting a single post."
+---
+
 # Linkedin Content Planner
 
 ## Purpose

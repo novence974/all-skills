@@ -1,3 +1,8 @@
+---
+name: "theme_factory"
+description: "theme factory"
+---
+
 # Design System Theme Factory
 
 ## Apply the method

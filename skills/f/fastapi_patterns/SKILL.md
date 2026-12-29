@@ -1,3 +1,8 @@
+---
+name: "fastapi_patterns"
+description: "fastapi patterns"
+---
+
 # FastAPI Production Patterns
 
 ## Apply the method

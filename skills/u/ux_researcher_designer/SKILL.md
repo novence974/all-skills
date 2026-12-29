@@ -1,3 +1,8 @@
+---
+name: "ux_researcher_designer"
+description: "UX research toolkit: builds personas only from the interview and survey rows you supply (every attribute cites its rows, gaps are marked \"no evidence\"), plus journey mapping, usability-test planning and research synthesis methods. Use when turning research data into personas, checking whether a pers"
+---
+
 # Ux Researcher Designer
 
 ## Purpose

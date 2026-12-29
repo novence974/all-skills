@@ -1,3 +1,8 @@
+---
+name: "stitch_shadcn_ui"
+description: "Build accessible UI components with shadcn/ui and Tailwind conventions."
+---
+
 # shadcn/ui Component Building
 
 Build accessible UI components with shadcn/ui and Tailwind conventions.

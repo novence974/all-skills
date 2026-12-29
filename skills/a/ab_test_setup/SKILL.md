@@ -1,3 +1,8 @@
+---
+name: "ab_test_setup"
+description: "Calculates A/B test sample size and duration, writes a reviewable test plan, and analyzes conversion results (z-test, confidence interval, sample ratio check, ship/revert/inconclusive verdict). Use when setting up an A/B test, sizing an experiment, checking whether a test ran long enough, or decidin"
+---
+
 # Ab Test Setup
 
 ## Purpose

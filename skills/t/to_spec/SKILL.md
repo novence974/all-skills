@@ -1,3 +1,8 @@
+---
+name: "to_spec"
+description: "to spec"
+---
+
 # PRD to Technical Specification
 
 ## Apply the method

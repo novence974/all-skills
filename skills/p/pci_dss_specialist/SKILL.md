@@ -1,3 +1,8 @@
+---
+name: "pci_dss_specialist"
+description: "PCI DSS v4.0 control gap check and SAQ/CDE scoping from your own JSON answers. Use when you need to find which PCI DSS controls are open, pick the SAQ type and merchant level, classify systems into the CDE, or plan scope reduction (tokenization, P2PE, iFrame, segmentation) before an assessment."
+---
+
 # Pci Dss Specialist
 
 ## Purpose

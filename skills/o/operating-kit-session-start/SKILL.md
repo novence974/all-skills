@@ -1,3 +1,8 @@
+---
+name: "operating-kit-session-start"
+description: "Use at the start of every work session. Reads the canonical state doc, verifies live state, reconciles drift from external deploys or dirty shutdowns, and prints a concise briefing. Pairs with session-end."
+---
+
 # Operating Kit Session Start
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "dossier"
+description: "Builds structured intelligence dossiers on companies, people, markets or domains and checks the research behind them: source triangulation, fact vs inference labelling, cited repo research notes. Use when preparing a deal-prep dossier, executive briefing or due-diligence overview, or when auditing c"
+---
+
 # Dossier
 
 ## Purpose

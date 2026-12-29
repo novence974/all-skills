@@ -1,3 +1,8 @@
+---
+name: "commercial_policy"
+description: "Writes and audits commercial policy: the rules for what discounts, payment terms, liability caps and special terms sales can offer without approval. Use when drafting a policy charter from an org spec, auditing a deals CSV against a policy YAML, or finding which terms deviate most from standard."
+---
+
 # Commercial Policy
 
 ## Purpose

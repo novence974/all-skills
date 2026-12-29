@@ -1,3 +1,8 @@
+---
+name: "talent_acquisition"
+description: "Audits job descriptions for exclusionary wording, jargon and inflated requirements, computes hiring-funnel conversion from an ATS CSV export, and generates weighted interview scorecards. Use when writing or reviewing a job description, preparing interviewers for a role and level, diagnosing where a "
+---
+
 # Talent Acquisition
 
 ## Purpose

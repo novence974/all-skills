@@ -1,3 +1,8 @@
+---
+name: "seo_specialist"
+description: "Checks an article's on-page SEO, a page's title/meta/URL snippet and a keyword list's intent and priority, and guides technical audits and link building. Use when you have an article, SERP snippet or keyword export to review, or when auditing technical SEO and organic performance."
+---
+
 # Seo Specialist
 
 ## Purpose

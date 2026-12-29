@@ -1,3 +1,8 @@
+---
+name: "cloud_security"
+description: "Audits exported AWS, Azure and GCP inventories and IAM exports for public exposure, open ports, missing encryption and logging, wildcard grants and privilege-escalation paths, and exits non-zero on findings. Use when auditing a cloud account, before a production launch, or after a scan."
+---
+
 # Cloud Security
 
 ## Purpose

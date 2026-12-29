@@ -1,3 +1,8 @@
+---
+name: "ship-mate-scan"
+description: "Scans the codebase to generate project-doc.md and AGENTS.md. Use when bootstrapping a new agent-driven repo, refreshing project documentation after architectural changes, or running a delta scan to detect drift. Runs a full scan on first use and a smart delta scan on subsequent runs. Uses understand"
+---
+
 # Ship Mate Scan
 
 ## Purpose

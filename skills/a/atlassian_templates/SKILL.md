@@ -1,3 +1,8 @@
+---
+name: "atlassian_templates"
+description: "Builds, validates and retires reusable Jira issue and Confluence page templates. Use when creating a team or org-wide template, a template is ignored or half-filled, or a template library has sprawled. Space layout is confluence-expert."
+---
+
 # Atlassian Templates
 
 ## Purpose

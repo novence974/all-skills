@@ -1,3 +1,8 @@
+---
+name: "vision-sft"
+description: "Fine-tune vision-language models (VLMs) with supervised learning on image+text data. Use when adapting a VLM to a visual domain or task, configuring frozen-vision-tower LoRA, or debugging a VLM fine-tune that trains without learning."
+---
+
 # Vision Sft
 
 ## Purpose

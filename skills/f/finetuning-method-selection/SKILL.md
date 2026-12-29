@@ -1,3 +1,8 @@
+---
+name: "finetuning-method-selection"
+description: "Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, continued pretraining) and base model. Use when starting any fine-tuning effort, when unsure whether RAG or prompting would suffice, or when choosing between preference-optimization and reinforcement met"
+---
+
 # Finetuning Method Selection
 
 ## Purpose

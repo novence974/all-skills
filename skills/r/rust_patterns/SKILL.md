@@ -1,3 +1,8 @@
+---
+name: "rust_patterns"
+description: "rust patterns"
+---
+
 # Rust Idiomatic Systems Patterns
 
 ## Apply the method

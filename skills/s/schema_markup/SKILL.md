@@ -1,3 +1,8 @@
+---
+name: "schema_markup"
+description: "Generate, validate and audit JSON-LD structured data, with rich-result eligibility, entity/Knowledge Graph markup and CMS deployment notes. Use when adding schema to a page, fixing Search Console structured-data errors, or checking which pages of a site lack markup."
+---
+
 # Schema Markup
 
 ## Purpose

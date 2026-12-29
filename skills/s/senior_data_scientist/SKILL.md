@@ -1,3 +1,8 @@
+---
+name: "senior_data_scientist"
+description: "Experiment sizing, feature profiling with leakage checks, and model evaluation from saved predictions, plus causal-inference workflows. Use when sizing an A/B test, checking a CSV for leaky or redundant features before modeling, or deciding if a model is ready to release."
+---
+
 # Senior Data Scientist
 
 ## Purpose

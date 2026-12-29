@@ -1,3 +1,8 @@
+---
+name: "launch_strategy"
+description: "Plan and execute product launches and feature announcements: phased plans (Tier 1-4), channel strategy, Product Hunt playbook, post-launch momentum. Includes scripts that date a launch timeline, gate go/no-go on your filled-in checklist, and compare launch metrics with your own targets. Use when lau"
+---
+
 # Launch Strategy
 
 ## Purpose

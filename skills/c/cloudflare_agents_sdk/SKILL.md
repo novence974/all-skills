@@ -1,3 +1,8 @@
+---
+name: "cloudflare_agents_sdk"
+description: "Build stateful AI agents on Cloudflare with scheduling, RPC and MCP servers."
+---
+
 # Cloudflare Agents SDK
 
 Build stateful AI agents on Cloudflare with scheduling, RPC and MCP servers.

@@ -1,3 +1,8 @@
+---
+name: "marketing_ops"
+description: "Marketing operations hub: routes marketing questions to the right skill, sequences multi-skill campaigns, and runs three checks on your own data - MarTech stack audit, campaign budget split, lead-scoring validation. Use when auditing a tool inventory, allocating a budget across campaigns, testing wh"
+---
+
 # Marketing Ops
 
 ## Purpose

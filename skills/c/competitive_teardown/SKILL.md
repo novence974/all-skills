@@ -1,3 +1,8 @@
+---
+name: "competitive_teardown"
+description: "Systematic competitor analysis: 12-dimension evidence-backed scoring, feature comparison matrices, sales battle cards, SWOT, pricing deconstruction and UX audits. Use when you must compare your product against named competitors, check that a competitor scorecard is evidenced, or produce a battle car"
+---
+
 # Competitive Teardown
 
 ## Purpose

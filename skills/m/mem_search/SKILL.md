@@ -1,3 +1,8 @@
+---
+name: "mem_search"
+description: "mem search"
+---
+
 # Persistent Cross-Session Agent Memory Search
 
 ## Apply the method

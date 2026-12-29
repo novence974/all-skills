@@ -1,3 +1,8 @@
+---
+name: "copywriting"
+description: "Write and audit conversion copy for homepages, landing, pricing and feature pages: headlines, CTAs, objections, plus a review miner that turns customer reviews into a message map. Use when writing page copy or mining reviews."
+---
+
 # Copywriting
 
 ## Purpose

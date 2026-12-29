@@ -1,3 +1,8 @@
+---
+name: "dispatching_parallel_agents"
+description: "dispatching parallel agents"
+---
+
 # Dispatching Parallel Agents
 
 ## Apply the method

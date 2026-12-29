@@ -1,3 +1,8 @@
+---
+name: "subagent_driven_development"
+description: "subagent driven development"
+---
+
 # Subagent-Driven Development
 
 ## Apply the method

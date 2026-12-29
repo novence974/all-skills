@@ -1,3 +1,8 @@
+---
+name: "marketing_campaign"
+description: "marketing campaign"
+---
+
 # Marketing Campaign Strategy
 
 ## Apply the method

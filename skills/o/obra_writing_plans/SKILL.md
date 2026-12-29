@@ -1,3 +1,8 @@
+---
+name: "obra_writing_plans"
+description: "obra writing plans"
+---
+
 # Step-by-Step Software Planning
 
 ## Apply the method

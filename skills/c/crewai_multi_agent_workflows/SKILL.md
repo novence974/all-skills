@@ -1,3 +1,8 @@
+---
+name: "crewai_multi_agent_workflows"
+description: "Design CrewAI role-based multi-agent workflows such as researcher, writer and editor pipelines."
+---
+
 # CrewAI Multi-Agent Workflows
 
 Design CrewAI role-based multi-agent workflows such as researcher, writer and editor pipelines.

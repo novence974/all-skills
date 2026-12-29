@@ -1,3 +1,8 @@
+---
+name: "customer_success_manager"
+description: "Scores customer health, flags churn warning signals and ranks expansion opportunities from a JSON export of your accounts, quoting each input value with a concrete fix. Use when preparing a QBR or renewal review, triaging a customer portfolio for risk, or finding upsell and cross-sell targets."
+---
+
 # Customer Success Manager
 
 ## Purpose

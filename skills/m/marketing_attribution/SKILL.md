@@ -1,3 +1,8 @@
+---
+name: "marketing_attribution"
+description: "Decide how much credit each channel deserves, with the model's limits stated instead of false precision."
+---
+
 # Marketing Attribution
 
 ## Purpose

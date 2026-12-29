@@ -1,3 +1,8 @@
+---
+name: "pm_1on1s"
+description: "Builds 1:1 agendas and kickoff scripts for a PM's manager, EM, designer, reports and cross-functional partners. Use when starting a new 1:1, a 1:1 has turned into status updates, or you need to give a partner hard feedback."
+---
+
 # Pm 1On1S
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "design_os_verification"
+description: "Apply free design skills and verification gates for interface quality before shipping."
+---
+
 # DESIGN:OS Verification Gates
 
 Apply free design skills and verification gates for interface quality before shipping.

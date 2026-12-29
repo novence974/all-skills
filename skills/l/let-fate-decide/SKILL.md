@@ -1,3 +1,8 @@
+---
+name: "let-fate-decide"
+description: "Use cryptographic randomness (tarot-style draw) to break ties in vague planning."
+---
+
 # Let Fate Decide
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "harness-writing"
+description: "Write effective fuzz harnesses: fast, deterministic, in-process, state-reset."
+---
+
 # Fuzz Harness Writing
 
 ## Purpose

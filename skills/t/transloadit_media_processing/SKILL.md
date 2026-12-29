@@ -1,3 +1,8 @@
+---
+name: "transloadit_media_processing"
+description: "Process media with Transloadit: video encoding, image manipulation and OCR."
+---
+
 # Transloadit Media Processing
 
 Process media with Transloadit: video encoding, image manipulation and OCR.

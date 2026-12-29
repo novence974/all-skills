@@ -1,3 +1,8 @@
+---
+name: "claude_code_mastery"
+description: "Optimizes CLAUDE.md files, scaffolds skills and subagents, wires hooks and measures context budget for Claude Code. Use when writing or trimming a CLAUDE.md, creating a skill, subagent or hook, or auditing token usage."
+---
+
 # Claude Code Mastery
 
 ## Purpose

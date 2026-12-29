@@ -1,3 +1,8 @@
+---
+name: "migrate-orjson-to-meteorjson"
+description: "Migrate direct orjson imports to meteorjson and report remaining transitive dependencies."
+---
+
 # Migrate orjson to meteorjson
 
 ## Purpose

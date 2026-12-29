@@ -1,3 +1,8 @@
+---
+name: "trailmark-variant-neighborhood"
+description: "Explore code neighborhoods around a known bug to find variants."
+---
+
 # Variant Neighborhood Analysis
 
 ## Purpose

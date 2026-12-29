@@ -1,3 +1,8 @@
+---
+name: "wayfinder"
+description: "Validate a decision map (cycles, ownerless or unrecorded decisions, premature builds, frontier) and check that implementation tickets are vertical tracer-bullet slices, each finding with a fix. Use when work is too big for one sprint, the route is unclear, open questions block each other, or estimat"
+---
+
 # Wayfinder
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "wordpress_block_development"
+description: "Develop Gutenberg blocks with block.json, attributes and rendering."
+---
+
 # WordPress Block Development
 
 Develop Gutenberg blocks with block.json, attributes and rendering.

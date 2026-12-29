@@ -1,3 +1,8 @@
+---
+name: "agent_designer"
+description: "Designs multi-agent system architectures with orchestration patterns, tool schemas, and performance evaluation. Use when building AI agent systems, designing agent workflows, creating tool schemas, or evaluating agent performance. Use when you have a requirements JSON, tool descriptions or execution"
+---
+
 # Agent Designer
 
 ## Purpose

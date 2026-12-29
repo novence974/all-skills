@@ -1,3 +1,8 @@
+---
+name: "doc_coauthoring"
+description: "doc coauthoring"
+---
+
 # Collaborative Document Co-Authoring
 
 ## Apply the method

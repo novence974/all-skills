@@ -1,3 +1,8 @@
+---
+name: "youtube_transcript_research"
+description: "Fetch YouTube transcripts and search videos, channels and playlists for research."
+---
+
 # YouTube Transcript Research
 
 Fetch YouTube transcripts and search videos, channels and playlists for research.

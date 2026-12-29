@@ -1,3 +1,8 @@
+---
+name: "composition_patterns"
+description: "composition patterns"
+---
+
 # Component Composition Patterns
 
 ## Apply the method

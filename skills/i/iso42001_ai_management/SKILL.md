@@ -1,3 +1,8 @@
+---
+name: "iso42001_ai_management"
+description: "Check a self-attested ISO/IEC 42001:2023 AI Management System profile and per-system AI impact assessment against clauses 4-10 and Annex A, and list each gap with a concrete fix. Use when preparing for ISO 42001 certification, running an AIMS gap analysis, assessing the fairness, transparency, safet"
+---
+
 # Iso42001 Ai Management
 
 ## Purpose

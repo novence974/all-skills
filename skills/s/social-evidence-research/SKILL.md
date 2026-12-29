@@ -1,3 +1,8 @@
+---
+name: "social-evidence-research"
+description: "Research public discussion on social platforms and keep every report claim tied to the source material that supports it. Use when researching or comparing how a product, event, or topic is discussed across social platforms or supplied social exports, when turning search results into a cited report,"
+---
+
 # Social Evidence Research
 
 ## Purpose

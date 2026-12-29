@@ -1,3 +1,8 @@
+---
+name: "audit-augmentation"
+description: "Augment a manual audit with code-graph queries to find missed paths."
+---
+
 # Audit Augmentation
 
 ## Purpose

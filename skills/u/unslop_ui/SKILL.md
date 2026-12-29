@@ -1,3 +1,8 @@
+---
+name: "unslop_ui"
+description: "Remove AI tells from UI copy, charts and dashboards and report what was cut."
+---
+
 # Unslop UI
 
 Remove AI tells from UI copy, charts and dashboards and report what was cut.

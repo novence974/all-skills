@@ -1,3 +1,8 @@
+---
+name: "cloudflare_durable_objects"
+description: "Build stateful coordination with Durable Objects, RPC, SQLite and WebSockets."
+---
+
 # Cloudflare Durable Objects
 
 Build stateful coordination with Durable Objects, RPC, SQLite and WebSockets.

@@ -1,3 +1,8 @@
+---
+name: "post-patch-validation"
+description: "After a patch, hunt missed variants and regressions with reproducible evidence."
+---
+
 # Post-Patch Validation
 
 ## Purpose

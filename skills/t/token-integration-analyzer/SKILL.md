@@ -1,3 +1,8 @@
+---
+name: "token-integration-analyzer"
+description: "Analyze ERC-20/asset integrations for fee-on-transfer, rebasing, callback and decimal pitfalls."
+---
+
 # Token Integration Analysis
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "md_review"
+description: "Pre-publication quality gate for authored Markdown: heading structure, frontmatter, on-disk link resolution, readability, accessibility, terminology. Reads a Markdown file and reports findings with a fix each; exits 1 on blocking findings. Use when reviewing docs before publishing, wiring a docs CI "
+---
+
 # Md Review
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "stitch_loop"
+description: "Run an iterative design-to-code feedback loop with screenshots and atomic fixes."
+---
+
 # Stitch Design-to-Code Loop
 
 Run an iterative design-to-code feedback loop with screenshots and atomic fixes.

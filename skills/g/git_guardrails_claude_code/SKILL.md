@@ -1,3 +1,8 @@
+---
+name: "git_guardrails_claude_code"
+description: "git guardrails claude code"
+---
+
 # Git Guardrails for Claude Code
 
 ## Apply the method

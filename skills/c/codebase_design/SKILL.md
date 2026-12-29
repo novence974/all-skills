@@ -1,3 +1,8 @@
+---
+name: "codebase_design"
+description: "codebase design"
+---
+
 # Modular Codebase Design Principles
 
 ## Apply the method

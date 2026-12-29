@@ -1,3 +1,8 @@
+---
+name: "app_store_optimization"
+description: "App Store Optimization toolkit for researching keywords, optimizing metadata, and tracking mobile app performance on Apple App Store and Google Play Store."
+---
+
 # App Store Optimization
 
 ## Purpose

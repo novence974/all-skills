@@ -1,3 +1,8 @@
+---
+name: "newsletter"
+description: "Audit a newsletter issue before sending and its performance after: subject, links, unsubscribe, one call to action, then clicks, churn and complaints against your own median. Use when reviewing an issue draft or ESP export."
+---
+
 # Newsletter
 
 ## Purpose

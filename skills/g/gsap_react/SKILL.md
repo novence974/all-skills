@@ -1,3 +1,8 @@
+---
+name: "gsap_react"
+description: "Integrate GSAP in React with useGSAP hooks and SSR-safe patterns."
+---
+
 # GSAP React Integration
 
 Integrate GSAP in React with useGSAP hooks and SSR-safe patterns.

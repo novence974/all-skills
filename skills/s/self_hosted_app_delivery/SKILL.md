@@ -1,3 +1,8 @@
+---
+name: "self_hosted_app_delivery"
+description: "self hosted app delivery"
+---
+
 # Self-Hosted and Deployed App Delivery
 
 ## Keep the approved version as the baseline

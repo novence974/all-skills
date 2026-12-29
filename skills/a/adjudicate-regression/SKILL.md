@@ -1,3 +1,8 @@
+---
+name: "adjudicate-regression"
+description: "Decide whether a behavior change is a true regression or an intended change."
+---
+
 # Adjudicate a Regression
 
 ## Purpose

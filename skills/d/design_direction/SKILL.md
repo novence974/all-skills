@@ -1,3 +1,8 @@
+---
+name: "design_direction"
+description: "Turns a product brief into a design-system spec: style direction, contrast-checked palette, type pairing, tokens, UX rules and chart choices. Use when starting a new product's UI, picking a palette or fonts, or auditing a token file."
+---
+
 # Design Direction
 
 ## Purpose

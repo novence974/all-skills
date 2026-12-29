@@ -1,3 +1,8 @@
+---
+name: "eol_communication"
+description: "Plan and write end-of-life announcements with dated milestones, a working migration path and per-segment messages. Use when sunsetting a product, feature, API version or pricing tier."
+---
+
 # Eol Communication
 
 ## Purpose

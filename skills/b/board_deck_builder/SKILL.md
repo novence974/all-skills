@@ -1,3 +1,8 @@
+---
+name: "board_deck_builder"
+description: "Assembles board and investor update decks by pulling perspectives from all C-suite roles, and checks a deck's structure, metrics and prep timeline with three scripts. Use when preparing board meetings, investor updates, quarterly business reviews or fundraising narratives, or when reviewing a deck, "
+---
+
 # Board Deck Builder
 
 ## Purpose

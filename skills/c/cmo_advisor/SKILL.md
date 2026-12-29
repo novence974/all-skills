@@ -1,3 +1,8 @@
+---
+name: "cmo_advisor"
+description: "Fractional-CMO advisor with three offline tools: per-channel ROI/CAC/MER from your channel data, budget reallocation across channels, and brand-health checks on survey data. Use when you have channel spend and results to audit, need to move budget between channels, want to check brand metrics, or ar"
+---
+
 # Cmo Advisor
 
 ## Purpose

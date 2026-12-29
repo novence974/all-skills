@@ -1,3 +1,8 @@
+---
+name: "contract_review"
+description: "Scans a contract text file for risky clauses (uncapped liability, one-sided indemnity, broad IP assignment, perpetual term, no breach notice) and missing standard clauses, quotes the offending line with a fix, and drafts prioritised redlines with fallbacks. Use when reviewing a vendor, SaaS or servi"
+---
+
 # Contract Review
 
 ## Purpose

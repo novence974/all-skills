@@ -1,3 +1,8 @@
+---
+name: "railway_deployment"
+description: "Deploy and operate an app on Railway with explicit services, variables and rollback."
+---
+
 # Railway Deployment
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "prisma_patterns"
+description: "prisma patterns"
+---
+
 # Prisma ORM Database Patterns
 
 ## Apply the method

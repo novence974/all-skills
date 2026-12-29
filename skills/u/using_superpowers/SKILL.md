@@ -1,3 +1,8 @@
+---
+name: "using_superpowers"
+description: "using superpowers"
+---
+
 # Superpowers Agent Framework
 
 ## Apply the method

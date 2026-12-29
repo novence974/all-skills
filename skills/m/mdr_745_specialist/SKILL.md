@@ -1,3 +1,8 @@
+---
+name: "mdr_745_specialist"
+description: "EU MDR 2017/745 compliance specialist for medical device classification, technical documentation, clinical evidence, and post-market surveillance. Use when classifying a device under Annex VIII, building a GSPR matrix, planning a clinical evaluation, preparing EUDAMED/UDI, or checking a status file "
+---
+
 # Mdr 745 Specialist
 
 ## Purpose

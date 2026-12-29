@@ -1,3 +1,8 @@
+---
+name: "senior_architect"
+description: "Makes and records architecture decisions (pattern, database, monolith vs services) as ADRs, backed by coupling and diagram tools. Use when writing an ADR, choosing an architecture or database, or reviewing system structure."
+---
+
 # Senior Architect
 
 ## Purpose

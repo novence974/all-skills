@@ -1,3 +1,8 @@
+---
+name: "agile_coach"
+description: "Expert agile coaching: framework selection, maturity assessment, retrospective facilitation, transformation roadmaps, plus evidence-checking tools for maturity scores, team-health surveys and sprint velocity. Use when selecting an agile framework, coaching teams, facilitating retrospectives, designi"
+---
+
 # Agile Coach
 
 ## Purpose

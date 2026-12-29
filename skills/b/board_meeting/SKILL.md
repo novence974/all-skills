@@ -1,3 +1,8 @@
+---
+name: "board_meeting"
+description: "Multi-agent board meeting protocol running a structured 6-phase deliberation with isolated C-suite contributions to prevent groupthink. Includes scripts to score decision complexity, validate a meeting's roster, phases and contributions, and audit a decision log. Use when making major strategic or i"
+---
+
 # Board Meeting
 
 ## Purpose

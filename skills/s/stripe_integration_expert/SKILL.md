@@ -1,3 +1,8 @@
+---
+name: "stripe_integration_expert"
+description: "Implement Stripe integrations for SaaS billing: subscriptions, checkout, proration, usage- based billing, idempotent webhooks, customer portal, dunning, and SCA. Use when building billing, auditing a Stripe webhook handler or integration for missing safeguards (signature check, dedup, idempotency ke"
+---
+
 # Stripe Integration Expert
 
 ## Purpose

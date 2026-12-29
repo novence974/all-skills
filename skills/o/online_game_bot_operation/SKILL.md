@@ -1,3 +1,8 @@
+---
+name: "online_game_bot_operation"
+description: "online game bot operation"
+---
+
 # Online Game Bot Operation
 
 ## Diagnose from games played, not from a running label

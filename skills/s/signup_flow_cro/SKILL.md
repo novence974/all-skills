@@ -1,3 +1,8 @@
+---
+name: "signup_flow_cro"
+description: "Audit and improve signup and registration flows: SSO strategy, field reduction, multi-step design, credit-card-required decision, post-submit and mobile patterns. Use when a signup or trial form converts poorly, when deciding which fields to cut, or when deciding whether a trial should ask for a car"
+---
+
 # Signup Flow Cro
 
 ## Purpose

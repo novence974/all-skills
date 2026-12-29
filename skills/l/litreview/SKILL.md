@@ -1,3 +1,8 @@
+---
+name: "litreview"
+description: "Literature review for academic and R&D research: search strategy, source assessment, synthesis, and citation management. Use when conducting a systematic literature review, building a bibliography, or preparing a research-grounded report. Builds per-database Boolean queries, triages sources on quali"
+---
+
 # Litreview
 
 ## Purpose

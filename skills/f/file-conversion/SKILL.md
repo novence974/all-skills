@@ -1,3 +1,8 @@
+---
+name: "file-conversion"
+description: "Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select installed tools, preserve originals, and verify the output."
+---
+
 # File Conversion
 
 ## Purpose

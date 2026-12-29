@@ -1,3 +1,8 @@
+---
+name: "compliance_readiness"
+description: "Cross-framework compliance readiness: scores readiness from a controls YAML you fill in, finds shared evidence across frameworks, and builds a sequenced roadmap from your current scores. Use when preparing for multi-framework certification (SOC 2 + ISO 27001 + NIST CSF), building a shared-evidence s"
+---
+
 # Compliance Readiness
 
 ## Purpose

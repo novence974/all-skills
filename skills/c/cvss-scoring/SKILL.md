@@ -1,3 +1,8 @@
+---
+name: "cvss-scoring"
+description: "Produce CVSS v4.0 vectors with per-metric justification."
+---
+
 # CVSS v4.0 Scoring
 
 ## Purpose

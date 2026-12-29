@@ -1,3 +1,8 @@
+---
+name: "nano_banana_pro"
+description: "Get consistent, usable images from Nano Banana Pro by structuring prompts and references instead of retrying blindly."
+---
+
 # Nano Banana Pro Image Generation
 
 ## Purpose

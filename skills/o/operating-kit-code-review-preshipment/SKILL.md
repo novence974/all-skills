@@ -1,3 +1,8 @@
+---
+name: "operating-kit-code-review-preshipment"
+description: "Comprehensive pre-ship review of all changes since the last deploy or a specified commit. Walks correctness, atomicity and race conditions, error handling, data-store hygiene, security, type safety, tests, integration, performance, and observability. Use after any sprint and always before deploying."
+---
+
 # Operating Kit Code Review Preshipment
 
 ## Purpose

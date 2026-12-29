@@ -1,3 +1,8 @@
+---
+name: "cycle_time_analyzer"
+description: "Compute lead time, cycle time, throughput, WIP, aging WIP and a cumulative flow diagram from an exported issue status history, flag aging in-flight items against the team's own 85th-percentile cycle time, and exit 1 when there are findings. Use when diagnosing slow delivery, setting WIP limits, or p"
+---
+
 # Cycle Time Analyzer
 
 ## Purpose

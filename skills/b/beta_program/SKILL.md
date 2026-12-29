@@ -1,3 +1,8 @@
+---
+name: "beta_program"
+description: "Plan and run a closed beta: cohorts, exit gates agreed before recruiting, weekly cadence and a Greenlight/Extend/Pivot/Kill memo. Use when running a closed beta or design-partner program before general availability."
+---
+
 # Beta Program
 
 ## Purpose

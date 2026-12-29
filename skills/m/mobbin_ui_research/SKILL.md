@@ -1,3 +1,8 @@
+---
+name: "mobbin_ui_research"
+description: "Search real app screens, flows and website sections on Mobbin to ground UI design decisions."
+---
+
 # Mobbin UI Research
 
 Search real app screens, flows and website sections on Mobbin to ground UI design decisions.

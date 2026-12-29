@@ -1,3 +1,8 @@
+---
+name: "canvas_design"
+description: "canvas design"
+---
+
 # HTML5 Canvas Visuals & Generative Art
 
 ## Apply the method

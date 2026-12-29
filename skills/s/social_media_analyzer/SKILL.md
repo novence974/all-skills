@@ -1,3 +1,8 @@
+---
+name: "social_media_analyzer"
+description: "Social media campaign analysis and performance tracking that calculates engagement rates, ROI, and cross-platform benchmarks. Use for analyzing social performance, calculating engagement rate, or measuring campaign ROI."
+---
+
 # Social Media Analyzer
 
 ## Purpose

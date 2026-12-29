@@ -1,3 +1,8 @@
+---
+name: "kubernetes_operator"
+description: "Design, scaffold and audit Kubernetes operators: validates CRD YAML, statically audits Go controllers for reconciliation anti-patterns, and scaffolds a controller-runtime project. Use when you have a CRD or controller source to review, are starting a new operator, or are deciding whether an operator"
+---
+
 # Kubernetes Operator
 
 ## Purpose

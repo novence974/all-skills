@@ -1,3 +1,8 @@
+---
+name: "revenue_operations"
+description: "Checks a sales pipeline export, forecast-vs-actual history and SaaS financials against coverage, aging, concentration, MAPE/bias and GTM-efficiency rules, and returns findings with the number to change. Use when reviewing pipeline health before a forecast call, measuring forecast accuracy, or auditi"
+---
+
 # Revenue Operations
 
 ## Purpose

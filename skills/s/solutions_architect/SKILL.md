@@ -1,3 +1,8 @@
+---
+name: "solutions_architect"
+description: "Solutions architecture for technical pre-sales, with scripts that score an architecture, size infrastructure and assess migration complexity from CSV or JSON. Use when running technical discovery, designing integration architectures, checking a proposal against SOC 2/HIPAA/GDPR controls, sizing a wo"
+---
+
 # Solutions Architect
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "mem0_memory_layer"
+description: "Design multi-level user, session and agent memory with Mem0 for persistent context across sessions."
+---
+
 # Mem0 Memory Layer
 
 Design multi-level user, session and agent memory with Mem0 for persistent context across sessions.

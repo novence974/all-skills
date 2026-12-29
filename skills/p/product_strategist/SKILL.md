@@ -1,3 +1,8 @@
+---
+name: "product_strategist"
+description: "Audits and cascades company OKRs from a JSON file (flags activity-style or unmeasurable key results, orphaned KRs and idle teams, then computes product and team targets), plus PESTEL and TAM-SAM-SOM templates. Use when planning a quarter's OKRs, checking whether key results are measurable and owned,"
+---
+
 # Product Strategist
 
 ## Purpose

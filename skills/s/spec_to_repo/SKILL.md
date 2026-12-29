@@ -1,3 +1,8 @@
+---
+name: "spec_to_repo"
+description: "Translate product specs (PRDs, user stories) into a ship-ready repo plan: ticket decomposition, branch strategy, and PR sequencing, with scripts that check ticket sizes, tracer-bullet blocking links, PR plans and branch names. Use when breaking a PRD or spec into tickets, validating a ticket graph o"
+---
+
 # Spec To Repo
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "scrum_master"
+description: "Scores sprint health, forecasts velocity with a seeded Monte Carlo, checks whether retro action items land, and turns roster data into sprint capacity. Every finding quotes your data and gives a fix. Use when facilitating sprint planning, diagnosing a velocity drop, auditing retro follow-through, or"
+---
+
 # Scrum Master
 
 ## Purpose

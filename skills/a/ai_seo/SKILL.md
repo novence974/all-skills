@@ -1,3 +1,8 @@
+---
+name: "ai_seo"
+description: "Optimize content to rank in AI search engines (AI Overviews, Perplexity, ChatGPT) via generative engine optimization (GEO), citability audits, and schema markup. Use when optimizing for AI search, generative search, or LLM visibility, when auditing a page for AI citability, when checking which passa"
+---
+
 # Ai Seo
 
 ## Purpose

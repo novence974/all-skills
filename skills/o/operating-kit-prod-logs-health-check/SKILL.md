@@ -1,3 +1,8 @@
+---
+name: "operating-kit-prod-logs-health-check"
+description: "Pulls recent production logs filtered for errors, warnings, and anomalies. Use after any deploy, after a load test, or any time you suspect something is going wrong. Treats logs as the only acceptable primary source for incident analysis — never infers from dashboards or script stdout alone."
+---
+
 # Operating Kit Prod Logs Health Check
 
 ## Purpose

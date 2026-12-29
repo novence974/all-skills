@@ -1,3 +1,8 @@
+---
+name: "remotion_programmatic_video"
+description: "Create programmatic videos with React and Remotion compositions."
+---
+
 # Remotion Programmatic Video
 
 Create programmatic videos with React and Remotion compositions.

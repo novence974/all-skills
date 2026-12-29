@@ -1,3 +1,8 @@
+---
+name: "constant-time-testing"
+description: "Test cryptographic code for timing side-channels with statistical methods."
+---
+
 # Constant-Time Testing
 
 ## Purpose

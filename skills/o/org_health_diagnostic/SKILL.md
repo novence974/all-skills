@@ -1,3 +1,8 @@
+---
+name: "org_health_diagnostic"
+description: "Weights 8 dimension scores (1-10, supplied by you) into a stage-adjusted traffic-light dashboard with cascade analysis, plus span-of-control and engagement-metric checks that quote your data. Use when assessing company health, preparing a board review, finding at-risk functions, checking manager spa"
+---
+
 # Org Health Diagnostic
 
 ## Purpose

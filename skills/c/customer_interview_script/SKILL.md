@@ -1,3 +1,8 @@
+---
+name: "customer_interview_script"
+description: "Writes and times a customer interview script that collects past-behavior stories, not opinions. Use when preparing a discovery, solution-validation, journey, churn or win-loss interview, or when interviews keep producing compliments."
+---
+
 # Customer Interview Script
 
 ## Purpose

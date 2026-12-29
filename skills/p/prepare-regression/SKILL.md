@@ -1,3 +1,8 @@
+---
+name: "prepare-regression"
+description: "Set up evidence and test harness before hunting a regression."
+---
+
 # Prepare Regression Hunt
 
 ## Purpose

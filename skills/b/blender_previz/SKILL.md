@@ -1,3 +1,8 @@
+---
+name: "blender_previz"
+description: "Turn a topic into a rough 3D block-out whose frames lock composition and camera moves before any AI video is generated."
+---
+
 # Blender Previz to AI Video
 
 ## Purpose

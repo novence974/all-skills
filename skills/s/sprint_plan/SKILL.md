@@ -1,3 +1,8 @@
+---
+name: "sprint_plan"
+description: "Build and audit the plan for one iteration: goal, real capacity, commit vs stretch, dependencies, risks and definition of done. Use when planning the next sprint, or when auditing a JSON sprint plan (capacity, commits, dependencies, DoD) for a team that keeps missing its sprints."
+---
+
 # Sprint Plan
 
 ## Purpose

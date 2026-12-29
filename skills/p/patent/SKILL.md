@@ -1,3 +1,8 @@
+---
+name: "patent"
+description: "Patent research aid: builds prior-art search plans with gap checks, maps a supplied patent list by owner, class and year, and checks an invention against patentability criteria with quoted findings and fixes. Use when planning a prior-art search, mapping an IP landscape, evaluating patentability, or"
+---
+
 # Patent
 
 ## Purpose

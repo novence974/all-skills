@@ -1,3 +1,8 @@
+---
+name: "backblaze_b2_storage"
+description: "Manage Backblaze B2 storage: list, audit, cleanup, security and lifecycle."
+---
+
 # Backblaze B2 Storage
 
 Manage Backblaze B2 storage: list, audit, cleanup, security and lifecycle.

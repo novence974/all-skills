@@ -1,3 +1,8 @@
+---
+name: "identify_assumptions"
+description: "Scores a JSON list of product assumptions by impact against confidence, flags unevidenced \"high confidence\" claims and picks the few to test first. Use when an idea feels right but is unproven, the team disagrees on risk, or before designing experiments."
+---
+
 # Identify Assumptions
 
 ## Purpose

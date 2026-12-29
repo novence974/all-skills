@@ -1,3 +1,8 @@
+---
+name: "aeo"
+description: "Answer Engine Optimization (AEO): checks a page for the structures LLM answers quote (definition first, tables, numbered steps, sourced numbers, question headings, visible date), generates FAQ/HowTo JSON-LD from the page's own Q&A, and tallies brand mentions and cited URLs in saved LLM answers. Use "
+---
+
 # Aeo
 
 ## Purpose

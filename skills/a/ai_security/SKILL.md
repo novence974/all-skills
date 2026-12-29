@@ -1,3 +1,8 @@
+---
+name: "ai_security"
+description: "Static scan of AI/ML code for prompt injection, unsafe model loading, data poisoning, model extraction and insecure serving, plus an agent and tool-use threat checklist. Use when reviewing an LLM app, model API or ML pipeline for security, or gating a release on critical findings."
+---
+
 # Ai Security
 
 ## Purpose

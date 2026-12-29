@@ -1,3 +1,8 @@
+---
+name: "visual-edit-precision"
+description: "When visual context accompanies a change request (element selections, annotations, screenshots), make targeted, minimal edits. Precision over ambition: change exactly what was indicated, preserve everything else. When visual context is provided:"
+---
+
 # Visual Edit Precision
 
 ## Purpose

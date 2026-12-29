@@ -1,3 +1,8 @@
+---
+name: "handoff"
+description: "Package in-progress work into a self-contained context doc or a background agent's prompt, and check the doc is ready (sections present, no placeholders or secrets). Use when handing work off, switching off a task, or delegating to a fresh or background agent."
+---
+
 # Handoff
 
 ## Purpose

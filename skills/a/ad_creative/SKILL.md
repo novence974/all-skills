@@ -1,3 +1,8 @@
+---
+name: "ad_creative"
+description: "Design ad creative across Google, Meta, LinkedIn, Twitter/X, and TikTok with platform format specs, headline formulas, and A/B testing. Use when writing ad copy, generating headline variations, creating ad sets, or validating creative."
+---
+
 # Ad Creative
 
 ## Purpose

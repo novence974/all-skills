@@ -1,3 +1,8 @@
+---
+name: "react_best_practices"
+description: "react best practices"
+---
+
 # React Modern Best Practices
 
 ## Apply the method

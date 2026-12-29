@@ -1,3 +1,8 @@
+---
+name: "analytics_engineer"
+description: "Analytics engineering across data modeling, dbt, transformation, and semantic layers, with tools that check a dbt manifest/catalog (model quality, downstream impact, schema drift, model docs). Use when building dbt models, designing star schemas, writing staging or mart SQL, configuring data tests, "
+---
+
 # Analytics Engineer
 
 ## Purpose

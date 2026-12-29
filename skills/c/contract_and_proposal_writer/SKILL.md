@@ -1,3 +1,8 @@
+---
+name: "contract_and_proposal_writer"
+description: "Draft contracts, proposals, SOWs, NDAs and MSAs with jurisdiction-aware clauses (US, EU, UK, DACH), and check them with scripts: missing or unfilled clauses, risky changes between two versions, and a proposal price against a budget. Use when starting a client engagement, writing a proposal, drafting"
+---
+
 # Contract And Proposal Writer
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "supabase_postgres_best_practices"
+description: "Apply PostgreSQL best practices for Supabase: schema, RLS, indexes and queries."
+---
+
 # Supabase Postgres Best Practices
 
 Apply PostgreSQL best practices for Supabase: schema, RLS, indexes and queries.

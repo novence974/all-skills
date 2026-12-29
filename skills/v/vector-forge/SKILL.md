@@ -1,3 +1,8 @@
+---
+name: "vector-forge"
+description: "Forge test vectors for parsers/protocols to probe edge cases defensively."
+---
+
 # Vector Forge
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "migration_architect"
+description: "Builds a phased migration plan from a JSON spec, diffs two schema versions for breaking changes, and writes a rollback runbook from the plan. Use when planning a database, API, service or infrastructure migration, checking a schema change before cutover, or preparing a rollback runbook."
+---
+
 # Migration Architect
 
 ## Purpose

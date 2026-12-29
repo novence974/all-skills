@@ -1,3 +1,8 @@
+---
+name: "account_executive"
+description: "Sales execution across pipeline, discovery, demos, negotiation, and closing, plus three offline scripts that score deals (MEDDPICC/BANT), check pipeline coverage and forecast gap, and find win-rate gaps in closed deals. Use when qualifying opportunities, running MEDDIC discovery, auditing a CRM expo"
+---
+
 # Account Executive
 
 ## Purpose

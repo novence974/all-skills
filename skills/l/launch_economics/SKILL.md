@@ -1,3 +1,8 @@
+---
+name: "launch_economics"
+description: "Pre-launch unit economics, year-one cash model and a computed go/not-yet verdict for a new business that has not opened. Use when asking \"is this profitable\", finding break-even, sizing startup cash, stress-testing a price, or deciding whether to launch, wait or rework."
+---
+
 # Launch Economics
 
 ## Purpose

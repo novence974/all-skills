@@ -1,3 +1,8 @@
+---
+name: "content_production"
+description: "Content production pipeline from blank page to publish-ready piece, with scripts that build a brief from a keyword, check headlines against length/weak-word/keyword rules, and flag long sentences, passive voice and long paragraphs in a draft. Use when producing a blog post, article or guide, when yo"
+---
+
 # Content Production
 
 ## Purpose

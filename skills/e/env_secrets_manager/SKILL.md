@@ -1,3 +1,8 @@
+---
+name: "env_secrets_manager"
+description: "Scans source for hardcoded secrets, validates .env files against .env.example, and checks key drift between staging and production, with rotation playbooks for Vault, AWS SSM, 1Password and Doppler. Use when setting up a project's env files, before committing, auditing for leaked credentials, or rot"
+---
+
 # Env Secrets Manager
 
 ## Purpose

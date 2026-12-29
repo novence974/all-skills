@@ -1,3 +1,8 @@
+---
+name: "codex_cli_specialist"
+description: "Converts Claude Code skills to OpenAI Codex format (agents/openai.yaml), checks dual-platform compatibility and builds a skills index. Use when porting or syncing skills to Codex, checking that a skill loads in both Claude Code and Codex CLI, or setting up Codex CLI for a skill library."
+---
+
 # Codex Cli Specialist
 
 ## Purpose

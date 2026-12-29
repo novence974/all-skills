@@ -1,3 +1,8 @@
+---
+name: "privacy_notice_generator"
+description: "Scaffolds a GDPR privacy notice (6 notice types, 9 jurisdictions) and checks an existing notice against Art. 13/14 disclosures, quoting what it found and the wording to add. Use when drafting a new privacy notice, auditing or updating an existing one, or adding a jurisdiction (DE, FR, AT, IT, ES, NL"
+---
+
 # Privacy Notice Generator
 
 ## Purpose

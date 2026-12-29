@@ -1,3 +1,8 @@
+---
+name: "chief_of_staff"
+description: "C-suite orchestration that routes founder questions to the right advisor role(s), merges their answers into one decision frame and checks which roles are active. Use when coordinating executive decisions, routing a strategic question, synthesizing conflicting advisor views, or auditing advisor cover"
+---
+
 # Chief Of Staff
 
 ## Purpose

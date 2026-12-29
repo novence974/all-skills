@@ -1,3 +1,8 @@
+---
+name: "sentry_debugging"
+description: "Debug errors, performance issues and traces with Sentry evidence."
+---
+
 # Sentry Debugging
 
 Debug errors, performance issues and traces with Sentry evidence.

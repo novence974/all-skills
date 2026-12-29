@@ -1,3 +1,8 @@
+---
+name: "tech_stack_evaluator"
+description: "Evaluate and compare technology stacks with TCO analysis, security assessment, and ecosystem health scoring from figures you supply (nothing is fetched). Use when comparing frameworks or cloud providers, calculating 5-year total cost of ownership, vetting a library's security and maintenance health,"
+---
+
 # Tech Stack Evaluator
 
 ## Purpose

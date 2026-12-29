@@ -1,3 +1,8 @@
+---
+name: "brainstorm_okrs"
+description: "Draft and score quarterly OKRs: a qualitative objective, measurable key results and a counter-metric. Use when setting or reviewing a team's OKRs before they are committed, or when KRs read like a task list."
+---
+
 # Brainstorm Okrs
 
 ## Purpose

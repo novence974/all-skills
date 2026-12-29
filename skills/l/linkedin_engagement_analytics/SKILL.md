@@ -1,3 +1,8 @@
+---
+name: "linkedin_engagement_analytics"
+description: "Segments who reacted to and commented on a post from a CSV or JSON export, and says whether it reached the intended audience. Use when reviewing a post's engagers, checking audience fit, or building a baseline."
+---
+
 # Linkedin Engagement Analytics
 
 ## Purpose

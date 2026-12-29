@@ -1,3 +1,8 @@
+---
+name: "database_designer"
+description: "Analyse an existing SQL schema for normalization and constraint gaps, recommend indexes from query patterns, and generate forward/rollback migrations. Use when reviewing DDL, tuning indexes, or diffing two schema versions."
+---
+
 # Database Designer
 
 ## Purpose

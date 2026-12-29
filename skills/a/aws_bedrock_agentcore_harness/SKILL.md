@@ -1,3 +1,8 @@
+---
+name: "aws_bedrock_agentcore_harness"
+description: "Take an agent idea or an existing agent and fit it to the Bedrock AgentCore runtime contract without rewriting its core logic."
+---
+
 # AWS Bedrock AgentCore Harness
 
 ## Purpose

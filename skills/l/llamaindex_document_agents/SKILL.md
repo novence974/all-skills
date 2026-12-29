@@ -1,3 +1,8 @@
+---
+name: "llamaindex_document_agents"
+description: "Build document agents and RAG pipelines with LlamaIndex over PDFs, Word, Notion and Confluence sources."
+---
+
 # LlamaIndex Document Agents
 
 Build document agents and RAG pipelines with LlamaIndex over PDFs, Word, Notion and Confluence sources.

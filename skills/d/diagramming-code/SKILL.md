@@ -1,3 +1,8 @@
+---
+name: "diagramming-code"
+description: "Generate accurate architecture/call diagrams from code structure."
+---
+
 # Diagramming Code
 
 ## Purpose

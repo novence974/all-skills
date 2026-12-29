@@ -1,3 +1,8 @@
+---
+name: "linkedin_profile_optimizer"
+description: "Audits and rewrites a LinkedIn profile from pasted text: headline, About, experience, skills, Featured, banner and photo. Use when reviewing a profile, fixing a headline or About, or preparing a profile before posting more."
+---
+
 # Linkedin Profile Optimizer
 
 ## Purpose

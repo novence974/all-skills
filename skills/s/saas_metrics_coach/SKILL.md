@@ -1,3 +1,8 @@
+---
+name: "saas_metrics_coach"
+description: "Calculates MRR/ARR, churn and NRR from a subscription CSV, cohort retention from a user activity CSV, and LTV, CAC, LTV:CAC and payback from a metrics JSON, and says what to change. Use when the user asks to \"calculate MRR\", \"analyze churn\", \"compute SaaS metrics\", \"do cohort retention analysis\", \"c"
+---
+
 # Saas Metrics Coach
 
 ## Purpose

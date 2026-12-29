@@ -1,3 +1,8 @@
+---
+name: "second-opinion"
+description: "Get an independent review of changes from a different model/tool and reconcile disagreements."
+---
+
 # Second Opinion Review
 
 ## Purpose

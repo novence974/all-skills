@@ -1,3 +1,8 @@
+---
+name: "helm_chart_builder"
+description: "Review an existing Helm chart and its values files: metadata, structure, dependency pinning, resources, security context, image tags, probes and plaintext secrets. Use when auditing a chart before release, checking per-environment values files for plaintext secrets or missing limits, or adding chart"
+---
+
 # Helm Chart Builder
 
 ## Purpose

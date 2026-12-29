@@ -1,3 +1,8 @@
+---
+name: "site_architecture"
+description: "Information architecture, URL hierarchy, internal linking strategy, navigation design, and silo structure for websites. Use when auditing a sitemap or URL list for depth, hygiene, duplicates and missing hub pages, planning a new site tree, mapping hub-and-spoke linking, or preparing a URL migration "
+---
+
 # Site Architecture
 
 ## Purpose

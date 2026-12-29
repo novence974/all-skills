@@ -1,3 +1,8 @@
+---
+name: "operating-kit-session-end"
+description: "Use at the end of every significant work session. Finalizes the session — lessons, open issues, next steps, and any state not already written by deploy or other event handlers. Skips cleanly if nothing significant changed. Pairs with session-start."
+---
+
 # Operating Kit Session End
 
 ## Purpose

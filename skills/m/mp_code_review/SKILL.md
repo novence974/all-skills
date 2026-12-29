@@ -1,3 +1,8 @@
+---
+name: "mp_code_review"
+description: "mp code review"
+---
+
 # TypeScript Code Review Master
 
 ## Apply the method

@@ -1,3 +1,8 @@
+---
+name: "uxui_principles_evaluation"
+description: "Evaluate interfaces against research-backed UX/UI principles and prioritize fixes."
+---
+
 # UX/UI Principles Evaluation
 
 Evaluate interfaces against research-backed UX/UI principles and prioritize fixes.

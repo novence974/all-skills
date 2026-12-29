@@ -1,3 +1,8 @@
+---
+name: "marketing_ideas"
+description: "Picks, scores and briefs marketing ideas: ranks your own idea list against stage, budget, goal and timeline, rates trends from your 1-5 scores, and writes a campaign brief from a config. Use when brainstorming marketing or growth ideas, choosing which to run first, evaluating a trend, or turning a c"
+---
+
 # Marketing Ideas
 
 ## Purpose

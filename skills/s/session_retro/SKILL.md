@@ -1,3 +1,8 @@
+---
+name: "session_retro"
+description: "Review a coding-agent session and turn its failures and waste into ranked fixes to the agent's environment. Use when a session went slow or wrong, after a messy agent run, or to tune CLAUDE.md or AGENTS.md. Run sessionloganalyzer.py on the JSONL transcript and actionitemlinter.py on the drafted acti"
+---
+
 # Session Retro
 
 ## Purpose

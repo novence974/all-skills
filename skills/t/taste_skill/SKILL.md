@@ -1,3 +1,8 @@
+---
+name: "taste_skill"
+description: "taste skill"
+---
+
 # Anti-Slop Frontend Taste & Art Direction
 
 ## Apply the method

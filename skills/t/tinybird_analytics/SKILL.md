@@ -1,3 +1,8 @@
+---
+name: "tinybird_analytics"
+description: "Build Tinybird datasources, pipes, endpoints and SQL analytics APIs."
+---
+
 # Tinybird Analytics Engineering
 
 Build Tinybird datasources, pipes, endpoints and SQL analytics APIs.

@@ -1,3 +1,8 @@
+---
+name: "product_research"
+description: "Continuous product discovery research operations: picks the method that fits the question, validates a recruiting screener, and scores insight confidence from evidence. Use when planning a discovery study, drafting a screener before recruiting opens, or deciding which synthesis claims are strong eno"
+---
+
 # Product Research
 
 ## Purpose

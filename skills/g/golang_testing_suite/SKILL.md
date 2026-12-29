@@ -1,3 +1,8 @@
+---
+name: "golang_testing_suite"
+description: "golang testing suite"
+---
+
 # Go Testing & Benchmarking Suite
 
 ## Apply the method

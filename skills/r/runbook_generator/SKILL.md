@@ -1,3 +1,8 @@
+---
+name: "runbook_generator"
+description: "Drafts, validates and ages operational runbooks (deploy, incident, database, scaling, monitoring) with stack-specific commands, VERIFY steps and rollback. Use when bootstrapping ops docs, preparing on-call, after an incident, or when a CI job should flag stale runbooks."
+---
+
 # Runbook Generator
 
 ## Purpose

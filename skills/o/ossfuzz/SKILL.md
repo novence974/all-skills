@@ -1,3 +1,8 @@
+---
+name: "ossfuzz"
+description: "Integrate a project with OSS-Fuzz for continuous fuzzing."
+---
+
 # OSS-Fuzz Integration
 
 ## Purpose

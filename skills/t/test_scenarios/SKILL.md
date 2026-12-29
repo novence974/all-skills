@@ -1,3 +1,8 @@
+---
+name: "test_scenarios"
+description: "Audits a hand-written QA scenario list (JSON) for coverage gaps across happy, edge, error, empty, concurrent, accessibility and security paths. Use when planning QA for a feature, or finding coverage gaps after an incident."
+---
+
 # Test Scenarios
 
 ## Purpose

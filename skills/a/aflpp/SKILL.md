@@ -1,3 +1,8 @@
+---
+name: "aflpp"
+description: "Set up AFL++ coverage-guided fuzzing for native targets you own."
+---
+
 # AFL++ Fuzzing
 
 ## Purpose

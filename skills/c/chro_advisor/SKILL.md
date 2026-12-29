@@ -1,3 +1,8 @@
+---
+name: "chro_advisor"
+description: "People leadership for scaling companies: hiring, compensation, org structure, performance, and retention. Runs three offline tools on your JSON: retention risk scoring, comp band analysis, headcount cost planning. Use when building hiring plans, checking pay against bands, finding flight risks, rest"
+---
+
 # Chro Advisor
 
 ## Purpose

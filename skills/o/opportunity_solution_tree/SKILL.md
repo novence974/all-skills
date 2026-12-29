@@ -1,3 +1,8 @@
+---
+name: "opportunity_solution_tree"
+description: "Maps one outcome to customer opportunities, 3+ solutions each and assumption tests, then audits the tree. Use when prioritizing discovery work, mapping solutions to a problem, or checking whether a roadmap moves outcomes."
+---
+
 # Opportunity Solution Tree
 
 ## Purpose

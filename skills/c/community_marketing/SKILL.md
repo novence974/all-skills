@@ -1,3 +1,8 @@
+---
+name: "community_marketing"
+description: "Post in Reddit, Discord, Slack and forum communities without removal: check a draft against the community's pasted rules and audit your promotion share and cadence. Use when drafting a community post, after a removal, or before a launch."
+---
+
 # Community Marketing
 
 ## Purpose

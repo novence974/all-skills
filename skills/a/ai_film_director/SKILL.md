@@ -1,3 +1,8 @@
+---
+name: "ai_film_director"
+description: "Run AI filmmaking as gated stages so expensive generation happens only after idea and script are locked."
+---
+
 # AI Film Director Process
 
 ## Purpose

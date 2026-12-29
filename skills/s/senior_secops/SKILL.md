@@ -1,3 +1,8 @@
+---
+name: "senior_secops"
+description: "Scans a codebase for hardcoded secrets and injection patterns, matches dependency pins against a bundled CVE sample, and lists SOC 2 / PCI-DSS / HIPAA / GDPR controls that lack code evidence. Use when running a pre-release security pass, wiring a CI tripwire, triaging a CVE, or preparing evidence fo"
+---
+
 # Senior Secops
 
 ## Purpose

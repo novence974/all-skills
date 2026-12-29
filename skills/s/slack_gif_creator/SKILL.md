@@ -1,3 +1,8 @@
+---
+name: "slack_gif_creator"
+description: "slack gif creator"
+---
+
 # Custom Slack GIF & Meme Creator
 
 ## Apply the method

@@ -1,3 +1,8 @@
+---
+name: "sql_database_assistant"
+description: "Review SQL queries for index and scan problems, document schemas from DDL, and generate migrations with rollback and destructive-change flags. Use when tuning a query, documenting a schema, or diffing two schemas."
+---
+
 # Sql Database Assistant
 
 ## Purpose

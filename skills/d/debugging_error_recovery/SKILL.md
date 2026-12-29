@@ -1,3 +1,8 @@
+---
+name: "debugging_error_recovery"
+description: "debugging error recovery"
+---
+
 # Debugging & Error Recovery Protocols
 
 ## Apply the method

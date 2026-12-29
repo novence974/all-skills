@@ -1,3 +1,8 @@
+---
+name: "competitor_alternatives"
+description: "Plan, write and check competitor comparison and alternative pages for SEO and sales enablement; includes a page planner, a profile freshness tracker and a page checker. Use when building alternative or vs pages, deciding which competitor pages to write first, auditing a draft comparison page, or kee"
+---
+
 # Competitor Alternatives
 
 ## Purpose

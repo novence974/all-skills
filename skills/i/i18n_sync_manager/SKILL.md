@@ -1,3 +1,8 @@
+---
+name: "i18n_sync_manager"
+description: "i18n sync manager"
+---
+
 # i18n Localization Sync Manager
 
 ## Apply the method

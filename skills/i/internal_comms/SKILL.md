@@ -1,3 +1,8 @@
+---
+name: "internal_comms"
+description: "internal comms"
+---
+
 # Internal Communications & Updates
 
 ## Apply the method

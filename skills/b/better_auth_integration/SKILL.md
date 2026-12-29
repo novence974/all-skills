@@ -1,3 +1,8 @@
+---
+name: "better_auth_integration"
+description: "Integrate Better Auth authentication, including two-factor flows and error handling."
+---
+
 # Better Auth Integration
 
 Integrate Better Auth authentication, including two-factor flows and error handling.

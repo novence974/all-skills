@@ -1,3 +1,8 @@
+---
+name: "regulatory_affairs_head"
+description: "Senior Regulatory Affairs Manager for HealthTech and MedTech. Use when planning regulatory strategy, FDA 510(k)/PMA/De Novo submissions, EU MDR CE marking, global market access or regulatory intelligence, and when auditing a submissions tracker JSON for overdue targets, missing dates and stale recor"
+---
+
 # Regulatory Affairs Head
 
 ## Purpose

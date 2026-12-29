@@ -1,3 +1,8 @@
+---
+name: "expo_native_ui"
+description: "Build Expo apps with Expo Router, styling, components and animations."
+---
+
 # Expo Native UI
 
 Build Expo apps with Expo Router, styling, components and animations.

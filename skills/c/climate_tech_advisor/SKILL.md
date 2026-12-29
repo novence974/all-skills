@@ -1,3 +1,8 @@
+---
+name: "climate_tech_advisor"
+description: "Strategic advisory for climate-tech founders on carbon markets, GHG accounting, climate regulation, and funding. Use when scoping a climate-tech idea or picking a category, or mentioning climate, carbon, GHG, ESG, IRA, DOE, or net-zero."
+---
+
 # Climate Tech Advisor
 
 ## Purpose

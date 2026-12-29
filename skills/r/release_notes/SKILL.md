@@ -1,3 +1,8 @@
+---
+name: "release_notes"
+description: "Turn tickets, changelogs and git logs into user-facing notes grouped by type, breaking changes first. Use when announcing a product release, maintaining a changelog, or rewriting technical entries for customers."
+---
+
 # Release Notes
 
 ## Purpose

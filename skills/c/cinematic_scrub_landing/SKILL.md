@@ -1,3 +1,8 @@
+---
+name: "cinematic_scrub_landing"
+description: "Make a landing page where scrolling drives a hero video frame by frame, with sections that follow the video's narrative arc."
+---
+
 # Cinematic Scrub Landing Page
 
 ## Purpose

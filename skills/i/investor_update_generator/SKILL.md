@@ -1,3 +1,8 @@
+---
+name: "investor_update_generator"
+description: "Check a draft monthly investor update for missing sections, thin metrics, no runway figure, empty lowlights, vague asks and unfilled placeholders, quoting each problem with a fix. Use when you have a draft update to review before sending, or when setting up an investor update cadence."
+---
+
 # Investor Update Generator
 
 ## Purpose

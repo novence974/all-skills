@@ -1,3 +1,8 @@
+---
+name: "sms_whatsapp_marketing"
+description: "Use texting only where consent and value justify interrupting someone's phone."
+---
+
 # SMS and WhatsApp Marketing
 
 ## Purpose

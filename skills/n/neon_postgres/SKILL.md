@@ -1,3 +1,8 @@
+---
+name: "neon_postgres"
+description: "Use Neon Serverless Postgres with branching and claimable database provisioning."
+---
+
 # Neon Serverless Postgres
 
 Use Neon Serverless Postgres with branching and claimable database provisioning.

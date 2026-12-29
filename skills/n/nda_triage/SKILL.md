@@ -1,3 +1,8 @@
+---
+name: "nda_triage"
+description: "Rapid NDA screening with GREEN/YELLOW/RED classification and a 10-point checklist. Use when an incoming NDA lands and you must decide whether it can be signed, needs counsel, or must be rejected; each finding quotes the clause and gives replacement wording."
+---
+
 # Nda Triage
 
 ## Purpose

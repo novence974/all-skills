@@ -1,3 +1,8 @@
+---
+name: "remote_model_training"
+description: "remote model training"
+---
+
 # Remote Model Training and Hosting
 
 ## Keep exactly one authorised run consuming quota

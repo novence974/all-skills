@@ -1,3 +1,8 @@
+---
+name: "founder_coach"
+description: "Personal leadership development for founders and first-time CEOs, with three offline tools: a growth-ceiling assessor, a burnout screen and a milestone tracker. Use when a founder feels like the bottleneck, struggles to delegate, is burning out, is moving from IC to executive, or wants to check whic"
+---
+
 # Founder Coach
 
 ## Purpose

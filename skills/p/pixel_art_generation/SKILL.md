@@ -1,3 +1,8 @@
+---
+name: "pixel_art_generation"
+description: "Make, fix and export pixel-art sprites, tiles, effects and short animations from JSON recipes."
+---
+
 # Pixel Art Generation
 
 Make, fix and export pixel-art sprites, tiles, effects and short animations from JSON recipes.

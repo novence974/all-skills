@@ -1,3 +1,8 @@
+---
+name: "saas_scaffolder"
+description: "Lays down a Next.js SaaS skeleton (provider-specific deps, env, Drizzle tenancy schema, middleware) and guides auth, billing and tenant isolation. Use when starting a SaaS, subscription app or multi-tenant platform, or to audit an existing multi-tenant app's tenant config and source for cross-tenant"
+---
+
 # Saas Scaffolder
 
 ## Purpose

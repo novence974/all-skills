@@ -1,3 +1,8 @@
+---
+name: "firebase-apk-scanner"
+description: "Scan Android APKs you own for exposed Firebase endpoints and permissive database rules."
+---
+
 # Firebase APK Misconfiguration Scan
 
 ## Purpose

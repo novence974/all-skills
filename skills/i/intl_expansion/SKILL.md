@@ -1,3 +1,8 @@
+---
+name: "intl_expansion"
+description: "International market expansion strategy for scaling companies. Use when expanding to new countries, evaluating international markets, planning localization, building regional teams, or assessing regulatory requirements by region."
+---
+
 # Intl Expansion
 
 ## Purpose

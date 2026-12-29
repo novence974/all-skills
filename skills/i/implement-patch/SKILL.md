@@ -1,3 +1,8 @@
+---
+name: "implement-patch"
+description: "Implement a minimal, scoped fix for one known bug."
+---
+
 # Implement a Scoped Patch
 
 ## Purpose

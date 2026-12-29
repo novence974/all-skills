@@ -1,3 +1,8 @@
+---
+name: "last30days"
+description: "last30days"
+---
+
 # Last 30 Days Community & Trend Research
 
 ## Apply the method

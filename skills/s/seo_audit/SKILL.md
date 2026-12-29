@@ -1,3 +1,8 @@
+---
+name: "seo_audit"
+description: "Technical SEO auditing: crawlability, indexation, Core Web Vitals, on-page and content quality, with an 85-point checklist, remediation plans, and tools that print the exact tag, sitemap entry or redirect row to change and its corrected version. Use when auditing a site or page for technical SEO, di"
+---
+
 # Seo Audit
 
 ## Purpose

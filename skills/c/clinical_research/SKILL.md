@@ -1,3 +1,8 @@
+---
+name: "clinical_research"
+description: "Clinical study operations: computes sample size and power for simple parallel designs, audits a protocol outline against ICH E6 sections, and tests whether a site network can hit an enrolment target. Use when planning a study, checking a draft protocol before ethics or sponsor review, or diagnosing "
+---
+
 # Clinical Research
 
 ## Purpose

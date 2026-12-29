@@ -1,3 +1,8 @@
+---
+name: "geoai_spatial_validation"
+description: "Apply geospatial AI checks: CRS handling, leakage and validity before claims."
+---
+
 # GeoAI Spatial Validation
 
 Apply geospatial AI checks: CRS handling, leakage and validity before claims.

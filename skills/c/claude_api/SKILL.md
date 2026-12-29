@@ -1,3 +1,8 @@
+---
+name: "claude_api"
+description: "claude api"
+---
+
 # Claude API Integration Patterns
 
 ## Apply the method

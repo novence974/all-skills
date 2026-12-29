@@ -1,3 +1,8 @@
+---
+name: "self_improving_agent"
+description: "Curates agent memory and turns repeated lessons into reviewed rules: memory health checks, pattern extraction, feedback and regression analysis. Use when MEMORY.md has grown or has broken pointers, when the same correction keeps recurring, when a rule or memory change may have made the agent worse, "
+---
+
 # Self Improving Agent
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+name: "onboarding_cro"
+description: "Post-signup onboarding optimization: audit an activation funnel for its biggest drop-off, estimate time-to-value, audit a checklist design, plus flow design, empty states and stalled-user recovery. Use when users sign up but do not activate, when you have funnel step counts, onboarding step timings "
+---
+
 # Onboarding Cro
 
 ## Purpose

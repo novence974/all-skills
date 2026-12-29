@@ -1,3 +1,8 @@
+---
+name: "superself"
+description: "Use when a project keeps its state in Superself (a <!-- superself:begin block in AGENTS.md or CLAUDE.md, or self setup resolves the directory to a registered project): read self context at session start, attach work to a work unit, report with evidence, and record confirmed decisions so the ne"
+---
+
 # Superself
 
 ## Purpose

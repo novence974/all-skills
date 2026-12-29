@@ -1,3 +1,8 @@
+---
+name: "connectivity-triage"
+description: "Use this skill when debugging active macOS connectivity failures, when an API or MCP service times out or disconnects, when DNS resolution is failing or inconsistent, or when video calls or other interactive traffic show packet loss or latency. Isolate local-LAN, DNS, upstream-path, and remote-servi"
+---
+
 # Connectivity Triage
 
 ## Purpose

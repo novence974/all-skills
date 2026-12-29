@@ -1,3 +1,8 @@
+---
+name: "pricing_strategy"
+description: "SaaS pricing design and optimization: value metric, tier architecture, price point research, price increases, competitive pricing. Includes three tools that check a pricing model, compute a Van Westendorp range from survey data, and model a price increase against break-even retention. Use when desig"
+---
+
 # Pricing Strategy
 
 ## Purpose

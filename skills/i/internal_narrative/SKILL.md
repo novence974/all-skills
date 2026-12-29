@@ -1,3 +1,8 @@
+---
+name: "internal_narrative"
+description: "Build and maintain one coherent company story across employees, investors, customers, candidates, and partners. Use when preparing all-hands meetings, investor updates, board presentations, recruiting narratives, or crisis communications."
+---
+
 # Internal Narrative
 
 ## Purpose

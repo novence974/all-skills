@@ -1,3 +1,8 @@
+---
+name: "audit-prep-assistant"
+description: "Prepare a codebase for a security audit: scope, documentation, tests and known-issue list."
+---
+
 # Smart Contract Audit Preparation
 
 ## Purpose

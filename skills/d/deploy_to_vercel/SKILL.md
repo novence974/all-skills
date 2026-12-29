@@ -1,3 +1,8 @@
+---
+name: "deploy_to_vercel"
+description: "deploy to vercel"
+---
+
 # Deploy to Vercel Pro
 
 ## Apply the method

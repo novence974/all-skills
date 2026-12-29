@@ -1,3 +1,8 @@
+---
+name: "partnerships_architect"
+description: "Design strategic partnerships (technology, channel, co-marketing) and the programs that scale them. Use when evaluating a partner from a filled-in spec (scores 6 dimensions, lists term-sheet conditions), modeling 3-year partnership ROI from your revenue and cost estimates, or designing a partner pro"
+---
+
 # Partnerships Architect
 
 ## Purpose

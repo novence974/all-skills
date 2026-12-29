@@ -1,3 +1,8 @@
+---
+name: "atheris"
+description: "Fuzz Python code with Atheris (libFuzzer-based) for parser/input-handling bugs."
+---
+
 # Atheris Python Fuzzing
 
 ## Purpose

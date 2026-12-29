@@ -1,3 +1,8 @@
+---
+name: "plugin-eval-certify"
+description: "Full quality certification with badge"
+---
+
 # Plugin Eval Certify
 
 ## Purpose

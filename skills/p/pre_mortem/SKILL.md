@@ -1,3 +1,8 @@
+---
+name: "pre_mortem"
+description: "Runs a pre-mortem that sorts launch risks into evidenced tigers, paper tigers and unspoken elephants, each with an owner. Use when a big launch, build or migration is coming, or the team has a bad feeling it cannot name."
+---
+
 # Pre Mortem
 
 ## Purpose

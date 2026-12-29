@@ -1,3 +1,8 @@
+---
+name: "page_cro"
+description: "Landing page and marketing page conversion rate optimization covering value proposition clarity, headline effectiveness, CTA hierarchy, visual flow, social proof placement, objection handling, and structured A/B testing. Use when auditing a landing page, homepage or pricing page, checking headline c"
+---
+
 # Page Cro
 
 ## Purpose

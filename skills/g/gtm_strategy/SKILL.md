@@ -1,3 +1,8 @@
+---
+name: "gtm_strategy"
+description: "Builds and audits a go-to-market plan: beachhead, motion matched to ACV, funded channels, tested messaging, owned metrics and a T-90 launch sequence. Use when launching a product, entering a segment or fixing a stalled GTM."
+---
+
 # Gtm Strategy
 
 ## Purpose

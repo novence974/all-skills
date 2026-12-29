@@ -1,3 +1,8 @@
+---
+name: "email_template_builder"
+description: "Build email template systems with React Email or MJML (responsive layouts, dark mode, multi-provider sending) and check rendered HTML for spam risk, client compatibility and Gmail clipping. Use when setting up transactional email, building an email design system, or debugging deliverability of an HT"
+---
+
 # Email Template Builder
 
 ## Purpose

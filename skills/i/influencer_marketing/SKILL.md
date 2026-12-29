@@ -1,3 +1,8 @@
+---
+name: "influencer_marketing"
+description: "Run creator partnerships as media buying with rights and measurement, not vibes."
+---
+
 # Influencer and Creator Partnerships
 
 ## Purpose

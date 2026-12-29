@@ -1,3 +1,8 @@
+---
+name: "trailmark-summary"
+description: "Summarize a codebase from its code graph for onboarding/audit scoping."
+---
+
 # Trailmark Summary
 
 ## Purpose

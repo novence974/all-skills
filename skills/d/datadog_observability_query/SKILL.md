@@ -1,3 +1,8 @@
+---
+name: "datadog_observability_query"
+description: "Query and analyze Datadog logs, metrics, monitors and traces via REST API."
+---
+
 # Datadog Observability Query
 
 Query and analyze Datadog logs, metrics, monitors and traces via REST API.

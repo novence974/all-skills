@@ -1,3 +1,8 @@
+---
+name: "marketing_loops"
+description: "Turn a recurring marketing chore into an agent loop with memory, guardrails and a human decision point."
+---
+
 # Marketing Loops for Agents
 
 ## Purpose

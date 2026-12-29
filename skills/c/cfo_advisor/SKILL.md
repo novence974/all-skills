@@ -1,3 +1,8 @@
+---
+name: "cfo_advisor"
+description: "Financial leadership advisor with three calculators: SaaS health scorecard, burn and runway analysis, multi-scenario projections. Use when building a financial model, preparing for fundraising or a board pack, calculating unit economics, or checking cash runway from real figures."
+---
+
 # Cfo Advisor
 
 ## Purpose

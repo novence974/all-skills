@@ -1,3 +1,8 @@
+---
+name: "cloudflare_wrangler_ops"
+description: "Deploy and manage Workers, KV, R2, D1, Vectorize, Queues and Workflows with Wrangler."
+---
+
 # Cloudflare Wrangler Operations
 
 Deploy and manage Workers, KV, R2, D1, Vectorize, Queues and Workflows with Wrangler.

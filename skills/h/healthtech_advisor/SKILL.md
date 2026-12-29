@@ -1,3 +1,8 @@
+---
+name: "healthtech_advisor"
+description: "Strategic advisory for digital health founders on HIPAA scope, FDA SaMD classification, EHR integration, and payor/provider GTM. Use when scoping a healthtech idea, deciding whether a product description puts you in HIPAA scope (Covered Entity, Business Associate or neither), or when HIPAA, FDA SaMD"
+---
+
 # Healthtech Advisor
 
 ## Purpose

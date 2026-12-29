@@ -1,3 +1,8 @@
+---
+name: "release_orchestrator"
+description: "Gates a release from a live git checkout: preflight checks, secret scan, tag-based SemVer bump, changelog and GO/NO-GO score. Use when cutting a release from a repo, before tagging or deploying (offline notes and plans from text: release-manager)."
+---
+
 # Release Orchestrator
 
 ## Purpose

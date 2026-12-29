@@ -1,3 +1,8 @@
+---
+name: "domain_modeling"
+description: "Lint a GLOSSARY.md, scan docs and code for banned synonyms, extract candidate domain terms from transcripts, and lint numbered decision records (ADRs). Use when the same concept has several names, when starting or auditing a GLOSSARY.md, or when recording a design decision."
+---
+
 # Domain Modeling
 
 ## Purpose

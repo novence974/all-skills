@@ -1,3 +1,8 @@
+---
+name: "soc2_audit_prep"
+description: "SOC 2 audit-prep playbook plus two checkers: score a controls file per Trust Services Criterion and list missing, undated or stale evidence, then run the 4/8/12-week sprint. Use when a SOC 2 Type I or II audit is scheduled, when readiness surfaced gaps and you need a sprint plan, or when evidence is"
+---
+
 # Soc2 Audit Prep
 
 ## Purpose

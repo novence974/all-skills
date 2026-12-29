@@ -1,3 +1,8 @@
+---
+name: "north_star_metric"
+description: "Pick the one metric that tracks customer value, decompose it into inputs with leading indicators and guardrail metrics. Use when defining the metric a team optimises before writing OKRs, or when a dashboard has no headline."
+---
+
 # North Star Metric
 
 ## Purpose

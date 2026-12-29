@@ -1,3 +1,8 @@
+---
+name: "dora_compliance_expert"
+description: "DORA (EU 2022/2554) digital operational resilience compliance for financial entities, covering all 5 pillars. Use when a financial entity needs a DORA readiness gap assessment from its own answers, or an ICT incident must be tested against the major-incident criteria with Art. 19 reporting stages."
+---
+
 # Dora Compliance Expert
 
 ## Purpose

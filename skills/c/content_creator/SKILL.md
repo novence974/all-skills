@@ -1,3 +1,8 @@
+---
+name: "content_creator"
+description: "Create and check marketing content: an SEO checker that reads the real title and meta description (HTML or markdown front matter) and writes corrected tags, a brand voice profiler that cites the sentences behind each score and rewrites off-voice ones, and content frameworks. Use when writing or edit"
+---
+
 # Content Creator
 
 ## Purpose

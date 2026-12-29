@@ -1,3 +1,8 @@
+---
+name: "captioned_video_showcase_edit"
+description: "Turn a raw recording into a tight captioned clip, with the transcript reviewed by a human before captions are final."
+---
+
 # Captioned Video Showcase Edit
 
 ## Purpose
