@@ -1,0 +1,5 @@
+name: genre-narrative-vn
+description: "Art direction for visual novel, interactive movie, walking simulator, and story-driven presentation spaces in Blender."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

@@ -1,0 +1,8 @@
+name: "free_provider_routing"
+title: "Free Provider Routing Setup"
+description: "Connect many free quota limited model providers through a local router such as OmniRoute or a hosted aggregator such as OpenRouter into a client such as Hermes, with batch key import and a real auto switch test."
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

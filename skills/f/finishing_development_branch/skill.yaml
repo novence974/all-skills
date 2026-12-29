@@ -1,0 +1,5 @@
+name: "finishing_development_branch"
+title: "Finishing Development Branches"
+description: "Clean branch wrap-up protocol: rebase cleanup, squashing commits, lint checks, and clean PR descriptions. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

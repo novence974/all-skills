@@ -1,0 +1,5 @@
+name: "fuzzing-obstacles"
+title: "Fuzzing Obstacles"
+description: "Diagnose why a fuzzer stalls: checksums, magic values, statefulness, slow targets."
+category: "Security"
+include_in_prompt: false

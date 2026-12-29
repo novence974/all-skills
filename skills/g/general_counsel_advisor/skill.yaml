@@ -1,0 +1,5 @@
+name: "general_counsel_advisor"
+title: "General Counsel Advisor"
+description: "Legal leadership advisor on legal strategy, risk, contract governance, and regulatory tracking, with three scripts that check your own risk, contract and deadline data Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

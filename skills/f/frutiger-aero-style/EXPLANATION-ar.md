@@ -1,0 +1,29 @@
+# شرح مهارة: frutiger-aero-style
+
+## الاسم والعنوان
+- مجلد المهارة: `skills/frutiger-aero-style/`
+- العنوان: Frutiger Aero
+- الترتيب في الفهرس العام: 1771 من 4628
+
+## وش تسوي هذه المهارة؟
+Frutiger Aero art direction for Blender with glossy skeuomorphism, aqua UI cues, nature-tech optimism, and mid-2000s futurism.
+
+## الشرح الكامل بالتفصيل
+الشرح التفصيلي الكامل، ومتى تُستخدم المهارة، وخطواتها، وقواعدها، موجود في ملف `SKILL.md` داخل هذا المجلد نفسه، وهو الملف الأساسي الذي يقرأه الوكيل عند تفعيل المهارة. ملف `skill.yaml` (إن وجد) فيه بيانات التسجيل والاكتشاف.
+
+## ملفات هذه المهارة (12 ملف)
+- `SKILL.md`
+- `skill.yaml`
+- `references/aero-cues.md`
+- `shared-references/asset-pipeline.md`
+- `shared-references/mcp-integration.md`
+- `shared-references/mcp-tools.md`
+- `shared-references/naming-conventions.md`
+- `shared-references/polycount-budgets.md`
+- `shared-references/reference-analysis-template.md`
+- `shared-references/reference-image-match.md`
+- `shared-references/validation-checklist.md`
+- `shared-references/visual-match-checklist.md`
+
+## ملاحظة أمان
+السكربتات المرفقة (إن وجدت) منسوخة كما هي ولم تُشغَّل أثناء بناء هذه الحزمة. لا تشغّل أي سكربت إلا بعد مراجعته.

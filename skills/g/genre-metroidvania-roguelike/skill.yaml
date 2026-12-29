@@ -1,0 +1,5 @@
+name: genre-metroidvania-roguelike
+description: "Art direction for metroidvania, roguelike, and roguelite games in Blender with biome gates, room modules, and run-readable props."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

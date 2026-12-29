@@ -1,0 +1,5 @@
+name: genre-strategy-sim
+description: "Art direction for strategy, RTS, turn-based strategy, tower defense, MOBA, city builder, colony sim, and simulation games in Blender."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

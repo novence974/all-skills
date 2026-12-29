@@ -1,0 +1,5 @@
+name: genre-action-combat
+description: "Art direction for action, hack-and-slash, beat 'em up, and fighting-game readable combat spaces and prop language in Blender."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

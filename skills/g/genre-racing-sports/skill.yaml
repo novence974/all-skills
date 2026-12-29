@@ -1,0 +1,5 @@
+name: genre-racing-sports
+description: "Art direction for racing and sports games in Blender with track landmarks, stadium kits, and high-speed readability."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

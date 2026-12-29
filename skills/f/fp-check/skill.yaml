@@ -1,0 +1,5 @@
+name: "fp-check"
+title: "False-Positive Verification"
+description: "Systematically verify whether a reported security bug is real before acting on it."
+category: "Security"
+include_in_prompt: false

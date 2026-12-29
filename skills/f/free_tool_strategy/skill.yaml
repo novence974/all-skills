@@ -1,0 +1,5 @@
+name: "free_tool_strategy"
+title: "Free Tool Strategy"
+description: "Evaluates and plans free marketing tools (calculators, generators, checkers, graders): scores and ranks tool ideas, models ROI and break-even from your own numbers, and generates a dated launch checklist Use when this method fits the requested task."
+category: "business-growth"
+include_in_prompt: false

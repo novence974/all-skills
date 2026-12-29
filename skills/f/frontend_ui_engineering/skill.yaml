@@ -1,0 +1,5 @@
+name: "frontend_ui_engineering"
+title: "Frontend UI Engineering Pro"
+description: "Production frontend engineering: accessible HTML, semantic ARIA, smooth animations, and optimized render trees. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false
