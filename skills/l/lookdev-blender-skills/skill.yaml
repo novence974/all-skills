@@ -1,0 +1,5 @@
+name: lookdev-blender-skills
+description: "Look development loop for Blender assets combining materials, lighting, camera, and screenshot comparison until shading reads correctly via MCP."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT
