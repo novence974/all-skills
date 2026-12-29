@@ -186,3 +186,9 @@ to be vendored into the deck's own repo.
   page-per-slide PDF, and verifies the result by rendering the PDF back to images.
 - `@2slides-ppt-generator`: API-driven deck generation from text or documents; use it
   when the source material is not a code repository.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `docs/slides` — runtime or user-project path, created during use.

@@ -32,7 +32,7 @@ Use when creating a product identity, choosing a signature backdrop or extending
 
 > Choose a gradient for a quiet marine journal. Use a white wordmark and avoid a technical look.
 
-Choose [11 Low tide](assets/11.jpg). The pale surface deepens into ink like descending water. Wave lines suggest hand-drawn depth contours. Sage horizon's hex grid feels too engineered. Credit Damir for the reference.
+Choose 11 Low tide (asset not bundled: `assets/11.jpg`). The pale surface deepens into ink like descending water. Wave lines suggest hand-drawn depth contours. Sage horizon's hex grid feels too engineered. Credit Damir for the reference.
 
 ```css
 :root {
@@ -48,3 +48,9 @@ Draw repeated wave paths on the cover at the stated pitch. Use the flat ink-blue
 ## Limitations
 
 The cards are references for independent implementation. Their labels and swatches are part of the diagrams. Do not ship the JPEGs as backgrounds or assume redistribution rights. External links can expire. The bundled JPEGs and table support offline selection, but exact texture rendering depends on the renderer.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/11.jpg` — binary/example asset not bundled in this catalog entry.

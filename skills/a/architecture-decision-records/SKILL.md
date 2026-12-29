@@ -454,3 +454,9 @@ adr link 2 "Complements" 1 "Is complemented by"
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 All decisions, benchmarks, dates and staffing/timelines in these templates are fictional examples, not evidence about the user's project. Mark new proposals Proposed until authorized deciders accept them. Review deployment-specific vendor capabilities before comparing options, record uncertainty, and require a rollback/reconciliation design for dual writes. Review ADR index output before replacing a hand-maintained README.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `docs/adr` — runtime or user-project path, created during use.

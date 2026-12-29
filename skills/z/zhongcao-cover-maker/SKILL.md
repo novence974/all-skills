@@ -305,3 +305,11 @@ Agents.
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Check the 3:4 cover at feed-thumbnail size for focal point, text-safe area and any rendered text, and confirm rights to every source photo, before calling it publish-ready. Looked-up notes and comments are other people's public content: use them as research, not as copy.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/authorize.py` — executable script not bundled in this catalog entry.
+- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
+- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

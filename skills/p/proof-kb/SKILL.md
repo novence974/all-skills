@@ -238,3 +238,9 @@ Matched 3 pages:
 The proof count is an editorial heuristic. Citation or ranking changes cannot establish that the page edits caused the change. Keep private sources outside public repos and leave unsupported claims as review markers in drafts.
 
 Adapted from Ilias Ism’s upstream skill.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `docs/runbooks` — runtime or user-project path, created during use.

@@ -297,3 +297,11 @@ Agents.
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Check every key frame against the approved shot list for continuity of characters, props, framing and screen direction before handing the board to production. Key frames are planning references, not finished footage.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/authorize.py` — executable script not bundled in this catalog entry.
+- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
+- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

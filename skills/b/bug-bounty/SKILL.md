@@ -103,3 +103,9 @@ skills and prerequisites before routing to them. Do not fetch moving branches or
 install tools from historical snippets; a separately authorized installation must
 pin and inspect artifacts before activation. No historical payout, “top 1%”,
 zero-misfire or live-test certification is established by this local tree.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/accounts` — runtime or user-project path, created during use.

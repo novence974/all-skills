@@ -106,3 +106,9 @@ Produce an MPS JSON object. The empty schema example below is not a complete for
 - Repository: thebrierfox/doc2math-skill
 - Full BYOK tool: [ace-license-server-production.up.railway.app/byok/doc2math](https://ace-license-server-production.up.railway.app/byok/doc2math)
 - Built by [IntuiTek¹](https://intuitek.ai) (~K¹) — MIT License
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/account` — runtime or user-project path, created during use.

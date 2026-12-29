@@ -172,3 +172,9 @@ license_attribution: "Adapted for AAS from huifer/wellally-health (.claude/skill
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 参考：[CDC成人BMI分类](https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html)、[CDC渐进减重](https://www.cdc.gov/healthy-weight-growth/losing-weight/index.html)、[NIDDK体重规划](https://www.niddk.nih.gov/health-information/weight-management/body-weight-planner)。健康日志属于敏感数据；仅处理用户授权的数据，不自动上传、持久保存或分享。
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/health-logs/YYYY-MM/YYYY-MM-DD.json` — placeholder path pattern, created at runtime.

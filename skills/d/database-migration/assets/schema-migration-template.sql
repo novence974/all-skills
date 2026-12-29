@@ -1,0 +1,4 @@
+-- Bundled migration template: replace placeholders, review, and test on a copy before applying.
+-- BEGIN;
+-- ALTER TABLE {{table_name}} ADD COLUMN {{column_name}} {{column_type}};
+-- COMMIT;

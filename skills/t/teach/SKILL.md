@@ -178,3 +178,9 @@ For a one-off request to learn Python list comprehensions, explain a three-item
 transformation and ask the learner to predict a filtered result. Only create a
 persistent mission/learning record if they chose a saved course workspace; record
 demonstrated understanding separately from self-reported prior knowledge.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/trackers` — executable script not bundled in this catalog entry.

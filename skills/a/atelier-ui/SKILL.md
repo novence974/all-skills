@@ -150,3 +150,11 @@ export function ApiGatewayCard({ rps, p99, status }: ApiGatewayCardProps) {
 - Retained MIT License: [LICENSE](LICENSE)
 - Proposal context: sickn33/agentic-awesome-skills/discussions/2436
 - Related catalog skills: `anti-slop-design`, `design-taste-frontend`, `baseline-ui`, `design-orchestration`
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/check-ui.mjs` — executable script not bundled in this catalog entry.
+- `scripts/detect-env.mjs` — executable script not bundled in this catalog entry.
+- `scripts/lint-ui.mjs` — executable script not bundled in this catalog entry.

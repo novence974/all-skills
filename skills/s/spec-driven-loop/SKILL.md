@@ -204,3 +204,9 @@ For `CHANGES_REQUESTED`, append a new loop for only the failed ACs, include repr
 ## 10. Deliver
 
 Lead with the result, then report completed scope, incomplete or deferred scope, the acceptance matrix, test and validation evidence, key design decisions, remaining risks, accepted assumptions, and suggested next steps. Ensure the final `LOOP.md` state matches the real outcome.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `docs/spec-driven` — runtime or user-project path, created during use.

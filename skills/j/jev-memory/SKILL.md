@@ -164,3 +164,10 @@ folder until you delete it.
 This is a locally adapted import of the canonical `skills/jev-memory/SKILL.md` at the pinned upstream revision. The complete upstream license is retained in [LICENSE](LICENSE): Apache 2.0 **with additional terms**, including restrictions on hosted/managed/embedded services; it is not unmodified Apache-2.0 and is not relicensed under AAS's MIT license. Only client workflow documentation is imported, not the registry server. Review those terms before redistribution or service embedding.
 
 Connected behavior requires compatible CLI/MCP capabilities, authorization and potentially paid providers. Source/schema validation does not establish live provider availability, current prices or task success. No live account, payment, outreach, media generation or memory installation was tested during this import.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `examples/claude-code-mods` — runtime or user-project path, created during use.
+- `examples/claude-code-mods/jev-memory` — runtime or user-project path, created during use.

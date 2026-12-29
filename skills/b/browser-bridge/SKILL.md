@@ -102,3 +102,9 @@ python3 server/cli.py cdp Page.captureScreenshot '{"format": "png"}' --tab "$tab
 - Binding to loopback does not establish authentication, consent, protection from other local processes or universal zero telemetry. Connected sites and the agent's own providers can exchange data; do not share sensitive snapshots without appropriate approval.
 - Raw JavaScript and CDP can exceed simple navigation scope. Inspect each method's effects before use; avoid credential/storage extraction unless explicitly authorized.
 - Screenshot output may overwrite an existing file in the upstream helper. Choose a confirmed new private destination and check output content before sharing; this guide supplies no sandbox or no-clobber enforcement.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/action` — runtime or user-project path, created during use.

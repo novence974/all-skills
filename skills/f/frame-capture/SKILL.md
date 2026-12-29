@@ -66,3 +66,11 @@ Needs Python 3.9+, `pip install playwright pillow`, `python3 -m playwright insta
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Make the page recordable · Browsers · Comparisons
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/compare.py` — executable script not bundled in this catalog entry.
+- `scripts/record.py` — executable script not bundled in this catalog entry.
+- `scripts/serve.py` — executable script not bundled in this catalog entry.

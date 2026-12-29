@@ -55,3 +55,9 @@ Define a target duration, loop behavior, display size and reduced-motion behavio
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 Verify current product/tool/export availability, asset licenses and provider data/cost authorization. Inspect generated SVG/Lottie content, bound asset size, and test fallback, keyboard interaction and reduced motion. An animation service is not bundled here and output quality is not guaranteed by the guide.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/cost` — runtime or user-project path, created during use.

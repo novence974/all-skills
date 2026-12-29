@@ -122,3 +122,9 @@ The test: does it change an **observable result**, the **data/contract semantics
 - Heavy footprint can add significant interaction overhead and should not be imposed on simple factual answers or trivial edits.
 - It cannot prove tool effects mechanically; high-stakes work still needs independent tests, review, or code-level gates.
 - The companion ledger only works when the user confirms durable clauses and the project keeps `Atlas.md` available.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/contract` — runtime or user-project path, created during use.

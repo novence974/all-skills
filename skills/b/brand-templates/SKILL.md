@@ -316,3 +316,10 @@ with template/asset-pixels, and a one-word 40-character headline too wide for it
 - Adapted from `skills/brand-templates/SKILL.md` and `example.tsx` in hyper-elements/hyper-elements at commit `e56a41d63b91b315049d138a573aeef2f79749cd`, the `@hyper-elements/react` 0.5.2 release (MIT, LICENSE retained in this folder). Changes: reorganised into this repository's template; `example.tsx` inlined as the first example, and a Canvas template example added; prerequisites, pinned installs, the Canvas engines and the lint-on-Canvas limit added; diagnostic fields, render outputs and the values-file behaviour checked against the CLI; limitations and side effects added.
 - Documentation: https://hyperelements.dev/docs/templates
 - Related: `email-testing`, `brand-guidelines`, `canva-automation`, `design-system`.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/example-artwork.png` — binary/example asset not bundled in this catalog entry.
+- `templates/assets` — runtime or user-project path, created during use.

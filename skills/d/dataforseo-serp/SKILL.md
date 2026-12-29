@@ -318,3 +318,10 @@ Drafting before reading the SERP is how a 2,500-word essay ships onto a query wh
 Results depend on the configured device, language, region and date. URL overlap is a clustering signal and weak evidence when the result set is small. State provider cost and missing fields.
 
 Adapted from Ilias Ism’s upstream skill.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `docs/docs` — runtime or user-project path, created during use.
+- `docs/help` — runtime or user-project path, created during use.

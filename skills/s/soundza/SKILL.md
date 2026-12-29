@@ -92,3 +92,9 @@ The agent finds the jump, coin and death events in the code, searches once for e
 - Developer docs: https://soundza.com/developers
 - Agent docs: https://soundza.com/llms.txt
 - Skill and MCP server: soundza/soundza-mcp
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/sounds` — runtime or user-project path, created during use.

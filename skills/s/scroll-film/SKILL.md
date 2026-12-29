@@ -47,3 +47,9 @@ Needs ffmpeg and ffprobe, Python 3.9+ and `pip install pillow numpy`. Making the
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Build · Phones · Loading
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/prep.py` — executable script not bundled in this catalog entry.

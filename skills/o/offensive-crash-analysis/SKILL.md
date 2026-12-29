@@ -12470,3 +12470,8 @@ Next week, we cross the Rubicon. You have the crash, you have the PoC, and you k
 
 <!-- Written by AnotherOne from @Pwn3rzs Telegram channel -->
 
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `resources/VM` — runtime or user-project path, created during use.

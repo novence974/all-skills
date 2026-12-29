@@ -15,7 +15,7 @@ Step-by-step cookbook for setting up cryptographically signed audit trails on Cl
 
 Cookbook-style walkthrough for cryptographically signed receipts on every
 Claude Code tool call. This is the teaching skill. For the runtime
-implementation, install the [`protect-mcp`](../../../protect-mcp/) plugin.
+implementation, install the `protect-mcp` plugin.
 
 ## What this gives you
 
@@ -247,9 +247,9 @@ create the policy in Step 2.
 
 ## Related in this marketplace
 
-- [`protect-mcp`](../../../protect-mcp/) — the runtime hook implementation
+- `protect-mcp` — the runtime hook implementation
   (use this plugin in production)
-- [`review-agent-governance`](../../../review-agent-governance/) — require
+- `review-agent-governance` — require
   human approval before review-surface actions; composes with protect-mcp
 
 ## References
@@ -275,3 +275,9 @@ create the policy in Step 2.
 ## Source and attribution
 
 Adapted from the skill `signed-audit-trails-recipe` in plugin `signed-audit-trails` of wshobson/agents (`plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `examples/protect-mcp-governed` — runtime or user-project path, created during use.

@@ -375,3 +375,9 @@ For a request to add a factor, inspect the existing plugin and Task definition, 
 ## Source and License
 
 Copyright 2026 FlowLLM-AI. Adapted from the AxonX development guide and Skill at commit `862b90da9c49c3bdee4c2ab9ef896c415aee9f45`, licensed under Apache-2.0; the license is included at `references/LICENSE.md`. This contribution adds catalog metadata, trigger guidance, safety notes, examples, and limitations. Local individual review additionally pins source-contract links and clarifies build activation, transport and backtest-validation limits. Source attribution does not imply endorsement by this catalog.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/universe` — runtime or user-project path, created during use.

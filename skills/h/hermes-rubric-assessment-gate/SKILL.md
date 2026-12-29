@@ -91,3 +91,9 @@ The replay reads regular assessment files and writes XML in a fresh scratch dire
 Adapted from the released Hermes Rubric v1.3.0 skill under Apache-2.0. This adaptation brings the v1.3.0 skill’s caller-policy guidance to the pinned replay for 1.2.3 assessment files. The full license is retained in [LICENSE](LICENSE).
 
 See the pinned exporter and policy and the consumer workflow for the four-case hosted replay.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `examples/junit` — runtime or user-project path, created during use.

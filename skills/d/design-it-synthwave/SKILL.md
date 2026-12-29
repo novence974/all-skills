@@ -263,3 +263,9 @@ fun AdvancedNeonText(text: String) {
 - Ensure appropriate contrast ratios and responsive behaviors are verified separately.
 
 Duplicate glow layers should be hidden from assistive technology while exposing the text once. The AdvancedNeonText example uses default text sizes; apply identical font, size and line-height to all layers before treating it as the 64sp variant. Assets and custom fonts are project inputs, not bundled here.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/synth_grid.png` — binary/example asset not bundled in this catalog entry.

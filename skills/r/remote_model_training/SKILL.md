@@ -73,13 +73,13 @@ description: "remote model training"
 
 ## Available connectors
 
-- [Kaggle](~/workspace/custom-connectors/custom.kaggle/CONNECTOR.md) for pushing private notebooks and reading kernel status. Its helper has no cancel operation, so when the user explicitly names a Kaggle session to stop, that step happens in the Kaggle interface.
+- Kaggle (`~/workspace/custom-connectors/custom.kaggle/CONNECTOR.md`) for pushing private notebooks and reading kernel status. Its helper has no cancel operation, so when the user explicitly names a Kaggle session to stop, that step happens in the Kaggle interface.
 
-- [Hugging Face](~/workspace/custom-connectors/custom.huggingface/CONNECTOR.md) for reading the account models, datasets and Spaces and verifying what was uploaded.
+- Hugging Face (`~/workspace/custom-connectors/custom.huggingface/CONNECTOR.md`) for reading the account models, datasets and Spaces and verifying what was uploaded.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs (`/opt/muse/skills/custom-connector-setup/SKILL.md`), or build a custom connector.
 
 ## Alternatives for better results
 

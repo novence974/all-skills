@@ -167,3 +167,9 @@ L3  400         pass   $0.88 total (naive run would have cost $1.60)
 - The run log shows cost, time and decisions per rung.
 - The user knows the real cost per unit, so future runs are predictable.
 - Intermediate outputs from earlier rungs (sample CSVs, partial indexes) are deleted or clearly marked, so only the final result is left for the user.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/AI/agent` — runtime or user-project path, created during use.

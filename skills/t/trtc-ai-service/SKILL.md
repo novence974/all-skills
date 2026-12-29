@@ -436,3 +436,14 @@ User request: 帮我集成离线推送，报错 800006
 Inputs: target platform (Android/iOS/Flutter), push configuration
 Expected result: diagnosis of error 800006 with the correct registration steps
 ```
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/` — executable script not bundled in this catalog entry.
+- `scripts/add-capability.py` — executable script not bundled in this catalog entry.
+- `scripts/contract-adapt.py` — executable script not bundled in this catalog entry.
+- `scripts/post-install-patch.py` — executable script not bundled in this catalog entry.
+- `scripts/setup-credentials.py` — executable script not bundled in this catalog entry.
+- `scripts/verify-credentials.py` — executable script not bundled in this catalog entry.

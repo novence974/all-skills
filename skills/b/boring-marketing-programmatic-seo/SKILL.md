@@ -325,3 +325,10 @@ Apply the edit, then make it stick: save a gold case to `./brand/gold/<this skil
 one to three yes/no checks to `./brand/checks.md`, and confirm in one line. Before handing
 over any work, answer the checks the context block loaded, silently, and fix every no.
 How: `${CLAUDE_SKILL_DIR}/../boring-marketing-start-here/references/taste-loop.md`.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `docs/community` — runtime or user-project path, created during use.
+- `scripts/generate_pages.py` — executable script not bundled in this catalog entry.

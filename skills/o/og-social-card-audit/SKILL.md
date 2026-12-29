@@ -100,3 +100,9 @@ export const metadata: Metadata = {
 - **Static local audit only**: Does not fetch live production URLs, simulate social-bot TLS/CDN blocks, or verify server-side dynamic OG image routes (`@vercel/og` / Satori) at runtime.
 - **No automatic destructive edits**: Reports findings first and never overwrites, re-encodes, or deletes user image assets without explicit confirmation.
 - **No credential or network access**: Inspects only static source/metadata files and public visual assets; never reads `.env` files, executes target project code, or sends files over the network.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/audit-visual-assets.js` — executable script not bundled in this catalog entry.

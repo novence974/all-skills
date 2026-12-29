@@ -154,3 +154,9 @@ This bundle includes the template and screenshot helper. The separate examples a
 > Turn an approved three-step printer setup into an offline illustrated booklet for a new colleague.
 
 Show the printer and cable inventory, then one action per panel. Include a close-up of the correct port and a final test page. Check that the port and plug remain distinguishable on a phone and on paper.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `prompts/commands` — runtime or user-project path, created during use.

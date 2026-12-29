@@ -234,3 +234,10 @@ UI, numbers not vibes). The family it chains with:
 - Lookdev is useful only when the user can inspect or mark up rendered variants; it is overkill for small deterministic edits.
 - A studio must faithfully mirror production fonts, media, containers, and constraints, otherwise the chosen settings can be misleading.
 - Human preference remains the source of truth, so the workflow cannot guarantee a universally "best" design or media treatment.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/.lookdev-` — placeholder path pattern, created at runtime.
+- `scripts/.preview-` — placeholder path pattern, created at runtime.

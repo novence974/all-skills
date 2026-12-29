@@ -96,3 +96,10 @@ This catalog entry bundles documentation and `LICENSE` only; `scripts/skill_audi
 
 - The audit is static and checks structure, not whether the instructions are correct.
 - The effect test is a quick with/without comparison, not a benchmark.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/skill_audit.py` — executable script not bundled in this catalog entry.
+- `scripts/skill_report.py` — executable script not bundled in this catalog entry.

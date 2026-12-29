@@ -139,3 +139,9 @@ The material fragment requires a mesh, sufficiently subdivided geometry and an a
 - `@3d-web-experience` - Core WebGL, Three.js, and Spline concepts.
 - `@scroll-experience` - Integrating 3D animation with scroll controllers.
 - `@performance-optimizer` - General code execution performance tuning.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/passes` — runtime or user-project path, created during use.

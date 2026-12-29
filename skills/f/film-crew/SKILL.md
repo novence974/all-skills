@@ -134,3 +134,9 @@ models), but explain any term the user might not know in 3–5 words the first t
 ### Planning evidence and rights
 
 Crew roles are internal drafting perspectives, not proof that separate agents, filmmakers or model tests ran. Use user-authorized assets/likeness/voices and note missing rights/references; a real product can be planned from an approved specification without demanding an unnecessary personal photo. Inspect supplied media before claiming visual details. Model adapters, focal lengths, continuity words and one-action limits are heuristics; they cannot guarantee identity, physics, text or clip duration. Save to an unused path or update only an explicitly selected existing shot list. This skill does not authorize paid rerolls/uploads/publication.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/likeness/voices` — runtime or user-project path, created during use.

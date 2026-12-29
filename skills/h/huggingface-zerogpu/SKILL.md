@@ -315,3 +315,9 @@ If you install a CUDA-dependent wheel via direct URL, the wheel filename encodes
 - Do not treat generated examples as a substitute for environment-specific tests, security review, or user approval for destructive or costly actions.
 
 <!-- AAS adaptation: clarified the selection guidance for this skill. -->
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `prompts/tokens/uploads` — runtime or user-project path, created during use.

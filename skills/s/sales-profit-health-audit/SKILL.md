@@ -204,3 +204,9 @@ Expected structured output *(illustrative)*:
 - **Upstream source (pinned):** gmvdotdev/skills — `sales-profit-health-audit` (`7fd55d7`) (MIT License; retained in `LICENSE`).
 - **Upstream reference page:** [GMV — Sales & Profit Health Audit](https://gmv.dev/tools/sales-profit-health-audit).
 - **Related skills in this repository:** `monthly-closing-statements`, `shopify-review-triage`, `apify-ecommerce`, `etsy-shop-sales-history`, `pangolinfo-amazon-data-research`.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/run.mjs` — executable script not bundled in this catalog entry.

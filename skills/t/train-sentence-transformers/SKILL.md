@@ -114,3 +114,13 @@ GPU strongly recommended. CPU works only for demos and `[SentenceTransformer]` `
 - Use this skill only when the task clearly matches its upstream product or API scope.
 - Verify commands, API behavior, pricing, quotas, credentials, and deployment effects against current official documentation before making changes.
 - Do not treat generated examples as a substitute for environment-specific tests, security review, or user approval for destructive or costly actions.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `references/evaluators_` — placeholder path pattern, created at runtime.
+- `references/losses_` — placeholder path pattern, created at runtime.
+- `scripts/train_` — placeholder path pattern, created at runtime.
+- `scripts/train_cross_encoder_` — placeholder path pattern, created at runtime.
+- `scripts/train_sentence_transformer_` — placeholder path pattern, created at runtime.

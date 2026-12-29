@@ -93,13 +93,13 @@ description: "online game bot operation"
 
 ## Available connectors
 
-- [GitHub](/opt/hatch/connectors/github/CONNECTOR.md) for publishing the bot and dashboard code and reading it back to verify, with the [repository creation correction](~/workspace/custom-connectors/custom.github-repo-creation/CONNECTOR.md) for when a new repository is needed first.
+- GitHub (`/opt/hatch/connectors/github/CONNECTOR.md`) for publishing the bot and dashboard code and reading it back to verify, with the repository creation correction (`~/workspace/custom-connectors/custom.github-repo-creation/CONNECTOR.md`) for when a new repository is needed first.
 
-- [Cloudflare](/opt/hatch/connectors/cloudflare/CONNECTOR.md) for deploying the site and the always on worker and reading their status and logs.
+- Cloudflare (`/opt/hatch/connectors/cloudflare/CONNECTOR.md`) for deploying the site and the always on worker and reading their status and logs.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs (`/opt/muse/skills/custom-connector-setup/SKILL.md`), or build a custom connector.
 
 ## Websites
 
@@ -107,6 +107,6 @@ description: "online game bot operation"
 
 ## Alternatives for better results
 
-- Pair this with [Self-Hosted and Deployed App Delivery](~/workspace/custom-skills/self_hosted_app_delivery/SKILL.md) when the bot ships inside a deployed site, so the live pages, cache and headers get verified with the bot loop.
+- Pair this with Self-Hosted and Deployed App Delivery (`~/workspace/custom-skills/self_hosted_app_delivery/SKILL.md`) when the bot ships inside a deployed site, so the live pages, cache and headers get verified with the bot loop.
 
 - Offer a slower, wider acceptance format as the lead challenge when the fastest format keeps being refused, and let the user choose between acceptance rate and the format they prefer.

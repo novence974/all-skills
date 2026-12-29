@@ -74,3 +74,12 @@ Example output: `assets/example/day1-contact-sheet.jpg` (Day 1 of a building-in-
 
 - Images are built from the user's real screenshots and assets; it does not invent product claims.
 - Rendering HTML templates to PNG requires a separately reviewed copy of the upstream templates and headless Chrome; publishing is always left to the user.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/example/day1-contact-sheet.jpg` — binary/example asset not bundled in this catalog entry.
+- `scripts/contact.py` — executable script not bundled in this catalog entry.
+- `scripts/render.sh` — executable script not bundled in this catalog entry.
+- `scripts/shoot.sh` — executable script not bundled in this catalog entry.

@@ -448,3 +448,9 @@ Use this skill when tackling tasks related to its primary domain or functionalit
 本包没有 generate_emergency_card.py、健康数据库、二维码/PDF生成器或readFile等适配器；示例是伪代码，不可声称自动生成、记录或完成测试。先确定用户授权的数据路径与输出位置，仅读取所需信息。严重程度3/4级是源系统字段，非通用医学分级；未知/既往严重过敏不得因active或缺失评分被静默排除。每条用药保留原始单位、途径、最后核对日期与来源，不猜频率/剂量。显示未知与读取错误并让用户/临床人员核对后打印。样例患者及剂量是虚构，不能移入真实卡片。
 
 卡片是既有信息摘要，不提供急症分诊或治疗；若用户正在经历紧急症状，优先提示联系当地急救服务。血型不得据卡片直接决定输血。仅凭起搏器不能一律禁MRI，参见[FDA植入物MRI说明](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks)。二维码是可被任何扫描者读取的明文，不保证保密；先选择必要字段并检查容量/离线可读性。不要上传到公共二维码/CDN服务；云备份另行授权，不能同时保证所有数据仅本地。真实急救联系人号码需在用户同意的私有版本保留可拨打号码；示例掩码不能用于求助。HTML需转义所有健康文本并禁外部脚本。
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/generate_emergency_card.py` — executable script not bundled in this catalog entry.

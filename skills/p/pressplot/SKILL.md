@@ -151,3 +151,9 @@ Use an approved, verified package in an isolated workspace. Confirm downloads an
 - **Live interactive Playground:** https://tony-sha.github.io/pressplot/
 - **Package & registry:** [pressplot on npm](https://www.npmjs.com/package/pressplot) · [skills.sh listing](https://skills.sh/tony-sha/pressplot/pressplot)
 - **Related skills in this catalog:** `claude-d3js-skill` (interactive D3.js browser code), `animated-infographic` / `chart-animation` (animated visuals), `better-typography` (typographic craft), `chartquery-mcp` (chart querying)
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `docs/assets` — runtime or user-project path, created during use.

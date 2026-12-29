@@ -85,3 +85,10 @@ Illustrative request: "Use `remotion-to-hyperframes` for an authorized HyperFram
 ## Limitations
 
 Requires a compatible HyperFrames CLI and the dependencies described in the references. Remote providers, licensed media and hosted services have separate access, rights, availability and cost constraints. Illustrative recipes and fidelity scores do not prove every project or environment works. Verify visible output and accessibility in the actual project before delivery.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/test-corpus/tier-` — placeholder path pattern, created at runtime.
+- `assets/x.mp4` — binary/example asset not bundled in this catalog entry.

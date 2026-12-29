@@ -47,3 +47,9 @@ The limiter sketch is single-threaded and process-local. A distributed deploymen
 - Provider failover can change output quality, tool schemas, cost and data residency; only use pre-approved compatible fallbacks.
 - Caching must respect tenant access, data/prompt revisions and deletion policy; temperature zero does not make output deterministic.
 - Model/SDK examples are not a complete service, benchmark or production-readiness certificate.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/prompt` — runtime or user-project path, created during use.

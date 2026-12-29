@@ -352,3 +352,9 @@ Some situations are not yours to grind through:
 - Docs-only import — executable helper (`scripts/threads.sh`) not included; see upstream for full runtime. Fixes are to PR branch only, never merges.
 
 > Adapted from amElnagdy/review-skills (MIT) — docs-only, runtime not bundled.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/threads.sh` — executable script not bundled in this catalog entry.

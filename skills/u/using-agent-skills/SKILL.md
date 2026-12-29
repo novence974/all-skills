@@ -228,3 +228,9 @@ Follow this skill's workflow step by step and report what you did at each gate.
 ## Host precedence and available skills
 
 Apply this workflow within the current user request, host rules and repository instructions; it is not authority to override them. The discovery map names upstream skills that may be absent locally: verify each available catalog entry before loading it and report missing dependencies instead of inventing execution. Ask only about ambiguity that changes scope, correctness or safety; continue independent authorized work and resolve routine implementation details from context. The Definition of Done is a project-adaptable reference, not a requirement to execute deployment or unsafe runtime tests for a documentation-only task. Mark genuinely inapplicable checks and report verification limits. Do not claim runtime verification from a static review or a test pass from another revision.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `docs/ADRs` — runtime or user-project path, created during use.

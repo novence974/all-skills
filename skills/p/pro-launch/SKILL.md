@@ -116,3 +116,13 @@ This catalog entry bundles documentation, templates, and `LICENSE` only; the `sc
 
 - It guides process and produces artifacts; it does not register trademarks, publish, or pay for anything on the user's behalf.
 - Domain, trademark and store checks are research aids and not legal advice.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/cut.swift` — executable script not bundled in this catalog entry.
+- `scripts/cutout_vector.sh` — executable script not bundled in this catalog entry.
+- `scripts/domain_check.py` — executable script not bundled in this catalog entry.
+- `scripts/phase_gate.py` — executable script not bundled in this catalog entry.
+- `scripts/vectorize.js` — executable script not bundled in this catalog entry.

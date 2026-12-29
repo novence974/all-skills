@@ -174,3 +174,9 @@ Executive Snapshot: clouds=[aws], iac=[terraform], runtimes=[typescript]
 
 - Upstream repository & evaluation suite: `vincvan/defend-and-log` (`v0.4.2`, commit `b29d1f56cb8e9a4e08a7b60be04475ab501c91ca`, Apache-2.0).
 - Related skills in this catalog: `audit-logging` (general centralized audit-logging planning) and `aws-cloudtrail` (AWS CloudTrail setup checklist). `defend-and-log` focuses specifically on joint IaC + app correlation, multi-cloud silent defaults, `ForceNew`/SIEM-blinding guardrails, and tri-state evidence contracts.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `templates/specs` — runtime or user-project path, created during use.

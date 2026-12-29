@@ -45,3 +45,9 @@ Declare the intended movement with a `mechanism` contract (`pivots`, `dof`) so `
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Paddles, pawls and indexing · The surroundings are part of the construction · Source docs
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `examples/recipes` — runtime or user-project path, created during use.

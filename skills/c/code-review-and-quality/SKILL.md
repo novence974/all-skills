@@ -420,3 +420,9 @@ assets/modes and deletion effects. Distinguish source inspection, tests actually
 blocked checks and unavailable support files; never check boxes from an author claim
 alone. Audit scanner silence is limited coverage, not proof of no vulnerabilities.
 No actual code review, tests, measurements or merge is evidenced by this template.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/modes` — runtime or user-project path, created during use.

@@ -112,3 +112,12 @@ python3 scripts/route_contract.py --polis-root examples/research-team/_polis \
 - The protocol coordinates agent work but does not replace review, tests, or explicit maintainer approval.
 - Multi-agent voting and amendments can add process overhead for small, single-owner tasks.
 - The upstream scripts are external code; pin to a reviewed commit and run `--dry-run` before allowing writes to a project.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `examples/research-team/_polis` — runtime or user-project path, created during use.
+- `scripts/demo.sh` — executable script not bundled in this catalog entry.
+- `scripts/init_polis.py` — executable script not bundled in this catalog entry.
+- `scripts/route_contract.py` — executable script not bundled in this catalog entry.

@@ -295,3 +295,10 @@ func TestVPCModule(t *testing.T) {
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 The VPC fragment does not create routing/NAT or a full private network. Validate every subnet CIDR, non-overlap, VPC containment and sufficient availability-zone entries before planning; route-table/NAT decisions require a separate design. The RDS module and other missing assets cannot be executed from this catalog. Terratest `InitAndApply`/`Destroy` create/delete billable infrastructure: use an authorized disposable account/workspace, immutable provider/module pins, cost limits and task-owned cleanup. Confirm current engine/provider compatibility rather than treating historical versions as current recommendations.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/rds-module` — runtime or user-project path, created during use.
+- `assets/vpc-module` — runtime or user-project path, created during use.

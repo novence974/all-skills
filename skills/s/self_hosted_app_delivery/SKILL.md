@@ -133,13 +133,13 @@ description: "self hosted app delivery"
 
 ## Available connectors
 
-- [GitHub](/opt/hatch/connectors/github/CONNECTOR.md) for publishing the package to the user repository and reading it back to verify, with the [repository creation correction](~/workspace/custom-connectors/custom.github-repo-creation/CONNECTOR.md) for when a new repository is needed first.
+- GitHub (`/opt/hatch/connectors/github/CONNECTOR.md`) for publishing the package to the user repository and reading it back to verify, with the repository creation correction (`~/workspace/custom-connectors/custom.github-repo-creation/CONNECTOR.md`) for when a new repository is needed first.
 
-- [Cloudflare](/opt/hatch/connectors/cloudflare/CONNECTOR.md) for deploying sites and workers and reading their status and logs when the always on loop lives there.
+- Cloudflare (`/opt/hatch/connectors/cloudflare/CONNECTOR.md`) for deploying sites and workers and reading their status and logs when the always on loop lives there.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs (`/opt/muse/skills/custom-connector-setup/SKILL.md`), or build a custom connector.
 
 ## Alternatives for better results
 

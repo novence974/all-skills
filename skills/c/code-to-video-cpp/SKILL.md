@@ -41,3 +41,9 @@ Follow the production and independent review workflow. Start at the requested st
 ## Examples
 
 Find a rain reflection recipe, inspect its shader entry point, then test a three-second pan over an original tram stop.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/styles.py` — executable script not bundled in this catalog entry.

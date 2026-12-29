@@ -297,3 +297,11 @@ Agents.
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Compare the result with the source at full size for identity, text, logo geometry, product shape and any new artifact before claiming the defect is fixed, and report visible drift instead of hiding it.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `scripts/authorize.py` — executable script not bundled in this catalog entry.
+- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
+- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

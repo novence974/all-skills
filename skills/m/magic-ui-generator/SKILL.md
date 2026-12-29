@@ -60,3 +60,9 @@ Review selected code as an untrusted contribution. Check dependencies and any ne
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 Inspect generated code as untrusted input, verify actual types, responsive layout, keyboard/focus, reduced motion and form states, and distinguish tested behavior from a production-ready claim. Hosted prompts/code may disclose private product information; obtain authorization for the actual transmission and costs.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `prompts/code` — runtime or user-project path, created during use.

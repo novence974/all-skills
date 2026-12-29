@@ -303,3 +303,9 @@ Expected result (illustrative): Schema check confirms prompt, aspect_ratio, reso
 - Scenepond API & integration documentation: `https://open.scenepond.ai/en/integrations`
 - Live public model & JSON Schema catalog: `https://open.scenepond.ai/api/pricing`
 - Related catalog skills: `@atlas-cloud-media`, `@beatra-ai-video-studio`, `@image-studio`
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `prompts/media` — runtime or user-project path, created during use.

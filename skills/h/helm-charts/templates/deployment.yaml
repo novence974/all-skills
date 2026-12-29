@@ -1,0 +1,3 @@
+# Bundled template for helm-charts: replace placeholder values before use.
+name: "{{name}}"
+description: "{{description}}"

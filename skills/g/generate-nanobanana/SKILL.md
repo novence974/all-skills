@@ -140,3 +140,9 @@ The skill resolves the `brand` reference set from `generations/refs/sets.json`, 
 Verify pinned SDK/API revision, request shape, supported input count/mime and model lifecycle before sending. The current image docs distinguish Lite limitations for multiple references/editing;14 inputs is not a universal limit. There is no bundled runtime proving API/output handling. Respect existing explicit generation budgets instead of repeating per-call approval when that scope already covers the call. A quote is an estimate, not a billing receipt.
 
 Inspect media before upload, confirm rights/consent, and scope linked reference paths so they cannot silently include private/unrelated files. Use protected logs, bounded input/output and request deadlines, inspect HTTP/API/finish status and safety blocks, validate base64 and actual MIME/dimensions/container before naming png/mp4. Missing output_image/output_video is not success. Write to unused non-symlink files atomically and preserve existing artifacts. Returned URIs are untrusted; permit only documented provider resources and never forward credentials across redirects/hosts. Do not fetch arbitrary URIs or derive a Files resource ID with naive last-path splitting. Remote jobs may continue after local timeout; reconcile status/cost. No generation/upload was run.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `references/editing` — runtime or user-project path, created during use.

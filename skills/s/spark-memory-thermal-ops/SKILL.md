@@ -246,3 +246,9 @@ Memory math worksheets:
 ## Source and attribution
 
 Adapted from the skill `spark-memory-thermal-ops` in plugin `dgx-spark-ops` of wshobson/agents (`plugins/dgx-spark-ops/skills/spark-memory-thermal-ops/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/thermal-sample.sh` — file not bundled in this catalog entry.

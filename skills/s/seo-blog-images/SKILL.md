@@ -230,3 +230,10 @@ Done means:
 Validate claims against dated project and market evidence. Examples are illustrative and outcomes depend on the audience, site and distribution conditions.
 
 Adapted from Ilias Ism’s upstream skill.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `assets/blog` — runtime or user-project path, created during use.
+- `scripts/seo-image.mjs` — executable script not bundled in this catalog entry.

@@ -37,11 +37,11 @@ description: "bulk skill repo install"
 
 ## Available connectors
 
-- [GitHub](/opt/hatch/connectors/github/CONNECTOR.md) for reading the supplied repository, its structure, licence and releases before deciding what installs.
+- GitHub (`/opt/hatch/connectors/github/CONNECTOR.md`) for reading the supplied repository, its structure, licence and releases before deciding what installs.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs (`/opt/muse/skills/custom-connector-setup/SKILL.md`), or build a custom connector.
 
 ## Alternatives for better results
 

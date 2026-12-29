@@ -343,3 +343,11 @@ const recommendationReport = {
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 The importer functions, data schemas, article index and `scripts/import_*.py` named here are not bundled implementations. Treat them as design fragments, not available commands or completed imports. The Markdown index also needs an explicit parser; reading it does not produce an object with `.categories`. Verify article URLs/titles before recommending them and never invent search results. Validate units, separate systolic/diastolic values, timestamps, timezone, provenance and duplicate identity before a staged atomic merge; retain rejected records and an import receipt, never silently invent missing dates. Clinical review thresholds must come from the applicable qualified care context, not this example. User records and model labels are not diagnoses; do not change medication or infer an illness from one measurement. Authorize local persistence and any cloud transfer separately.
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/blood-pressure` — runtime or user-project path, created during use.
+- `data/sleep` — runtime or user-project path, created during use.
+- `scripts/import_` — placeholder path pattern, created at runtime.

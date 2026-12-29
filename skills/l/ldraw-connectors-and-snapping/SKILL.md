@@ -43,3 +43,9 @@ Inspect connector evidence on placed parts and move a part or whole submodel ont
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Discover and preview · Apply to an MPD copy · Collision interpretation
+
+## Bundled-files note (catalog completeness)
+
+The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
+
+- `data/offLibShadow` — runtime or user-project path, created during use.
