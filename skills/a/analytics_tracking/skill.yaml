@@ -1,0 +1,5 @@
+name: "analytics_tracking"
+title: "Analytics Tracking"
+description: "Analytics implementation for web and SaaS (GA4, Google Tag Manager, event taxonomy, conversion tracking, UTM strategy) with three checkers: UTM links, event names/params/PII, and funnel drop-off Use when this method fits the requested task."
+category: "marketing"
+include_in_prompt: false

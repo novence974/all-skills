@@ -1,0 +1,5 @@
+name: "apple_hig_expert"
+title: "Apple Hig Expert"
+description: "Apple Human Interface Guidelines expert across iOS, iPadOS, macOS, watchOS, tvOS, and visionOS Use when this method fits the requested task."
+category: "product-team"
+include_in_prompt: false

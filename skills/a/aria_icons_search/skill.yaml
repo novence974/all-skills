@@ -1,0 +1,5 @@
+name: "aria_icons_search"
+title: "Aria Icons Search"
+description: "Search open-source icons and add them to a project as source files with license awareness. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

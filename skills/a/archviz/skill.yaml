@@ -1,0 +1,5 @@
+name: archviz
+description: "Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

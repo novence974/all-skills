@@ -1,0 +1,5 @@
+name: "api_test_suite_builder"
+title: "Api Test Suite Builder"
+description: "Generates API test skeletons from an OpenAPI spec, measures which endpoints tests really assert on, and checks response samples against the spec Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false
