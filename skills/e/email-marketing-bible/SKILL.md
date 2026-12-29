@@ -3,19 +3,16 @@ name: email-marketing-bible
 description: "Data-backed email marketing for AI agents: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send gates and compliance."
 category: marketing
 risk: critical
-source: "CosmoBlk/email-marketing-bible"
+source: "https://github.com/CosmoBlk/email-marketing-bible"
 source_repo: "CosmoBlk/email-marketing-bible"
 source_type: official
 date_added: "2026-10-06"
 license: "MIT"
-license_source: "CosmoBlk/email-marketing-bible/blob/main/LICENSE"
+license_source: "https://github.com/CosmoBlk/email-marketing-bible/blob/main/LICENSE"
 author: George Hartley
 tags: [email-marketing, deliverability, copywriting, marketing-automation, email-design, ecommerce, saas, cold-email, mcp]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Email Marketing Bible
 
@@ -23,7 +20,7 @@ tools: [claude, codex, cursor, gemini]
 
 The Email Marketing Bible turns an agent into an email marketing operator. It covers building automation flows, segmenting audiences, writing and de-slopping copy, directing email design, diagnosing deliverability, and operating an ESP through MCP or connectors behind hard pre-send gates. Part A is the operating manual for when the agent acts; Part B is the dense reference (metrics, flows, deliverability, compliance, platforms, benchmarks and 19 industry playbooks).
 
-Adapted from the official skill at CosmoBlk/email-marketing-bible (v2.7, 8 Sep 2026, MIT) by George Hartley, co-founder of Nitrosend. It is distilled from a 19-chapter guide built on 908 sources ([nitrosend.com/email-marketing-bible](https://nitrosend.com/email-marketing-bible)) and from running SmartrMail (about 12,000 customers, 6 billion emails). Imported source/usage counts and personal field notes are author claims, not independently verified in this review. Figures are mid-2026; verify anything volatile (inbox rules, ESP features, pricing, model names) before acting.
+Adapted from the official skill at [CosmoBlk/email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) (v2.7, 8 Sep 2026, MIT) by George Hartley, co-founder of Nitrosend. It is distilled from a 19-chapter guide built on 908 sources ([nitrosend.com/email-marketing-bible](https://nitrosend.com/email-marketing-bible)) and from running SmartrMail (about 12,000 customers, 6 billion emails). Imported source/usage counts and personal field notes are author claims, not independently verified in this review. Figures are mid-2026; verify anything volatile (inbox rules, ESP features, pricing, model names) before acting.
 
 ## When to Use This Skill
 
@@ -321,7 +318,7 @@ The author’s Nitrosend affiliation is a material preference. Compare current c
 
 Also: narrow width, one font family, personalise with unexpected data. Feed the collection to the agent as design context.
 
-> Collection: https://emailmarketingskill.com/19-best-email-designs-2026/ · Repo: CosmoBlk/bestemaildesigns · Figma: https://www.figma.com/community/file/1626130771879679378
+> Collection: https://emailmarketingskill.com/19-best-email-designs-2026/ · Repo: https://github.com/CosmoBlk/bestemaildesigns · Figma: https://www.figma.com/community/file/1626130771879679378
 
 ### 17. INDUSTRY PLAYBOOKS (19 verticals)
 
@@ -430,4 +427,4 @@ Expected: a draft only, a verified segment count, the section 3 checklist and th
 ## Additional Resources
 
 - [Email Marketing Bible, the full 19-chapter guide](https://nitrosend.com/email-marketing-bible)
-- Source skill repository (MIT)
+- [Source skill repository (MIT)](https://github.com/CosmoBlk/email-marketing-bible)

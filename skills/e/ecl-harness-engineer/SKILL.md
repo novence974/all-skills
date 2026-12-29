@@ -11,11 +11,8 @@ author: qinghui316
 tags: [codex, agent-harness, ecl, workflow, ci]
 tools: [codex, claude, cursor, gemini, antigravity]
 license: MIT
-license_source: "qinghui316/ecl-harness-engineer/blob/main/LICENSE"
+license_source: "https://github.com/qinghui316/ecl-harness-engineer/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ECL Harness Engineer
 Design and create Harness Engineering infrastructure so AI agents can work reliably in a codebase.

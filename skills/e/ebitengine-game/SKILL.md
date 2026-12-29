@@ -2,16 +2,13 @@
 name: "ebitengine-game"
 description: "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds."
 risk: "critical"
-source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/ebitengine/ebitengine-game/SKILL.md"
+source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/ebitengine/ebitengine-game/SKILL.md"
 source_repo: "gamedev-skills/awesome-gamedev-agent-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "Apache-2.0"
-license_source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
+license_source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Ebitengine game
 
@@ -21,7 +18,7 @@ Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. Match the project’s engine version. Test the smallest playable case before integrating.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/ebitengine/ebitengine-game/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/ebitengine/ebitengine-game). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. Match the project’s engine version. Test the smallest playable case before integrating.
 
 Deliver a game that is understandable, responsive and complete at the requested scope. A
 scaffold, a clean build or a good screenshot alone is not a finished game. For a focused
@@ -36,14 +33,14 @@ deliverables; reference snippets are patterns to adapt.
 
 1. **Inspect and decide.** Read repository instructions, `go.mod`, the `RunGame` entry
    point and existing tests and assets. For a new game, read
-   Design and quality. Settle the player's goal,
+   [Design and quality](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/ebitengine/ebitengine-game/references/design-and-quality.md). Settle the player's goal,
    repeated decision, consequence, end/retry path, look, platform and inputs; infer
    defaults and ask only about choices that change the product. Write a short brief with
    observable acceptance criteria into the project.
 2. **Build a representative playable slice.** Make the central interaction and its
    feedback work with the intended controls and look before adding content. Calibrate
    content against what the player can actually do. For an art set, fix perspective,
-   scale, anchors and palette first (Assets and animation).
+   scale, anchors and palette first ([Assets and animation](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/ebitengine/ebitengine-game/references/assets-and-animation.md)).
 3. **Complete and refine.** Implement the promised start → play → outcome →
    retry/continue loop (or the right persistent/sandbox loop). Refine hierarchy,
    animation, sound, difficulty and transitions in context, reading only the references
@@ -52,7 +49,7 @@ deliverables; reference snippets are patterns to adapt.
    tests, real input paths, rendered states at important moments, and every promised
    target built. Include failure/retry and boundary cases. For multi-step scripted
    interactions, pair each image with the game state at the same tick
-   (Playtest diagnostics).
+   ([Playtest diagnostics](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/ebitengine/ebitengine-game/references/playtest-diagnostics.md)).
 5. **Hand off.** Give launch/build instructions, actual artifact paths and asset licences.
    State what was run and observed and what was not. A scripted demo cannot judge control
    feel and a null audio sink cannot judge sound, so ask the user to play a session and

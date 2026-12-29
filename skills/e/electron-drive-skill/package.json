@@ -8,16 +8,16 @@
     "electron",
     "control"
   ],
-  "homepage": "Search-3D/electron-drive-skill#readme",
+  "homepage": "https://github.com/Search-3D/electron-drive-skill#readme",
   "bugs": {
-    "url": "Search-3D/electron-drive-skill/issues"
+    "url": "https://github.com/Search-3D/electron-drive-skill/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+Search-3D/electron-drive-skill.git"
+    "url": "git+https://github.com/Search-3D/electron-drive-skill.git"
   },
   "license": "MIT",
-  "author": "Search3D Search-3D",
+  "author": "Search3D <github.com/Search-3D>",
   "type": "module",
   "scripts": {
     "test": "node scripts/lib.test.mjs"

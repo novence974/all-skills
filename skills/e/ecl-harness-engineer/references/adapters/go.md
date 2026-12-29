@@ -115,32 +115,32 @@ adapter:
   dependency_detection:
     manifest_file: "go.mod"
     databases:
-      - pattern: "jackc/pgx|lib/pq"
+      - pattern: "github.com/jackc/pgx|github.com/lib/pq"
         type: "postgres"
         default_port: 5432
-      - pattern: "go-sql-driver/mysql"
+      - pattern: "github.com/go-sql-driver/mysql"
         type: "mysql"
         default_port: 3306
       - pattern: "go.mongodb.org/mongo-driver"
         type: "mongodb"
         default_port: 27017
-      - pattern: "go-redis/redis|redis/go-redis"
+      - pattern: "github.com/go-redis/redis|github.com/redis/go-redis"
         type: "redis"
         default_port: 6379
-      - pattern: "mattn/go-sqlite3|modernc.org/sqlite"
+      - pattern: "github.com/mattn/go-sqlite3|modernc.org/sqlite"
         type: "sqlite"
         default_port: 0
     services:
-      - pattern: "segmentio/kafka-go|IBM/sarama"
+      - pattern: "github.com/segmentio/kafka-go|github.com/IBM/sarama"
         type: "kafka"
         default_port: 9092
-      - pattern: "rabbitmq/amqp091-go|streadway/amqp"
+      - pattern: "github.com/rabbitmq/amqp091-go|github.com/streadway/amqp"
         type: "rabbitmq"
         default_port: 5672
-      - pattern: "nats-io/nats.go"
+      - pattern: "github.com/nats-io/nats.go"
         type: "nats"
         default_port: 4222
-      - pattern: "elastic/go-elasticsearch"
+      - pattern: "github.com/elastic/go-elasticsearch"
         type: "elasticsearch"
         default_port: 9200
     env_var_patterns:
@@ -194,11 +194,11 @@ Priority order for detecting the server start command:
 
 | Framework | Detection Pattern | Route Style |
 |-----------|------------------|-------------|
-| chi | `go-chi/chi` | `r.Get("/path", handler)` |
-| gin | `gin-gonic/gin` | `r.GET("/path", handler)` |
-| echo | `labstack/echo` | `e.GET("/path", handler)` |
-| fiber | `gofiber/fiber` | `app.Get("/path", handler)` |
-| gorilla/mux | `gorilla/mux` | `r.HandleFunc("/path", handler).Methods("GET")` |
+| chi | `github.com/go-chi/chi` | `r.Get("/path", handler)` |
+| gin | `github.com/gin-gonic/gin` | `r.GET("/path", handler)` |
+| echo | `github.com/labstack/echo` | `e.GET("/path", handler)` |
+| fiber | `github.com/gofiber/fiber` | `app.Get("/path", handler)` |
+| gorilla/mux | `github.com/gorilla/mux` | `r.HandleFunc("/path", handler).Methods("GET")` |
 | net/http | stdlib | `http.HandleFunc("/path", handler)` |
 
 ## Structured Logging
@@ -206,8 +206,8 @@ Priority order for detecting the server start command:
 Go projects should use structured loggers. Common patterns to detect:
 - `go.uber.org/zap` → `zap.String()`, `zap.Int()`
 - `log/slog` (stdlib) → `slog.Info()`, `slog.With()`
-- `rs/zerolog` → `log.Info().Str().Msg()`
-- `sirupsen/logrus` → `logrus.WithFields()`
+- `github.com/rs/zerolog` → `log.Info().Str().Msg()`
+- `github.com/sirupsen/logrus` → `logrus.WithFields()`
 
 Unstructured patterns to flag: `log.Printf`, `log.Println`, `log.Fatalf`, `fmt.Printf` (in non-CLI code)
 

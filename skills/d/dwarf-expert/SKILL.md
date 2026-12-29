@@ -10,12 +10,9 @@ risk: critical
 source: community
 date_added: "2026-03-06"
 license: CC-BY-SA-4.0
-license_source: "trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
-license_attribution: "Adapted for AAS from Trail of Bits. Original: trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/dwarf-expert/skills/dwarf-expert/SKILL.md. See LICENSE for the ShareAlike terms."
+license_source: "https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
+license_attribution: "Adapted for AAS from Trail of Bits. Original: https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/dwarf-expert/skills/dwarf-expert/SKILL.md. See LICENSE for the ShareAlike terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Overview
 This skill provides technical knowledge and expertise about the DWARF standard and how to interact with DWARF files. Tasks include answering questions about the DWARF standard, providing examples of various DWARF features, parsing and/or creating DWARF files, and writing/modifying/analyzing code that interacts with DWARF data.
 
@@ -45,7 +42,7 @@ When specific DWARF standard information is needed, use these authoritative sour
    - `DWARFDebugLine.cpp` - Line number information
    - `DWARFVerifier.cpp` - Validation logic
 
-3. **libdwarf**: The reference C implementation at davea42/libdwarf-code provides detailed handling of DWARF data structures.
+3. **libdwarf**: The reference C implementation at github.com/davea42/libdwarf-code provides detailed handling of DWARF data structures.
 
 # Verification Workflows
 Use `llvm-dwarfdump` verification options to validate DWARF data integrity:

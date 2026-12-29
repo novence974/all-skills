@@ -12,9 +12,6 @@ license: MIT
 license_source: "LICENSE"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # DiffToRule
 
 ## Overview
@@ -29,7 +26,7 @@ DiffToRule turns paired before/after spreadsheets (`.csv` or `.xlsx`) into audit
 
 ## Prerequisites
 
-- Node.js 18+ with `difftorule` CLI (`npm install -g difftorule` or `npx difftorule ...`), source repository at codercor/difftorule (MIT).
+- Node.js 18+ with `difftorule` CLI (`npm install -g difftorule` or `npx difftorule ...`), source repository at https://github.com/codercor/difftorule (MIT).
 - Default commands (`discover`, `clarify`, `eval`, `export-sql`, `demo`, and Lane 1 `apply`) run 100% locally and offline with zero credentials.
 - Optional Lane 2 note extraction requires user-supplied `--llm-url`, `--llm-model`, and `--llm-key-env <ENV_VAR>` (OpenAI-compatible endpoint). Never pass credentials or upload private spreadsheets without explicit user consent.
 

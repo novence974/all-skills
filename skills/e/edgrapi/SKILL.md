@@ -10,12 +10,9 @@ author: paperandbeyond23-gif
 tags: [mcp, government-data, sec-filings, govcon, grants, insider-trading, 13f, congress-trades, rest-api]
 tools: [claude, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/9aaf2714ea978bacb6b592101879c4a9b28be5ba/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/9aaf2714ea978bacb6b592101879c4a9b28be5ba/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by paperandbeyond23-gif in PR #2645. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Edgrapi: US Government and SEC Data
 
@@ -117,7 +114,7 @@ curl -s "https://api.edgrapi.com/v1/opportunities?naics=336411&limit=5" \
 
 - [Edgrapi](https://edgrapi.com) and [agent setup docs](https://edgrapi.com/agents)
 - [REST docs](https://edgrapi.com/docs) and [OpenAPI spec](https://edgrapi.com/openapi.json)
-- Public client repository (MCP config, agent skills, `server.json`)
+- [Public client repository](https://github.com/paperandbeyond23-gif/edgrapi-skills) (MCP config, agent skills, `server.json`)
 - Related: `@equibles`, `@dealport-us-company-filings`
 
 Contributed by the service maker at Paper and Beyond.

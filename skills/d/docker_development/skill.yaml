@@ -1,5 +1,0 @@
-name: "docker_development"
-title: "Docker Development"
-description: "Analyse Dockerfiles and Compose files for security, image size, cache and config problems, with CI-ready exit codes Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

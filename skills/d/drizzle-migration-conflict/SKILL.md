@@ -11,11 +11,8 @@ author: chaunsin
 tags: [drizzle, migrations, database, ci, merge-conflicts]
 tools: [git, python, rg]
 license: "Apache-2.0"
-license_source: "chaunsin/agent-skills/blob/master/LICENSE"
+license_source: "https://github.com/chaunsin/agent-skills/blob/master/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Drizzle Migration Conflict
 
@@ -184,9 +181,3 @@ Use these prompts to validate the skill behavior:
 - "We're halfway through moving from the legacy flat layout to folder-based migrations. How do we handle a conflict during the transition?"
 - "Our `drizzle.config.ts` sets `out` from `process.env.MIGRATIONS_DIR`, and the helper says no out directory was found. What now?"
 - "`drizzle-kit check` keeps failing on a migration we know commutes. Can we just always pass `--ignore-conflicts`?"
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/config` — executable script not bundled in this catalog entry.

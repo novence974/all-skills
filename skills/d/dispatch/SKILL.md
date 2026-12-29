@@ -11,7 +11,7 @@ author: sparklingneuronics
 tags: [delegation, codex, antigravity, gemini, multi-model, second-opinion, agent-workflow]
 tools: [claude, codex, antigravity]
 license: "MIT"
-license_source: "sparklingneuronics/sparkling-skills/blob/main/LICENSE"
+license_source: "https://github.com/sparklingneuronics/sparkling-skills/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
@@ -21,9 +21,6 @@ plugin:
     summary: "Requires separately installed and authenticated Codex CLI and/or Google Antigravity CLI; every external delegation must be explicitly approved by the user."
     docs: SKILL.md
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Dispatch
 

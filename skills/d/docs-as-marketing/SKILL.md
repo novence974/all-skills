@@ -2,16 +2,13 @@
 name: docs-as-marketing
 description: "Transform documentation into a powerful marketing channel that attracts, converts, and retains developers."
 risk: critical
-source: jonathimer/devmarketing-skills/tree/main/skills/docs-as-marketing
+source: https://github.com/jonathimer/devmarketing-skills/tree/main/skills/docs-as-marketing
 source_repo: jonathimer/devmarketing-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: jonathimer/devmarketing-skills/blob/main/LICENSE
+license_source: https://github.com/jonathimer/devmarketing-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Documentation as Marketing
 ## When to Use

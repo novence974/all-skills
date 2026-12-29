@@ -11,9 +11,6 @@ author: instax-dutta
 tags: [agents-md, dox, documentation, project-scaffolding, coding-agents, context]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # dox-init
 
 ## Overview
@@ -149,6 +146,6 @@ changes.
 
 ## Sources and related skills
 
-- DOX by Agent Zero: agent0ai/dox (MIT)
-- Upstream skill repository: instax-dutta/dox-init
+- DOX by Agent Zero: <https://github.com/agent0ai/dox> (MIT)
+- Upstream skill repository: <https://github.com/instax-dutta/dox-init>
 - For one flat instructions file, a simpler instructions-writer skill is enough.

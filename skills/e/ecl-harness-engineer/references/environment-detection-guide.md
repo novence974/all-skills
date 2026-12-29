@@ -243,8 +243,8 @@ Scan dependency files to detect what the project uses:
 
 | Pattern | Detection | Implies |
 |---------|-----------|---------|
-| `go.mod`: `lib/pq`, `jackc/pgx` | PostgreSQL | Database, connection env vars |
-| `go.mod`: `go-redis/redis` | Redis | Cache service |
+| `go.mod`: `github.com/lib/pq`, `github.com/jackc/pgx` | PostgreSQL | Database, connection env vars |
+| `go.mod`: `github.com/go-redis/redis` | Redis | Cache service |
 | `package.json`: `pg`, `mysql2`, `mongoose` | DB drivers | Database dependencies |
 | `package.json`: `@aws-sdk/*` | AWS services | Cloud service credentials |
 | `requirements.txt`: `psycopg2`, `sqlalchemy` | PostgreSQL | Database |
@@ -253,13 +253,13 @@ Scan dependency files to detect what the project uses:
 **Go detection patterns:**
 ```go
 // Scan import statements
-"lib/pq"           // PostgreSQL
-"jackc/pgx"        // PostgreSQL
-"go-sql-driver/mysql"  // MySQL
+"github.com/lib/pq"           // PostgreSQL
+"github.com/jackc/pgx"        // PostgreSQL
+"github.com/go-sql-driver/mysql"  // MySQL
 "go.mongodb.org/mongo-driver"     // MongoDB
-"go-redis/redis"       // Redis
-"nats-io/nats.go"      // NATS
-"segmentio/kafka-go"   // Kafka
+"github.com/go-redis/redis"       // Redis
+"github.com/nats-io/nats.go"      // NATS
+"github.com/segmentio/kafka-go"   // Kafka
 ```
 
 **TypeScript/JavaScript patterns:**
@@ -497,7 +497,7 @@ def derive_prerequisites(env_config):
 Given a Go web API with PostgreSQL and Redis:
 
 **Detected from code:**
-- `go.mod`: `jackc/pgx/v5`, `go-redis/redis/v9`
+- `go.mod`: `github.com/jackc/pgx/v5`, `github.com/go-redis/redis/v9`
 - Env vars: `DATABASE_URL`, `REDIS_URL`, `JWT_SECRET`, `PORT`
 - Routes: `/api/v1/register`, `/api/v1/login`, `/api/v1/users/:id`, `/health`
 - Auth middleware on `/api/v1/users/:id`

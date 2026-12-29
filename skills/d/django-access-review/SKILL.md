@@ -1,17 +1,14 @@
 ---
 name: django-access-review
-description: "Use when reviewing Django or DRF access control: trace authorization flows, IDOR risks, object permissions, query scoping and tenant isolation before proposing a verified fix."
-risk: critical
-source: community
-date_added: "2026-03-06"
+description: 'Use when reviewing Django or DRF access control: trace authorization flows, IDOR risks, object permissions, query scoping and tenant isolation before proposing a verified fix.'
 license: Apache-2.0
-license_source: "getsentry/skills/blob/360070a6ed7a7530ff1df26adb285807f4483ffa/LICENSE"
-license_attribution: "AAS adaptation of getsentry/skills. Reference material based on the OWASP Cheat Sheet Series is separately attributed under CC-BY-SA-4.0. Review both before reuse."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-03-06'
+  aas-license-source: https://github.com/getsentry/skills/blob/360070a6ed7a7530ff1df26adb285807f4483ffa/LICENSE
+  aas-license-attribution: AAS adaptation of getsentry/skills. Reference material based on the OWASP Cheat Sheet Series is separately attributed under CC-BY-SA-4.0. Review both before reuse.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 
 <!--
 Reference material based on OWASP Cheat Sheet Series (CC BY-SA 4.0)

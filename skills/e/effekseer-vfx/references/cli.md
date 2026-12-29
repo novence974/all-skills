@@ -6,7 +6,7 @@ warnings during a build go to stderr. Exit codes: 0 ok, 1 failed check or error 
 2 setup required: the toolchain is missing (`SetupRequired`) or there is no workspace here (`WorkspaceMissing`).
 Image results are file paths — open them.
 
-Every command except `doctor`, `init`, `examples`, `rubric`, `layer-schema`, `process-texture`, `core`, `unity-install` and `unity-export` needs a workspace
+Every command except `doctor`, `init`, `examples`, `rubric`, `layer-schema`, `process-texture`, `unity-install` and `unity-export` needs a workspace
 made by `vfx init` (`vfx/src/` and `vfx/vfx_manifest.json`). Run from the game project or pass `--project`; a command
 run in the wrong folder fails with `WorkspaceMissing` instead of creating a stray `vfx/`. The current directory is
 kept off Python's import path, and `vfx/src` helpers resolve only as `_name` files, so project files never shadow

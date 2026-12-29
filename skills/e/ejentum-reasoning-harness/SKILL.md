@@ -7,7 +7,7 @@ source_repo: ejentum/ejentum-mcp
 source_type: community
 date_added: "2026-05-10"
 license: "MIT"
-license_source: "ejentum/ejentum-mcp/blob/main/LICENSE"
+license_source: "https://github.com/ejentum/ejentum-mcp/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
@@ -15,11 +15,8 @@ plugin:
   setup:
     type: manual
     summary: "Review the package and dependencies before approving ejentum-mcp@0.2.2 and provide an EJENTUM_API_KEY env var (free tier: 100 calls, no card, at https://ejentum.com/pricing). Add the server to your client's mcpServers config (Claude Code, Cursor, Cline, Windsurf, Codex CLI, Gemini CLI, Antigravity, or VS Code Copilot Chat)."
-    docs: "ejentum/ejentum-mcp#installation"
+    docs: "https://github.com/ejentum/ejentum-mcp#installation"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Ejentum Reasoning Harness
 

@@ -43,7 +43,7 @@ separate, fast shell call. Every launch uses a scratch profile
 Clone it into your project's skills directory:
 
 ```bash
-git clone Search-3D/electron-drive-skill .claude/skills/electron-drive-skill
+git clone https://github.com/Search-3D/electron-drive-skill .claude/skills/electron-drive-skill
 ```
 
 Or clone it into `~/.claude/skills/electron-drive-skill` to use it in every

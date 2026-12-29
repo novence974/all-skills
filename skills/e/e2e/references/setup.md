@@ -321,7 +321,7 @@ For an app started elsewhere, point `app.url` at it, literally or via
 ## Mobile targets
 
 `@e2e-dev/mobile` drives iOS simulators, Android emulators, and connected
-phones through agent-device;
+phones through [agent-device](https://github.com/callstack/agent-device);
 needs Xcode with a simulator runtime or the Android SDK with an emulator (a
 phone needs Xcode with Developer Mode and runner signing, or adb with USB
 debugging authorized); run `npx e2e doctor` to check it. Name a phone in `device` by the name

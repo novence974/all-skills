@@ -3,22 +3,19 @@ name: email-crm-contact-scorer
 description: "Deduplicate Gmail sender exports, strip automated bots and internal teammates, score Tier 1-4 relationships, and prepare CRM data for controlled import."
 category: productivity
 risk: safe
-source: neutral-Stage/gmail-mcp-server/tree/2b695cd107fc61ea967035ca5f8542c7df1ff063/skills/email-crm-contact-scorer
+source: https://github.com/neutral-Stage/gmail-mcp-server/tree/2b695cd107fc61ea967035ca5f8542c7df1ff063/skills/email-crm-contact-scorer
 source_repo: neutral-Stage/gmail-mcp-server
 source_type: community
 date_added: "2026-12-05"
 author: neutral-Stage
 license: MIT
-license_source: neutral-Stage/gmail-mcp-server/blob/2b695cd107fc61ea967035ca5f8542c7df1ff063/LICENSE
+license_source: https://github.com/neutral-Stage/gmail-mcp-server/blob/2b695cd107fc61ea967035ca5f8542c7df1ff063/LICENSE
 tags: [email, crm, contacts, deduplication, lead-scoring]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Email CRM Contact Scorer
 
-Adapted from neutral-Stage/gmail-mcp-server at commit `2b695cd107fc61ea967035ca5f8542c7df1ff063` (MIT license retained in `LICENSE`). Because this markdown catalog intake excludes executable Python helpers, the deterministic filtering and tiering rules from `crm_scorer.py` are documented inline and in [CRM scoring rubric reference](references/crm-scoring-rubric.md).
+Adapted from [neutral-Stage/gmail-mcp-server](https://github.com/neutral-Stage/gmail-mcp-server/tree/2b695cd107fc61ea967035ca5f8542c7df1ff063/skills/email-crm-contact-scorer) at commit `2b695cd107fc61ea967035ca5f8542c7df1ff063` (MIT license retained in `LICENSE`). Because this markdown catalog intake excludes executable Python helpers, the deterministic filtering and tiering rules from `crm_scorer.py` are documented inline and in [CRM scoring rubric reference](references/crm-scoring-rubric.md).
 
 ## Overview
 
@@ -84,6 +81,6 @@ Illustrative scoring output across mixed inbox contacts (`my_domain: mycompany.e
 
 ## Sources and Related Skills
 
-- Upstream source (pinned commit): neutral-Stage/gmail-mcp-server@2b695cd107 (MIT)
+- Upstream source (pinned commit): [neutral-Stage/gmail-mcp-server@2b695cd107](https://github.com/neutral-Stage/gmail-mcp-server/tree/2b695cd107fc61ea967035ca5f8542c7df1ff063/skills/email-crm-contact-scorer) (MIT)
 - [Gmail Inbox-to-CRM Enrichment & Lead Scoring Guide](https://neutral-Stage.github.io/gmail-mcp-server/gmail-inbox-to-crm-mcp.html)
-- Catalog comparison: gmail-privacy-shield, email-deliverability-gate, ppl-personal-crm, zoho-crm-automation
+- Catalog comparison: [gmail-privacy-shield](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gmail-privacy-shield/SKILL.md), [email-deliverability-gate](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/email-deliverability-gate/SKILL.md), [ppl-personal-crm](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ppl-personal-crm/SKILL.md), [zoho-crm-automation](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/zoho-crm-automation/SKILL.md)

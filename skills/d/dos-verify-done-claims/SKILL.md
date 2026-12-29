@@ -11,7 +11,7 @@ author: anthony-chaudhary
 tags: [verification, git, ai-agents, trust, quality-gate]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "anthony-chaudhary/dos-kernel/blob/master/LICENSE"
+license_source: "https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE"
 plugin:
   targets:
     codex: blocked
@@ -21,9 +21,6 @@ plugin:
     summary: "Setup installs and executes an external PyPI CLI; keep out of plugin-safe bundles."
     docs: SKILL.md
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Verify done-claims against ground truth, not the agent's word
 

@@ -2,19 +2,16 @@
 name: directory-submissions
 description: Plan a product directory launch with a reusable manifest, current eligibility checks and reviewed single-directory submission drafts.
 risk: critical
-source: Illyism/seo-skills
+source: https://github.com/Illyism/seo-skills
 source_repo: Illyism/seo-skills
 source_type: community
 license: MIT
-license_source: Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license
+license_source: https://github.com/Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license
 author: Ilias Ism
 upstream_commit: a158c36a1c2c84a44ee7a1ae69c009caf73e1a35
 date_added: '2026-11-21'
 category: marketing
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Startup, AI tool, and MCP directory submissions
 
@@ -87,7 +84,7 @@ Before opening any form or pull request, build `submission-manifest.json` in the
   },
   "agent_and_mcp": {
     "mcp_endpoint": "https://yourproduct.com/mcp",
-    "github_repo": "yourorg/yourproduct"
+    "github_repo": "https://github.com/yourorg/yourproduct"
   }
 }
 ```
@@ -132,7 +129,7 @@ Google's Knowledge Graph, ChatGPT, and Perplexity cross-check these domains when
 | **Tekpon** | 68 | `https://tekpon.com/get-listed/` | Free SaaS vendor profile · 3–7 business days |
 
 ### Wave 2: MCP and AI agent registries
-- **GitHub MCP Registry** (`mcp` · DR 98, pulls from Official MCP Registry)
+- **GitHub MCP Registry** (`https://github.com/mcp` · DR 98, pulls from Official MCP Registry)
 - **OpenAI ChatGPT App Directory** (`https://platform.openai.com/plugins` · DR 93, verify `/.well-known/openai-apps-challenge`)
 - **Cursor Marketplace** (`https://cursor.com/marketplace/publish` · DR 84) & **`cursor.directory`** (`https://cursor.directory/` · DR 69)
 - **ClawHub Skills Registry** (`https://clawhub.ai/` · DR 83)
@@ -193,4 +190,4 @@ When you run browser or GitHub PR submissions as an agent, follow all 10:
 
 Validate claims against dated project and market evidence. Examples are illustrative and outcomes depend on the audience, site and distribution conditions.
 
-Adapted from Ilias Ism’s upstream skill.
+Adapted from [Ilias Ism’s upstream skill](https://github.com/Illyism/seo-skills/tree/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/seo/directory-submissions).

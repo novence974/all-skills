@@ -80,7 +80,7 @@ more than the brief) or a new session the user opens when the host has no subage
 JSON to the `report_file`:
 
 ```json
-{"id": "VFX_X", "scores": {"read": 2, "timing": 3, "layering": 2, "shape_change": 2, "motion": 2, "placement": 3, "tail": 2, "identity": 3, "coherence": 3},
+{"id": "VFX_X", "scores": {"read": 2, "timing": 3, "layering": 2, "shape_change": 2, "motion": 2, "placement": 3, "tail": 2, "identity": 3},
  "worst": "shape_change", "fix": "one concrete change in recipe terms", "verdict": "ship"}
 ```
 

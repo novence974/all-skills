@@ -9,11 +9,8 @@ date_added: "2026-12-16"
 author: abhishekpathakk
 tags: [dora, devops, ci-cd, delivery-metrics, sre]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/3277"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/3277"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DORA Metrics
 
@@ -162,5 +159,5 @@ Read-only. The skill reads git history, and with the user's existing credentials
 ## Sources and related skills
 
 - DORA metrics guide: https://dora.dev/guides/dora-metrics/
-- Optional automation (same rules, unit-tested, zero-dependency Node script with GitHub Actions, AWS Amplify, tag and JSON sources, plus a `--check` CI gate), pinned for separate review: abhishekpathakk/dora-metrics-skill/blob/f6085c2061580c71557fba675cc4b69d3e900eb3/skills/dora-metrics/scripts/dora.mjs
+- Optional automation (same rules, unit-tested, zero-dependency Node script with GitHub Actions, AWS Amplify, tag and JSON sources, plus a `--check` CI gate), pinned for separate review: https://github.com/abhishekpathakk/dora-metrics-skill/blob/f6085c2061580c71557fba675cc4b69d3e900eb3/skills/dora-metrics/scripts/dora.mjs
 - Related skills in this collection: `ai-sre-incident-response` for live incidents; `deployment-engineer` and `cloud-devops` for building the pipelines these metrics measure.

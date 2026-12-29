@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-12"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/879eb90438db92f94250a4030a96e8e68d0485c2/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/879eb90438db92f94250a4030a96e8e68d0485c2/LICENSE"
 license_attribution: "Guide submitted by MatheusCampagnolo in PR #282. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Electron Development
 
@@ -35,7 +32,7 @@ Read [the detailed guide](references/detailed-guide.md) before executing this sk
 ## Do not use this skill when
 
 - Building web-only applications without desktop distribution → use `react-patterns`, `nextjs-best-practices`
-- Building Tauri v2 desktop apps → use tauri-development
+- Building Tauri v2 desktop apps → use [tauri-development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/tauri-development/SKILL.md)
 - Building Chrome extensions → use `chrome-extension-developer`
 - Implementing deep backend/server logic → use `nodejs-backend-patterns`
 - Building mobile apps → use `react-native-architecture` or `flutter-expert`

@@ -5,14 +5,7 @@ license: MIT
 compatibility: Build and render need macOS on Apple silicon or Windows (x64), Godot 4.x and network access for the first setup (Effekseer Core, .NET runtime, Effekseer Godot plugin). Authoring, lint and texture processing run on macOS, Linux or Windows with Python 3.11+.
 metadata:
   version: "0.3.0"
-source: "kanaworksai-hue/effekseer-vfx-skill/blob/b0eea1085f2e3e0fa0b5cc77c58c9a845f0bec96/skills/effekseer-vfx/SKILL.md"
-source_repo: "kanaworksai-hue/effekseer-vfx-skill"
-source_type: "community"
-date_added: "2026-12-25"
-license_source: "kanaworksai-hue/effekseer-vfx-skill/blob/b0eea1085f2e3e0fa0b5cc77c58c9a845f0bec96/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Ask the user before downloading toolchains or installing software, and before running any bundled script. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
 
 # Effekseer VFX
 

@@ -4,19 +4,16 @@ description: "Debug running Android apps live via DroidXRay's in-process MCP ser
 category: debugging
 technologies: [adb, android, droidxray, jetpack-compose, jetpack-datastore, mcp, mmkv, okhttp, room, sqlcipher, sqlite]
 risk: critical
-source: XueHua-s/DroidXRay/tree/d1228a9b9e46283899c87bc538f0bbe4716a8173/skills/droidxray-debug
+source: https://github.com/XueHua-s/DroidXRay/tree/d1228a9b9e46283899c87bc538f0bbe4716a8173/skills/droidxray-debug
 upstream_commit: d1228a9b9e46283899c87bc538f0bbe4716a8173
 source_type: community
 source_repo: XueHua-s/DroidXRay
 license: Apache-2.0
-license_source: XueHua-s/DroidXRay/blob/d1228a9b9e46283899c87bc538f0bbe4716a8173/LICENSE
+license_source: https://github.com/XueHua-s/DroidXRay/blob/d1228a9b9e46283899c87bc538f0bbe4716a8173/LICENSE
 date_added: "2026-12-22"
 author: XueHua-s
 tags: [android, debugging, mcp, okhttp, sqlite, room, jetpack-compose, mmkv, datastore, mobile]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DroidXRay Live Android Debugging
 
@@ -24,7 +21,7 @@ AAS adaptation of the upstream guide, December 23, 2026. Examples use synthetic 
 
 ## Overview
 
-`droidxray-debug` teaches coding agents how to inspect and debug a **running Android debug build** through DroidXRay's embedded in-process MCP server (14 tools) instead of guessing from static source code or relying on slow external `adb` screenshot scraping.
+`droidxray-debug` teaches coding agents how to inspect and debug a **running Android debug build** through [DroidXRay](https://github.com/XueHua-s/DroidXRay)'s embedded in-process MCP server (14 tools) instead of guessing from static source code or relying on slow external `adb` screenshot scraping.
 
 Whereas existing Android skills in this catalog focus on static development (`android-dev`, `android-jetpack-compose-expert`), ADB/build CLI automation (`android-cli`), or external UI testing (`android_ui_verification`, `android-ui-journey-testing`), `droidxray-debug` operates **inside the debug app process** to correlate live OkHttp failures, inject zero-rebuild HTTP mocks, query Room/SQLite/SQLCipher databases, inspect SharedPreferences/DataStore/MMKV stores, dump merged View + Jetpack Compose semantics trees, and read persisted post-crash snapshots (`prev_*`) after a crash and restart.
 
@@ -111,7 +108,7 @@ remove that rule and retest the real fixture. No private payloads are needed.
 
 ## Sources and related skills
 
-- **Upstream repository:** XueHua-s/DroidXRay (pinned commit `d1228a9b9e46283899c87bc538f0bbe4716a8173`, Apache-2.0 — full notice retained in `LICENSE`).
+- **Upstream repository:** [XueHua-s/DroidXRay](https://github.com/XueHua-s/DroidXRay) (pinned commit `d1228a9b9e46283899c87bc538f0bbe4716a8173`, Apache-2.0 — full notice retained in `LICENSE`).
 - **Documentation:** [https://xhblog.top/DroidXRay/](https://xhblog.top/DroidXRay/) (`llms.txt` available at `https://xhblog.top/DroidXRay/llms.txt`).
 - **Bundled reference:** [references/tool-cheatsheet.md](references/tool-cheatsheet.md) (exact schemas, enums, defaults, bounds, and error codes for all 14 tools).
 - **Related skills in this catalog:** `android-dev`, `android-cli`, `android-jetpack-compose-expert`, `android_ui_verification`, `android-ui-journey-testing`.

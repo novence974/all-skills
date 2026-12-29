@@ -32,7 +32,7 @@ gates a choice; `set` mutates the variable store. The gold cost sits on the
 *choice*, so it is paid once per pick even if the `bribe` node is revisited; the
 idempotent `gate_open` write can live on the node. A string `set` value is an
 expression, so a literal string needs inner quotes: `"mood": "'angry'"`. The full
-interpreter that walks this graph is in `references/runner.md`. Its variable store
+interpreter that walks this graph is in [`references/runner.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/dialogue-systems/references/runner.md). Its variable store
 starts from `vars`; replace those defaults with the player's saved narrative state
 when starting a real conversation. Declare every referenced variable so unknown
 names still expose authoring mistakes.
@@ -131,9 +131,9 @@ Yarn Spinner 2.x.
 
 ## References
 
-- `references/ink-and-yarn.md`: read when writing or reviewing `.ink` or `.yarn` (side-by-side
+- [`references/ink-and-yarn.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/dialogue-systems/references/ink-and-yarn.md): read when writing or reviewing `.ink` or `.yarn` (side-by-side
   syntax, Ink weave features, Yarn 3 additions, runtime integration and localization).
-- `references/runner.md`: read when building or fixing a custom runner (schema, sandboxed
+- [`references/runner.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/dialogue-systems/references/runner.md): read when building or fixing a custom runner (schema, sandboxed
   `evaluate`, `DialogueRunner`, localization lookup, `validate_graph`).
 
 ## Related skills
@@ -149,18 +149,18 @@ Last verified: 2026-11-30.
 
 - Ink 1.2.1 (May 2026) with ink-unity-integration 2.0.0 (July 2026); `inklecate` exits with code
   1 on compile errors and defaults its output to `<name>.ink.json`
-  (inkle/ink/releases, inklecate `CommandLineTool.cs`).
+  (https://github.com/inkle/ink/releases, inklecate `CommandLineTool.cs`).
 - Yarn Spinner 3.3 (November 2026): compiler 3.3.2, Yarn Spinner for Unity 3.3.2, `ysc` 3.3.4
   with `compile`, `run`, `tag` and `extract`; `ysc run` crashes with "Responder is null!" in
   3.3.0 to 3.3.4, while `ysc` 3.2.2 (needs the .NET 9 runtime) still plays scripts. Since 3.3 a
   function the compiler has no declaration for is a compile error (only a warning in a
   `.yarnproject` made by an older version), and custom Dialogue Presenters override only the
-  methods they need (YarnSpinnerTool/YarnSpinner/releases,
-  YarnSpinnerTool/YarnSpinner-Console,
+  methods they need (https://github.com/YarnSpinnerTool/YarnSpinner/releases,
+  https://github.com/YarnSpinnerTool/YarnSpinner-Console,
   https://www.nuget.org/packages/YarnSpinner.Console).
 - Yarn Spinner engine status: Unity stable; Godot GDScript edition 3.3.3, labelled Early Access
   3.3 (Godot 4.6 or later, standard or .NET build); Godot C# edition marked work-in-progress
   without official support; Unreal listed as a pre-release for UE 5.7 or later
   (https://yarnspinner.dev, https://yarnspinner.dev/docs/changelog/godot-gdscript/,
-  YarnSpinnerTool/YarnSpinner-Godot-GDScript,
-  YarnSpinnerTool/YarnSpinner-Godot).
+  https://github.com/YarnSpinnerTool/YarnSpinner-Godot-GDScript,
+  https://github.com/YarnSpinnerTool/YarnSpinner-Godot).

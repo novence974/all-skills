@@ -9,9 +9,6 @@ source: expo
 date_added: '2026-09-21'
 risk: critical
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 - Choose this when you need app performance measurements from an instrumented build. Check consent and remove sensitive event properties first.
 

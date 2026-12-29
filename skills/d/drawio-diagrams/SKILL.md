@@ -3,18 +3,15 @@ name: drawio-diagrams
 description: "Use when creating, validating, or re-exporting editable .drawio C4, DFD, UML sequence, ER/SQL DDL, and slide diagrams with non-crossing routing and native CLI export."
 category: design
 risk: critical
-source: "websanya/drawio-diagrams/tree/47f08a360803615b1f354e6a32515e5c6e505125/skills/drawio-diagrams"
+source: "https://github.com/websanya/drawio-diagrams/tree/47f08a360803615b1f354e6a32515e5c6e505125/skills/drawio-diagrams"
 source_repo: websanya/drawio-diagrams
 source_type: official
 license: MIT
-license_source: "websanya/drawio-diagrams/blob/47f08a360803615b1f354e6a32515e5c6e505125/LICENSE"
+license_source: "https://github.com/websanya/drawio-diagrams/blob/47f08a360803615b1f354e6a32515e5c6e505125/LICENSE"
 date_added: "2026-12-10"
 author: websanya
 tags: [drawio, diagrams, architecture, c4, dfd, sequence-diagram, er-diagram, orthogonal-routing, export]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Draw.io diagrams
 
@@ -239,7 +236,7 @@ python3 "<SKILL_DIR>/scripts/validate_drawio.py" --strict-warnings --notation er
 ## Provenance and operational boundaries
 
 - Imported from
-  websanya/drawio-diagrams
+  [websanya/drawio-diagrams](https://github.com/websanya/drawio-diagrams/tree/47f08a360803615b1f354e6a32515e5c6e505125/skills/drawio-diagrams)
   at `v1.2.2` (`47f08a360803615b1f354e6a32515e5c6e505125`) under the bundled
   [MIT license](LICENSE).
 - `scripts/drawio_kit.py`, `scripts/notations/__init__.py`,

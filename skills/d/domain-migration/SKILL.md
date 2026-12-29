@@ -3,18 +3,15 @@ name: "domain-migration"
 description: "Plan and validate an SEO site move with a URL inventory, redirect map, canonical cutover and backlink-update drafts."
 category: "marketing"
 risk: "critical"
-source: "Illyism/seo-skills"
+source: "https://github.com/Illyism/seo-skills"
 source_repo: "Illyism/seo-skills"
 source_type: "community"
 license: "MIT"
-license_source: "Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license"
+license_source: "https://github.com/Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license"
 author: "Ilias Ism"
 upstream_commit: "a158c36a1c2c84a44ee7a1ae69c009caf73e1a35"
 date_added: "2026-11-21"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Domain Migration
 
@@ -265,4 +262,4 @@ Moving `https://old.example/docs/setup` to `https://new.example/guide/setup` pro
 
 Redirect checks cover only listed URL pairs. Verify query-dependent routes, canonical and indexing state, edge behavior and route completeness separately. Compare traffic over equivalent periods. A migration can change rankings despite a correct cutover.
 
-Adapted from Ilias Ism’s upstream skill.
+Adapted from [Ilias Ism’s upstream skill](https://github.com/Illyism/seo-skills/tree/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/seo/domain-migration).

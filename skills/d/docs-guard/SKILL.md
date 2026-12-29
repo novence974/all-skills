@@ -10,12 +10,9 @@ author: "community"
 tags: []
 tools: []
 license: MIT
-license_source: "amelnagdy/guard-skills/blob/ffa26036b7b5e77b20b5d679304a703b6fd1a43d/LICENSE"
+license_source: "https://github.com/amelnagdy/guard-skills/blob/ffa26036b7b5e77b20b5d679304a703b6fd1a43d/LICENSE"
 license_attribution: "Adapted for AAS from amelnagdy/guard-skills (skills/docs-guard/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 
 # Docs Guard

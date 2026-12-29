@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [duckdb, sql, timestamp, timezone, dst, analytics]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3071. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DuckDB time-zone-aware day boundaries
 
@@ -67,4 +64,4 @@ Reproduce with synthetic timestamps in memory. Session `SET` commands affect sub
 
 - [DuckDB timestamp promotion and time zones](https://duckdb.org/docs/stable/guides/sql_features/timestamps.html)
 - [DuckDB TIMESTAMPTZ functions](https://duckdb.org/docs/stable/sql/functions/timestamptz.html)
-- DuckDB Analytics
+- [DuckDB Analytics](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/duckdb-analytics/SKILL.md)

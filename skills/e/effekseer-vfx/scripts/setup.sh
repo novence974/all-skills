@@ -24,7 +24,7 @@ case "$(uname -s)" in
     exec powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(cygpath -w "$SCRIPTS/setup.ps1")" "$@" ;;
 esac
 TOOLCHAIN=${EFFEKSEER_VFX_HOME:-$HOME/.cache/effekseer-vfx}
-CORE_URL=effekseer/Effekseer/releases/download/1807/Effekseer1.80.7Win.zip
+CORE_URL=https://github.com/effekseer/Effekseer/releases/download/1807/Effekseer1.80.7Win.zip
 CORE_SHA256=6f059b9cce3a79c5bfe3df9c970cfe62fd72acf130083c7b81832d90f8d1335f
 DOTNET_VERSION=9.0.20
 # Microsoft's published SHA-512 for this archive (releases.json) is

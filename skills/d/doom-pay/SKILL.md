@@ -3,7 +3,7 @@ name: doom-pay
 description: "Add self-custodial DOOM and wDOOM checkout links with DoomPay, then verify payment receipts on Doomsday Network Layer-1 or Base Mainnet."
 category: payments
 risk: critical
-source: "doomsday-network/doom-pay/tree/0317517d75856c34e9c799e6e167239ae69e29e0"
+source: "https://github.com/doomsday-network/doom-pay/tree/0317517d75856c34e9c799e6e167239ae69e29e0"
 source_repo: doomsday-network/doom-pay
 source_type: official
 date_added: "2026-10-24"
@@ -11,11 +11,8 @@ author: doomsday-network
 tags: [payments, crypto, checkout, base-mainnet, mcp, verification]
 tools: [claude, cursor, gemini]
 license: MIT
-license_source: "doomsday-network/doom-pay/blob/0317517d75856c34e9c799e6e167239ae69e29e0/LICENSE"
+license_source: "https://github.com/doomsday-network/doom-pay/blob/0317517d75856c34e9c799e6e167239ae69e29e0/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DoomPay Checkout and Payment Verification
 
@@ -91,5 +88,5 @@ If verification reports a mismatch, do not retry the transfer automatically. Sho
 ## References
 
 - [Playground and API documentation](https://doomsday.network/pay)
-- Pinned SDK source
+- [Pinned SDK source](https://github.com/doomsday-network/doom-pay/tree/0317517d75856c34e9c799e6e167239ae69e29e0)
 - [Base Mainnet wDOOM contract](https://basescan.org/address/0x623c84A5E04bF715018203334b0eFE41696eBC3E) (`0x623c84A5E04bF715018203334b0eFE41696eBC3E`)

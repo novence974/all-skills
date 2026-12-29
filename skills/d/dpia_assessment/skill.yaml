@@ -1,5 +1,0 @@
-name: "dpia_assessment"
-title: "Dpia Assessment"
-description: "GDPR Art. 35 DPIA toolkit: screens a processing description against the Art. 35(3) triggers and the nine EDPB criteria, and keeps a DPIA risk register with residual-risk and Art. 36 consultation checks Use when this method fits the requested task."
-category: "legal"
-include_in_prompt: false

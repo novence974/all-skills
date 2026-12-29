@@ -63,10 +63,10 @@ P/Invoke: Rubeus.Interop.Lsa* / Native.cs → native Kerberos API
 # 检查发行来源和版本；dnspy 包不保证是 dnSpyEx，优先核对下方官方 release。
 
 # 方式 B：手动下载 release（推荐，版本可控）
-# dnSpyEx:    dnSpyEx/dnSpy/releases
-# de4dot:     de4dot/de4dot/releases
-# ILSpy:      icsharpcode/ILSpy/releases
-# DIE:        horsicq/Detect-It-Easy/releases
+# dnSpyEx:    https://github.com/dnSpyEx/dnSpy/releases
+# de4dot:     https://github.com/de4dot/de4dot/releases
+# ILSpy:      https://github.com/icsharpcode/ILSpy/releases
+# DIE:        https://github.com/horsicq/Detect-It-Easy/releases
 # dnlib:      dotnet add package dnlib  (NuGet)
 ```
 
@@ -86,7 +86,7 @@ dotnet new console -o dnclean && cd dnclean
 dotnet add package dnlib
 
 # DIE CLI (diec)
-# Linux: 从 horsicq/Detect-It-Easy 装
+# Linux: 从 https://github.com/horsicq/Detect-It-Easy 装
 diec target.exe
 ```
 
@@ -142,9 +142,9 @@ brew install --cask dotnet-sdk
 
 - **Washi 博客** — .NET 逆向大佬：https://blog.washi.dev/posts/misconceptions-about-dotnet/
   - 核心观点：**不要过度依赖 dnSpy 的 C# 反编译器，要熟悉 IL 编辑器**（与本项目 IL 优先原则一致）
-- **dnSpyEx** — dnSpy 的活跃维护分支：dnSpyEx/dnSpy
-- **de4dot** — .NET 脱混淆：de4dot/de4dot
-- **dnlib** — 元数据编程：dnlib/dnlib
+- **dnSpyEx** — dnSpy 的活跃维护分支：https://github.com/dnSpyEx/dnSpy
+- **de4dot** — .NET 脱混淆：https://github.com/de4dot/de4dot
+- **dnlib** — 元数据编程：https://github.com/dnlib/dnlib
 
 ### 实战教程
 

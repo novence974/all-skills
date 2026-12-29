@@ -5,12 +5,9 @@ risk: safe
 source: self
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/797bf03dd10281ce3db102fa249e9218cf61cfaa/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/797bf03dd10281ce3db102fa249e9218cf61cfaa/LICENSE"
 license_attribution: "Original guide submitted by KhaiTrang1995 in PR #65. Retain the MIT notice in LICENSE. Later AAS additions and referenced material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # .NET Backend Agent - ASP.NET Core & Enterprise API Expert
 

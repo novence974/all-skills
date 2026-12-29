@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [dotlottie, lottie, animation, zip-validation, manifest, jsonschema]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d1c7aecea6cc48d11c89c0164ad07f347ee5103a/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d1c7aecea6cc48d11c89c0164ad07f347ee5103a/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2693. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # dotLottie Bundle Validation
 
@@ -80,4 +77,4 @@ Expected result: Valid v2.0 bundle with a/hero.json, i/badge.png, t/dark.json, a
 ## Sources and related skills
 
 - [dotLottie 2.0 Specification](https://dotlottie.io/spec/2.0/)
-- Related skills: hyperframes, remotion-to-hyperframes, remotion-best-practices.
+- Related skills: [hyperframes](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/hyperframes/SKILL.md), [remotion-to-hyperframes](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/remotion-to-hyperframes/SKILL.md), [remotion-best-practices](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/remotion-best-practices/SKILL.md).

@@ -3,7 +3,7 @@ name: doomsday-escrow
 description: "Verify cryptographic Proof-of-Escrow collateral (L1 UTXO outpoint proofs and Base Mainnet wDOOM settlement receipts) on GitHub bounties before spending autonomous agent compute."
 category: security
 risk: critical
-source: "doomsday-network/doomsday/tree/2054312f94dd21ab3b25b30fd6f6cf2c08625a42/integrations/mcp"
+source: "https://github.com/doomsday-network/doomsday/tree/2054312f94dd21ab3b25b30fd6f6cf2c08625a42/integrations/mcp"
 source_repo: doomsday-network/doomsday
 source_type: official
 date_added: "2026-10-23"
@@ -11,11 +11,8 @@ author: doomsday-network
 tags: [escrow, bounties, github-bounties, security, verification, mcp]
 tools: [claude, cursor, gemini]
 license: MIT
-license_source: "doomsday-network/doomsday/blob/2054312f94dd21ab3b25b30fd6f6cf2c08625a42/LICENSE"
+license_source: "https://github.com/doomsday-network/doomsday/blob/2054312f94dd21ab3b25b30fd6f6cf2c08625a42/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Doomsday Proof-of-Escrow Bounty Auditor
 
@@ -56,4 +53,4 @@ For a reviewed checkout, the documented commands are `python3 integrations/mcp/d
 ## Upstream implementation claims (not independently verified here)
 
 - Every verification tool (`list_escrows`, `verify_issue_escrow`, `audit_doomsday_escrows`) is strictly read-only and uses Python's standard library (`urllib.request` and `json`) with zero third-party dependencies.
-- When running inside restricted sandboxes that only allow `` egress, `doomsday_mcp.py` and `bounty.py` automatically fall back to the GitHub-hosted public snapshot mirror (`data/escrows_public_snapshot.json`).
+- When running inside restricted sandboxes that only allow `github.com` egress, `doomsday_mcp.py` and `bounty.py` automatically fall back to the GitHub-hosted public snapshot mirror (`data/escrows_public_snapshot.json`).

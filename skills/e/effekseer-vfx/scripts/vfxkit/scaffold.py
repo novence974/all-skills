@@ -12,7 +12,7 @@ from .paths import ROOT, ASSETS, DOWNLOADS
 from .ownership import guard
 from . import filelock
 
-PLUGIN_URL = 'effekseer/EffekseerForGodot4/releases/download/1.80.5.1/EffekseerForGodot4-180_5_1.zip'
+PLUGIN_URL = 'https://github.com/effekseer/EffekseerForGodot4/releases/download/1.80.5.1/EffekseerForGodot4-180_5_1.zip'
 PLUGIN_SHA256 = '1a4987f748156b4707659e9b96b9e28dad42614e2862dc63ec0da8408e089cb6'
 FOLDERS = ['src', 'briefs', 'textures/generated', 'textures/procedural', 'textures/processed', 'materials', 'effects', 'exports',
            'previews', 'recipes', 'work', 'godot', 'characters']

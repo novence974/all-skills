@@ -322,7 +322,7 @@ package eval
 import (
 	"fmt"
 	evalfw "your-module/harness/eval"
-	"spf13/cobra"
+	"github.com/spf13/cobra"
 )
 
 func NewEvalCommand() *cobra.Command {

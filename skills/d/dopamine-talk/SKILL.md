@@ -8,17 +8,14 @@ source_type: community
 source_repo: AnnenkovLabs/dopamine-talk
 author: Oleksandr Annenkov
 license: MIT
-license_source: AnnenkovLabs/dopamine-talk/blob/b6bff86d3b55dc535a12cc8ccd5b46ad256a8c6b/LICENSE
+license_source: https://github.com/AnnenkovLabs/dopamine-talk/blob/b6bff86d3b55dc535a12cc8ccd5b46ad256a8c6b/LICENSE
 date_added: "2026-11-25"
 tags: [communication, prompt-engineering, developer-experience, writing]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Dopamine Talk
 
-Adapted from AnnenkovLabs/dopamine-talk at `b6bff86d3b55dc535a12cc8ccd5b46ad256a8c6b`. See [LICENSE](LICENSE).
+Adapted from [AnnenkovLabs/dopamine-talk](https://github.com/AnnenkovLabs/dopamine-talk/tree/b6bff86d3b55dc535a12cc8ccd5b46ad256a8c6b/skills/dopamine-talk) at `b6bff86d3b55dc535a12cc8ccd5b46ad256a8c6b`. See [LICENSE](LICENSE).
 
 ## Overview
 
@@ -88,5 +85,5 @@ In theory: 20+ player firefights shift from 10-20 FPS with GC hitches to 30-40 F
 
 ## Sources and related skills
 
-- Upstream repository (MIT, English and Russian editions, plus `dopamine-changelog` and `dopamine-readme`): AnnenkovLabs/dopamine-talk
+- Upstream repository (MIT, English and Russian editions, plus `dopamine-changelog` and `dopamine-readme`): [AnnenkovLabs/dopamine-talk](https://github.com/AnnenkovLabs/dopamine-talk/tree/b6bff86d3b55dc535a12cc8ccd5b46ad256a8c6b)
 - Related catalog skills: `andrej-karpathy` (code-change discipline), `anti-ui-slop` (frontend design quality), `agent-instructions` (authoring `AGENTS.md` / `CLAUDE.md`).

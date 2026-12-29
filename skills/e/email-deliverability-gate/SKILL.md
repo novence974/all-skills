@@ -3,22 +3,19 @@ name: email-deliverability-gate
 description: "Audit draft emails for unfilled placeholders, invalid recipient signals, deceptive Re:/Fwd: prefixes, spam triggers, and binding commitments before draft staging."
 category: security
 risk: safe
-source: neutral-Stage/gmail-mcp-server/tree/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/skills/email-deliverability-gate
+source: https://github.com/neutral-Stage/gmail-mcp-server/tree/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/skills/email-deliverability-gate
 source_repo: neutral-Stage/gmail-mcp-server
 source_type: community
 date_added: "2026-12-04"
 author: neutral-Stage
 license: MIT
-license_source: neutral-Stage/gmail-mcp-server/blob/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/LICENSE
+license_source: https://github.com/neutral-Stage/gmail-mcp-server/blob/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/LICENSE
 tags: [email, deliverability, cold-email, compliance, drafts]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Email Deliverability Gate
 
-Adapted from neutral-Stage/gmail-mcp-server at commit `90ea90311da2d5c4ca68ee511f65bfe6e1de60e0` (MIT license retained in `LICENSE`). Because this markdown catalog intake excludes executable Python helpers, the deterministic scoring rules from `deliverability_gate.py` are documented inline and in [deliverability rubric reference](references/deliverability-rubric.md).
+Adapted from [neutral-Stage/gmail-mcp-server](https://github.com/neutral-Stage/gmail-mcp-server/tree/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/skills/email-deliverability-gate) at commit `90ea90311da2d5c4ca68ee511f65bfe6e1de60e0` (MIT license retained in `LICENSE`). Because this markdown catalog intake excludes executable Python helpers, the deterministic scoring rules from `deliverability_gate.py` are documented inline and in [deliverability rubric reference](references/deliverability-rubric.md).
 
 ## Overview
 
@@ -79,6 +76,6 @@ Illustrative audit comparison on two cold-outreach drafts:
 
 ## Sources and Related Skills
 
-- Upstream source (pinned commit): neutral-Stage/gmail-mcp-server@90ea90311d (MIT)
+- Upstream source (pinned commit): [neutral-Stage/gmail-mcp-server@90ea90311d](https://github.com/neutral-Stage/gmail-mcp-server/tree/90ea90311da2d5c4ca68ee511f65bfe6e1de60e0/skills/email-deliverability-gate) (MIT)
 - [Verified Cold Outreach & Deliverability Guide](https://neutral-Stage.github.io/gmail-mcp-server/gmail-cold-outreach-mcp.html)
-- Catalog comparison: gmail-privacy-shield, cold-email, outreach-email-template-generator, email-testing
+- Catalog comparison: [gmail-privacy-shield](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/gmail-privacy-shield/SKILL.md), [cold-email](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/cold-email/SKILL.md), [outreach-email-template-generator](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/outreach-email-template-generator/SKILL.md), [email-testing](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/email-testing/SKILL.md)

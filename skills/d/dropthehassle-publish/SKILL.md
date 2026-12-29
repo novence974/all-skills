@@ -3,19 +3,16 @@ name: dropthehassle-publish
 description: "Publish a finished static site to a free HTTPS link with DropTheHassle: build it if needed, deploy, hand over the claim link, verify it is live, never spend money."
 category: devops
 risk: critical
-source: "bosmdavid-gif/dropthehassle-skill"
+source: "https://github.com/bosmdavid-gif/dropthehassle-skill"
 source_repo: "bosmdavid-gif/dropthehassle-skill"
 source_type: official
 date_added: "2026-10-01"
 license: "MIT"
-license_source: "bosmdavid-gif/dropthehassle-skill/blob/main/LICENSE"
+license_source: "https://github.com/bosmdavid-gif/dropthehassle-skill/blob/main/LICENSE"
 author: bosmdavid-gif
 tags: [deploy, static-site, hosting, domain, mcp]
 tools: [claude, cursor, codex, windsurf]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DropTheHassle publish
 
@@ -32,7 +29,7 @@ with no DNS editing. A first deploy needs no account: it returns a live URL and 
 skill makes the agent check that the folder is a finished build, deploy it with the CLI or MCP
 server, give the human the claim link, and verify the site is live. No DropTheHassle tool can pay,
 and the agent must never try to. Adapted from the official skill, which also ships a local
-preflight script and longer references: bosmdavid-gif/dropthehassle-skill
+preflight script and longer references: https://github.com/bosmdavid-gif/dropthehassle-skill
 
 ## When to Use This Skill
 

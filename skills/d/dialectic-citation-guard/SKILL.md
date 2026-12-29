@@ -6,14 +6,11 @@ risk: safe
 source: self
 source_type: self
 license: MIT
-license_source: "Tomsabay/dialectic-agent-kit/blob/c8b8751a182b59146d768df9d1221c68a53a7d72/LICENSE"
+license_source: "https://github.com/Tomsabay/dialectic-agent-kit/blob/c8b8751a182b59146d768df9d1221c68a53a7d72/LICENSE"
 date_added: "2026-11-29"
 author: Tomsabay
 tags: [multi-agent, verification, citations, code-review, guardrails]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DIALECTIC Citation Guard & 4-Tier Consensus Router
 
@@ -76,4 +73,4 @@ Read-only inspection of local workspace files (`risk: safe`). Keep the default w
 
 ## Sources and related skills
 
-- MIT-licensed upstream reference. This catalog entry works with local source files.
+- [MIT-licensed upstream reference](https://github.com/Tomsabay/dialectic-agent-kit/tree/c8b8751a182b59146d768df9d1221c68a53a7d72). This catalog entry works with local source files.

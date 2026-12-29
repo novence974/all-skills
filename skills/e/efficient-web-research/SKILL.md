@@ -4,14 +4,11 @@ source: community
 date_added: "2026-06-15"
 risk: safe
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/49356cccb04619c5f98acf1de7ac9acdf477f48e/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/49356cccb04619c5f98acf1de7ac9acdf477f48e/LICENSE-CONTENT"
 license_attribution: "Guide submitted by Prince-1652 in PR #690. Applies to original written content. Code and third-party material have separate terms."
 description: >
   Protocol for token-efficient web research. Use when accessing URLs, GitHub repos, or running search queries. Prevents full-page fetching waste.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Efficient Web Research Skill
 
@@ -42,7 +39,7 @@ Before fetching anything, identify what kind of input you received:
 
 | Input Type | Example | Go To |
 |---|---|---|
-| GitHub repo URL | `user/repo` | [GitHub Protocol](#github-protocol) |
+| GitHub repo URL | `github.com/user/repo` | [GitHub Protocol](#github-protocol) |
 | Specific page URL | `docs.python.org/3/library/os` | [URL Protocol](#url-protocol) |
 | Topic / query (no URL) | "how does RAFT consensus work" | [Search Protocol](#search-protocol) |
 | Multiple URLs | List of links | [Multi-URL Protocol](#multi-url-protocol) |
@@ -57,11 +54,11 @@ Use when input is a GitHub URL (repo, file, PR, issue, etc.)
 ### Step 1 — Parse the URL
 
 ```
-{owner}/{repo}                → Repo root
-{owner}/{repo}/tree/{branch}  → Directory
-{owner}/{repo}/blob/{branch}/{path} → Single file
-{owner}/{repo}/issues/{n}     → Issue
-{owner}/{repo}/pull/{n}       → Pull request
+github.com/{owner}/{repo}                → Repo root
+github.com/{owner}/{repo}/tree/{branch}  → Directory
+github.com/{owner}/{repo}/blob/{branch}/{path} → Single file
+github.com/{owner}/{repo}/issues/{n}     → Issue
+github.com/{owner}/{repo}/pull/{n}       → Pull request
 ```
 
 ### Step 2 — Use GitHub API (preferred over scraping)
@@ -70,16 +67,16 @@ Always prefer the GitHub API. It returns clean JSON — no HTML parsing needed.
 
 ```
 # Repo metadata (name, description, language, stars, topics)
-GET repos/{owner}/{repo}
+GET https://api.github.com/repos/{owner}/{repo}
 
 # File tree (see what files exist — very cheap)
-GET repos/{owner}/{repo}/git/trees/{ref}?recursive=1
+GET https://api.github.com/repos/{owner}/{repo}/git/trees/{ref}?recursive=1
 
 # Single file content (base64 encoded)
-GET repos/{owner}/{repo}/contents/{path}?ref={ref}
+GET https://api.github.com/repos/{owner}/{repo}/contents/{path}?ref={ref}
 
 # README only (usually enough to understand the repo)
-GET repos/{owner}/{repo}/readme
+GET https://api.github.com/repos/{owner}/{repo}/readme
 ```
 
 ### Step 3 — Layered Fetch for Repos

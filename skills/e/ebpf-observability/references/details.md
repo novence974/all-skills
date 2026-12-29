@@ -389,7 +389,7 @@ sudo perf record -F 99 -a -g -- sleep 30
 sudo perf script > perf.stacks
 
 # Convert to flame graph (using Brendan Gregg's tools)
-git clone brendangregg/FlameGraph.git
+git clone https://github.com/brendangregg/FlameGraph.git
 ./FlameGraph/stackcollapse-perf.pl perf.stacks | \
   ./FlameGraph/flamegraph.pl > flamegraph.svg
 ```
@@ -456,8 +456,8 @@ sudo bpftrace -d -e 'your_program_here' 2>&1 | tail -50
 cat /boot/config-$(uname -r) | grep CONFIG_DEBUG_INFO_BTF
 
 # If not, install BTF data from btfhub
-# aquasecurity/btfhub
-wget "aquasecurity/btfhub-archive/raw/main/ubuntu/22.04/x86_64/$(uname -r).btf.tar.xz"
+# https://github.com/aquasecurity/btfhub
+wget "https://github.com/aquasecurity/btfhub-archive/raw/main/ubuntu/22.04/x86_64/$(uname -r).btf.tar.xz"
 tar xvf "$(uname -r).btf.tar.xz"
 ```
 

@@ -3,19 +3,16 @@ name: didyouread
 description: "Use when the user types 'didyouread' or asks to set up or refresh a START HERE file so the AI reads and follows all project context every session."
 category: productivity
 risk: critical
-source: moneysuperai/didyouread
+source: https://github.com/moneysuperai/didyouread
 source_repo: moneysuperai/didyouread
 source_type: community
 license: MIT
-license_source: moneysuperai/didyouread/blob/e932630b2c9c8bb002f79d0e2139baefc4aba3b4/LICENSE
+license_source: https://github.com/moneysuperai/didyouread/blob/e932630b2c9c8bb002f79d0e2139baefc4aba3b4/LICENSE
 upstream_commit: e932630b2c9c8bb002f79d0e2139baefc4aba3b4
 author: moneysuperai
 date_added: "2026-12-22"
 tags: [claude-projects, project-context, instructions, onboarding]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DidYouRead
 
@@ -105,6 +102,6 @@ Expected result:
 
 ## Sources and related skills
 
-- Source: moneysuperai/didyouread at commit e932630b2c9c8bb002f79d0e2139baefc4aba3b4 (tag v1.1.0). MIT license; the LICENSE file is included next to this file.
+- Source: https://github.com/moneysuperai/didyouread at commit e932630b2c9c8bb002f79d0e2139baefc4aba3b4 (tag v1.1.0). MIT license; the LICENSE file is included next to this file.
 - The author of the source repository submitted this skill.
 - Related skills: `agent-instructions` and `agents-md`, for AGENTS.md or CLAUDE.md in coding repositories.

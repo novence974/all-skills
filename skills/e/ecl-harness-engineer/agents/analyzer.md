@@ -90,7 +90,7 @@ Save results to `harness/.analysis/architecture.json`:
   "tech_stack": {
     "language": "Go",
     "version": "1.22",
-    "module_path": "org/project",
+    "module_path": "github.com/org/project",
     "key_dependencies": ["chi", "pgx", "zap"]
   },
   "layers": [

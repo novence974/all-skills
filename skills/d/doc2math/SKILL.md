@@ -5,11 +5,8 @@ risk: safe
 source: community
 date_added: "2026-05-31"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/doc2math/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/skills/doc2math/SKILL.md"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # DOC2MATH — Document-to-Mathematics Problem Specification
 
@@ -103,12 +100,6 @@ Produce an MPS JSON object. The empty schema example below is not a complete for
 ## Additional Resources
 
 - External hosted BYOK tools are optional and not bundled; using them may transmit documents/keys and incur costs. Obtain the applicable data/account approval instead of following the link automatically.
-- Repository: thebrierfox/doc2math-skill
+- Repository: [thebrierfox/doc2math-skill](https://github.com/thebrierfox/doc2math-skill)
 - Full BYOK tool: [ace-license-server-production.up.railway.app/byok/doc2math](https://ace-license-server-production.up.railway.app/byok/doc2math)
 - Built by [IntuiTek¹](https://intuitek.ai) (~K¹) — MIT License
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/account` — runtime or user-project path, created during use.

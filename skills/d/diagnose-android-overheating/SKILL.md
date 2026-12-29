@@ -10,12 +10,9 @@ author: Antigravity Awesome Skills maintainers
 tags: [android, adb, overheating, thermal, battery, diagnostics]
 tools: [claude, cursor, gemini, antigravity, codex]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/914c842624c8758bada957dd152e3b1510af9d7d/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/914c842624c8758bada957dd152e3b1510af9d7d/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by sickn33 in PR #854. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Diagnose Android Overheating
 

@@ -1,21 +1,19 @@
 ---
 name: effective-agent-skills
-description: "Author and review high-quality agent skills with triggers, progressive disclosure, and safety notes."
-category: development
-risk: safe
-source: community
-source_repo: davidondrej/skills
-source_type: community
-date_added: "2026-07-07"
-author: davidondrej
-tags: [skills, authoring, quality]
-tools: [claude, codex]
-license: "MIT"
-license_source: "davidondrej/skills/blob/main/LICENSE"
+description: Author and review high-quality agent skills with triggers, progressive disclosure, and safety notes.
+license: MIT
+metadata:
+  aas-category: development
+  aas-risk: safe
+  aas-source: community
+  aas-source-repo: davidondrej/skills
+  aas-source-type: community
+  aas-date-added: '2026-07-07'
+  aas-author: davidondrej
+  aas-tags: '["skills","authoring","quality"]'
+  aas-tools: '["claude","codex"]'
+  aas-license-source: https://github.com/davidondrej/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Agent Skills: A Complete Guide
 
@@ -334,9 +332,3 @@ Before publishing a skill:
 
 - Adapted from `davidondrej/skills`; verify local paths, tools, credentials, and agent features before acting.
 - For commands, remote access, scheduling, browser automation, or file-changing workflows, get explicit user approval and confirm the target environment first.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/validate.py` — executable script not bundled in this catalog entry.

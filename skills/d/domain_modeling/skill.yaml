@@ -1,5 +1,0 @@
-name: "domain_modeling"
-title: "Domain Modeling"
-description: "Lint a GLOSSARY.md, scan docs and code for banned synonyms, extract candidate domain terms from transcripts, and lint numbered decision records (ADRs) Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false
