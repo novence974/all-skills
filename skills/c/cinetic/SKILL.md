@@ -3,19 +3,16 @@ name: cinetic
 description: "Use when directing or rendering a product video, launch film, teaser or UI animation in Remotion. Scaffold the project, plan beats, source licensed sound and verify frames and joins."
 category: content
 risk: critical
-source: Leonxlnx/cinetic
+source: https://github.com/Leonxlnx/cinetic
 source_repo: Leonxlnx/cinetic
 source_type: community
 author: Leonxlnx
 upstream_commit: 95252313ff821e8c450455e13bdf013acb557369
 date_added: "2026-11-30"
 license: MIT
-license_source: Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/LICENSE
+license_source: https://github.com/Leonxlnx/cinetic/blob/95252313ff821e8c450455e13bdf013acb557369/LICENSE
 compatibility: Node 22+, ffmpeg 6+, Chromium (Remotion downloads its own headless shell). Remotion 4. Works offline after install except for fetching sounds, music and logos.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # cinetic
 
@@ -288,10 +285,3 @@ Each rule's detail and numbers live in the linked section; read it when the rule
   `check` follow it. `fillZoom` and `diveZoom` take the frame size as their last arguments, `toScreen` as `{ frameW, frameH }`.
 - **Critique of an existing video:** `frames.mjs check <video>` for the measures, `frames.mjs strip <video> --at ...` for
   moments, then score with [taste.md](references/taste.md).
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/frames.mjs` — executable script not bundled in this catalog entry.
-- `scripts/sfx.mjs` — executable script not bundled in this catalog entry.

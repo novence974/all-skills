@@ -82,7 +82,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ### Added
 - New `batch_analyze()` method processes up to 100 items in a single
   request, reducing API calls by 90% for bulk operations.
-  See docs (#198)
+  [See docs](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link) (#198)
 
 ### Fixed
 - Fixed timeout errors when processing files larger than 10MB.
@@ -90,7 +90,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Deprecated
 - `legacy_auth()` will be removed in v3.0.0 (scheduled for March 2024).
-  Migrate to `oauth_auth()` using our migration guide.
+  Migrate to `oauth_auth()` using our [migration guide](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link).
 ```
 
 **Bad Changelog Entries:**
@@ -123,7 +123,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 **Link to resources:**
 ```
-✅ "New batch API - documentation | migration guide"
+✅ "New batch API - [documentation](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link) | [migration guide](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)"
 ```
 
 **Explain impact:**
@@ -316,9 +316,9 @@ POST /v2/users/123/analyze
 - **Sep 15**: v2.x sunset (no longer supported)
 
 ## Need Help?
-- Migration guide
-- Office hours signup
-- Support channel
+- [Migration guide](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
+- [Office hours signup](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
+- [Support channel](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
 ```
 
 ### Breaking Change Communication Timeline
@@ -395,15 +395,15 @@ Build excitement for upcoming features:
 
 ## Batch Processing API (Beta available now)
 Process up to 1,000 items in a single request.
-Join the beta
+[Join the beta](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
 
 ## Python SDK v3.0
 Complete rewrite with async support, type hints, and 50% faster.
-Preview documentation
+[Preview documentation](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
 
 ## EU Data Residency
 For customers with European data requirements.
-Join waitlist
+[Join waitlist](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
 ```
 
 ### Release Cadence Communication
@@ -418,10 +418,10 @@ Set expectations:
 **Breaking Changes**: Twice per year (March, September)
 
 Subscribe to updates:
-- GitHub releases
-- Email newsletter
-- Discord announcements
-- Twitter/X
+- [GitHub releases](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
+- [Email newsletter](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
+- [Discord announcements](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
+- [Twitter/X](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
 ```
 
 ### Feature Launches as Events
@@ -447,9 +447,9 @@ We're excited to announce the biggest SDK update in 2 years!
 - **Friday**: AMA with the SDK team
 
 ## Resources
-- Documentation
-- Migration guide
-- Video walkthrough
+- [Documentation](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
+- [Migration guide](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
+- [Video walkthrough](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/changelog-updates/link)
 
 ## Thank You
 Special thanks to our 47 beta testers who found 23 bugs

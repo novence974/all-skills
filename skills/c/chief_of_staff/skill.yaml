@@ -1,5 +1,0 @@
-name: "chief_of_staff"
-title: "Chief Of Staff"
-description: "C-suite orchestration that routes founder questions to the right advisor role(s), merges their answers into one decision frame and checks which roles are active Use when this method fits the requested task."
-category: "c-level-advisor"
-include_in_prompt: false

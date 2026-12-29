@@ -13,9 +13,6 @@ tools: [claude, cursor, gemini, windsurf]
 license: "MIT"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # ChatExport Need Miner: Offline Market Signal & Pain-Point Extractor
 
 Transform offline Telegram Desktop chat exports (`result.json`) into quantified, quote-grounded rankings of unmet market needs using bounded candidate scanning followed by message-level source verification.

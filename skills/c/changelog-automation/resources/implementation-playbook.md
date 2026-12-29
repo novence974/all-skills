@@ -40,8 +40,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Security
 - Updated dependencies for CVE-2024-1234
 
-[Unreleased]: user/repo/compare/v1.2.0...HEAD
-[1.2.0]: user/repo/compare/v1.1.0...v1.2.0
+[Unreleased]: https://github.com/user/repo/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/user/repo/compare/v1.1.0...v1.2.0
 ```
 
 ### 2. Conventional Commits
@@ -251,7 +251,7 @@ jobs:
       - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
 
       - name: Run semantic-release
         env:
@@ -285,7 +285,7 @@ body = """
     {% for commit in commits %}
         - {% if commit.scope %}**{{ commit.scope }}:** {% endif %}\
             {{ commit.message | upper_first }}\
-            {% if commit.github.pr_number %} ([#{{ commit.github.pr_number }}](owner/repo/pull/{{ commit.github.pr_number }})){% endif %}\
+            {% if commit.github.pr_number %} ([#{{ commit.github.pr_number }}](https://github.com/owner/repo/pull/{{ commit.github.pr_number }})){% endif %}\
     {% endfor %}
 {% endfor %}
 """
@@ -294,10 +294,10 @@ footer = """
     {% if release.version -%}
         {% if release.previous.version -%}
             [{{ release.version | trim_start_matches(pat="v") }}]: \
-                owner/repo/compare/{{ release.previous.version }}...{{ release.version }}
+                https://github.com/owner/repo/compare/{{ release.previous.version }}...{{ release.version }}
         {% endif -%}
     {% else -%}
-        [unreleased]: owner/repo/compare/{{ release.previous.version }}...HEAD
+        [unreleased]: https://github.com/owner/repo/compare/{{ release.previous.version }}...HEAD
     {% endif -%}
 {% endfor %}
 """
@@ -411,7 +411,7 @@ cz check --rev-range HEAD~5..HEAD
 - @{{ .Username }} made their first contribution in #{{ .PR }}
 {{ end }}
 
-**Full Changelog**: owner/repo/compare/v{{ .Previous }}...v{{ .Current }}
+**Full Changelog**: https://github.com/owner/repo/compare/v{{ .Previous }}...v{{ .Current }}
 ```
 
 ### Internal Release Notes

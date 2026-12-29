@@ -1,5 +1,0 @@
-name: character-archetypes
-description: "Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.)."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

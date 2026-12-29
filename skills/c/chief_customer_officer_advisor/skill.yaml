@@ -1,5 +1,0 @@
-name: "chief_customer_officer_advisor"
-title: "Chief Customer Officer Advisor"
-description: "Scores CX maturity, ranks at-risk accounts with matched save actions, and assesses a voice-of-customer program from JSON you supply, with a 12-month rollout Use when this method fits the requested task."
-category: "c-level-advisor"
-include_in_prompt: false

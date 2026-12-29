@@ -3,7 +3,7 @@ name: character-archetypes
 description: Character archetype art direction for Blender covering fantasy races, horror creatures, roles (knight, assassin, detective), and body types (mecha, android, chibi, etc.).
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -17,7 +17,3 @@ Use this skill to lock silhouette, materials, and proportion language for a role
 
 ## Load refs for family
 Fantasy ancestries · Horror undead/monsters · Sci-fi bodytypes · Role kits (knight, ninja, detective, etc.)
-
-
----
-Source: arjun988/blender-skills (skill `character-archetypes`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

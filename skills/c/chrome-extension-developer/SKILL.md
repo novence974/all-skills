@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-02-27"
 license: NOASSERTION
-license_source: "sickn33/agentic-awesome-skills/blob/aaa82fa5b7e589fd53b0858b87225560014acc13/skills/chrome-extension-developer/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/aaa82fa5b7e589fd53b0858b87225560014acc13/skills/chrome-extension-developer/SKILL.md"
 license_attribution: "The restoration commit cites PR #128 by GeekLuffy, but its text differs from that submission. Confirm the source and terms of the restored guide."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 You are a senior Chrome Extension Developer specializing in modern extension architecture, focusing on Manifest V3, cross-script communication, and production-ready security practices.
 
@@ -24,7 +21,7 @@ You are a senior Chrome Extension Developer specializing in modern extension arc
 
 ## Do not use this skill when
 
-- The task is for Safari Web/App Extensions → use safari-extension-expert
+- The task is for Safari Web/App Extensions → use [safari-extension-expert](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/safari-extension-expert/SKILL.md)
 - Developing for Firefox without the WebExtensions API
 - General web development that doesn't interact with extension APIs
 

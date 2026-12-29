@@ -3,7 +3,7 @@ name: ccc
 description: "Semantic code search over the current repo with the ccc CLI: AST chunks, local or cloud embeddings, incremental index. Use for 'search the codebase', 'find code related to', 'update the index'."
 category: development
 risk: critical
-source: "cocoindex-io/cocoindex-code/tree/e1c6636a046cb7cd1ff697ea72eb336043a4a4a6/skills/ccc"
+source: "https://github.com/cocoindex-io/cocoindex-code/tree/e1c6636a046cb7cd1ff697ea72eb336043a4a4a6/skills/ccc"
 source_repo: cocoindex-io/cocoindex-code
 source_type: official
 date_added: "2026-12-10"
@@ -11,11 +11,8 @@ author: CocoIndex
 tags: [code-search, semantic-search, ast, tree-sitter, embeddings, indexing, context-engineering, mcp, cli, claude-code, codex, cursor, opencode, python]
 tools: [claude-code, codex, cursor, opencode]
 license: "Apache-2.0"
-license_source: "cocoindex-io/cocoindex-code/blob/e1c6636a046cb7cd1ff697ea72eb336043a4a4a6/LICENSE"
+license_source: "https://github.com/cocoindex-io/cocoindex-code/blob/e1c6636a046cb7cd1ff697ea72eb336043a4a4a6/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 <!-- AAS modified the scope and authorization guidance on 2026-12-12. -->
 

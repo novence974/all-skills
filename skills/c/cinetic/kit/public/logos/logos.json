@@ -21,9 +21,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -76,9 +76,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -130,9 +130,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -340,9 +340,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -395,10 +395,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -448,9 +448,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -510,9 +510,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -565,9 +565,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -602,9 +602,9 @@
     "github": {
       "name": "GitHub",
       "owner": "GitHub, Inc.",
-      "site": "",
+      "site": "https://github.com/",
       "hex": "#181717",
-      "guidelines": "logos",
+      "guidelines": "https://github.com/logos",
       "tone": "dark",
       "tile": "none",
       "files": {
@@ -627,9 +627,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -641,7 +641,7 @@
         "since": null,
         "what": "the Invertocat",
         "checked": "2026-10-29",
-        "page": "logos"
+        "page": "https://github.com/logos"
       },
       "trademark": "GitHub is a trademark of GitHub, Inc.. Shown only for what the product works with, imports from, runs on or names; no endorsement or partnership implied. Colours and proportions as published.",
       "fetched": "2026-11-25",
@@ -650,9 +650,9 @@
       ],
       "verified": {
         "on": "2026-11-25",
-        "page": "logos",
+        "page": "https://github.com/logos",
         "ok": true,
-        "how": " favicon.svg"
+        "how": "github.com favicon.svg"
       },
       "licence": {
         "file": "logos/github.svg",
@@ -681,9 +681,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -735,9 +735,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -797,10 +797,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -858,9 +858,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -913,9 +913,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -967,9 +967,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1021,10 +1021,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -1076,10 +1076,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -1131,10 +1131,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -1186,10 +1186,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -1240,9 +1240,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1294,9 +1294,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1347,9 +1347,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1409,9 +1409,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1466,10 +1466,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -1571,9 +1571,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1625,9 +1625,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1679,9 +1679,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1733,9 +1733,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1789,10 +1789,10 @@
           "collection": "Simple Icons",
           "page": "https://simpleicons.org",
           "licence": "CC0-1.0",
-          "licenceUrl": "simple-icons/simple-icons/blob/develop/LICENSE.md",
+          "licenceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
           "seen": {
             "quote": "Please see individual licenses where available.",
-            "url": "simple-icons/simple-icons/blob/develop/DISCLAIMER.md"
+            "url": "https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md"
           }
         }
       },
@@ -1842,9 +1842,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -1905,10 +1905,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -1968,10 +1968,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -2021,9 +2021,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -2075,9 +2075,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -2138,9 +2138,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -2193,9 +2193,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -2247,9 +2247,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -2304,10 +2304,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -2357,9 +2357,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -2410,9 +2410,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"
@@ -2470,10 +2470,10 @@
           "collection": "svgl",
           "page": "https://svgl.app",
           "licence": "MIT",
-          "licenceUrl": "pheralb/svgl/blob/main/LICENSE",
+          "licenceUrl": "https://github.com/pheralb/svgl/blob/main/LICENSE",
           "seen": {
             "quote": "ensure you have the right to use it and that its license permits adding it to svgl",
-            "url": "pheralb/svgl#readme"
+            "url": "https://github.com/pheralb/svgl#readme"
           },
           "terms": "the API asks for cached responses and for no copy of svgl built from it"
         }
@@ -2510,9 +2510,9 @@
       "sources": {
         "gilbarbara": {
           "collection": "SVG Logos (gilbarbara/logos)",
-          "page": "gilbarbara/logos",
+          "page": "https://github.com/gilbarbara/logos",
           "licence": "CC0-1.0",
-          "licenceUrl": "gilbarbara/logos/blob/main/LICENSE.txt",
+          "licenceUrl": "https://github.com/gilbarbara/logos/blob/main/LICENSE.txt",
           "seen": {
             "quote": "CC0 1.0 Universal",
             "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt"

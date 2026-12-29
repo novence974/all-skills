@@ -11,11 +11,8 @@ date_added: "2026-12-09"
 tags: [video-editing, video-editor, mcp, captions, subtitles, motion-graphics, transcript-editing, chatcut]
 tools: [claude, codex, cursor, gemini]
 license: "Apache-2.0"
-license_source: "ChatCut-Inc/agent-plugin/blob/eeb65a45f812dce8ef2d4249ff9b888dafddefbd/LICENSE"
+license_source: "https://github.com/ChatCut-Inc/agent-plugin/blob/eeb65a45f812dce8ef2d4249ff9b888dafddefbd/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ChatCut AI Video Editor
 
@@ -27,8 +24,8 @@ This catalog entry is a **reviewed pointer, not an executable bundle**. It conta
 
 | Pinned identity | Value |
 | --- | --- |
-| Upstream repository | `ChatCut-Inc/agent-plugin` |
-| Pinned commit | `eeb65a45` (`eeb65a45f812dce8ef2d4249ff9b888dafddefbd`) |
+| Upstream repository | [`ChatCut-Inc/agent-plugin`](https://github.com/ChatCut-Inc/agent-plugin) |
+| Pinned commit | [`eeb65a45`](https://github.com/ChatCut-Inc/agent-plugin/tree/eeb65a45f812dce8ef2d4249ff9b888dafddefbd) (`eeb65a45f812dce8ef2d4249ff9b888dafddefbd`) |
 | Edit-only Claude bundle tree (`claude-directory`) | `f8d4cd4b25b6b6d428bf4b91bbb8dc2fb83f704d` |
 | Full Claude bundle tree (`claude`) | `31f53fb021b220d3ed708fec5ee15124bb07f359` |
 | Hosted Streamable HTTP MCP endpoint | `https://api.chatcut.io/api/external-mcp/mcp` (full) / `https://api.chatcut.io/api/external-mcp/claude` (edit-only) |
@@ -60,12 +57,12 @@ Authentication uses OAuth 2.0 (authorization code + PKCE S256) managed by the MC
 
 ### Option 2: Inspect the pinned plugin tree before installing skills
 
-Explain that this fetches the pinned revision from ``, then ask for approval before running:
+Explain that this fetches the pinned revision from `github.com`, then ask for approval before running:
 
 ```bash
 set -e
 review_dir="$(mktemp -d)"
-git clone --quiet --filter=blob:none --no-checkout ChatCut-Inc/agent-plugin.git "$review_dir/src"
+git clone --quiet --filter=blob:none --no-checkout https://github.com/ChatCut-Inc/agent-plugin.git "$review_dir/src"
 git -C "$review_dir/src" checkout --quiet eeb65a45f812dce8ef2d4249ff9b888dafddefbd -- claude-directory
 test "$(git -C "$review_dir/src" rev-parse 'eeb65a45f812dce8ef2d4249ff9b888dafddefbd:claude-directory')" = 'f8d4cd4b25b6b6d428bf4b91bbb8dc2fb83f704d' && echo TREE-OK
 ```

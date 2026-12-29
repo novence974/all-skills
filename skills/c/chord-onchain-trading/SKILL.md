@@ -3,7 +3,7 @@ name: chord-onchain-trading
 description: "Read DEX market data and prepare best-route swap quotes and unsigned swap transactions on eight EVM chains with the Chord API. Never signs or moves funds."
 category: blockchain
 risk: critical
-source: getchordlabs/chord/tree/main/skills/chord
+source: https://github.com/getchordlabs/chord/tree/main/skills/chord
 source_repo: getchordlabs/chord
 source_type: official
 date_added: "2026-10-16"
@@ -11,11 +11,8 @@ author: Chord
 tags: [crypto, defi, dex, swap, evm, market-data]
 tools: [claude, codex, cursor, gemini]
 license: MIT
-license_source: getchordlabs/chord/blob/main/LICENSE
+license_source: https://github.com/getchordlabs/chord/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Chord: On-chain Market Data and Swap Preparation
 

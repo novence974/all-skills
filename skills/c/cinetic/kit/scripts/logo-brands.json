@@ -309,7 +309,7 @@
   "github-copilot": {
    "name": "GitHub Copilot",
    "owner": "GitHub, Inc.",
-   "page": "logos",
+   "page": "https://github.com/logos",
    "mark": {
     "since": null,
     "what": "the Copilot head",
@@ -2722,7 +2722,7 @@
   "github": {
    "name": "GitHub",
    "owner": "GitHub, Inc.",
-   "page": "logos",
+   "page": "https://github.com/logos",
    "mark": {
     "since": null,
     "what": "the Invertocat",
@@ -2750,7 +2750,7 @@
     "simple-icons": "current: github (one colour)"
    },
    "verified": "2026-11-25",
-   "verifyNote": " favicon.svg"
+   "verifyNote": "github.com favicon.svg"
   },
   "gitlab": {
    "name": "GitLab",

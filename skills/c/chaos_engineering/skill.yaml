@@ -1,5 +1,0 @@
-name: "chaos_engineering"
-title: "Chaos Engineering"
-description: "Designs hypothesis-driven fault-injection experiments, checks their blast radius against maturity-level caps and plans gamedays that fit the day Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

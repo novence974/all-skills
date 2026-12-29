@@ -525,7 +525,7 @@ Automate common development tasks:
 ```yaml
 # .pre-commit-config.yaml
 repos:
-  - repo: pre-commit/pre-commit-hooks
+  - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.5.0
     hooks:
       - id: trailing-whitespace
@@ -537,25 +537,25 @@ repos:
       - id: check-merge-conflict
       - id: detect-private-key
 
-  - repo: psf/black
+  - repo: https://github.com/psf/black
     rev: 23.10.0
     hooks:
       - id: black
         language_version: python3.11
 
-  - repo: pycqa/isort
+  - repo: https://github.com/pycqa/isort
     rev: 5.12.0
     hooks:
       - id: isort
         args: ["--profile", "black"]
 
-  - repo: pycqa/flake8
+  - repo: https://github.com/pycqa/flake8
     rev: 6.1.0
     hooks:
       - id: flake8
         additional_dependencies: [flake8-docstrings]
 
-  - repo: pre-commit/mirrors-eslint
+  - repo: https://github.com/pre-commit/mirrors-eslint
     rev: v8.52.0
     hooks:
       - id: eslint
@@ -566,7 +566,7 @@ repos:
           - eslint-config-prettier@9.0.0
           - eslint-plugin-react@7.33.2
 
-  - repo: pre-commit/mirrors-prettier
+  - repo: https://github.com/pre-commit/mirrors-prettier
     rev: v3.0.3
     hooks:
       - id: prettier

@@ -1,5 +1,0 @@
-name: "case_study_writer"
-title: "Case Study Writer"
-description: "Turn customer interview notes and a metrics file into a case-study scaffold, and check a draft so every number traces to evidence Use when this method fits the requested task."
-category: "marketing"
-include_in_prompt: false

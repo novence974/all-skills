@@ -81,7 +81,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseFragment } from 'parse5';
 
-export const UA = 'cinetic-assets/1.2 (film imagery search; +Leonxlnx/cinetic)';
+export const UA = 'cinetic-assets/1.2 (film imagery search; +https://github.com/Leonxlnx/cinetic)';
 const AIC_HEADERS = { 'AIC-User-Agent': UA };
 const CHECKED = '2026-10-24';
 const CHECKED_NEW = '2026-10-28'; // Burst, Coverr and ISO Republic: licence pages read on this day

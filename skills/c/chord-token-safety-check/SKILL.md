@@ -3,19 +3,16 @@ name: chord-token-safety-check
 description: "Check whether a token is safe to buy: sell simulation, taxes, owner powers and holder share, from the Chord API on eight EVM chains and Solana. Read only."
 category: blockchain
 risk: critical
-source: tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/token-check
+source: https://github.com/tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/token-check
 source_repo: tuantqse90/chordsi
 source_type: official
 license: MIT
-license_source: tuantqse90/chordsi/blob/ab8ef06419626548e12b19c9a9f6dc6f076675d8/LICENSE
+license_source: https://github.com/tuantqse90/chordsi/blob/ab8ef06419626548e12b19c9a9f6dc6f076675d8/LICENSE
 date_added: "2026-12-03"
 author: Chord
 tags: [crypto, token-safety, honeypot, evm, solana, due-diligence]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Chord Token Safety Check
 
@@ -105,7 +102,7 @@ Read only: one HTTPS GET per token (two when a symbol is resolved). It sends the
 
 ## Sources and related skills
 
-- Upstream skill (pinned): tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/token-check
+- Upstream skill (pinned): https://github.com/tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/token-check
 - Chord API docs: https://getchord.xyz/docs
 - ChordSI store: https://chordsi.xyz
 - Related skills: `chord-token-holders`, `chord-onchain-trading`, `meme-coin-audit`.

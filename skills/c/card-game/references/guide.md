@@ -90,7 +90,7 @@ card that is being played back into the draw pile.
 
 ## References
 
-- `references/effect-resolution.md`: read when writing the op interpreter, the stack or queue,
+- [`references/effect-resolution.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/genres/card-game/references/effect-resolution.md): read when writing the op interpreter, the stack or queue,
   triggers and keywords, targeting and fizzle rules, deckbuilder versus constructed structure,
   shuffle code and per-engine RNG calls, or cost curves.
 

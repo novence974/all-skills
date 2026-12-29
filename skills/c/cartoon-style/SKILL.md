@@ -3,7 +3,7 @@ name: cartoon-style
 description: Cartoon art direction for Blender with squash-stretch readable shapes, bold colors, and graphic silhouettes for games and animation.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -34,7 +34,3 @@ Bold shapes. Graphic color. Readability over realism.
 | Topic | Reference |
 |-------|-----------|
 | Shape language | `references/cartoon-shape-language.md` |
-
-
----
-Source: arjun988/blender-skills (skill `cartoon-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

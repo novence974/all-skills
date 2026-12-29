@@ -3,7 +3,7 @@ name: character-artist
 description: AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -126,7 +126,3 @@ See `references/facial-topology.md` for face-specific loops.
 | stylized-style | Exaggerated features; 4–5 heads |
 | lowpoly-style | Minimal loops; painted detail |
 | horror-style | Uncanny proportions; asymmetry |
-
-
----
-Source: arjun988/blender-skills (skill `character-artist`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -75,7 +75,7 @@ import { createRequire } from 'node:module';
 import { commonsLicence } from './assets.mjs';
 import { SaxesParser } from 'saxes';
 
-export const UA = 'cinetic-logos/1.2 (official marks for films; +Leonxlnx/cinetic)';
+export const UA = 'cinetic-logos/1.2 (official marks for films; +https://github.com/Leonxlnx/cinetic)';
 export const CHECKED = '2026-10-27';
 const WEEK = 7 * 24 * 3600 * 1000;
 const MAX_SVG = 512 * 1024;
@@ -85,21 +85,21 @@ const SI_VERSION = '16';
 /** The open collections, their licences as read on their own pages, and where their files live. */
 export const COLLECTIONS = {
   gilbarbara: {
-    name: 'SVG Logos (gilbarbara/logos)', page: 'gilbarbara/logos', licence: 'CC0-1.0',
-    licenceUrl: 'gilbarbara/logos/blob/main/LICENSE.txt',
+    name: 'SVG Logos (gilbarbara/logos)', page: 'https://github.com/gilbarbara/logos', licence: 'CC0-1.0',
+    licenceUrl: 'https://github.com/gilbarbara/logos/blob/main/LICENSE.txt',
     seen: { quote: 'CC0 1.0 Universal', url: 'https://raw.githubusercontent.com/gilbarbara/logos/main/LICENSE.txt' },
     index: 'https://raw.githubusercontent.com/gilbarbara/logos/main/logos.json',
     file: (f) => `https://raw.githubusercontent.com/gilbarbara/logos/main/logos/${encodeURIComponent(f)}`,
   },
   svgl: {
-    name: 'svgl', page: 'https://svgl.app', licence: 'MIT', licenceUrl: 'pheralb/svgl/blob/main/LICENSE',
-    seen: { quote: 'ensure you have the right to use it and that its license permits adding it to svgl', url: 'pheralb/svgl#readme' },
+    name: 'svgl', page: 'https://svgl.app', licence: 'MIT', licenceUrl: 'https://github.com/pheralb/svgl/blob/main/LICENSE',
+    seen: { quote: 'ensure you have the right to use it and that its license permits adding it to svgl', url: 'https://github.com/pheralb/svgl#readme' },
     terms: 'the API asks for cached responses and for no copy of svgl built from it',
     index: 'https://api.svgl.app',
   },
   'simple-icons': {
-    name: 'Simple Icons', page: 'https://simpleicons.org', licence: 'CC0-1.0', licenceUrl: 'simple-icons/simple-icons/blob/develop/LICENSE.md',
-    seen: { quote: 'Please see individual licenses where available.', url: 'simple-icons/simple-icons/blob/develop/DISCLAIMER.md' },
+    name: 'Simple Icons', page: 'https://simpleicons.org', licence: 'CC0-1.0', licenceUrl: 'https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md',
+    seen: { quote: 'Please see individual licenses where available.', url: 'https://github.com/simple-icons/simple-icons/blob/develop/DISCLAIMER.md' },
     index: `https://cdn.jsdelivr.net/npm/simple-icons@${SI_VERSION}/data/simple-icons.json`,
     file: (slug) => `https://cdn.jsdelivr.net/npm/simple-icons@${SI_VERSION}/icons/${encodeURIComponent(slug)}.svg`,
   },
@@ -134,7 +134,7 @@ export const OWNERS = {
   'google': 'Google LLC', 'chrome.com': 'Google LLC', 'firebase.google.com': 'Google LLC', 'deepmind.google': 'Google LLC',
   'openai.com': 'OpenAI', 'chatgpt.com': 'OpenAI', 'anthropic.com': 'Anthropic PBC', 'claude.ai': 'Anthropic PBC', 'claude.com': 'Anthropic PBC',
   'microsoft.com': 'Microsoft Corporation', 'office.com': 'Microsoft Corporation', 'azure.com': 'Microsoft Corporation', 'bing.com': 'Microsoft Corporation',
-  '': 'GitHub, Inc.', 'linkedin.com': 'LinkedIn Corporation', 'apple.com': 'Apple Inc.',
+  'github.com': 'GitHub, Inc.', 'linkedin.com': 'LinkedIn Corporation', 'apple.com': 'Apple Inc.',
   'meta.com': 'Meta Platforms, Inc.', 'facebook.com': 'Meta Platforms, Inc.', 'instagram.com': 'Meta Platforms, Inc.', 'whatsapp.com': 'Meta Platforms, Inc.',
   'amazon.com': 'Amazon.com, Inc.', 'slack.com': 'Slack Technologies, LLC', 'salesforce.com': 'Salesforce, Inc.', 'notion.so': 'Notion Labs, Inc.',
   'notion.com': 'Notion Labs, Inc.', 'figma.com': 'Figma, Inc.', 'spotify.com': 'Spotify AB', 'stripe.com': 'Stripe, Inc.', 'dropbox.com': 'Dropbox, Inc.',
@@ -326,7 +326,7 @@ export const commonsSearchUrl = (q) => `https://commons.wikimedia.org/w/api.php?
 /** Members of several collections grouped into brands: one name (with or without the parent's word) or one home host. */
 export function groupBrands(members) {
   const groups = [];
-  const GENERIC = new Set(['', 'wikipedia.org', 'en.wikipedia.org', 'fonts.gstatic.com', 'commons.wikimedia.org', '']);
+  const GENERIC = new Set(['github.com', 'wikipedia.org', 'en.wikipedia.org', 'fonts.gstatic.com', 'commons.wikimedia.org', '']);
   for (const m of [...members].sort((a, b) => b.score - a.score)) {
     const keys = new Set([norm(m.name), bare(m.name)]);
     const host = hostOf(m.site);

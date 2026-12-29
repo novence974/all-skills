@@ -1,16 +1,14 @@
 ---
 name: cc-skill-security-review
-description: "This skill guides review of security practices and potential vulnerabilities; no checklist ensures all code is secure. Use when implementing authentication or authorization, handling user input or file uploads, or creating new API endpoints."
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: This skill guides review of security practices and potential vulnerabilities; no checklist ensures all code is secure. Use when implementing authentication or authorization, handling user input or file uploads, or creating new API endpoints.
 license: MIT
-license_source: "affaan-m/ecc/blob/01ad21b1d44b1b1cffd413d907e52a44c6c8efd4/LICENSE"
-license_attribution: "Adapted for AAS from affaan-m/ecc. Matching licensed revision: affaan-m/ecc/blob/01ad21b1d44b1b1cffd413d907e52a44c6c8efd4/skills/security-review/SKILL.md. See LICENSE."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/affaan-m/ecc/blob/01ad21b1d44b1b1cffd413d907e52a44c6c8efd4/LICENSE
+  aas-license-attribution: 'Adapted for AAS from affaan-m/ecc. Matching licensed revision: https://github.com/affaan-m/ecc/blob/01ad21b1d44b1b1cffd413d907e52a44c6c8efd4/skills/security-review/SKILL.md. See LICENSE.'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Security Review Skill
 

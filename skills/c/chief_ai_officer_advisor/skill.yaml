@@ -1,5 +1,0 @@
-name: "chief_ai_officer_advisor"
-title: "Chief Ai Officer Advisor"
-description: "AI leadership advisor on AI strategy, governance, risk, investment, and org design, with three scripts that read your JSON (maturity score, budget allocation, seeded risk register) Use when this method fits the requested task."
-category: "c-level-advisor"
-include_in_prompt: false

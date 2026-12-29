@@ -1,5 +1,0 @@
-name: chibi-style
-description: "Chibi and SD proportion art direction for Blender characters with oversized heads, simplified anatomy, and cute silhouette rules."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

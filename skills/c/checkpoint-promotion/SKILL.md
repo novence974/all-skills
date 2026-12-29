@@ -1,15 +1,7 @@
 ---
-name: "checkpoint-promotion"
-description: "Gate fine-tuned checkpoints with drift budgets, paired comparison, and forgetting checks before promotion. Use after a training run produces a checkpoint, when deciding whether a tuned model ships, or when a promoted model needs re-gating against updated goldens."
+name: checkpoint-promotion
+description: Gate fine-tuned checkpoints with drift budgets, paired comparison, and forgetting checks before promotion. Use after a training run produces a checkpoint, when deciding whether a tuned model ships, or when a promoted model needs re-gating against updated goldens.
 ---
-
-# Checkpoint Promotion
-
-## Purpose
-
-Gate fine-tuned checkpoints with drift budgets, paired comparison, and forgetting checks before promotion. Use after a training run produces a checkpoint, when deciding whether a tuned model ships, or when a promoted model needs re-gating against updated goldens.
-
-## Method
 
 # Checkpoint Promotion
 
@@ -303,13 +295,3 @@ count, position randomization,
 win-rate threshold), and a
 replay-mix configuration example:
 `references/gate-templates.md`.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `checkpoint-promotion` in plugin `llm-finetuning` of wshobson/agents (`plugins/llm-finetuning/skills/checkpoint-promotion/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

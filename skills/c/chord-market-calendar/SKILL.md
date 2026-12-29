@@ -3,19 +3,16 @@ name: chord-market-calendar
 description: "List market-moving events ahead from the Chord API: US earnings with EPS forecasts, Fed decisions, high-impact data releases and US market closures, by New York day."
 category: finance
 risk: critical
-source: tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/calendar
+source: https://github.com/tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/calendar
 source_repo: tuantqse90/chordsi
 source_type: official
 license: MIT
-license_source: tuantqse90/chordsi/blob/ab8ef06419626548e12b19c9a9f6dc6f076675d8/LICENSE
+license_source: https://github.com/tuantqse90/chordsi/blob/ab8ef06419626548e12b19c9a9f6dc6f076675d8/LICENSE
 date_added: "2026-12-03"
 author: Chord
 tags: [finance, earnings, fomc, economic-calendar, stocks, crypto]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Chord Market Calendar
 
@@ -104,7 +101,7 @@ Read only: one or two HTTPS GETs. It never asks for, accepts or stores a private
 
 ## Sources and related skills
 
-- Upstream skill (pinned): tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/calendar
+- Upstream skill (pinned): https://github.com/tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/calendar
 - Chord API docs: https://getchord.xyz/docs
 - ChordSI store: https://chordsi.xyz
 - Related skills: `fxmacrodata`, `equibles`, `chord-onchain-trading`.

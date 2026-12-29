@@ -20,7 +20,7 @@ brand's own dark version or, for a mark drawn only in black and white, its neutr
 | Dropbox | dropbox.svg | SVG Logos (gilbarbara/logos) (CC0-1.0) | https://raw.githubusercontent.com/gilbarbara/logos/main/logos/dropbox.svg | Dropbox, Inc. | 2026-11-25: dropbox.com site icon |
 | Figma | figma.svg | SVG Logos (gilbarbara/logos) (CC0-1.0) | https://raw.githubusercontent.com/gilbarbara/logos/main/logos/figma.svg | Figma, Inc. | 2026-11-25: figma.com site icon |
 | Gemini | gemini.svg | SVG Logos (gilbarbara/logos) (CC0-1.0) | https://raw.githubusercontent.com/gilbarbara/logos/main/logos/google-gemini-icon.svg | Google LLC | 2026-11-25: gemini.google.com site icon |
-| GitHub | github.svg, github.dark.svg | SVG Logos (gilbarbara/logos) (CC0-1.0) | https://raw.githubusercontent.com/gilbarbara/logos/main/logos/github-icon.svg | GitHub, Inc. | 2026-11-25:  favicon.svg |
+| GitHub | github.svg, github.dark.svg | SVG Logos (gilbarbara/logos) (CC0-1.0) | https://raw.githubusercontent.com/gilbarbara/logos/main/logos/github-icon.svg | GitHub, Inc. | 2026-11-25: github.com favicon.svg |
 | GitLab | gitlab.svg | SVG Logos (gilbarbara/logos) (CC0-1.0) | https://raw.githubusercontent.com/gilbarbara/logos/main/logos/gitlab-icon.svg | GitLab Inc. | 2026-11-25: about.gitlab.com site icon |
 | Gmail | gmail.svg | SVG Logos (gilbarbara/logos) (CC0-1.0) | https://raw.githubusercontent.com/gilbarbara/logos/main/logos/google-gmail.svg | Google LLC | 2026-11-25: Google's own announcement image (workspaceupdates.googleblog.com, May 2026) |
 | Google | google.svg | svgl (MIT) | https://svgl.app/library/google.svg | Google LLC | 2026-11-25: Google's own announcement image (workspaceupdates.googleblog.com, May 2026) |

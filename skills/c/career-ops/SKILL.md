@@ -4,12 +4,12 @@ description: 'Open-source AI job search agent for AI coding CLIs: evaluate offer
   scan portals, tailor CVs, track applications, prep interviews. Invoke per mode.'
 category: productivity
 risk: safe
-source: career-ops-hq/career-ops
+source: https://github.com/career-ops-hq/career-ops
 source_repo: career-ops-hq/career-ops
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: career-ops-hq/career-ops/blob/main/LICENSE
+license_source: https://github.com/career-ops-hq/career-ops/blob/main/LICENSE
 compatibility: Docs-only; the upstream Node runtime helpers are not bundled. Portal
   scans need network access and the user's own credentials; never submit applications
   without explicit approval.
@@ -23,16 +23,13 @@ argument-hint: '[scan | discover | deep | pdf | text | latex | latex-tex | cover
   | titles | upskill | followup | reply-watch | outcome | update]'
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # career-ops: open-source AI job search agent
 
 career-ops is a multi-CLI AI job search agent. The routing below is shared across supported agent CLIs even when the invocation surface differs.
 
 ## Project Root Resolution
 
-This catalog ships a **docs-only** router. Do not require the upstream `modes/`, `config/`, or `data/` tree. Use the routing table and discovery menu below. For the full Node runtime (PDF, portal scans, Playwright), clone career-ops-hq/career-ops.
+This catalog ships a **docs-only** router. Do not require the upstream `modes/`, `config/`, or `data/` tree. Use the routing table and discovery menu below. For the full Node runtime (PDF, portal scans, Playwright), clone [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops).
 
 ## Mode Routing
 
@@ -190,4 +187,4 @@ Docs-only bundle: do not read `modes/*.md` from disk. Follow the routing table a
 Evaluate this job description against my profile and list matched and missing requirements.
 ```
 
-> Adapted from career-ops-hq/career-ops (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: upstream runtime helpers not bundled.
+> Adapted from [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: upstream runtime helpers not bundled.

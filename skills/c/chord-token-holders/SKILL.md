@@ -3,19 +3,16 @@ name: chord-token-holders
 description: "Show who holds a token and how concentrated it is: holder count, top-10 share, and full ranked balances on Robinhood Chain and Arc, from the Chord API. Read only."
 category: blockchain
 risk: critical
-source: tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/holders
+source: https://github.com/tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/holders
 source_repo: tuantqse90/chordsi
 source_type: official
 license: MIT
-license_source: tuantqse90/chordsi/blob/ab8ef06419626548e12b19c9a9f6dc6f076675d8/LICENSE
+license_source: https://github.com/tuantqse90/chordsi/blob/ab8ef06419626548e12b19c9a9f6dc6f076675d8/LICENSE
 date_added: "2026-12-03"
 author: Chord
 tags: [crypto, token-holders, concentration, evm, solana, onchain-data]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Chord Token Holders
 
@@ -104,7 +101,7 @@ Read only: one or two HTTPS GETs per token. It sends the chain and token address
 
 ## Sources and related skills
 
-- Upstream skill (pinned): tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/holders
+- Upstream skill (pinned): https://github.com/tuantqse90/chordsi/tree/ab8ef06419626548e12b19c9a9f6dc6f076675d8/skills/holders
 - Chord API docs: https://getchord.xyz/docs
 - ChordSI store: https://chordsi.xyz
 - Related skills: `chord-token-safety-check`, `moltnode-chain-reader`, `chord-onchain-trading`.
