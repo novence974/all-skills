@@ -1,0 +1,8 @@
+name: "online_game_bot_operation"
+title: "Online Game Bot Operation"
+description: "Run and repair a bot that plays rated games on an online platform such as Lichess, so it keeps starting and finishing real games under the platform rate limits instead of reporting running while playing nothing."
+category: "Creation"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

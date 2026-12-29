@@ -1,0 +1,5 @@
+name: offensive-waf-bypass
+description: "waf-bypass security assessment checklist (authorized use only)."
+include_in_prompt: false
+source: SnailSploit/claude-red
+license: MIT

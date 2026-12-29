@@ -1,0 +1,5 @@
+name: "operating-kit-session-start"
+title: "Operating Kit Session Start"
+description: "Use at the start of every work session. Reads the canonical state doc, verifies live state, reconciles drift from external deploys or dirty shutdowns, and prints a concise briefing. Pairs with session-end."
+category: "Agents"
+include_in_prompt: false

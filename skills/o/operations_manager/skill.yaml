@@ -1,0 +1,5 @@
+name: "operations_manager"
+title: "Operations Manager"
+description: "Operations management: analyzes process-step CSVs for bottlenecks and flow efficiency, compares staffed hours with forecast demand, and checks ticket SLA compliance, with a concrete fix per finding Use when this method fits the requested task."
+category: "hr-operations"
+include_in_prompt: false

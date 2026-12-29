@@ -1,0 +1,5 @@
+name: "org_health_diagnostic"
+title: "Org Health Diagnostic"
+description: "Weights 8 dimension scores (1-10, supplied by you) into a stage-adjusted traffic-light dashboard with cascade analysis, plus span-of-control and engagement-metric checks that quote your data Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

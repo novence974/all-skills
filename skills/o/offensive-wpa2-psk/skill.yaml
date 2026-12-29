@@ -1,0 +1,5 @@
+name: offensive-wpa2-psk
+description: "wpa2-psk security assessment checklist (authorized use only)."
+include_in_prompt: false
+source: SnailSploit/claude-red
+license: MIT
