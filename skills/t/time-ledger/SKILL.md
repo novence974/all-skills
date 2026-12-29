@@ -11,11 +11,8 @@ author: cruisekkk
 tags: [time-tracking, notion, quantified-self, productivity, journaling]
 tools: [claude]
 license: "MIT"
-license_source: "cruisekkk/time-ledger/blob/main/LICENSE"
+license_source: "https://github.com/cruisekkk/time-ledger/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Time Ledger
 
@@ -111,7 +108,7 @@ Agent: 3 rows need confirmation — answering in one go works:
 
 - **Problem:** Notion API returns 400 on the date field.
   **Solution:** Expand to `"date:Date:start": "YYYY-MM-DD"` — a bare `Date` value fails.
-- **Problem:** `create-pages` succeeds but the Date column is empty (known Notion MCP issue: notion-mcp-server#121 — expanded date fields silently dropped).
+- **Problem:** `create-pages` succeeds but the Date column is empty (known Notion MCP issue: [notion-mcp-server#121](https://github.com/makenotion/notion-mcp-server/issues/121) — expanded date fields silently dropped).
   **Solution:** After the session's first create, read the row back; if `Date` is empty, fill it with `update-page`.
 - **Problem:** Search returns example-row pages instead of the database.
   **Solution:** Filter for type `database` when resolving "time-ledger".

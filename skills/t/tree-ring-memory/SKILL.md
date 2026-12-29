@@ -11,11 +11,8 @@ author: TerminallyLazy
 tags: [agent-memory, local-first, recall, privacy, codex, sqlite, cli]
 tools: [claude, codex, cursor, gemini, antigravity, opencode]
 license: "MIT"
-license_source: "TerminallyLazy/Tree-Ring-Memory/blob/main/LICENSE"
+license_source: "https://github.com/TerminallyLazy/Tree-Ring-Memory/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Tree Ring Memory
 
@@ -237,5 +234,5 @@ strong.
 
 ## Additional Resources
 
-- Tree Ring Memory repository: TerminallyLazy/Tree-Ring-Memory
-- Codex plugin wrapper: TerminallyLazy/tree-ring-memory-codex-plugin
+- Tree Ring Memory repository: <https://github.com/TerminallyLazy/Tree-Ring-Memory>
+- Codex plugin wrapper: <https://github.com/TerminallyLazy/tree-ring-memory-codex-plugin>

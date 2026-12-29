@@ -2,16 +2,13 @@
 name: trl-training
 description: Train and fine-tune transformer language models using TRL (Transformers Reinforcement Learning). Supports SFT, DPO, GRPO, KTO, RLOO and Reward Model training via CLI commands.
 risk: critical
-source: huggingface/skills/tree/main/skills/trl-training
+source: https://github.com/huggingface/skills/tree/main/skills/trl-training
 source_repo: huggingface/skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: huggingface/skills/blob/main/LICENSE
+license_source: https://github.com/huggingface/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # TRL Training Skill
 ## When to Use
@@ -303,8 +300,8 @@ trl sft --config sft_config.yaml --accelerate_config zero3
 ## Additional Resources
 
 - **Documentation**: https://huggingface.co/docs/trl
-- **GitHub**: huggingface/trl
-- **Examples**: huggingface/trl/tree/main/examples
+- **GitHub**: https://github.com/huggingface/trl
+- **Examples**: https://github.com/huggingface/trl/tree/main/examples
 
 ## Best Practices
 
@@ -328,9 +325,3 @@ When helping users with TRL:
 - Use this skill only when the task clearly matches its upstream product or API scope.
 - Verify commands, API behavior, pricing, quotas, credentials, and deployment effects against current official documentation before making changes.
 - Do not treat generated examples as a substitute for environment-specific tests, security review, or user approval for destructive or costly actions.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/model` — runtime or user-project path, created during use.

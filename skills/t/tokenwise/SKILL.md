@@ -11,15 +11,12 @@ author: CodeShuX
 tags: [model-routing, token-optimization, cost-reduction, anthropic, haiku, sonnet, opus, claude-code, ab-testing, measurement]
 tools: [claude]
 license: "MIT"
-license_source: "CodeShuX/tokenwise/blob/main/LICENSE"
+license_source: "https://github.com/CodeShuX/tokenwise/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
     claude: blocked
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # TokenWise — Measurement-Driven Model Router
 
@@ -78,11 +75,11 @@ Then run `/tokenwise:install` and follow the guided prompts.
 
 - Treat reported costs as estimates until reconciled with actual provider usage and current pricing; no billing-error bound is established by this catalog entry
 - A/B test mode costs extra tokens (one task × N tiers) — intentional one-time validation
-- Anthropic-only by design (use LiteLLM, OpenRouter, or Bifrost for cross-vendor)
+- Anthropic-only by design (use LiteLLM, OpenRouter, or [Bifrost](https://github.com/maximhq/bifrost) for cross-vendor)
 - Verify the selected model in actual execution evidence; do not assume a model parameter or an installer probe guarantees that a specific client build honored routing
 
 ## Source
 
-- Repo: CodeShuX/tokenwise
+- Repo: https://github.com/CodeShuX/tokenwise
 - License: MIT
 - Author: CodeShuX

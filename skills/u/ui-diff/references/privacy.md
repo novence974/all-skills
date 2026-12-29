@@ -10,7 +10,7 @@ GitHub has no API for the drag-and-drop uploads used in comments, so `publish` c
 to an orphan branch, `ui-diff-assets`, of the **same repository** and links them as
 
 ```
-<owner>/<repo>/raw/ui-diff-assets/pr-<n>/<comment-id>/<run>/<file>.png
+https://github.com/<owner>/<repo>/raw/ui-diff-assets/pr-<n>/<comment-id>/<run>/<file>.png
 ```
 
 In a private repository GitHub serves these only to signed-in users who can read the repo (the

@@ -3,18 +3,15 @@ name: transcriptfetch
 description: "Fetch transcripts of YouTube, TikTok and Instagram videos and media file URLs (captions, or AI transcription when none), and find YouTube videos by search, channel or playlist."
 category: api-integration
 risk: critical
-source: TranscriptFetch/youtube-transcript-skill/tree/b1b762c9bf4ba150aa26b34020602d4309c8f970
+source: https://github.com/TranscriptFetch/youtube-transcript-skill/tree/b1b762c9bf4ba150aa26b34020602d4309c8f970
 source_repo: TranscriptFetch/youtube-transcript-skill
 source_type: community
 date_added: "2026-12-19"
 author: TranscriptFetch
 tags: [youtube, tiktok, instagram, transcripts, captions, speech-to-text, video-search, channels, playlists, rag, api]
 license: MIT
-license_source: "TranscriptFetch/youtube-transcript-skill/blob/b1b762c9bf4ba150aa26b34020602d4309c8f970/LICENSE"
+license_source: "https://github.com/TranscriptFetch/youtube-transcript-skill/blob/b1b762c9bf4ba150aa26b34020602d4309c8f970/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # transcriptfetch
 
@@ -122,6 +119,6 @@ Read-only: the requests fetch transcripts and listings and write nothing to the 
 
 ## Sources and related skills
 
-- Upstream: TranscriptFetch/youtube-transcript-skill (MIT), adapted to this repository's template, with the TikTok and Instagram coverage of the sister skills `tiktok-transcript-skill` and `instagram-transcript-skill`. The upstream's device-login key setup is left out here so the skill stays read-only.
+- Upstream: <https://github.com/TranscriptFetch/youtube-transcript-skill> (MIT), adapted to this repository's template, with the TikTok and Instagram coverage of the sister skills `tiktok-transcript-skill` and `instagram-transcript-skill`. The upstream's device-login key setup is left out here so the skill stays read-only.
 - API docs: <https://transcriptfetch.com/docs>
 - Related: `getyoutubetranscript`, `youtube-full`, `apify-youtube-transcript-scraper`.

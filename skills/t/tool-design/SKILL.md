@@ -2,15 +2,12 @@
 name: tool-design
 description: "Build tools that agents can use effectively, including architectural reduction patterns. Use when creating new tools for agent systems, debugging tool-related failures or misuse, or optimizing existing tool sets for better agent performance."
 risk: safe
-source: "muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/tool-design"
+source: "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/tool-design"
 date_added: "2026-02-27"
 license: MIT
-license_source: "muratcankoylan/agent-skills-for-context-engineering/blob/1bda9bd46e28d344dc260f476258423e7c06ccf3/LICENSE"
+license_source: "https://github.com/muratcankoylan/agent-skills-for-context-engineering/blob/1bda9bd46e28d344dc260f476258423e7c06ccf3/LICENSE"
 license_attribution: "Adapted for AAS from muratcankoylan/agent-skills-for-context-engineering (skills/tool-design/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use This Skill
 

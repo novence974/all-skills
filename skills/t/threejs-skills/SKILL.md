@@ -2,15 +2,12 @@
 name: threejs-skills
 description: "Create 3D scenes, interactive experiences, and visual effects using Three.js. Use when user requests 3D graphics, WebGL experiences, 3D visualizations, animations, or interactive 3D elements."
 risk: safe
-source: "CloudAI-X/threejs-skills"
+source: "https://github.com/CloudAI-X/threejs-skills"
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/5ac9d8b9b72d60884a52d208ced94a6e352ce89b/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5ac9d8b9b72d60884a52d208ced94a6e352ce89b/LICENSE"
 license_attribution: "Replacement submitted by Krishna-Modi12 in PR #78. Keep the MIT notice in LICENSE. The earlier CloudAI-X directory entry and later updates, including PR #408, have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Three.js Skills
 

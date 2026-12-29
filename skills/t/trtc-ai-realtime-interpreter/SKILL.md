@@ -9,13 +9,10 @@ source_repo: Tencent-RTC/agent-skills
 date_added: "2026-12-11"
 author: Tencent RTC Team
 license: MIT
-license_source: "Tencent-RTC/agent-skills/blob/main/LICENSE"
+license_source: "https://github.com/Tencent-RTC/agent-skills/blob/main/LICENSE"
 tags: [trtc, real-time-communication, sdk-integration, multi-platform]
 tools: [claude-code, cursor, codebuddy, codex-cli]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # TRTC AI Realtime Interpreter Skill (v1.0)
 
@@ -391,7 +388,7 @@ curl -sS http://localhost:8020/api/v1/health        # Path B（骨架默认 HTTP
 
 ## Runtime requirements
 
-The upstream Tencent RTC suite distributes its runtime separately. Check the [product documentation](https://trtc.io/document) for platform support. If a helper is absent, give a plan and identify the missing dependency. Do not fetch or activate hooks automatically.
+The [upstream Tencent RTC suite](https://github.com/Tencent-RTC/agent-skills) distributes its runtime separately. Check the [product documentation](https://trtc.io/document) for platform support. If a helper is absent, give a plan and identify the missing dependency. Do not fetch or activate hooks automatically.
 
 ## Limitations
 
@@ -412,12 +409,3 @@ User request: 帮我集成离线推送，报错 800006
 Inputs: target platform (Android/iOS/Flutter), push configuration
 Expected result: diagnosis of error 800006 with the correct registration steps
 ```
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/add-capability.py` — executable script not bundled in this catalog entry.
-- `scripts/deploy-demo.sh` — executable script not bundled in this catalog entry.
-- `scripts/post-install-patch.py` — executable script not bundled in this catalog entry.
-- `scripts/verify-credentials.py` — executable script not bundled in this catalog entry.

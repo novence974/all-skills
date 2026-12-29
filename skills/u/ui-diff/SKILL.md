@@ -8,18 +8,15 @@ source_type: community
 source_repo: imuratalpay/ui-diff
 author: Murat Alpay
 license: MIT
-license_source: imuratalpay/ui-diff/blob/66454fbd858291ea678ac5230464210dce7c8f5f/LICENSE
+license_source: https://github.com/imuratalpay/ui-diff/blob/66454fbd858291ea678ac5230464210dce7c8f5f/LICENSE
 date_added: "2026-11-24"
 metadata:
   version: "2.1.0"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # ui-diff
 
-Adapted from imuratalpay/ui-diff at `66454fbd858291ea678ac5230464210dce7c8f5f`. See [LICENSE](LICENSE).
+Adapted from [imuratalpay/ui-diff](https://github.com/imuratalpay/ui-diff/tree/66454fbd858291ea678ac5230464210dce7c8f5f/skills/ui-diff) at `66454fbd858291ea678ac5230464210dce7c8f5f`. See [LICENSE](LICENSE).
 
 ## When to Use
 
@@ -291,7 +288,7 @@ node "$SKILL/bin/ui-diff.mjs" publish --pr <n>
   visibility is unknown or there is no GitHub remote, the real publish will stop there. Tell the
   user; do not add `--allow-public-repo` or `--assume-private` on your own.
 - Images go to the orphan branch `ui-diff-assets` of the same repository (single commit, other PRs'
-  files kept) and are linked as `<owner>/<repo>/raw/ui-diff-assets/…`, which
+  files kept) and are linked as `https://github.com/<owner>/<repo>/raw/ui-diff-assets/…`, which
   renders only for people who can read the repo.
 - The comment is found by a hidden marker (`<!-- ui-diff:sticky id=default -->`) and edited in place;
   reruns never stack comments, unchanged bodies are not re-sent, and ticked variant picks survive.

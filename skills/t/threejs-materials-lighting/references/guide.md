@@ -116,7 +116,7 @@ No HDR file? The reference shows `RoomEnvironment` through `PMREMGenerator`.
 
 ## References
 
-- Read [`references/materials-lights-table.md`](gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-materials-lighting/references/materials-lights-table.md) when
+- Read [[`references/materials-lights-table.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-materials-lighting/references/materials-lights-table.md)](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-materials-lighting/references/materials-lights-table.md) when
   choosing among materials, looking up light parameters and units, fixing transparency
   sorting or `alphaTest` cutouts, building IBL from `RoomEnvironment` without an HDR file, or
   choosing a tone mapping curve with post-processing.
@@ -136,6 +136,6 @@ Last verified: 2026-11-11 against three r187 (npm `three@0.187.0`, published 202
   `RoomEnvironment`; r187 rebuilt PMREMs on cube render targets and removed
   `CubeUVReflectionMapping`, so IBL looks slightly different after an upgrade.
 - Shadow `mapSize` still defaults to 512 in r187.
-- Sources: r187 release notes,
-  Migration Guide 186→187,
-  r187 source.
+- Sources: [r187 release notes](https://github.com/mrdoob/three.js/releases/tag/r187),
+  [Migration Guide 186→187](https://github.com/mrdoob/three.js/wiki/Migration-Guide#186--187),
+  [r187 source](https://github.com/mrdoob/three.js/tree/r187/src).

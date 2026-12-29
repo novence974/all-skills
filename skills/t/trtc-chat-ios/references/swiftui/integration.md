@@ -8,7 +8,7 @@
 | AtomicXCore | Store/State；当前 Demo 用二进制 Pod | 核对 lock、swiftinterface 与 UI 所需 API |
 | IM SDK / RTC | Core、Call 的传递依赖 | 排查最终解析版本，不重复加入不同 SDK 变体 |
 
-**本 Skill 以已发布版本为准**：声明式基线是 CocoaPods Trunk 上的 `TUIChatKit_Swift 9.1.7821`（2026-11-18 核对时唯一发布版本）。Trunk 规格的 source 是官方 zip 源码包，安装后源码在 `Pods/TUIChatKit_Swift/TUIChatKit_Swift/`。公开仓库 Tencent-RTC/TUIKit_iOS 默认分支的 `chat/` 下只有命令式 `uikit`、`demo`、`demo_mini`，没有声明式套件；不要把 `chat/uikit` 当作声明式源码克隆。
+**本 Skill 以已发布版本为准**：声明式基线是 CocoaPods Trunk 上的 `TUIChatKit_Swift 9.1.7821`（2026-11-18 核对时唯一发布版本）。Trunk 规格的 source 是官方 zip 源码包，安装后源码在 `Pods/TUIChatKit_Swift/TUIChatKit_Swift/`。公开仓库 [Tencent-RTC/TUIKit_iOS](https://github.com/Tencent-RTC/TUIKit_iOS) 默认分支的 `chat/` 下只有命令式 `uikit`、`demo`、`demo_mini`，没有声明式套件；不要把 `chat/uikit` 当作声明式源码克隆。
 
 按客户实际 `Podfile.lock` 和源码决定调用。以下是带日期的核验记录，不是兼容承诺：
 
@@ -64,7 +64,7 @@ end
 - **登录时机**：在根视图或其持有的 `ObservableObject` 中只登录一次（`.task` / `.onAppear` 加状态防重入），不要在 `body` 计算、每个子页 `onAppear` 或 `updateUIViewController` 中登录。
 - **状态驱动切页**：用 `.onReceive(LoginStore.shared.state.subscribe(StatePublisherSelector(keyPath: \LoginState.loginStatus)))` 在主线程切换登录页与聊天页；登录失败保留 `ErrorInfo.code` 和 `message`，不导航。
 
-完整可类型检查的写法见 声明式接入示例。不添加不存在的 `LoginStore.initSDK/destroySDK`，不混接经典 `TUILogin`。
+完整可类型检查的写法见 [声明式接入示例](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/references/swiftui/examples/ChatIntegration.swift)。不添加不存在的 `LoginStore.initSDK/destroySDK`，不混接经典 `TUILogin`。
 
 ## 导航与页面
 

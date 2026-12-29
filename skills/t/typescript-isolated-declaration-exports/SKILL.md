@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [typescript, declaration-files, libraries, build, compatibility]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/7ffe1b4369f3d81eb89407cfbdd7febfa13364f2/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/7ffe1b4369f3d81eb89407cfbdd7febfa13364f2/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2823. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # TypeScript isolated declaration exports
 
@@ -65,6 +62,6 @@ The example writes source, TypeScript configurations and output in a new scratch
 
 ## Related Skills and Documentation
 
-- TypeScript expert for diagnosing project-level compiler behavior.
+- [TypeScript expert](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/typescript-expert/SKILL.md) for diagnosing project-level compiler behavior.
 - [TypeScript isolatedDeclarations](https://www.typescriptlang.org/tsconfig/isolatedDeclarations.html) for the export annotation requirement.
 - [TypeScript 5.5 isolated declarations](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-5-5.html#isolated-declarations) for the feature and its limits.

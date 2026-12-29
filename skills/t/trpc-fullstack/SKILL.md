@@ -9,12 +9,9 @@ author: suhaibjanjua
 tags: [typescript, trpc, api, fullstack, nextjs, react, type-safety]
 tools: [claude, cursor, gemini]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/d45edcb674182d269b1189f86aa8334d628ef390/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d45edcb674182d269b1189f86aa8334d628ef390/LICENSE"
 license_attribution: "Original guide by suhaibjanjua in PR #329 under the MIT terms in effect on acceptance. Retain LICENSE. Later AAS prose and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # tRPC Full-Stack
 
@@ -468,7 +465,7 @@ trpc.notification.onNew.useSubscription(undefined, {
 
 - [tRPC Official Docs](https://trpc.io/docs)
 - [create-t3-app](https://create.t3.gg) — Production Next.js starter with tRPC wired in
-- tRPC GitHub
+- [tRPC GitHub](https://github.com/trpc/trpc)
 - [TanStack Query Docs](https://tanstack.com/query/latest)
 
 ## Limitations

@@ -165,7 +165,7 @@ restore did not rebuild.
 
 ## References
 
-- Read [`references/scene-graph.md`](gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-scene-setup/references/scene-graph.md) for coordinate conventions,
+- Read [[`references/scene-graph.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-scene-setup/references/scene-graph.md)](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-scene-setup/references/scene-graph.md) for coordinate conventions,
   parenting with `Group`, `OrthographicCamera` for 2.5D, disposing geometries, materials and
   textures between levels, stopping the loop, render-on-demand, and adaptive resolution.
 
@@ -183,8 +183,8 @@ Last verified: 2026-11-30 against three r187 (npm `three@0.187.0`, published 202
 
 - `Timer.update()` is unchanged between r186 and r187, so the negative-delta note holds.
 - The r187 WebGPU examples still map `three` and `three/webgpu` to `build/three.webgpu.js`.
-- Sources: r187 release notes,
-  Migration Guide,
-  r187 Timer.js,
-  r187 responsive rendering manual,
-  WebGLRenderer.js context handling.
+- Sources: [r187 release notes](https://github.com/mrdoob/three.js/releases/tag/r187),
+  [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide),
+  [r187 Timer.js](https://github.com/mrdoob/three.js/blob/r187/src/core/Timer.js),
+  [r187 responsive rendering manual](https://github.com/mrdoob/three.js/blob/r187/manual/pages/responsive.html),
+  [WebGLRenderer.js context handling](https://github.com/mrdoob/three.js/blob/r187/src/renderers/WebGLRenderer.js).

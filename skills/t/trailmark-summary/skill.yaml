@@ -1,5 +1,0 @@
-name: "trailmark-summary"
-title: "Trailmark Summary"
-description: "Summarize a codebase from its code graph for onboarding/audit scoping."
-category: "Security"
-include_in_prompt: false

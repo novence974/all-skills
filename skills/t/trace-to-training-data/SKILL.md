@@ -1,15 +1,7 @@
 ---
-name: "trace-to-training-data"
-description: "Convert evaluation traces and production logs into SFT examples and preference pairs. Use when graded traces or failure examples exist and need to become training data, when applying rejection sampling to model outputs, or when building DPO pairs from passing and failing runs."
+name: trace-to-training-data
+description: Convert evaluation traces and production logs into SFT examples and preference pairs. Use when graded traces or failure examples exist and need to become training data, when applying rejection sampling to model outputs, or when building DPO pairs from passing and failing runs.
 ---
-
-# Trace To Training Data
-
-## Purpose
-
-Convert evaluation traces and production logs into SFT examples and preference pairs. Use when graded traces or failure examples exist and need to become training data, when applying rejection sampling to model outputs, or when building DPO pairs from passing and failing runs.
-
-## Method
 
 # Trace To Training Data
 
@@ -221,14 +213,3 @@ SFT row, the rejection-sampling
 loop, and the goldens-holdout
 check — live in
 `references/conversion-recipes.md`.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-- Scan traces for secrets and personal data and redact before any dataset is stored or shared; never commit secrets.
-
-## Source and attribution
-
-Adapted from the skill `trace-to-training-data` in plugin `llm-finetuning` of wshobson/agents (`plugins/llm-finetuning/skills/trace-to-training-data/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

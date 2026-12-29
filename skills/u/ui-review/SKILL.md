@@ -1,17 +1,15 @@
 ---
 name: ui-review
 description: Review UI code for design system compliance, accessibility, and best practices
-risk: safe
-source: bitjaru/styleseed/tree/main/engine/.claude/skills/ss-review
-source_repo: bitjaru/styleseed
-source_type: community
-date_added: 2026-07-01
 license: MIT
-license_source: bitjaru/styleseed/blob/main/LICENSE
+metadata:
+  aas-risk: safe
+  aas-source: https://github.com/bitjaru/styleseed/tree/main/engine/.claude/skills/ss-review
+  aas-source-repo: bitjaru/styleseed
+  aas-source-type: community
+  aas-date-added: '2026-07-01'
+  aas-license-source: https://github.com/bitjaru/styleseed/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # UI Design Review
 ## When to Use

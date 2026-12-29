@@ -1,5 +1,0 @@
-name: "trailmark-review-gate"
-title: "Trailmark Review Gate"
-description: "Gate merges on code-graph review of new sensitive paths."
-category: "Security"
-include_in_prompt: false

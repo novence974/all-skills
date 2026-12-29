@@ -2,17 +2,14 @@
 name: tivrin-job-search
 description: Search live direct-employer roles and stated-pay benchmarks through Tivrin's public MCP server, then review a local resume against a selected job description.
 risk: safe
-source: "Tivrin/tivrin-claude-cursor-skills"
+source: "https://github.com/Tivrin/tivrin-claude-cursor-skills"
 source_repo: Tivrin/tivrin-claude-cursor-skills
 source_type: community
 upstream_commit: d1dbe5db3bece6ba895a46fcec511c9e9dcd9d88
 license: MIT
-license_source: Tivrin/tivrin-claude-cursor-skills/blob/d1dbe5db3bece6ba895a46fcec511c9e9dcd9d88/LICENSE
+license_source: https://github.com/Tivrin/tivrin-claude-cursor-skills/blob/d1dbe5db3bece6ba895a46fcec511c9e9dcd9d88/LICENSE
 date_added: "2026-12-05"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Tivrin Job Search & ATS Skill
 

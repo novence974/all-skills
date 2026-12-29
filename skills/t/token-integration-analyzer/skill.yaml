@@ -1,5 +1,0 @@
-name: "token-integration-analyzer"
-title: "Token Integration Analysis"
-description: "Analyze ERC-20/asset integrations for fee-on-transfer, rebasing, callback and decimal pitfalls."
-category: "Security"
-include_in_prompt: false

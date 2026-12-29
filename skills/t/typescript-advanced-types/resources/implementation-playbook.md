@@ -774,6 +774,6 @@ type ShouldPass = Expect<AssertEqual<string, string>>;
 ## Resources
 
 - **TypeScript Handbook**: https://www.typescriptlang.org/docs/handbook/
-- **Type Challenges**: type-challenges/type-challenges
+- **Type Challenges**: https://github.com/type-challenges/type-challenges
 - **TypeScript Deep Dive**: https://basarat.gitbook.io/typescript/
 - **Effective TypeScript**: Book by Dan Vanderkam

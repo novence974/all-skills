@@ -1,17 +1,15 @@
 ---
 name: typescript-expert
 description: TypeScript and JavaScript expert. Use when diagnosing TypeScript compiler errors or slow type checks, migrating JavaScript to TypeScript, enabling strict mode, setting up monorepo project references, or configuring TypeScript tooling.
-category: framework
-risk: critical
-source: community
-date_added: '2026-02-27'
 license: MIT
-license_source: "vudovn/ag-kit/blob/d64d2fcf56908aaf76ed86e124c7616397ea72f5/LICENSE"
-license_attribution: "Adapted for AAS from vudovn/ag-kit (.agent/skills/typescript-expert/SKILL.md)."
+metadata:
+  aas-category: framework
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/vudovn/ag-kit/blob/d64d2fcf56908aaf76ed86e124c7616397ea72f5/LICENSE
+  aas-license-attribution: Adapted for AAS from vudovn/ag-kit (.agent/skills/typescript-expert/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # TypeScript Expert
 
@@ -144,7 +142,7 @@ npx --no-install tsc --extendedDiagnostics --incremental false | grep -E "Check 
   1. Export the required type explicitly
   2. Use `ReturnType<typeof function>` helper
   3. Break circular dependencies with type-only imports
-- Resource: microsoft/TypeScript/issues/47663
+- Resource: https://github.com/microsoft/TypeScript/issues/47663
 
 **Missing type declarations**
 - Quick fix with ambient declarations:
@@ -262,7 +260,7 @@ command -v typesync >/dev/null 2>&1 && npx typesync  # Install missing @types pa
 
 Biome can enable type-aware lint rules in supported versions and configurations.
 Keep `tsc --noEmit` for full TypeScript type checking. For configuration and
-migration, see Biome Toolchain.
+migration, see [Biome Toolchain](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/biome-toolchain/SKILL.md).
 
 ### Type Testing Strategies
 
@@ -418,21 +416,21 @@ Slow language server? → Exclude node_modules, limit files in tsconfig
 ## Expert Resources
 
 ### Performance
-- TypeScript Wiki Performance
-- Type instantiation tracking
+- [TypeScript Wiki Performance](https://github.com/microsoft/TypeScript/wiki/Performance)
+- [Type instantiation tracking](https://github.com/microsoft/TypeScript/pull/48077)
 
 ### Advanced Patterns
-- Type Challenges
+- [Type Challenges](https://github.com/type-challenges/type-challenges)
 - [Type-Level TypeScript Course](https://type-level-typescript.com)
 
 ### Tools
 - [Biome](https://biomejs.dev) - Fast linter/formatter
-- TypeStat - Auto-fix TypeScript types
-- ts-migrate - Migration toolkit
+- [TypeStat](https://github.com/JoshuaKGoldberg/TypeStat) - Auto-fix TypeScript types
+- [ts-migrate](https://github.com/airbnb/ts-migrate) - Migration toolkit
 
 ### Testing
 - [Vitest Type Testing](https://vitest.dev/guide/testing-types)
-- tsd - Standalone type testing
+- [tsd](https://github.com/tsdjs/tsd) - Standalone type testing
 
 Always validate changes don't break existing functionality before considering the issue resolved.
 

@@ -2,24 +2,21 @@
 name: "tiktok-video-lower-thirds"
 description: "Use for tiktok video lower thirds requests such as “make an animated lower third”, “add lower thirds”."
 risk: "critical"
-source: "iart-ai/tiktok-video-skills/blob/51e1a78c4b9dd268fd2415e83a6db6d1892807e5/skills/lower-thirds/SKILL.md"
+source: "https://github.com/iart-ai/tiktok-video-skills/blob/51e1a78c4b9dd268fd2415e83a6db6d1892807e5/skills/lower-thirds/SKILL.md"
 source_repo: "iart-ai/tiktok-video-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/tiktok-video-skills/blob/51e1a78c4b9dd268fd2415e83a6db6d1892807e5/LICENSE"
+license_source: "https://github.com/iart-ai/tiktok-video-skills/blob/51e1a78c4b9dd268fd2415e83a6db6d1892807e5/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Lower Thirds
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/tiktok-video-skills/blob/51e1a78c4b9dd268fd2415e83a6db6d1892807e5/skills/lower-thirds/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/tiktok-video-skills/tree/51e1a78c4b9dd268fd2415e83a6db6d1892807e5/skills/lower-thirds). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
-> **Deprecated.** The maintained version is lower-thirds-skills: it renders real transparent files (WebM with alpha for OBS, ProRes 4444 for Premiere, Resolve and Final Cut) and checks them before delivery. Install it with `npx skills add iart-ai/lower-thirds-skills`. This copy stays so existing installs keep working.
+> **Deprecated.** The maintained version is [lower-thirds-skills](https://github.com/iart-ai/lower-thirds-skills): it renders real transparent files (WebM with alpha for OBS, ProRes 4444 for Premiere, Resolve and Final Cut) and checks them before delivery. Install it with `npx skills add iart-ai/lower-thirds-skills`. This copy stays so existing installs keep working.
 
 Build a clean, branded lower third — the name/role caption that lives in the bottom band of the frame — that animates in, holds long enough to read, and exits without stealing the shot. The craft is restraint: a crisp reveal, a strong type hierarchy, correct safe-area placement, and one template that drives a whole roster of speakers.
 

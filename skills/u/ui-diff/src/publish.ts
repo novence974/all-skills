@@ -52,9 +52,9 @@ export interface PublishResult {
 function identityEnv(): NodeJS.ProcessEnv {
   return {
     GIT_AUTHOR_NAME: process.env.GIT_AUTHOR_NAME || 'ui-diff',
-    GIT_AUTHOR_EMAIL: process.env.GIT_AUTHOR_EMAIL || 'ui-diff@',
+    GIT_AUTHOR_EMAIL: process.env.GIT_AUTHOR_EMAIL || 'ui-diff@users.noreply.github.com',
     GIT_COMMITTER_NAME: process.env.GIT_COMMITTER_NAME || 'ui-diff',
-    GIT_COMMITTER_EMAIL: process.env.GIT_COMMITTER_EMAIL || 'ui-diff@',
+    GIT_COMMITTER_EMAIL: process.env.GIT_COMMITTER_EMAIL || 'ui-diff@users.noreply.github.com',
   };
 }
 
@@ -233,7 +233,7 @@ export function encodePath(p: string): string {
   return p.split('/').map(encodeURIComponent).join('/');
 }
 
-/** Link prefix for files on the branch. <o>/<r>/raw/<branch>/… renders for signed-in readers of private repos. */
+/** Link prefix for files on the branch. github.com/<o>/<r>/raw/<branch>/… renders for signed-in readers of private repos. */
 export function linkBaseFor(remote: RemoteInfo, branch: string, override?: string): string {
   if (override) return override.replace(/\/$/, '');
   return `https://${remote.host}/${remote.owner}/${remote.repo}/raw/${encodePath(branch)}`;

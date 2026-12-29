@@ -9,13 +9,10 @@ source_repo: Tencent-RTC/agent-skills
 date_added: "2026-12-11"
 author: Tencent RTC Team
 license: MIT
-license_source: "Tencent-RTC/agent-skills/blob/main/LICENSE"
+license_source: "https://github.com/Tencent-RTC/agent-skills/blob/main/LICENSE"
 tags: [trtc, real-time-communication, sdk-integration, multi-platform]
 tools: [claude-code, cursor, codebuddy, codex-cli]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # TRTC Voice AI Starter Kit
 
@@ -357,7 +354,7 @@ header of `web/src/styles/tokens.css`; `pnpm --filter web test` enforces them.
 
 ## Runtime requirements
 
-The upstream Tencent RTC suite distributes its runtime separately. Check the [product documentation](https://trtc.io/document) for platform support. If a helper is absent, give a plan and identify the missing dependency. Do not fetch or activate hooks automatically.
+The [upstream Tencent RTC suite](https://github.com/Tencent-RTC/agent-skills) distributes its runtime separately. Check the [product documentation](https://trtc.io/document) for platform support. If a helper is absent, give a plan and identify the missing dependency. Do not fetch or activate hooks automatically.
 
 ## Limitations
 

@@ -3,18 +3,15 @@ name: trading-overfitting-dsr-validator
 description: "Audit closed-trade CSV backtests for curve-fitting with Deflated Sharpe Ratio, t-stat, Ex-Top-5 stripping, and deterministic bootstrap."
 category: development
 risk: critical
-source: "AIPID72/trading-overfitting-dsr-validator"
+source: "https://github.com/AIPID72/trading-overfitting-dsr-validator"
 source_repo: "AIPID72/trading-overfitting-dsr-validator"
 source_type: community
 license: MIT
-license_source: "AIPID72/trading-overfitting-dsr-validator/blob/main/LICENSE"
+license_source: "https://github.com/AIPID72/trading-overfitting-dsr-validator/blob/main/LICENSE"
 date_added: "2026-12-11"
 author: AIPID72
 tags: [quant, backtesting, overfitting, python, csv]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Trading Strategy Overfitting & DSR Validator
 

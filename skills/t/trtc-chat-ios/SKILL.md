@@ -9,13 +9,10 @@ source_repo: Tencent-RTC/agent-skills
 date_added: "2026-12-11"
 author: Tencent RTC Team
 license: MIT
-license_source: "Tencent-RTC/agent-skills/blob/main/LICENSE"
+license_source: "https://github.com/Tencent-RTC/agent-skills/blob/main/LICENSE"
 tags: [trtc, real-time-communication, sdk-integration, multi-platform]
 tools: [claude-code, cursor, codebuddy, codex-cli]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # iOS TUIChatKit AI Coding Skill
 
@@ -69,7 +66,7 @@ The following host-specific procedures describe a separate installation. In AAS,
 ## 开发步骤
 
 1. 确认用户实际引用的 UI 根、套件/版本和修改范围；只检查工程与构建配置引用路径。禁止把宿主仓库 HEAD 当作 UI 库版本。
-2. 使用索引里的首读文件/符号；可选运行只读 定位器，它按任务返回有限路径、符号提示及缺失项，不替 AI 读全库，不改文件、不联网。
+2. 使用索引里的首读文件/符号；可选运行只读 [定位器](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/scripts/locate_source.py)，它按任务返回有限路径、符号提示及缺失项，不替 AI 读全库，不改文件、不联网。
 3. 沿触发点 → 状态/动作 → 配置消费/渲染确认链路。看到实际修改入口、联动位置和验证方式后停止扩大搜索。路径失效则在对应模块找符号，不立即退回全库遍历。
 4. 给出文件级方案，说明为何改这些位置、默认行为、公开兼容性和回归范围。用户已授权同范围源码修改时不重复询问；越出范围、新增下载、依赖升级或远端写入按宿主规则另行授权。
 5. 应用最小修改。源码模块内部可以使用其 internal 类型；App/模板只能用 public API，不能为方便调用把内部实现全改 public。
@@ -88,8 +85,8 @@ The following host-specific procedures describe a separate installation. In AAS,
 ## 可选资源（不是默认读取项）
 
 - [公开 API 地图](references/shared/api-map.md)：跨模块可访问性与定义位置，不代替源码修改指南。
-- 接入示例、自定义消息示例：仅应用接入需要时读取。
-- Skill 校验器：检查交付资源完整性；维护者测试留在开发仓库，不随 Skill 安装。
+- [接入示例](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/references/examples/ChatIntegration.swift)、[自定义消息示例](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/references/examples/CustomMessage.swift)：仅应用接入需要时读取。
+- [Skill 校验器](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/scripts/validate_skill.py)：检查交付资源完整性；维护者测试留在开发仓库，不随 Skill 安装。
 
 基线：以发布版为准——命令式 `TUIChatKit 9.1.7825`、声明式 `TUIChatKit_Swift 9.1.7821`，任务组织参考 Android Skill 1.1.2。不承诺其他版本/模型自动达到同样速度或正确率。
 
@@ -97,7 +94,7 @@ The following host-specific procedures describe a separate installation. In AAS,
 
 ## Runtime requirements
 
-The upstream Tencent RTC suite distributes its runtime separately. Check the [product documentation](https://trtc.io/document) for platform support. If a helper is absent, give a plan and identify the missing dependency. Do not fetch or activate hooks automatically.
+The [upstream Tencent RTC suite](https://github.com/Tencent-RTC/agent-skills) distributes its runtime separately. Check the [product documentation](https://trtc.io/document) for platform support. If a helper is absent, give a plan and identify the missing dependency. Do not fetch or activate hooks automatically.
 
 ## Limitations
 

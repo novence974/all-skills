@@ -1,5 +1,0 @@
-name: "trailmark-finding-triage"
-title: "Trailmark Finding Triage"
-description: "Triage code-graph findings into confirmed, duplicate or false positive."
-category: "Security"
-include_in_prompt: false

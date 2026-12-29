@@ -1,17 +1,15 @@
 ---
 name: ui-a11y
 description: Audit a component or page for accessibility issues and fix them
-risk: critical
-source: bitjaru/styleseed/tree/main/engine/.claude/skills/ss-a11y
-source_repo: bitjaru/styleseed
-source_type: community
-date_added: 2026-07-01
 license: MIT
-license_source: bitjaru/styleseed/blob/main/LICENSE
+metadata:
+  aas-risk: critical
+  aas-source: https://github.com/bitjaru/styleseed/tree/main/engine/.claude/skills/ss-a11y
+  aas-source-repo: bitjaru/styleseed
+  aas-source-type: community
+  aas-date-added: '2026-07-01'
+  aas-license-source: https://github.com/bitjaru/styleseed/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Accessibility Audit
 ## When to Use

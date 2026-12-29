@@ -12,7 +12,7 @@
 | AtomicXCore | Store/State；Demo 当前使用二进制 Pod | 核对 lock、swiftinterface 与 UI 所需 API |
 | IM SDK / RTC | Core、Call、VoiceAI 等传递依赖 | 排查最终解析版本，不重复加入不同 SDK 变体 |
 
-公开源码仓库为 Tencent-RTC/TUIKit_iOS，常见公开路径 `chat/uikit`、`chat/demo`、`chat/demo_mini`；本 Skill 的内部基线路径为 `ios/chat/uikit`。两者不是可直接互换的 Demo：公开 Demo 可能去掉内部登录、客服和 Push。
+公开源码仓库为 [Tencent-RTC/TUIKit_iOS](https://github.com/Tencent-RTC/TUIKit_iOS)，常见公开路径 `chat/uikit`、`chat/demo`、`chat/demo_mini`；本 Skill 的内部基线路径为 `ios/chat/uikit`。两者不是可直接互换的 Demo：公开 Demo 可能去掉内部登录、客服和 Push。
 
 先读 [版本与能力检查](../shared/versions.md)，按客户实际Podfile.lock和ChatPage源码决定调用。**本 Skill 以已发布版本为准**，以下为 2026-11-18 对发布版的核验记录：
 
@@ -42,7 +42,7 @@
 在项目根目录（`Podfile` 所在目录）执行：
 
 ```bash
-git clone Tencent-RTC/TUIKit_iOS.git TUIKit_iOS
+git clone https://github.com/Tencent-RTC/TUIKit_iOS.git TUIKit_iOS
 ```
 
 GitHub 无法访问（超时、拒绝连接、需要代理但没有）时改用 CNB：
@@ -111,7 +111,7 @@ LoginStore.shared.login(
 }
 ```
 
-上述 `onReady` / `onFailure` 为宿主回调；完整类型化实现见 ChatIntegration.swift。统一在会话入口登录一次，不在每次点会话时登录；失败不导航。用 `LoginStore.shared.logout(completion:)` 处理退出结果，取消账号相关页面与订阅。订阅 `loginEventPublisher` 的 `.kickedOffline` / `.loginExpired`，交给业务重新认证。接入 TUICallKit 时，在登录成功后用同一组 `sdkAppID`、`userID`、`userSig` 初始化（见下文“可选 TUICallKit”），不在登录前或登录失败时初始化。
+上述 `onReady` / `onFailure` 为宿主回调；完整类型化实现见 [ChatIntegration.swift](https://github.com/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat-ios/references/examples/ChatIntegration.swift)。统一在会话入口登录一次，不在每次点会话时登录；失败不导航。用 `LoginStore.shared.logout(completion:)` 处理退出结果，取消账号相关页面与订阅。订阅 `loginEventPublisher` 的 `.kickedOffline` / `.loginExpired`，交给业务重新认证。接入 TUICallKit 时，在登录成功后用同一组 `sdkAppID`、`userID`、`userSig` 初始化（见下文“可选 TUICallKit”），不在登录前或登录失败时初始化。
 
 不添加不存在的 `LoginStore.initSDK/destroySDK`。不混接经典 `TUILogin` 与当前 `LoginStore` 两条登录生命周期。不把真实密钥放入本 Skill 或其提交记录。
 

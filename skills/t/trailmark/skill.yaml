@@ -1,5 +1,0 @@
-name: "trailmark"
-title: "Trailmark Code Graph"
-description: "Code graph analysis for audits: structure, taint modeling, context slicing, diagrams."
-category: "Security"
-include_in_prompt: false

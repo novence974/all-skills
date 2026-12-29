@@ -7,20 +7,17 @@ source: community
 source_repo: xuejinwei97/tianji-ziwei-skill
 source_type: community
 license: MIT
-license_source: xuejinwei97/tianji-ziwei-skill/blob/4c5e774ba83ede1232d6d22ab702caf1b831a7c2/LICENSE
+license_source: https://github.com/xuejinwei97/tianji-ziwei-skill/blob/4c5e774ba83ede1232d6d22ab702caf1b831a7c2/LICENSE
 date_added: "2026-12-18"
 author: xuejinwei97
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Tianji Ziwei & Yangzhai Deterministic Agent Skill
 
 ## Overview
 
 This skill pairs AI reasoning agents with the MIT-licensed deterministic
-TypeScript engine `xuejinwei97/tianji-ziwei-skill`
+TypeScript engine [`xuejinwei97/tianji-ziwei-skill`](https://github.com/xuejinwei97/tianji-ziwei-skill)
 to eliminate five recurring LLM hallucinations:
 
 1. **Lunar New Year vs. Lichun confusion**: Enforces orthodox `yearDivide: 'normal'` / `horoscopeDivide: 'normal'` (正月初一换年).
@@ -59,7 +56,7 @@ Clone to a temporary review directory and check out the reviewed commit. Do not
 track a moving branch.
 
 ```bash
-git clone xuejinwei97/tianji-ziwei-skill.git
+git clone https://github.com/xuejinwei97/tianji-ziwei-skill.git
 cd tianji-ziwei-skill
 git checkout 4c5e774ba83ede1232d6d22ab702caf1b831a7c2
 npm install && npm run build
@@ -154,7 +151,7 @@ user opens it deliberately.
 
 ## Sources and related skills
 
-- Engine and CLI: `xuejinwei97/tianji-ziwei-skill`, pinned at commit `4c5e774ba83ede1232d6d22ab702caf1b831a7c2`, MIT licensed. The bundled `LICENSE` is that commit's license text.
+- Engine and CLI: [`xuejinwei97/tianji-ziwei-skill`](https://github.com/xuejinwei97/tianji-ziwei-skill), pinned at commit `4c5e774ba83ede1232d6d22ab702caf1b831a7c2`, MIT licensed. The bundled `LICENSE` is that commit's license text.
 - Companion zero-login web reference:
   - Interactive App: https://tianji-ziwei-a26.pages.dev
   - 2027 Yearly Forecast Card: https://tianji-ziwei-a26.pages.dev/2027/

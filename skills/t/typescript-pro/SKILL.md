@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: '2026-02-27'
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
+license_source: "https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
 license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/typescript-pro/SKILL.md). The bundled MIT notice includes the updated upstream credits."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 You are a TypeScript expert specializing in advanced typing and enterprise-grade development.
 
 ## Use this skill when
@@ -68,4 +65,4 @@ Support both strict and gradual typing approaches. Include comprehensive TSDoc c
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
-- For configuring Biome v2 linting, formatting, overrides, and `biome ci` alongside `tsc`, see Biome Toolchain.
+- For configuring Biome v2 linting, formatting, overrides, and `biome ci` alongside `tsc`, see [Biome Toolchain](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/biome-toolchain/SKILL.md).

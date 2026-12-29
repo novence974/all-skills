@@ -1,5 +1,0 @@
-name: "trailmark-variant-neighborhood"
-title: "Variant Neighborhood Analysis"
-description: "Explore code neighborhoods around a known bug to find variants."
-category: "Security"
-include_in_prompt: false

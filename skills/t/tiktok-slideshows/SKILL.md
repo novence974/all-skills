@@ -3,19 +3,16 @@ name: tiktok-slideshows
 description: "Plan TikTok and Instagram photo slideshows that bring users to an app: hooks, slide-by-slide recipes, picture briefs, captions and a read-the-numbers loop."
 category: marketing
 risk: safe
-source: tomoyaf/tiktok-slideshow-skill
+source: https://github.com/tomoyaf/tiktok-slideshow-skill
 source_repo: tomoyaf/tiktok-slideshow-skill
 source_type: official
 upstream_commit: 8de8991605b6d9e9102eca4a5b0be9a69d16206d
 license: MIT
-license_source: tomoyaf/tiktok-slideshow-skill/blob/8de8991605b6d9e9102eca4a5b0be9a69d16206d/LICENSE
+license_source: https://github.com/tomoyaf/tiktok-slideshow-skill/blob/8de8991605b6d9e9102eca4a5b0be9a69d16206d/LICENSE
 date_added: "2026-11-29"
 author: tomoyaf
 tags: [marketing, tiktok, instagram, slideshow, carousel, app-marketing, hooks]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # TikTok and Instagram slideshows that market an app
 
@@ -163,7 +160,7 @@ Expected result:
 
 ## Sources and related skills
 
-- Upstream skill (MIT): tomoyaf/tiktok-slideshow-skill, pinned to commit `8de8991605b6d9e9102eca4a5b0be9a69d16206d`.
+- Upstream skill (MIT): [tomoyaf/tiktok-slideshow-skill](https://github.com/tomoyaf/tiktok-slideshow-skill), pinned to commit `8de8991605b6d9e9102eca4a5b0be9a69d16206d`.
 - Full study with links to the posts: [slidenaut.com/study](https://slidenaut.com/study).
 - Optional: the paid [Slidenaut](https://slidenaut.com/docs) MCP server draws these formats as JPEGs, posts them to the user's own accounts and reads the views back. Nothing above needs it, and only the user adds a server to their agent.
 - Related catalog skills: `tiktok-automation`, `instagram-automation`, `apify-tiktok-scraper`.

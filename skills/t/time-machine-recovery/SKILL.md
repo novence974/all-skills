@@ -8,12 +8,9 @@ source_type: self
 date_added: "2026-11-04"
 tags: [macos, backup, apfs, troubleshooting]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/cb288c917875d7131679181612f102c73378214f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/cb288c917875d7131679181612f102c73378214f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by sickn33 in PR #2269. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Time Machine Recovery
 

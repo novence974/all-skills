@@ -2,16 +2,13 @@
 name: ui-update
 description: Update StyleSeed engine in your project — analyzes what's outdated and updates safely
 risk: critical
-source: bitjaru/styleseed/tree/main/engine/.claude/skills/ss-update
+source: https://github.com/bitjaru/styleseed/tree/main/engine/.claude/skills/ss-update
 source_repo: bitjaru/styleseed
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: bitjaru/styleseed/blob/main/LICENSE
+license_source: https://github.com/bitjaru/styleseed/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # StyleSeed Update Assistant
 ## When to Use
@@ -74,7 +71,7 @@ After the user explicitly approves network access to this repository, clone the
 pinned revision into a fresh temporary directory for inspection:
 ```bash
 review_dir="$(mktemp -d)"
-git clone --filter=blob:none bitjaru/styleseed.git "$review_dir/styleseed"
+git clone --filter=blob:none https://github.com/bitjaru/styleseed.git "$review_dir/styleseed"
 git -C "$review_dir/styleseed" checkout --detach 356ac3aa184595525da3a4e1d9f1c7fe92812da6
 git -C "$review_dir/styleseed" ls-files
 ```

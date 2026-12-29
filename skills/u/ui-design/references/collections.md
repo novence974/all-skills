@@ -12,7 +12,7 @@ The collections were rechecked at their source on `2026-11-05`: Taste 2.5.0, Imp
 
 ## `frontend-design` (Anthropic): direction, always on
 
-**What it is.** A design lead's brief: make choices specific to this subject, not the defaults any similar page would get. (anthropics/claude-plugins-official.) Enable it in the product's committed settings so every checkout has it (§ How a product gets them).
+**What it is.** A design lead's brief: make choices specific to this subject, not the defaults any similar page would get. ([anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design).) Enable it in the product's committed settings so every checkout has it (§ How a product gets them).
 
 **It leads when there is no look yet, or the look is the problem.** That means the first directions put to the owner before any screen is built, a public page whose job is to persuade (the front door, pricing), and a surface someone has called generic or templated. Once a direction is picked it stops leading: a new screen composes the kit rather than getting a direction of its own.
 
@@ -59,7 +59,7 @@ The collections were rechecked at their source on `2026-11-05`: Taste 2.5.0, Imp
 - about 120 UX rules;
 - rules for 22 stacks.
 
-A Python script queries it and can also generate a whole design system. (nextlevelbuilder/ui-ux-pro-max-skill, MIT.)
+A Python script queries it and can also generate a whole design system. ([nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), MIT.)
 
 **It leads when a decision needs options to choose between.** Examples: a palette for a second direction, a chart for a kind of data, or a stack's form-validation convention. Take the pick into the kit by hand. For web work, use `references/quick-reference.md` §1 Accessibility, §2 Touch & Interaction, §3 Performance, §8 Forms & Feedback and §9 Navigation Patterns before Impeccable's audit. Its pre-delivery checklist in `references/pro-rules.md` is native/mobile only (read `2026-11-05`).
 
@@ -145,7 +145,7 @@ It needs Python 3 (standard library only), and the search makes no network calls
 
 ## Taste: the app-screen checklist
 
-**What it is.** This checklist distils Taste's last app-screen chapter at `939b564` (`2026-10-31`, MIT), drawn from 23 measured product screens. Taste 2.5.0 and later is a page system for company websites; 2.5.0 removed the chapter and the old draw, assets, lint, inspect and scenes pipeline (read `2026-11-05`). Its current run and its `motion.md`, `icons.md` and `system.md` are page rules, not app-screen guidance.
+**What it is.** This checklist distils Taste's last [app-screen chapter at `939b564`](https://github.com/Leonxlnx/taste-skill/blob/939b564/skills/taste-skill/references/app-screens.md) (`2026-10-31`, MIT), drawn from 23 measured product screens. Taste 2.5.0 and later is a page system for company websites; 2.5.0 removed the chapter and the old draw, assets, lint, inspect and scenes pipeline (read `2026-11-05`). Its current run and its `motion.md`, `icons.md` and `system.md` are page rules, not app-screen guidance.
 
 **This checklist leads on screens people work in:** dashboards, admin, tables and lists, settings. Run it here; it needs no Taste install or scripts. With a kit in place, the kit is the style. (`2026-11-03`, an evals product: this distillation had kept the restraint and dropped the counterweights; its owner called the result "like a database".)
 
@@ -244,11 +244,11 @@ It needs Python 3 (standard library only), and the search makes no network calls
 - **"A border or a shadow, never both."** That's taste. The owner approved a faint resting shadow under bordered panels for a monitoring product (`2026-10-22`), as Supabase does.
 - **"Toggle on is green or near-black."** On a product whose job is to report health, green is a state, so a toggle is never green there (the method: action and state never share a colour).
 
-**Get it.** For app screens, use the checklist above and its pinned source; a fresh install no longer supplies the app run. For company websites, follow Taste's current README (read `2026-11-05`).
+**Get it.** For app screens, use the checklist above and its pinned source; a fresh install no longer supplies the app run. For company websites, follow [Taste's current README](https://github.com/Leonxlnx/taste-skill) (read `2026-11-05`).
 
 ## Impeccable: audit and harden before it ships
 
-**What it is.** One skill with commands, backed by a deterministic detector with several dozen rules that also runs as an edit hook (registry read `2026-11-05`). (pbakaus/impeccable, Apache-2.0.)
+**What it is.** One skill with commands, backed by a deterministic detector with several dozen rules that also runs as an edit hook (registry read `2026-11-05`). ([pbakaus/impeccable](https://github.com/pbakaus/impeccable), Apache-2.0.)
 
 **It leads on a screen that works, before the release.** Run its audit, then harden, then polish, and fix what it finds inside the kit.
 

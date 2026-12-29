@@ -2,16 +2,13 @@
 name: ui-component
 description: Generate a new UI component following the StyleSeed design conventions
 risk: critical
-source: bitjaru/styleseed/tree/main/engine/.claude/skills/ss-component
+source: https://github.com/bitjaru/styleseed/tree/main/engine/.claude/skills/ss-component
 source_repo: bitjaru/styleseed
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: bitjaru/styleseed/blob/main/LICENSE
+license_source: https://github.com/bitjaru/styleseed/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # UI Component Generator
 ## When to Use

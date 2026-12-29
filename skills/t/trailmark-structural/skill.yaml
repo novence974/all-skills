@@ -1,5 +1,0 @@
-name: "trailmark-structural"
-title: "Trailmark Structural Analysis"
-description: "Structural code analysis: components, coupling and boundary violations."
-category: "Security"
-include_in_prompt: false

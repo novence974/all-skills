@@ -1,21 +1,19 @@
 ---
 name: ui-states
-description: "Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success."
-category: frontend
-risk: safe
-source: uxkin/agent/tree/main/.agents/skills/ui-states
-source_repo: uxkin/agent
-source_type: official
-date_added: "2026-10-12"
-author: UXKIN
-tags: [ui, ux, edge-cases, states, frontend, quality]
-tools: [claude, codex, cursor, copilot, gemini]
+description: 'Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success.'
 license: MIT
-license_source: uxkin/agent/blob/main/LICENSE
+metadata:
+  aas-category: frontend
+  aas-risk: safe
+  aas-source: https://github.com/uxkin/agent/tree/main/.agents/skills/ui-states
+  aas-source-repo: uxkin/agent
+  aas-source-type: official
+  aas-date-added: '2026-10-12'
+  aas-author: UXKIN
+  aas-tags: '["ui","ux","edge-cases","states","frontend","quality"]'
+  aas-tools: '["claude","codex","cursor","copilot","gemini"]'
+  aas-license-source: https://github.com/uxkin/agent/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # UI states · by UXKIN
 

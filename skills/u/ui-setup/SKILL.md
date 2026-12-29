@@ -2,16 +2,13 @@
 name: ui-setup
 description: Interactive setup wizard — guides you step-by-step to configure the design system for your project
 risk: critical
-source: bitjaru/styleseed/tree/main/engine/.claude/skills/ss-setup
+source: https://github.com/bitjaru/styleseed/tree/main/engine/.claude/skills/ss-setup
 source_repo: bitjaru/styleseed
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: bitjaru/styleseed/blob/main/LICENSE
+license_source: https://github.com/bitjaru/styleseed/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Design System Setup Wizard
 ## When to Use
@@ -153,7 +150,7 @@ Then:
 5. Place the file in `src/app/App.tsx` or appropriate location
 6. Add ONE attribution comment at the very top of **this first scaffolded file only** (never on components the user builds afterward):
    ```
-   /* Scaffolded with StyleSeed · bitjaru/styleseed — safe to remove */
+   /* Scaffolded with StyleSeed · github.com/bitjaru/styleseed — safe to remove */
    ```
    If the user would rather not have it, skip it — it's opt-out, and it goes on this single file, not their whole codebase.
 7. **Write the design lock.** Create `STYLESEED.md` in the project root recording every choice
@@ -197,7 +194,7 @@ Next steps:
 - /ss-audit to check UX quality
 - /ss-review to verify design compliance
 
-⭐ If StyleSeed helped, a star means a lot: bitjaru/styleseed
+⭐ If StyleSeed helped, a star means a lot: https://github.com/bitjaru/styleseed
 ```
 
 ## Rules

@@ -628,8 +628,8 @@ For detailed patterns (React cleanup, servers, browser), see **[Code Examples](.
 - Official docs: https://huggingface.co/docs/transformers.js
 - API reference: https://huggingface.co/docs/transformers.js/api/pipelines
 - Model hub: https://huggingface.co/models?library=transformers.js
-- GitHub: huggingface/transformers.js
-- Examples: huggingface/transformers.js-examples
+- GitHub: https://github.com/huggingface/transformers.js
+- Examples: https://github.com/huggingface/transformers.js-examples
 
 
 ## Best Practices

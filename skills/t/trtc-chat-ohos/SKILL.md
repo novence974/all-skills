@@ -9,13 +9,10 @@ source_repo: Tencent-RTC/agent-skills
 date_added: "2026-12-11"
 author: Tencent RTC Team
 license: MIT
-license_source: "Tencent-RTC/agent-skills/blob/main/LICENSE"
+license_source: "https://github.com/Tencent-RTC/agent-skills/blob/main/LICENSE"
 tags: [trtc, real-time-communication, sdk-integration, multi-platform]
 tools: [claude-code, cursor, codebuddy, codex-cli]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # 鸿蒙 Chat UI 集成助手
 
@@ -40,7 +37,7 @@ The following host-specific procedures describe a separate installation. In AAS,
 ## 入口与事实基线
 
 - Use the matching platform guide after confirming the product and framework. Skip host reporting.
-- 本技能只承接 `platform=ohos`；若目标是 iOS、Android、Flutter、Web 或其他平台，交回 Root 分流。适用 HarmonyOS ArkTS Stage 工程。事实基线是公开仓库 `Tencent-RTC/TUIKit_Harmony`（GitHub `Tencent-RTC/TUIKit_Harmony.git`，CNB `https://cnb.cool/tencent/cloud/trtc/TUIKit_Harmony`，官方文档 `https://cloud.tencent.com/document/product/269/125128`）：仓库根下 `atomic_x/`（`@tencentcloud/atomicx`，`src/main/Index.ets` 导出 AtomicX 组件）、`chat/uikit/`（`chatuikit`，导出 `ContactsPage`、`ConversationsPage`、`ChatPage`、`ChatDialog`）、`call/`（`@tencentcloud/tuicallkit`）、`chat/demo/`（示例）；`@tencentcloud/atomicxcore` 由 ohpm 中心仓库安装。下文源码路径均相对于该仓库根；客户若引用内部或改名的源码布局，以其实际 `oh-package.json5` / `build-profile.json5` 为准。不得搬运 Android View/Compose 的 `setup`、Gradle、renderer DSL 或 Insets API。
+- 本技能只承接 `platform=ohos`；若目标是 iOS、Android、Flutter、Web 或其他平台，交回 Root 分流。适用 HarmonyOS ArkTS Stage 工程。事实基线是公开仓库 `Tencent-RTC/TUIKit_Harmony`（GitHub `https://github.com/Tencent-RTC/TUIKit_Harmony.git`，CNB `https://cnb.cool/tencent/cloud/trtc/TUIKit_Harmony`，官方文档 `https://cloud.tencent.com/document/product/269/125128`）：仓库根下 `atomic_x/`（`@tencentcloud/atomicx`，`src/main/Index.ets` 导出 AtomicX 组件）、`chat/uikit/`（`chatuikit`，导出 `ContactsPage`、`ConversationsPage`、`ChatPage`、`ChatDialog`）、`call/`（`@tencentcloud/tuicallkit`）、`chat/demo/`（示例）；`@tencentcloud/atomicxcore` 由 ohpm 中心仓库安装。下文源码路径均相对于该仓库根；客户若引用内部或改名的源码布局，以其实际 `oh-package.json5` / `build-profile.json5` 为准。不得搬运 Android View/Compose 的 `setup`、Gradle、renderer DSL 或 Insets API。
 - 默认最小链路：登录 → 会话列表 → 完整 `conversationID` → 聊天页 → 双向文本收发；默认把 CallKit 源码依赖、宿主生命周期 attach/detach 和 `call.startCall` 消费一并列入方案，不另问是否需要 Call。客户完成集成后明确不要 Call，按[集成](references/integration.md#明确不需要-call-时)成套移除。
 - 只管 Chat UI 主链路及默认 CallKit 接入/移除；Push、Room、生产 UserSig 签发、Call 深度定制按[能力边界](references/boundaries.md)拆分。
 
@@ -76,7 +73,7 @@ The following host-specific procedures describe a separate installation. In AAS,
 
 ## Runtime requirements
 
-The upstream Tencent RTC suite distributes its runtime separately. Check the [product documentation](https://trtc.io/document) for platform support. If a helper is absent, give a plan and identify the missing dependency. Do not fetch or activate hooks automatically.
+The [upstream Tencent RTC suite](https://github.com/Tencent-RTC/agent-skills) distributes its runtime separately. Check the [product documentation](https://trtc.io/document) for platform support. If a helper is absent, give a plan and identify the missing dependency. Do not fetch or activate hooks automatically.
 
 ## Limitations
 

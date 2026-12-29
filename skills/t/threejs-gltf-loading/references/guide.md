@@ -119,7 +119,7 @@ The output needs `setMeshoptDecoder` (Pattern 4).
 
 ## References
 
-- Read [`references/loaders-and-animation.md`](gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-gltf-loading/references/loaders-and-animation.md) for a
+- Read [[`references/loaders-and-animation.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-gltf-loading/references/loaders-and-animation.md)](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/threejs-gltf-loading/references/loaders-and-animation.md) for a
   `LoadingManager` progress bar across many loaders, spawning many animated enemies with
   `SkeletonUtils.clone`, `AnimationAction` looping and blending detail, decoder hosting
   notes, and exporter checklists to hand to an artist.
@@ -145,7 +145,7 @@ Last verified: 2026-11-30 against three r187 (npm `three@0.187.0`, published 202
   `--simplify true`, `--texture-compress auto`, `--texture-size 2048`.
   `--texture-compress ktx2` needs the `ktx` command from KTX-Software 4.4.0 or newer on
   `PATH`.
-- Sources: r187 release notes,
-  r187 DRACOLoader.js,
-  r187 GLTFLoader.js,
+- Sources: [r187 release notes](https://github.com/mrdoob/three.js/releases/tag/r187),
+  [r187 DRACOLoader.js](https://github.com/mrdoob/three.js/blob/r187/examples/jsm/loaders/DRACOLoader.js),
+  [r187 GLTFLoader.js](https://github.com/mrdoob/three.js/blob/r187/examples/jsm/loaders/GLTFLoader.js),
   [glTF Transform CLI](https://gltf-transform.dev/cli), `npx @gltf-transform/cli optimize --help`.

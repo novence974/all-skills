@@ -36,14 +36,14 @@ Android 同时默认集成 CallKit，包括模块依赖、登录成功后的初�
    - `rev-parse --show-toplevel` 失败时直接按“复制源码”处理。
    - Git 根目录是宿主 App 仓库且无法证明宿主本身就是 TUIKit 仓库时，立即按“复制源码”处理；禁止使用宿主仓库的 `HEAD`、分支、remote 或状态作为 TUIKit 版本证据，禁止对宿主仓库执行任何版本切换命令。
 3. 对已确认的 TUIKit Git 仓库，只读记录当前分支、`HEAD`、已修改/未跟踪源码和脱敏后的 remote URL。对复制源码，优先读取子模块 gitlink、锁文件或安装记录中明确保存的上游提交；没有可信记录时不得借用宿主提交。
-4. 以 `Tencent-RTC/TUIKit_Android.git` 为上游，通过只读远端查询动态取得默认分支名称和该分支 `HEAD` 提交；不得硬编码 `main`、不得用最新 tag 代替。核对阶段禁止对客户源码或其所属仓库执行 `pull`、`fetch`、`checkout`、`switch`、`restore`、`reset`、`clean`、remote 修改、删除或覆盖。可使用：
+4. 以 `https://github.com/Tencent-RTC/TUIKit_Android.git` 为上游，通过只读远端查询动态取得默认分支名称和该分支 `HEAD` 提交；不得硬编码 `main`、不得用最新 tag 代替。核对阶段禁止对客户源码或其所属仓库执行 `pull`、`fetch`、`checkout`、`switch`、`restore`、`reset`、`clean`、remote 修改、删除或覆盖。可使用：
 
 ```bash
 git -C "<candidate>" rev-parse --show-toplevel
 git -C "<tui-kit-root>" rev-parse HEAD
 git -C "<tui-kit-root>" status --short
 git -C "<tui-kit-root>" remote -v
-git ls-remote --symref Tencent-RTC/TUIKit_Android.git HEAD
+git ls-remote --symref https://github.com/Tencent-RTC/TUIKit_Android.git HEAD
 ```
 
 5. 比较方式：
@@ -52,7 +52,7 @@ git ls-remote --symref Tencent-RTC/TUIKit_Android.git HEAD
 
 ```bash
 snapshot_root="$(mktemp -d "${TMPDIR:-/tmp}/tuikit-check.XXXXXX)" &&
-git clone --depth 1 Tencent-RTC/TUIKit_Android.git "$snapshot_root/TUIKit_Android"
+git clone --depth 1 https://github.com/Tencent-RTC/TUIKit_Android.git "$snapshot_root/TUIKit_Android"
 ```
 
    - 缺少可信版本证据且无法完成临时快照比较，或 GitHub 无法访问：记录“无法确认是否最新”和具体原因，不得根据目录时间、版本名或模型记忆猜测。
@@ -71,7 +71,7 @@ git clone --depth 1 Tencent-RTC/TUIKit_Android.git "$snapshot_root/TUIKit_Androi
 客户工程没有可用的 Android Chat UI 源码、且集成方案需要源码时，不得立即下载；先把来源、目标新目录、引用方式和回退路径写入文件级方案并取得授权。授权后优先从 GitHub 下载：
 
 ```bash
-git clone Tencent-RTC/TUIKit_Android.git "<方案指定的新目录>"
+git clone https://github.com/Tencent-RTC/TUIKit_Android.git "<方案指定的新目录>"
 ```
 
 GitHub 无法访问时使用 CNB：

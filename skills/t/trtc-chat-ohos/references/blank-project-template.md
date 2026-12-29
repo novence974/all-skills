@@ -4,7 +4,7 @@
 
 ## 1. 获取源码
 
-- 官方仓库：GitHub `Tencent-RTC/TUIKit_Harmony.git`，国内镜像 CNB `https://cnb.cool/tencent/cloud/trtc/TUIKit_Harmony`；官方手动集成文档：`https://cloud.tencent.com/document/product/269/125128`。
+- 官方仓库：GitHub `https://github.com/Tencent-RTC/TUIKit_Harmony.git`，国内镜像 CNB `https://cnb.cool/tencent/cloud/trtc/TUIKit_Harmony`；官方手动集成文档：`https://cloud.tencent.com/document/product/269/125128`。
 - 方案前允许只读核对：`git ls-remote --symref <仓库> HEAD` 取默认分支和提交，再 `git clone --depth 1` 到**客户工程外的系统临时目录**阅读 `oh-package.json5`、`Index.ets` 和 Demo，不写入客户工程。
 - 授权后只复制 3 个模块到客户工程内的新目录（示例 `tuikit/`），**保持相对层级**：`chat/uikit/oh-package.json5` 以 `file:../../atomic_x/` 引用 AtomicX，层级被打乱会解析失败。不要复制 `.git`、`oh_modules`、`build`、`.hvigor`。同时新建 `tuikit/UPSTREAM.md`，写明上游仓库地址、提交号、拉取日期和复制的模块，供后续[版本核对](integration.md#本地-tuikit-harmony-源码版本核对)作为可信记录。
 

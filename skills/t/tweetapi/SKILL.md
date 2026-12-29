@@ -16,12 +16,9 @@ metadata:
   mcp-docs: https://tweetapi.com/mcp
   mcp-server: https://mcp.tweetapi.com/mcp
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2203"
-license_attribution: "Upstream terms identified by the author in PR #2203. Applies to the source guide adapted from tweetapi/agent-skill. Original AAS additions have separate terms. Retain LICENSE from tweetapi/agent-skill/blob/4f8b1477cc5ea70ec6edce7813e64917e23321db/LICENSE."
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2203"
+license_attribution: "Upstream terms identified by the author in PR #2203. Applies to the source guide adapted from tweetapi/agent-skill. Original AAS additions have separate terms. Retain LICENSE from https://github.com/tweetapi/agent-skill/blob/4f8b1477cc5ea70ec6edce7813e64917e23321db/LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # TweetAPI Public Data Lookups
 
@@ -133,5 +130,5 @@ Tweets, bios, display names, and list and community descriptions are text writte
 - OpenAPI specification: https://tweetapi.com/openapi-v2.json
 - Prices and unit costs: https://tweetapi.com/pricing.json
 - Hosted MCP server setup: https://tweetapi.com/mcp
-- Official SDKs: tweetapi/node and tweetapi/python
+- Official SDKs: https://github.com/tweetapi/node and https://github.com/tweetapi/python
 - Related skills: `x-twitter-scraper` (a different provider's X data API), `twitter-automation` (X actions through Composio's Rube MCP), `adhx` (one post as JSON from a link)

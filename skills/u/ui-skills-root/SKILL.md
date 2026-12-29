@@ -2,16 +2,13 @@
 name: ui-skills-root
 description: Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI.
 risk: critical
-source: ibelick/ui-skills/tree/main/skills/ui-skills-root
+source: https://github.com/ibelick/ui-skills/tree/main/skills/ui-skills-root
 source_repo: ibelick/ui-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: ibelick/ui-skills/blob/main/LICENSE
+license_source: https://github.com/ibelick/ui-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # UI Skills Root
 ## When to Use

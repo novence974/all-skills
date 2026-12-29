@@ -2,16 +2,13 @@
 name: ui-pattern
 description: Generate a composed UI pattern (card layout, list, form section, grid, etc.) using design system primitives
 risk: critical
-source: bitjaru/styleseed/tree/main/engine/.claude/skills/ss-pattern
+source: https://github.com/bitjaru/styleseed/tree/main/engine/.claude/skills/ss-pattern
 source_repo: bitjaru/styleseed
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: bitjaru/styleseed/blob/main/LICENSE
+license_source: https://github.com/bitjaru/styleseed/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # UI Pattern Generator
 ## When to Use

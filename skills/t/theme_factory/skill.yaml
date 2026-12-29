@@ -1,5 +1,0 @@
-name: "theme_factory"
-title: "Design System Theme Factory"
-description: "Generate cohesive light, dark, and high-contrast color palettes with automatic WCAG contrast math. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false
