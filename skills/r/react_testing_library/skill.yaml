@@ -1,0 +1,5 @@
+name: "react_testing_library"
+title: "React Testing Library Suite"
+description: "User-centric component testing with Jest/Vitest and React Testing Library avoiding implementation details. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

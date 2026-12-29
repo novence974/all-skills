@@ -1,0 +1,5 @@
+name: "qr_code_generation"
+title: "Styled QR Code Generation"
+description: "Generate styled QR codes as SVG, PNG, WebP or EPS with colors, frames and logos. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

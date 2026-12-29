@@ -1,0 +1,5 @@
+name: "rag_architect"
+title: "Rag Architect"
+description: "Designs and evaluates RAG pipelines: chunking analysis, retrieval metrics on your queries, first-pass designs with costs Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

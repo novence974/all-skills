@@ -1,0 +1,5 @@
+name: "pytorch_model_eval"
+title: "PyTorch Model Evaluation & Metrics"
+description: "Model benchmarking, validation loss curves, precision-recall metrics, and inference profiling in PyTorch. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

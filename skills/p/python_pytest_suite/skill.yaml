@@ -1,0 +1,5 @@
+name: "python_pytest_suite"
+title: "Python Pytest Automation Suite"
+description: "Advanced test automation with pytest fixtures, parameterization, mocking, and coverage analysis. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

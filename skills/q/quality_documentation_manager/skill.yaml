@@ -1,0 +1,5 @@
+name: "quality_documentation_manager"
+title: "Quality Documentation Manager"
+description: "Document control for medical device QMS: numbering, lifecycle, change control and 21 CFR Part 11 compliance, plus a validator that checks a document's metadata JSON Use when this method fits the requested task."
+category: "ra-qm-team"
+include_in_prompt: false

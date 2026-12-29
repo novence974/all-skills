@@ -1,0 +1,5 @@
+name: "qdrant_vector_search"
+title: "Qdrant Vector Search"
+description: "Use Qdrant for vector search, scaling and performance tuning. Use when this specific workflow fits the requested task."
+category: "AI"
+include_in_prompt: false

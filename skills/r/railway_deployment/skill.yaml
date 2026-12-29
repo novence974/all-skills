@@ -1,0 +1,5 @@
+name: "railway_deployment"
+title: "Railway Deployment"
+description: "Deploy apps on Railway: services, databases, private networking, variables, domains, rollback. Use for Railway hosting tasks."
+category: "Cloud"
+include_in_prompt: false
