@@ -1,0 +1,5 @@
+name: "implement-patch"
+title: "Implement a Scoped Patch"
+description: "Implement a minimal, scoped fix for one known bug."
+category: "Development"
+include_in_prompt: false

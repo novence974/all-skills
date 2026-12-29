@@ -1,0 +1,5 @@
+name: "incremental_implementation"
+title: "Incremental Code Implementation"
+description: "Commit small, atomic, functional code slices with continuous test verification after every single step. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false
