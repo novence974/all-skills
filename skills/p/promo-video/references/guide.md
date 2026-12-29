@@ -37,7 +37,7 @@ export const PriceDrop = ({ was = 79.0, now = 47.4, startAt = 30 }) => {
 };
 ```
 
-Order matters: strike the old price *first*, then drop the new one. Striking and counting at the same instant reads as a glitch. See `references/promo-components.md` for the full composition (discount badge, code reveal, countdown, CTA) wired to props.
+Order matters: strike the old price *first*, then drop the new one. Striking and counting at the same instant reads as a glitch. See [`references/promo-components.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/promo-video/references/promo-components.md) for the full composition (discount badge, code reveal, countdown, CTA) wired to props.
 
 ## Discount reveal & promo code
 
@@ -80,7 +80,7 @@ for f in offers/*.json; do
 done
 ```
 
-Validate each row before render (now < was, code present, image exists) so a bad row fails loud instead of shipping a wrong price. Keep colors/fonts/CTA in one theme object so 200 promos stay brand-locked and only the numbers change. See `references/promo-components.md` for the offer schema, validation, and batch script.
+Validate each row before render (now < was, code present, image exists) so a bad row fails loud instead of shipping a wrong price. Keep colors/fonts/CTA in one theme object so 200 promos stay brand-locked and only the numbers change. See [`references/promo-components.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/promo-video/references/promo-components.md) for the offer schema, validation, and batch script.
 
 ## Output checklist
 
@@ -131,4 +131,4 @@ npx remotion render Promo out/promo.gif --props=offer.json --codec=gif   # READM
 
 ## Reference files
 
-- `references/promo-components.md` — a complete runnable Remotion promo composition driven by an offer prop: discount badge, was→now strike-through + count-down, promo-code chip, live countdown, and CTA end-card — plus the offer schema, per-row validation, the theme object, and the template×data batch render script for N products.
+- [`references/promo-components.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/promo-video/references/promo-components.md) — a complete runnable Remotion promo composition driven by an offer prop: discount badge, was→now strike-through + count-down, promo-code chip, live countdown, and CTA end-card — plus the offer schema, per-row validation, the theme object, and the template×data batch render script for N products.

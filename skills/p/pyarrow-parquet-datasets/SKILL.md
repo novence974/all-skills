@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: ShianMike
 tags: [pyarrow, parquet, hive-partitioning, schema-evolution, data-engineering]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/7d2e339e8f8ce8b1a829794c02ff60f32011579c/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/7d2e339e8f8ce8b1a829794c02ff60f32011579c/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2817. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PyArrow Parquet Datasets
 
@@ -72,7 +69,7 @@ Expected filter station_id == "001" selects the old fragment and returns one row
 
 ## Related Skills and Documentation
 
-- For SQL scans and plan-based partition pruning, see DuckDB Analytics.
-- For expressions and lazy DataFrame pipelines, see Polars.
+- For SQL scans and plan-based partition pruning, see [DuckDB Analytics](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/duckdb-analytics/SKILL.md).
+- For expressions and lazy DataFrame pipelines, see [Polars](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/polars/SKILL.md).
 - Apache Arrow documents [dataset discovery](https://arrow.apache.org/docs/python/dataset.html#dataset-discovery), [the dataset() API](https://arrow.apache.org/docs/python/generated/pyarrow.dataset.dataset.html), and [Hive partitioning](https://arrow.apache.org/docs/python/generated/pyarrow.dataset.HivePartitioning.html).
 - See [unify_schemas()](https://arrow.apache.org/docs/python/generated/pyarrow.unify_schemas.html) for field merging and metadata precedence.

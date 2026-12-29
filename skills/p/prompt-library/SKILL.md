@@ -1,20 +1,17 @@
 ---
 name: prompt-library
-description: "A comprehensive collection of battle-tested prompts inspired by awesome-chatgpt-prompts and community best practices."
+description: "A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) and community best practices."
 risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/f8eaf7bd504adf0012fd55c020a2cd9777213898/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/f8eaf7bd504adf0012fd55c020a2cd9777213898/LICENSE"
 license_attribution: "Guide contributed by AAS maintainers in f8eaf7bd504a. Original explanatory text only. The guide cites f/awesome-chatgpt-prompts as inspiration. Examples, prompts and other cited material require separate review. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # 📝 Prompt Library
 
-> A comprehensive collection of battle-tested prompts inspired by awesome-chatgpt-prompts and community best practices.
+> A comprehensive collection of battle-tested prompts inspired by [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) and community best practices.
 
 ## When to Use This Skill
 
@@ -322,7 +319,7 @@ When crafting prompts, ensure:
 
 ## Resources
 
-- awesome-chatgpt-prompts
+- [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts)
 - [prompts.chat](https://prompts.chat)
 - [Learn Prompting](https://learnprompting.org/)
 

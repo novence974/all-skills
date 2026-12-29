@@ -3,19 +3,16 @@ name: punchtape
 description: Use a user-authorized punchtape zone to verify agreed project checks and record a machine verdict.
 category: development
 risk: critical
-source: neurophant/punchtape
+source: https://github.com/neurophant/punchtape
 source_repo: neurophant/punchtape
 source_type: community
 date_added: "2026-11-20"
 author: neurophant
 tags: [verification, ai-agents, task-management, arbiter, testing]
 license: MIT
-license_source: neurophant/punchtape/blob/5aa248589b52de4f9930406849106d4100c940eb/LICENSE
+license_source: https://github.com/neurophant/punchtape/blob/5aa248589b52de4f9930406849106d4100c940eb/LICENSE
 upstream_commit: 5aa248589b52de4f9930406849106d4100c940eb
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # punchtape
 
@@ -47,7 +44,7 @@ work stands done is the machine's verdict, never your announcement.
   publishes a tap for macOS and Linux x86_64. Confirm the source and reviewed
   release before installing. The examples use v0.5.1.
   The repo carries all documentation (README, docs/):
-  neurophant/punchtape
+  https://github.com/neurophant/punchtape
 - Linux or macOS on amd64/arm64. Windows is not supported yet -
   say so to the human and stop.
 - A unix shell. Any agent with a shell works. The machine does not
@@ -201,6 +198,6 @@ signature. The agent never announces done - the machine does.
 
 ## Sources
 
-- Repo: neurophant/punchtape
-- Documentation: neurophant/punchtape (README, docs/)
+- Repo: https://github.com/neurophant/punchtape
+- Documentation: https://github.com/neurophant/punchtape (README, docs/)
 - Site with a recorded session: https://punchtape.dev

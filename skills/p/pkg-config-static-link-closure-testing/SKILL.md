@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [pkg-config, static-linking, native]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # pkg-config Static Link Closure Testing
 
@@ -61,7 +58,7 @@ The audit executes no pkg-config, shell or compiler. Generated or third-party fl
 
 ## Sources and related skills
 
-- pkgconf 1.8.1 package file documentation
-- pkgconf 1.8.1 command manual
-- cpp-pro
-- c-pro
+- [pkgconf 1.8.1 package file documentation](https://github.com/pkgconf/pkgconf/blob/pkgconf-1.8.1/man/pc.5)
+- [pkgconf 1.8.1 command manual](https://github.com/pkgconf/pkgconf/blob/pkgconf-1.8.1/man/pkgconf.1)
+- [cpp-pro](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/cpp-pro/SKILL.md)
+- [c-pro](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/c-pro/SKILL.md)

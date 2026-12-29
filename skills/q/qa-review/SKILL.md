@@ -3,7 +3,7 @@ name: qa-review
 description: Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -37,7 +37,7 @@ Gather brief budgets → Screenshot key angles → Run checklists
 4. Material/light beauty
 5. Vs reference (if reference task)
 
-Use `get_viewport_screenshot` via MCP when connected.
+See `../references/mcp-tools.md` for viewport screenshots and bpy fallbacks.
 
 ## Checklists (load as needed)
 
@@ -86,7 +86,3 @@ Use `get_viewport_screenshot` via MCP when connected.
 |-------|-----------|----------|
 | Qa Verdict Template | `references/qa-verdict-template.md` | When needed |
 | Screenshot Angles | `references/screenshot-angles.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `qa-review`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

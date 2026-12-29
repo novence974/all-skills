@@ -3,18 +3,15 @@ name: peoplesearch-b2b-enrichment
 description: "Search B2B professionals in plain English, batch-find live SMTP-verified work emails, and fetch live company domain intelligence via PeopleSearch.im MCP."
 category: automation
 risk: safe
-source: founden-bot/peoplesearch-mcp/tree/158d9edcf94a921c6a929dc7bd8b541fd30b445d/skills/work-email-finder
+source: https://github.com/founden-bot/peoplesearch-mcp/tree/158d9edcf94a921c6a929dc7bd8b541fd30b445d/skills/work-email-finder
 source_type: community
 source_repo: founden-bot/peoplesearch-mcp
 author: founden-bot
 license: MIT
-license_source: founden-bot/peoplesearch-mcp/blob/158d9edcf94a921c6a929dc7bd8b541fd30b445d/LICENSE
+license_source: https://github.com/founden-bot/peoplesearch-mcp/blob/158d9edcf94a921c6a929dc7bd8b541fd30b445d/LICENSE
 date_added: "2026-12-19"
 tags: [people-search, email-finder, b2b-leads, linkedin, mcp, recruiting, sales]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PeopleSearch.im B2B Enrichment
 
@@ -83,6 +80,6 @@ Expected result:
 
 ## Sources and related skills
 
-- Upstream repository: founden-bot/peoplesearch-mcp (MIT License; full upstream license retained at [LICENSE](LICENSE))
+- Upstream repository: [founden-bot/peoplesearch-mcp](https://github.com/founden-bot/peoplesearch-mcp) (MIT License; full upstream license retained at [LICENSE](LICENSE))
 - MCP overview and setup docs: [https://peoplesearch.im/mcp](https://peoplesearch.im/mcp)
 - Context7 library ID, if indexed: `/founden-bot/peoplesearch-mcp`

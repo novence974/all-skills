@@ -11,15 +11,12 @@ author: yehudalevy-collab
 tags: [multi-agent, coordination, routing, orchestration, governance, vendor-agnostic]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: "MIT"
-license_source: "yehudalevy-collab/polis-protocol/blob/main/LICENSE"
+license_source: "https://github.com/yehudalevy-collab/polis-protocol/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
     claude: blocked
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Polis Protocol — a team of agents that develops
 
@@ -43,7 +40,7 @@ In Antigravity specifically, this turns Manager View's fixed pipeline into a tea
 Use a reviewed checkout by default so the scaffolder code is pinned before it writes into the project:
 
 ```bash
-git clone yehudalevy-collab/polis-protocol.git
+git clone https://github.com/yehudalevy-collab/polis-protocol.git
 cd polis-protocol
 git checkout <reviewed-commit-sha>
 python3 scripts/init_polis.py \
@@ -85,7 +82,7 @@ The scripts are not bundled. Review all initializer/demo code and preview exact 
 ### Example 1: See the team learn (no install, 30 seconds)
 
 ```bash
-git clone yehudalevy-collab/polis-protocol.git
+git clone https://github.com/yehudalevy-collab/polis-protocol.git
 cd polis-protocol
 git checkout <reviewed-commit-sha>
 bash scripts/demo.sh
@@ -104,7 +101,7 @@ python3 scripts/route_contract.py --polis-root examples/research-team/_polis \
 
 - No server, no runtime, no database — the whole protocol is markdown plus two small Python scripts.
 - Vendor-agnostic by design; a Claude or Codex agent can join the same polis an Antigravity agent created.
-- Full Antigravity integration guide: yehudalevy-collab/polis-protocol/blob/main/docs/antigravity.md
+- Full Antigravity integration guide: https://github.com/yehudalevy-collab/polis-protocol/blob/main/docs/antigravity.md
 
 ## Limitations
 
@@ -112,12 +109,3 @@ python3 scripts/route_contract.py --polis-root examples/research-team/_polis \
 - The protocol coordinates agent work but does not replace review, tests, or explicit maintainer approval.
 - Multi-agent voting and amendments can add process overhead for small, single-owner tasks.
 - The upstream scripts are external code; pin to a reviewed commit and run `--dry-run` before allowing writes to a project.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/research-team/_polis` — runtime or user-project path, created during use.
-- `scripts/demo.sh` — executable script not bundled in this catalog entry.
-- `scripts/init_polis.py` — executable script not bundled in this catalog entry.
-- `scripts/route_contract.py` — executable script not bundled in this catalog entry.

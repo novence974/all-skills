@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [powershell, windows, ci, native-commands, exit-codes]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/1e2ac1f04d1c9a1b04d5e1b4ffa33ed82069636f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1e2ac1f04d1c9a1b04d5e1b4ffa33ed82069636f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3149. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PowerShell native exit propagation
 
@@ -66,6 +63,6 @@ The example starts local PowerShell processes and writes scripts and a log to an
 
 ## Related Skills and Documentation
 
-- PowerShell Windows patterns for general error handling and Windows scripting.
+- [PowerShell Windows patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/powershell-windows/SKILL.md) for general error handling and Windows scripting.
 - [PowerShell automatic variables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_automatic_variables?view=powershell-7.6#lastexitcode) for native command and script exit status.
 - [PowerShell preference variables](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_preference_variables?view=powershell-7.6#psnativecommanduseerroractionpreference) for native exit error promotion.

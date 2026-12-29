@@ -11,11 +11,8 @@ author: commitshow
 tags: [security, audit, production, vibe-coding, rls, webhook, stripe, supabase, mobile]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: "MIT"
-license_source: "commitshow/production-audit/blob/main/LICENSE"
+license_source: "https://github.com/commitshow/production-audit/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Production Audit
 
@@ -62,7 +59,7 @@ If the user pointed at a remote URL instead of `.`, swap `.` for the URL — kee
 
 ```bash
 mkdir -p .commitshow
-npx commitshow@0.3.23 audit owner/repo --json \
+npx commitshow@0.3.23 audit github.com/owner/repo --json \
   > .commitshow/audit.json \
   2> .commitshow/audit.stderr.log
 ```
@@ -206,10 +203,10 @@ Find the file path in the bullet, read it, confirm the gap matches.
 
 ## Additional Resources
 
-- Canonical repo: commitshow/production-audit
-- Audit engine source: commitshow/commitshow/blob/main/supabase/functions/analyze-project/index.ts
+- Canonical repo: <https://github.com/commitshow/production-audit>
+- Audit engine source: <https://github.com/commitshow/commitshow/blob/main/supabase/functions/analyze-project/index.ts>
 - 14-frame failure framework documented in the engine source above.
 - JSON schema: stable at `schema_version: "1"` · additive-only changes.
-- CLI: commitshow/cli
+- CLI: <https://github.com/commitshow/cli>
 - Public REST API: `https://api.commit.show/audit?repo=...&format=json`
 - skills.sh listing: <https://skills.sh/commitshow/production-audit>

@@ -109,7 +109,7 @@ return {
 
 ## References
 
-- Read [`references/bodies-and-collision.md`](gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/phaser-arcade-physics/references/bodies-and-collision.md) when tuning
+- Read [[`references/bodies-and-collision.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/phaser-arcade-physics/references/bodies-and-collision.md)](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/phaser-arcade-physics/references/bodies-and-collision.md) when tuning
   drag, bounce or max velocity, shaping hitboxes with `setSize`/`setCircle`/`setOffset`,
   filtering pairs with collision categories or a process callback, reading `touching` vs
   `blocked`, or listening for `worldbounds` events.
@@ -129,6 +129,6 @@ Last verified: 2026-11-30 against Phaser 4.2.1 (npm `latest`, published 2026-07-
   static bodies and static groups start in category 1 with mask 1; a dynamic group's mask is
   `2147483647` (bits 0–30), so the 32nd category `nextCategory()` allows (bit 31) is outside
   it; drag applies only at zero acceleration.
-- Sources: Arcade World.js,
-  Arcade Body.js,
+- Sources: [Arcade World.js](https://github.com/phaserjs/phaser/blob/v4.2.1/src/physics/arcade/World.js),
+  [Arcade Body.js](https://github.com/phaserjs/phaser/blob/v4.2.1/src/physics/arcade/Body.js),
   `npm view phaser dist-tags`.

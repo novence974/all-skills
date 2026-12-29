@@ -3,7 +3,7 @@ name: pronounce-word
 description: "Speak an English word or developer term aloud via the say-it CLI, using a community pronunciation dictionary so names like kubectl, GIF or Pydantic come out the way engineers actually say them."
 category: development
 risk: safe
-source: anzy-renlab-ai/pronounce/blob/83381775b52d8e66d39afcfb43c502d2e55cc14c/skills/pronounce-word/SKILL.md
+source: https://github.com/anzy-renlab-ai/pronounce/blob/83381775b52d8e66d39afcfb43c502d2e55cc14c/skills/pronounce-word/SKILL.md
 source_repo: anzy-renlab-ai/pronounce
 source_type: community
 date_added: "2026-11-25"
@@ -11,12 +11,9 @@ author: anzy-renlab-ai
 tags: [pronunciation, tts, speech, audio, developer-jargon, dictionary, cli]
 tools: [claude, codex, cursor, gemini]
 license: MIT
-license_source: anzy-renlab-ai/pronounce/blob/83381775b52d8e66d39afcfb43c502d2e55cc14c/LICENSE
+license_source: https://github.com/anzy-renlab-ai/pronounce/blob/83381775b52d8e66d39afcfb43c502d2e55cc14c/LICENSE
 upstream_revision: 83381775b52d8e66d39afcfb43c502d2e55cc14c
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # pronounce-word — speak the word out loud
 
@@ -156,6 +153,6 @@ Expected result: audio of /kənˈteɪnər diː/ — "container-D" (the D is for
 
 ## Sources and related skills
 
-- Upstream skill: anzy-renlab-ai/pronounce — skills/pronounce-word/SKILL.md, imported at upstream revision `83381775b52d8e66d39afcfb43c502d2e55cc14c` (MIT; upstream `LICENSE` retained in this bundle). Local adaptations: frontmatter metadata, the Overview/Prerequisites/Limitations/Safety sections required by the catalog template, illustrative labeling of examples, literal argument handling, and a review-first installation handoff.
+- Upstream skill: [anzy-renlab-ai/pronounce — skills/pronounce-word/SKILL.md](https://github.com/anzy-renlab-ai/pronounce/blob/83381775b52d8e66d39afcfb43c502d2e55cc14c/skills/pronounce-word/SKILL.md), imported at upstream revision `83381775b52d8e66d39afcfb43c502d2e55cc14c` (MIT; upstream `LICENSE` retained in this bundle). Local adaptations: frontmatter metadata, the Overview/Prerequisites/Limitations/Safety sections required by the catalog template, illustrative labeling of examples, literal argument handling, and a review-first installation handoff.
 - Project site and install docs: https://pronounce.renlab.ai
 - General sentence narration is a different task; use a text-to-speech skill for paragraphs. Related catalog areas: `media` (audio generation), `productivity`.

@@ -3,7 +3,7 @@ name: pixel-art-style
 description: Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -26,7 +26,3 @@ Texel discipline. Crisp pixels. Limited palette.
 | Topic | Reference |
 |-------|-----------|
 | Texel rules | `references/texel-rules.md` |
-
-
----
-Source: arjun988/blender-skills (skill `pixel-art-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

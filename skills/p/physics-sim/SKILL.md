@@ -3,7 +3,7 @@ name: physics-sim
 description: Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris, and baked caches via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -89,7 +89,3 @@ Simplify collision meshes → Assign rigid/soft bodies
 | Rigid Body Presets | `references/rigid-body-presets.md` | When needed |
 | Destruction Pipeline | `references/destruction-pipeline.md` | When needed |
 | Sim Bake Checklist | `references/sim-bake-checklist.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `physics-sim`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

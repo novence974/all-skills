@@ -9,12 +9,9 @@ source_type: community
 date_added: "2026-12-19"
 author: jackpas23
 license: MIT
-license_source: "jackpas23/pitstop/blob/c17085e46c0c09e6a458ec298e585ec43fadb20a/LICENSE"
+license_source: "https://github.com/jackpas23/pitstop/blob/c17085e46c0c09e6a458ec298e585ec43fadb20a/LICENSE"
 tags: [pitstop, task-queue, context-management, progress]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Review a Pitstop queue
 
@@ -105,7 +102,7 @@ Leave hooks, terminal settings and task statuses unchanged.
 
 ## Sources and related skills
 
-Based on Pitstop's queue commands
-and queue status rules.
+Based on [Pitstop's queue commands](https://github.com/jackpas23/pitstop/blob/c17085e46c0c09e6a458ec298e585ec43fadb20a/src/pitstop/cli.py)
+and [queue status rules](https://github.com/jackpas23/pitstop/blob/c17085e46c0c09e6a458ec298e585ec43fadb20a/src/pitstop/queue.py).
 Use `handoff` to write a new summary or `agent-handoff-report` to evaluate
 delegated work.

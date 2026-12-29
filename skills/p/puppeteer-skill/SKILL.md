@@ -2,16 +2,13 @@
 name: puppeteer-skill
 description: 'Generates Puppeteer scripts for browser automation, scraping, and PDF generation. Triggers on: "Puppeteer", "headless Chrome", "page.goto", "scrape", "PDF generation".'
 risk: critical
-source: LambdaTest/agent-skills/tree/main/puppeteer-skill
+source: https://github.com/LambdaTest/agent-skills/tree/main/puppeteer-skill
 source_repo: LambdaTest/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: LambdaTest/agent-skills/blob/main/LICENSE
+license_source: https://github.com/LambdaTest/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Puppeteer Automation Skill
 ## When to Use
@@ -95,7 +92,7 @@ page.on('request', request => {
 
 ### TestMu AI Cloud
 
-For full setup, capabilities, and shared capability reference, see reference/cloud-integration.md.
+For full setup, capabilities, and shared capability reference, see [reference/cloud-integration.md](https://github.com/LambdaTest/agent-skills/tree/main/puppeteer-skill/reference/cloud-integration.md).
 
 ```javascript
 const capabilities = {

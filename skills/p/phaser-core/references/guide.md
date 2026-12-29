@@ -160,7 +160,7 @@ drawn; DOM checks alone miss a canvas that renders nothing.
 
 ## References
 
-- Read [`references/scene-flow.md`](gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/phaser-core/references/scene-flow.md) when a transition behaves
+- Read [[`references/scene-flow.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/phaser-core/references/scene-flow.md)](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/phaser-core/references/scene-flow.md) when a transition behaves
   unexpectedly (pause vs sleep vs stop), listeners stack up after restarts, a scene key must be
   replaced, or keys stay stuck down.
 
@@ -179,6 +179,6 @@ Last verified: 2026-11-30.
 - The keyboard `defaultPrevented` skip is identical in 3.90.0 and 4.0.0–4.2.1;
   `game.destroy(removeCanvas, noReturn)` was checked in the v4.2.1 source.
 - Sources: `npm view phaser dist-tags`,
-  Phaser 4 migration guide,
+  [Phaser 4 migration guide](https://github.com/phaserjs/phaser/blob/v4.0.0/changelog/v4/4.0/MIGRATION-GUIDE.md),
   [Phaser 3 to 4 article](https://phaser.io/news/2026/04/migrating-from-phaser-3-to-phaser-4-what-you-need-to-know),
-  v4.2.1 source.
+  [v4.2.1 source](https://github.com/phaserjs/phaser/tree/v4.2.1/src).

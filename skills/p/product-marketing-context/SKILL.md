@@ -1,18 +1,15 @@
 ---
 name: product-marketing-context
-description: "Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messaging. Use at the start of a project to avoid repeating core marketing context across tasks."
-risk: critical
-source: "coreyhaines31/marketingskills"
-date_added: "2026-03-21"
+description: Create or update a reusable product marketing context document with positioning, audience, ICP, use cases, and messaging. Use at the start of a project to avoid repeating core marketing context across tasks.
+license: MIT
 metadata:
   version: 1.1.0
-license: MIT
-license_source: "coreyhaines31/marketingskills/blob/9d4d29a795113c492b22e01c9b48a8396e140b8d/LICENSE"
-license_attribution: "Adapted for AAS from coreyhaines31/marketingskills (skills/product-marketing-context/SKILL.md)."
+  aas-risk: critical
+  aas-source: https://github.com/coreyhaines31/marketingskills
+  aas-date-added: '2026-03-21'
+  aas-license-source: https://github.com/coreyhaines31/marketingskills/blob/9d4d29a795113c492b22e01c9b48a8396e140b8d/LICENSE
+  aas-license-attribution: Adapted for AAS from coreyhaines31/marketingskills (skills/product-marketing-context/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Product Marketing Context
 

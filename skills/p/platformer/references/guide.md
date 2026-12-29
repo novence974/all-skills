@@ -102,7 +102,7 @@ smoothest arc but is the hardest to reason about. Pick one; mixing two doubles t
 
 ## References
 
-- `references/feel-tuning.md`: read when you need the jump math derivation and half-step
+- [`references/feel-tuning.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/genres/platformer/references/feel-tuning.md): read when you need the jump math derivation and half-step
   integrator, apex hang and fast-fall code, ceiling corner correction, one-way drop-through,
   moving-platform behaviour per engine, or the full wall slide and wall jump resolver.
 - `scripts/jump_tuner.py --help`: every option of the calculator and the log check.
@@ -115,7 +115,7 @@ deadzone and look-ahead), `game-feel` (landing dust, squash, hit-stop), `input-s
 
 Last verified: 2026-11-30.
 
-- Celeste numbers: `Source/Player/Player.cs` in NoelFB/Celeste (MIT, file
+- Celeste numbers: `Source/Player/Player.cs` in https://github.com/NoelFB/Celeste (MIT, file
   released 2018): `JumpGraceTime` 0.1, `JumpSpeed` -105, `VarJumpTime` 0.2, `Gravity` 900,
   `HalfGravThreshold` 40, `MaxFall` 160, `FastMaxFall` 240, `MaxRun` 90, `RunAccel` 1000,
   `AirMult` 0.65, `UpwardCornerCorrection` 4, `WallJumpForceTime` 0.16,

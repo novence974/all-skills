@@ -7,12 +7,9 @@ source_repo: scopeblind/scopeblind-gateway
 source_type: official
 date_added: "2026-04-05"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/fb85908b5d22a3f0586b5ef21f666a8536024c00/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/fb85908b5d22a3f0586b5ef21f666a8536024c00/LICENSE-CONTENT"
 license_attribution: "Guide submitted by tomjwxf in PR #458. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # MCP Agent Governance with protect-mcp
 

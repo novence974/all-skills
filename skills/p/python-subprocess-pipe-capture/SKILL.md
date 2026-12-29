@@ -9,12 +9,9 @@ date_added: "2026-12-05"
 author: ShianMike
 tags: [python, subprocess, processes, reliability]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Capture Python Subprocess Output Without Blocking Exit
 
@@ -58,4 +55,4 @@ Run the demonstration in a scratch directory. Terminate only the child started a
 
 - [Python subprocess Popen objects](https://docs.python.org/3.11/library/subprocess.html#popen-objects)
 - [Python subprocess.run](https://docs.python.org/3.11/library/subprocess.html#subprocess.run)
-- Windows Agent Shell covers other process and shell behavior on Windows.
+- [Windows Agent Shell](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/windows-agent-shell/SKILL.md) covers other process and shell behavior on Windows.

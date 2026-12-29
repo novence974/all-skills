@@ -3,7 +3,7 @@ name: perq
 description: "Find verified free AI credits, free tiers, startup programs and student perks for AI APIs, GPUs and dev tools, each with the vendor's source link and a last-verified date."
 category: research
 risk: safe
-source: "f-o-x11/perq-skill"
+source: "https://github.com/f-o-x11/perq-skill"
 source_repo: "f-o-x11/perq-skill"
 source_type: official
 date_added: "2026-10-24"
@@ -11,11 +11,8 @@ author: Avatar 8 LLC
 tags: [credits, free-tier, startups, students, mcp]
 tools: [claude, cursor, codex, gemini]
 license: "MIT"
-license_source: "f-o-x11/perq-skill/blob/main/LICENSE"
+license_source: "https://github.com/f-o-x11/perq-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Perq
 
@@ -80,5 +77,5 @@ Searches send only the query text and filters. Perq also offers an optional earl
 ## Resources
 
 - Agent docs: https://perq.sh/agents
-- Source skill (MIT): f-o-x11/perq-skill
+- Source skill (MIT): https://github.com/f-o-x11/perq-skill
 - Official MCP Registry id: `sh.perq/perq`

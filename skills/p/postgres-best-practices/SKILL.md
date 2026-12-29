@@ -1,16 +1,14 @@
 ---
 name: postgres-best-practices
-description: "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations."
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/29b45dd2347140b1737f6ed681751be93734387c/skills/postgres-best-practices/SKILL.md"
-license_attribution: "Applies to the guide. External software has its own terms."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/sickn33/agentic-awesome-skills/blob/29b45dd2347140b1737f6ed681751be93734387c/skills/postgres-best-practices/SKILL.md
+  aas-license-attribution: Applies to the guide. External software has its own terms.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Supabase Postgres Best Practices
 

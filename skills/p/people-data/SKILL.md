@@ -3,7 +3,7 @@ name: people-data
 description: "Research LinkedIn professional profiles and public business-contact data, including email/phone lookup, people search, and YouTube channel business-email discovery."
 category: research
 risk: safe
-source: agentbody/skills/blob/main/skills/people-data/SKILL.md
+source: https://github.com/agentbody/skills/blob/main/skills/people-data/SKILL.md
 source_repo: agentbody/skills
 source_type: community
 date_added: "2026-08-07"
@@ -11,11 +11,8 @@ author: agentbody
 tags: [linkedin, youtube, people-search, business-contacts, research]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "agentbody/skills/blob/main/LICENSE"
+license_source: "https://github.com/agentbody/skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # People Data
 

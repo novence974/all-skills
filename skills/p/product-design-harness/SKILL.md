@@ -2,19 +2,16 @@
 name: product-design-harness
 description: Use when a product direction, feature, workflow, experiment, launch, feedback signal, automation, or scale decision needs judgment before execution or the next iteration.
 license: MIT
-license_source: cis2042/ux3-product-design-harness/blob/7f9f724c5e31813d1c35767f9f454fe9a1e96891/skills/product-design-harness/LICENSE
+license_source: https://github.com/cis2042/ux3-product-design-harness/blob/7f9f724c5e31813d1c35767f9f454fe9a1e96891/skills/product-design-harness/LICENSE
 category: product
 risk: safe
-source: cis2042/ux3-product-design-harness/tree/7f9f724c5e31813d1c35767f9f454fe9a1e96891/skills/product-design-harness
+source: https://github.com/cis2042/ux3-product-design-harness/tree/7f9f724c5e31813d1c35767f9f454fe9a1e96891/skills/product-design-harness
 source_repo: cis2042/ux3-product-design-harness
 source_type: community
 date_added: "2026-10-23"
 author: cis2042
 tags: [product-design, decision-making, evidence, handoff]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Product Design Harness
 

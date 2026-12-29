@@ -42,7 +42,7 @@ def resolve(board, rng):
 
 ## References
 
-- `references/board-and-resolution.md`: read when writing match-3 gravity, refill and
+- [`references/board-and-resolution.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/genres/puzzle/references/board-and-resolution.md): read when writing match-3 gravity, refill and
   deadlock code, cascade scoring, Sokoban pushing, logic-grid validity checks, undo strategies,
   solvable generation and sliding-tile parity, or input locking during animation.
 
@@ -55,7 +55,7 @@ Related: `level-design` (teaching order), `procedural-gen` (seeded generators), 
 Last verified: 2026-11-11.
 
 - 2048 spawn odds: `Math.random() < 0.9 ? 2 : 4` in
-  gabrielecirulli/2048/blob/master/js/game_manager.js.
+  https://github.com/gabrielecirulli/2048/blob/master/js/game_manager.js.
 - Simon Tatham's Mines "Ensure solubility" option, on by default:
   https://www.chiark.greenend.org.uk/~sgtatham/puzzles/doc/mines.html.
 - Match-3 board size, colour count and hint delay are common practice, not measured.

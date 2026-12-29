@@ -49,7 +49,7 @@ def weighted_pick(rng, table):           # table: list of (item, weight); weight
 
 Built-ins do the same: Python `rng.choices(items, weights)`, Godot
 `rng.rand_weighted(PackedFloat32Array(weights))` (returns an index). Pure rolls produce streaks;
-for a guaranteed rate use a bag or pity timer (`references/dungeon-generation.md`).
+for a guaranteed rate use a bag or pity timer ([`references/dungeon-generation.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/procedural-gen/references/dungeon-generation.md)).
 
 ### 4. Seed sweep (determinism, connectivity, distribution)
 
@@ -126,10 +126,10 @@ lines.
 
 ## References
 
-- `references/dungeon-generation.md`: read when implementing rooms and corridors, BSP,
+- [`references/dungeon-generation.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/procedural-gen/references/dungeon-generation.md): read when implementing rooms and corridors, BSP,
   drunkard's walk or cellular caves, wave function collapse, the `reachable_floor` flood fill,
   or bag and pity distributions. Its Python is tested by the repo.
-- `references/noise.md`: read when building terrain or biomes: frequency, octaves,
+- [`references/noise.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/procedural-gen/references/noise.md): read when building terrain or biomes: frequency, octaves,
   redistribution, ridges and terraces, two-field biome lookup, island shaping, scatter
   placement, and seamless wraparound.
 
@@ -150,5 +150,5 @@ Last verified: 2026-11-11.
   (https://learn.microsoft.com/en-us/dotnet/api/system.random).
 - Godot 4.7 `RandomNumberGenerator`: PCG32 today, documented as an implementation detail;
   `rand_weighted` exists; `FastNoiseLite.frequency` defaults to 0.01
-  (godotengine/godot/blob/4.7-stable/doc/classes/RandomNumberGenerator.xml).
+  (https://github.com/godotengine/godot/blob/4.7-stable/doc/classes/RandomNumberGenerator.xml).
 - The seed sweep and SplitMix64 outputs were run on Python 3.12.

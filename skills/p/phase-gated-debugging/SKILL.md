@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-03-28"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/884d6ecff50a2999d9d3a5223b3a5ae64ae4b275/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/884d6ecff50a2999d9d3a5223b3a5ae64ae4b275/LICENSE-CONTENT"
 license_attribution: "Guide submitted by krabat-l in PR #409. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Phase-Gated Debugging
 
@@ -18,7 +15,7 @@ license_attribution: "Guide submitted by krabat-l in PR #409. Applies to origina
 
 AI coding agents see an error and immediately edit code. They guess at fixes, get it wrong, and spiral. This skill enforces a strict 5-phase protocol where you CANNOT edit source code until the root cause is identified and confirmed.
 
-Based on claude-debug (full plugin with PreToolUse hook enforcement).
+Based on [claude-debug](https://github.com/krabat-l/claude-debug) (full plugin with PreToolUse hook enforcement).
 
 ## When to Use
 Use this skill when:

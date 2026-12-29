@@ -1,21 +1,15 @@
 ---
 name: playwright-skill
-description: "Write and run scoped Playwright browser automation, responsive checks, screenshots and login-flow tests with a local Node executor."
-risk: critical
-source: community
-date_added: "2026-02-27"
-plugin:
-  setup:
-    type: manual
-    summary: "Run `npm run setup` in the skill directory before first use to install Playwright and Chromium."
-    docs: "SKILL.md"
+description: Write and run scoped Playwright browser automation, responsive checks, screenshots and login-flow tests with a local Node executor.
 license: MIT
-license_source: "lackeyjb/playwright-skill/blob/bb7e920d376022958214e349ef25498a2644e189/LICENSE"
-license_attribution: "Adapted for AAS from lackeyjb/playwright-skill (skills/playwright-skill/SKILL.md)."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-plugin: '{"setup":{"docs":"SKILL.md","summary":"Run `npm run setup` in the skill directory before first use to install Playwright and Chromium.","type":"manual"}}'
+  aas-license-source: https://github.com/lackeyjb/playwright-skill/blob/bb7e920d376022958214e349ef25498a2644e189/LICENSE
+  aas-license-attribution: Adapted for AAS from lackeyjb/playwright-skill (skills/playwright-skill/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 **IMPORTANT - Path Resolution:**
 This skill can be installed in different locations (plugin system, manual installation, global, or project-specific). Before executing any commands, determine the skill directory based on where you loaded this SKILL.md file, and use that path in all commands below. Replace `$SKILL_DIR` with the actual discovered path.

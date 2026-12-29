@@ -11,11 +11,8 @@ author: jack-reson8
 tags: [motion-graphics, video, music, launch-film]
 tools: [claude, codex, cursor]
 license: "MIT"
-license_source: "jack-reson8/pro-motion/blob/main/LICENSE"
+license_source: "https://github.com/jack-reson8/pro-motion/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Pro Motion — MG film, audio first (launch · brand · TVC · promo)
 
@@ -34,7 +31,7 @@ Needs Node 18+, Python 3 with numpy / scipy / matplotlib, and a Chrome / Chromiu
 
 ## Runtime prerequisite
 
-Pinned upstream reference: jack-reson8/pro-motion at 50db3957004a086c24575897c0b97a2a975624a1.
+Pinned upstream reference: [jack-reson8/pro-motion at 50db3957004a086c24575897c0b97a2a975624a1](https://github.com/jack-reson8/pro-motion/tree/50db3957004a086c24575897c0b97a2a975624a1).
 
 This catalog entry bundles documentation, `assets/template/audio-plan.md`, `references/*.md`, and `LICENSE` only; the runtime template (`film.html`, `film.js`, `motion-lib.js`, OFL font binaries) and `scripts/` helpers (`setup.sh`, `analyze_music.py`, `audio_post.py`, `render-fast.js`, `contact_sheet.sh`, `ref_frames.sh`, `cutout.swift`, `faces.swift`) are not bundled. Before executing any rendering or setup step, obtain user consent to fetch the pinned upstream commit above, inspect all scripts and dependencies, and verify their contents.
 

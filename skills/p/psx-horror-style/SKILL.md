@@ -3,7 +3,7 @@ name: psx-horror-style
 description: PS1/PSX-era horror art direction combining low-poly affine textures, limited color depth, fog, and psychological horror staging for Blender assets.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -80,7 +80,3 @@ Crunchy low-poly horror. Affine textures. Fog. Limited palette. Tension over fid
 |-------|-----------|----------|
 | Psx Horror Budgets | `references/psx-horror-budgets.md` | When needed |
 | Psx Horror Palette | `references/psx-horror-palette.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `psx-horror-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -1,5 +1,0 @@
-name: "program_manager"
-title: "Program Manager"
-description: "Runs multi-project programs: charters, governance, cross-project dependencies, benefits tracking and steering-committee reporting Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

@@ -11,11 +11,8 @@ author: atdy
 tags: [product-management, decision-making, growth, operations, chinese]
 tools: [claude, cursor, codex]
 license: "MIT"
-license_source: "atdy/maoxuan-product-agent/blob/main/LICENSE"
+license_source: "https://github.com/atdy/maoxuan-product-agent/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # 中文产品决策 Agent
 

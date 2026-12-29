@@ -148,7 +148,7 @@ is reading the frame `dt`.
 
 ## References
 
-- `references/timestep-and-ccd.md`: read when you need the accumulator loop and the clamp
+- [`references/timestep-and-ccd.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/physics-tuning/references/timestep-and-ccd.md): read when you need the accumulator loop and the clamp
   trade-off, interpolation maths and teleport resets, substepping, CCD modes per engine, solver
   iterations (including Jolt's settings), sleeping, or the stability checklist.
 

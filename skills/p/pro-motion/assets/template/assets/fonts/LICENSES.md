@@ -3,4 +3,4 @@ All four fonts are SIL Open Font License 1.1 (free for commercial use, embedding
 - Yomogi — Satsuyako (JA)
 - Gaegu — JIKJI SOFT (KO + Latin)
 - ZCOOL KuaiLe — ZCOOL (ZH)
-Source: google/fonts/tree/main/ofl
+Source: github.com/google/fonts/tree/main/ofl

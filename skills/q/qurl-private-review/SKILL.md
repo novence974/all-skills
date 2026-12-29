@@ -9,12 +9,9 @@ date_added: "2026-11-18"
 author: LayerV
 tags: [localhost, private-preview, browser-review, qurl]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/5a28537c2f1018ab9c6734bd45da4e571d3c038f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5a28537c2f1018ab9c6734bd45da4e571d3c038f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by justin-layerv in PR #2394. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Private review of a local app with qURL
 
@@ -136,7 +133,7 @@ without consent. Check current service limits before a large or paid session.
 
 ## Sources and related skills
 
-- qURL CLI installation and commands
-- Browser-code workflow, pinned reference
+- [qURL CLI installation and commands](https://github.com/layervai/qurl-integrations/tree/main/apps/cli)
+- [Browser-code workflow, pinned reference](https://github.com/layervai/qurl-integrations/blob/18765fc32ce84eab0dc19cafd0acd79a8ff16665/apps/ddev/README.md#review-an-app-with-the-released-ddev)
 - [Reviewer walkthrough](https://qurl.link/share-without-deploying?utm_source=agentic-awesome-skills&utm_medium=referral&utm_campaign=first-share-pilot)
 - `curlshot`: browser screenshots rather than a live private reviewer session.

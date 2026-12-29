@@ -1,5 +1,0 @@
-name: "post-patch-validation"
-title: "Post-Patch Validation"
-description: "After a patch, hunt missed variants and regressions with reproducible evidence."
-category: "Development"
-include_in_prompt: false

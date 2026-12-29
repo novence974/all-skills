@@ -1,15 +1,7 @@
 ---
-name: "quantized-export"
-description: "Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, GGUF with imatrix, or FP8. Use after a checkpoint passes promotion, when choosing a quantization format for a target device, or when an exported model fails its smoke test."
+name: quantized-export
+description: Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, GGUF with imatrix, or FP8. Use after a checkpoint passes promotion, when choosing a quantization format for a target device, or when an exported model fails its smoke test.
 ---
-
-# Quantized Export
-
-## Purpose
-
-Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, GGUF with imatrix, or FP8. Use after a checkpoint passes promotion, when choosing a quantization format for a target device, or when an exported model fails its smoke test.
-
-## Method
 
 # Quantized Export
 
@@ -228,13 +220,3 @@ path — NVFP4 is the one format to avoid there
 `dgx-spark-ops` plugin is installed, defer
 Spark-specific serving and thermal questions to
 its skills rather than re-deriving them here.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `quantized-export` in plugin `llm-finetuning` of wshobson/agents (`plugins/llm-finetuning/skills/quantized-export/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

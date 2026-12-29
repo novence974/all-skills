@@ -3,7 +3,7 @@ name: prop-artist
 description: Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -84,7 +84,3 @@ Reference → Scale blockout → Primary volumes → Secondary forms
 | Prop Tiers | `references/prop-tiers.md` | When needed |
 | Kitbash Library | `references/kitbash-library.md` | When needed |
 | Everyday Prop Checklist | `references/everyday-prop-checklist.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `prop-artist`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

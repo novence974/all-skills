@@ -9,12 +9,9 @@ date_added: "2026-12-03"
 author: ShianMike
 tags: [security, cryptography, post-quantum, standards, advisories, research]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/5c25dcc23ce21286c814469723bb1a909534b5b2/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5c25dcc23ce21286c814469723bb1a909534b5b2/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2774. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Post-quantum cryptography research and updates
 
@@ -79,4 +76,4 @@ Use public source queries. Keep proprietary source, credentials, internal names,
 - [NIST post-quantum cryptography project](https://csrc.nist.gov/projects/post-quantum-cryptography)
 - [IETF Datatracker](https://datatracker.ietf.org/)
 - [IANA TLS parameters](https://www.iana.org/assignments/tls-parameters)
-- Security Auditor
+- [Security Auditor](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/security-auditor/SKILL.md)

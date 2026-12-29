@@ -1,5 +1,0 @@
-name: "proptech_advisor"
-title: "Proptech Advisor"
-description: "Strategic advisory for proptech founders on real-estate segments, MLS/brokerage models, licensing, and business models. Classifies a product description into segments with regulatory notes Use when this method fits the requested task."
-category: "vertical-advisors"
-include_in_prompt: false

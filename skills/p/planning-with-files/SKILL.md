@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "OthmanAdi/planning-with-files/blob/dcb92c0a64215bbfd55d8314fa04d69cccbcd05e/LICENSE"
+license_source: "https://github.com/OthmanAdi/planning-with-files/blob/dcb92c0a64215bbfd55d8314fa04d69cccbcd05e/LICENSE"
 license_attribution: "Adapted for AAS from Ahmad Adi, OthmanAdi/planning-with-files (skills/planning-with-files). The original eight files match this revision. Retain LICENSE. Later modifications have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Planning with Files
 

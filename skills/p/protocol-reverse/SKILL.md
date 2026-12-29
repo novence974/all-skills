@@ -2,16 +2,13 @@
 name: protocol-reverse
 description: "Authorized reverse engineering of custom binary protocols, Protobuf/gRPC schemas, WebSocket frames, and PCAP-driven protocol recovery."
 risk: safe
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Protocol Reverse Engineering
 ## When to Use
 
@@ -108,4 +105,4 @@ MUST 产出：
 - Encrypted or session-keyed protocols need key material first.
 - Stateful protocols may require long, varied capture sessions.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).

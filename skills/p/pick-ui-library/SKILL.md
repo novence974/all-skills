@@ -9,17 +9,14 @@ source_type: community
 date_added: "2026-11-01"
 author: Emil Kowalski
 license: MIT
-license_source: emilkowalski/skills/blob/a81dbca07f2217b7103e510c0f13f8d5b017afc9/LICENSE
+license_source: https://github.com/emilkowalski/skills/blob/a81dbca07f2217b7103e510c0f13f8d5b017afc9/LICENSE
 disable-model-invocation: true
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Picking The Right Library
 
 
-AAS adaptation of emilkowalski/skills at `a81dbca07f2217b7103e510c0f13f8d5b017afc9`. Copyright Emil Kowalski; MIT license retained in LICENSE.
+AAS adaptation of [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/a81dbca07f2217b7103e510c0f13f8d5b017afc9/skills/pick-ui-library) at `a81dbca07f2217b7103e510c0f13f8d5b017afc9`. Copyright Emil Kowalski; MIT license retained in LICENSE.
 
 ## Initial Response
 
@@ -48,7 +45,7 @@ A lookup skill. When invoked with a task ("I need toasts", "what should I use fo
 | Command menus (⌘K palettes) | [cmdk](https://cmdk.paco.me) |
 | Toasts / notifications | [Sonner](https://sonner.emilkowal.ski) |
 | One-time password / verification code inputs | [input-otp](https://input-otp.rodz.dev) |
-| Customizable GUIs / control panels | Leva — [dialkit](https://joshpuckett.me/dialkit) is an alternative |
+| Customizable GUIs / control panels | [Leva](https://github.com/pmndrs/leva) — [dialkit](https://joshpuckett.me/dialkit) is an alternative |
 
 ### Motion & visuals
 
@@ -58,7 +55,7 @@ A lookup skill. When invoked with a task ("I need toasts", "what should I use fo
 | Animating numbers (counters, prices, stats) | [NumberFlow](https://number-flow.barvian.me) |
 | Animated text components | [torph](https://torph.lochie.me/) |
 | 3D globes | [Cobe](https://cobe.vercel.app) |
-| Dynamic OG images (HTML/CSS → SVG/PNG) | Satori |
+| Dynamic OG images (HTML/CSS → SVG/PNG) | [Satori](https://github.com/vercel/satori) |
 | Syntax highlighting | [shiki](https://shiki.style) |
 
 Reach for motion when you need springs, layout animations, exit animations, or gesture-driven values. A simple hover or fade doesn't need it — plain CSS transitions are the right tool there.
@@ -67,7 +64,7 @@ Reach for motion when you need springs, layout animations, exit animations, or g
 
 | Task | Library |
 | --- | --- |
-| Real-time / streaming charts | Liveline |
+| Real-time / streaming charts | [Liveline](https://github.com/benjitaylor/liveline) |
 | General charts (static or interactive dashboards) | [recharts](https://recharts.org) |
 
 The split: if data points arrive live and the chart scrolls with time, use Liveline. Everything else is recharts.
@@ -84,9 +81,9 @@ The split: if data points arrive live and the chart scrolls with time, use Livel
 | Task | Library |
 | --- | --- |
 | State management | [zustand](https://zustand.docs.pmnd.rs) |
-| Constructing `className` strings conditionally | clsx |
+| Constructing `className` strings conditionally | [clsx](https://github.com/lukeed/clsx) |
 | Type-safe, variant-driven styling for Tailwind | [cva](https://cva.style) |
-| Theme switching / dark mode (no flash on load) | next-themes |
+| Theme switching / dark mode (no flash on load) | [next-themes](https://github.com/pacocoursey/next-themes) |
 
 The styling split: clsx for ad-hoc conditional classes; cva when a component has real variants (size, intent, state) that deserve a typed API. They compose — cva uses clsx-style inputs internally.
 

@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [python, csv, windows, serialization, data-integrity]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Python CSV newline preservation
 
@@ -67,6 +64,6 @@ The example writes three synthetic files when run in all three modes. Keep them 
 
 ## Related Skills and Documentation
 
-- CSV manual export for export formats and quoting.
+- [CSV manual export](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/csv-manual-export/SKILL.md) for export formats and quoting.
 - [Python csv file handling](https://docs.python.org/3.11/library/csv.html#id3) for newline behavior at the CSV boundary.
 - [Python open](https://docs.python.org/3.11/library/functions.html#open) for input and output newline translation.

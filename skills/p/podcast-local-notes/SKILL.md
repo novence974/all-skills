@@ -12,9 +12,6 @@ license: MIT
 license_source: "LICENSE"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Podcast Local Notes
 
 ## Overview
@@ -40,17 +37,17 @@ Distinct from existing podcast and transcription skills in this catalog:
 - **Installation**:
   - Zero-install one-off demo (pinned to tested revision `v0.6.1` / `ab4cbb4d50e77a1ee9e3df047340219575684dfa`, no model downloads):
     ```bash
-    uvx --python 3.12 --from "git+JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa" podlocal ui --demo
+    uvx --python 3.12 --from "git+https://github.com/JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa" podlocal ui --demo
     ```
   - Install the `podlocal` CLI persistently for subsequent `podlocal run` / `podlocal ask` commands (isolated tool env, never mutating system Python):
     ```bash
     # Apple Silicon macOS (default MLX + CoreML Senko backend)
-    uv tool install --python 3.12 "git+JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa"
+    uv tool install --python 3.12 "git+https://github.com/JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa"
 
     # Linux / Windows / Intel macOS (faster-whisper + optional zero-token sherpa-onnx diarization)
-    uv tool install --python 3.12 "podlocal[whisper,diarize-onnx] @ git+JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa"
+    uv tool install --python 3.12 "podlocal[whisper,diarize-onnx] @ git+https://github.com/JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa"
     ```
-  - Alternatively, invoke any subcommand without installing globally by prefixing with `uvx --python 3.12 --from "git+JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa" podlocal ...`.
+  - Alternatively, invoke any subcommand without installing globally by prefixing with `uvx --python 3.12 --from "git+https://github.com/JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa" podlocal ...`.
 - **Local ASR / Diarization**:
   - Apple Silicon macOS: CoreML Senko diarization + batched 8-bit MLX `Qwen3-ASR-1.7B` (zero `HF_TOKEN`; first real transcription downloads ~2 GB of open weights from Hugging Face).
   - Linux / Windows / Intel macOS / Docker: `faster-whisper` + optional zero-token `sherpa-onnx` diarization (downloads open ONNX weights on first run).
@@ -68,7 +65,7 @@ After installing `podlocal` via `uv tool install` above (or prefixing with the p
 
 ```bash
 # Quick zero-install interactive demo (pinned tested revision, zero weight downloads)
-uvx --python 3.12 --from "git+JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa" podlocal ui --demo
+uvx --python 3.12 --from "git+https://github.com/JinghaoZhao/podlocal.git@ab4cbb4d50e77a1ee9e3df047340219575684dfa" podlocal ui --demo
 
 # Process a real episode locally (requires installed `podlocal` CLI) and export to Obsidian + SRT + HTML
 podlocal run "<EPISODE_URL_OR_LOCAL_AUDIO>" --target-lang zh --export obsidian,srt,html
@@ -113,7 +110,7 @@ Expected result (illustrative): Local metadata.json, transcript.json, notes.json
 
 ## Sources and related skills
 
-- Standalone Agent Skill repository (MIT, formerly published as `podcast-to-notion-skill`): JinghaoZhao/podcast-agent-skill
-- Companion CLI, Local Web Reader, macOS/Windows/Linux/iOS apps (MIT): JinghaoZhao/podlocal
+- Standalone Agent Skill repository (MIT, formerly published as `podcast-to-notion-skill`): https://github.com/JinghaoZhao/podcast-agent-skill
+- Companion CLI, Local Web Reader, macOS/Windows/Linux/iOS apps (MIT): https://github.com/JinghaoZhao/podlocal
 - Live zero-install sample note output: https://podlocal.madvincent.app/demo/
 - Related skills in this catalog: `whisperx-diarized-captions` (WhisperX word-level forced alignment & `9:16` FFmpeg video captions), `podcast-generation` (audio synthesis), `ai-podcast-voiceover` (voiceover generation), `podcast-splitscreen-916-reframe` (video reframing).

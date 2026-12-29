@@ -22,7 +22,7 @@ _,b=librosa.beat.beat_track(y=y,sr=sr); \
 json.dump([float(t) for t in librosa.frames_to_time(b,sr=sr)], open('beats.json','w'))" song.mp3
 ```
 
-Then convert beat seconds → frame numbers and assign slide boundaries. Hold each photo for a musical unit (often every 2nd or 4th beat — every beat is too frantic for photos). For the count→frame math, the rhythm-to-slide assignment, and a no-audio-analysis fallback (fixed BPM grid), see `references/timing-and-audio.md`.
+Then convert beat seconds → frame numbers and assign slide boundaries. Hold each photo for a musical unit (often every 2nd or 4th beat — every beat is too frantic for photos). For the count→frame math, the rhythm-to-slide assignment, and a no-audio-analysis fallback (fixed BPM grid), see [`references/timing-and-audio.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/photo-slideshow/references/timing-and-audio.md).
 
 ## Mixed aspect-ratio photos
 
@@ -34,7 +34,7 @@ A real folder mixes portrait phone shots and landscape cameras. Never stretch �
 | **Fill (cover)** | photo fills frame, edges cropped | photos roughly match the frame shape |
 | **Fit (letterbox)** | photo fully visible on solid/gradient | every pixel matters (documents, art) |
 
-Blurred-pad is the modern standard because it fills the frame without cropping the subject. Render the same source twice: a `cover` blurred layer behind, the `contain` sharp photo on top. See `references/aspect-and-layout.md` for the component and the orientation-detection logic.
+Blurred-pad is the modern standard because it fills the frame without cropping the subject. Render the same source twice: a `cover` blurred layer behind, the `contain` sharp photo on top. See [`references/aspect-and-layout.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/photo-slideshow/references/aspect-and-layout.md) for the component and the orientation-detection logic.
 
 ## Captions, dates, intro/outro
 
@@ -57,7 +57,7 @@ node scripts/build-manifest.mjs ./photos > photos.json
 npx remotion render Slideshow out/slideshow.mp4 --props=photos.json
 ```
 
-Keep colors, fonts, transition and slide duration in one theme object so every render stays consistent and only the photos change. See `references/templating-folder.md` for the manifest builder (sort, EXIF date, dedupe), the full data-driven `<Slideshow>`, and an FFmpeg-only path for when React isn't available.
+Keep colors, fonts, transition and slide duration in one theme object so every render stays consistent and only the photos change. See [`references/templating-folder.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/photo-slideshow/references/templating-folder.md) for the manifest builder (sort, EXIF date, dedupe), the full data-driven `<Slideshow>`, and an FFmpeg-only path for when React isn't available.
 
 ## Output checklist
 
@@ -109,7 +109,7 @@ npx remotion render Slideshow out/slideshow.gif --props=photos.json --codec=gif 
 
 ## Reference files
 
-- `references/ken-burns.md` — the complete seeded `<KenBurnsImage>` Remotion component: a per-photo motion vocabulary chosen by `mulberry32(index)`, subject-aware `transform-origin`, safe start-scale math, and an FFmpeg `zoompan` equivalent.
-- `references/timing-and-audio.md` — beat detection with librosa, beat-seconds → frame conversion, musical-unit slide assignment, BPM-grid fallback with no audio analysis, and pacing budgets per photo.
-- `references/aspect-and-layout.md` — orientation detection, the blurred-pad / cover / contain layouts as components, and safe-zone maps for 16:9, 9:16 and 1:1 so one master reframes to every platform.
-- `references/templating-folder.md` — the folder→manifest builder (natural sort, EXIF capture date, captions from filenames), the full data-driven `<Slideshow>` with intro/outro cards, and a pure-FFmpeg slideshow pipeline.
+- [`references/ken-burns.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/photo-slideshow/references/ken-burns.md) — the complete seeded `<KenBurnsImage>` Remotion component: a per-photo motion vocabulary chosen by `mulberry32(index)`, subject-aware `transform-origin`, safe start-scale math, and an FFmpeg `zoompan` equivalent.
+- [`references/timing-and-audio.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/photo-slideshow/references/timing-and-audio.md) — beat detection with librosa, beat-seconds → frame conversion, musical-unit slide assignment, BPM-grid fallback with no audio analysis, and pacing budgets per photo.
+- [`references/aspect-and-layout.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/photo-slideshow/references/aspect-and-layout.md) — orientation detection, the blurred-pad / cover / contain layouts as components, and safe-zone maps for 16:9, 9:16 and 1:1 so one master reframes to every platform.
+- [`references/templating-folder.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/photo-slideshow/references/templating-folder.md) — the folder→manifest builder (natural sort, EXIF capture date, captions from filenames), the full data-driven `<Slideshow>` with intro/outro cards, and a pure-FFmpeg slideshow pipeline.

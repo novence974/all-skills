@@ -11,11 +11,8 @@ author: kimtth
 tags: [powerpoint, pptx, presentation, slide-design, document-generation]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: "MIT"
-license_source: "kimtth/agent-pptify-kit/blob/main/LICENSE"
+license_source: "https://github.com/kimtth/agent-pptify-kit/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PPTX Deck Creation
 

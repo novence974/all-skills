@@ -1,5 +1,0 @@
-name: "prove-patch"
-title: "Prove a Patch"
-description: "Produce reviewable proof that a patch fixes the bug without regressions."
-category: "Development"
-include_in_prompt: false

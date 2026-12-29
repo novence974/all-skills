@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [python, sqlite, returning, transactions, data-integrity]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/171a5ce2a2ec2735e88191933182902bf31367bd/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3071. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Python sqlite3 batch RETURNING
 
@@ -67,6 +64,6 @@ The example writes synthetic rows in an in-memory SQLite database. Verify change
 
 ## Related Skills and Documentation
 
-- SQLite development for general SQLite workflows.
+- [SQLite development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/sqlite-development/SKILL.md) for general SQLite workflows.
 - [Python sqlite3 executemany](https://docs.python.org/3.11/library/sqlite3.html#sqlite3.Cursor.executemany) for the result-discard rule.
 - [SQLite RETURNING](https://www.sqlite.org/lang_returning.html) for statement outputs, ordering and commit behavior.

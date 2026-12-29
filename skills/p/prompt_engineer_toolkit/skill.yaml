@@ -1,5 +1,0 @@
-name: "prompt_engineer_toolkit"
-title: "Prompt Engineer Toolkit"
-description: "Lints prompts, diffs prompt versions for dropped constraints or format changes, and scores recorded outputs against an eval suite with a CI gate (exit codes 0/1/2) Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

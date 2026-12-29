@@ -2,16 +2,13 @@
 name: postman-openapi-converter
 description: "Convert OpenAPI 3.x or Swagger 2.0 specs (YAML or JSON) into complete, import-ready Postman Collection v2.1 JSON files."
 risk: critical
-source: LambdaTest/agent-skills/tree/main/api-skill/postman/postman-openapi-converter
+source: https://github.com/LambdaTest/agent-skills/tree/main/api-skill/postman/postman-openapi-converter
 source_repo: LambdaTest/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: LambdaTest/agent-skills/blob/main/LICENSE
+license_source: https://github.com/LambdaTest/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # OpenAPI → Postman Collection Converter
 ## When to Use

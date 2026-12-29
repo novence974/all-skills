@@ -683,7 +683,7 @@ function App() {
 
 ### Examples
 - [Radix Playground](https://www.radix-ui.com/primitives/docs/overview/introduction#try-it-out)
-- shadcn/ui Source - Production examples
+- [shadcn/ui Source](https://github.com/shadcn-ui/ui) - Production examples
 
 ---
 

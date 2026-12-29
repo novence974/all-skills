@@ -6,14 +6,11 @@ risk: safe
 source: self
 source_type: self
 license: MIT
-license_source: "Tomsabay/quant-backtest-guard/blob/d87321f45273af0e55218385d2dec8861327efda/LICENSE"
+license_source: "https://github.com/Tomsabay/quant-backtest-guard/blob/d87321f45273af0e55218385d2dec8861327efda/LICENSE"
 date_added: "2026-11-29"
 author: Tomsabay
 tags: [quant, backtesting, python, finance, static-analysis]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Quant Backtest Guard (13-Rule Static Leakage & Friction Auditor)
 
@@ -77,4 +74,4 @@ Read-only static code inspection (`risk: safe`). Executes no strategy code, plac
 
 ## Sources and related skills
 
-- MIT-licensed upstream reference. Use the checklist with local strategy source.
+- [MIT-licensed upstream reference](https://github.com/Tomsabay/quant-backtest-guard/tree/d87321f45273af0e55218385d2dec8861327efda). Use the checklist with local strategy source.

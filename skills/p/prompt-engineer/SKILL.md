@@ -7,12 +7,9 @@ source: community
 tags: "[prompt-engineering, optimization, frameworks, ai-enhancement]"
 date_added: "2026-02-27"
 license: MIT
-license_source: "ericgandrade/agentic-sdlc/blob/645cff8f5da764e5d2d966c9a302a1727ada17bc/LICENSE"
-license_attribution: "Adapted for AAS from ericgandrade/agentic-sdlc. Original: ericgandrade/agentic-sdlc/blob/645cff8f5da764e5d2d966c9a302a1727ada17bc/.claude/skills/prompt-engineer/SKILL.md."
+license_source: "https://github.com/ericgandrade/agentic-sdlc/blob/645cff8f5da764e5d2d966c9a302a1727ada17bc/LICENSE"
+license_attribution: "Adapted for AAS from ericgandrade/agentic-sdlc. Original: https://github.com/ericgandrade/agentic-sdlc/blob/645cff8f5da764e5d2d966c9a302a1727ada17bc/.claude/skills/prompt-engineer/SKILL.md."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## Purpose
 

@@ -3,18 +3,15 @@ name: portable-writing-profile
 description: "Turn your own samples into a short, reusable style guide. Test it in a fresh chat so a joke, a date or someone else’s experience stays in its original context."
 category: writing
 risk: none
-source: HopLittleBunny/write-like-me/tree/0d07aa99fbb4a21662abad46c17fa54357021b3d/skills/write-like-me
+source: https://github.com/HopLittleBunny/write-like-me/tree/0d07aa99fbb4a21662abad46c17fa54357021b3d/skills/write-like-me
 source_repo: HopLittleBunny/write-like-me
 source_type: community
 license: MIT
-license_source: HopLittleBunny/write-like-me/blob/0d07aa99fbb4a21662abad46c17fa54357021b3d/LICENSE
+license_source: https://github.com/HopLittleBunny/write-like-me/blob/0d07aa99fbb4a21662abad46c17fa54357021b3d/LICENSE
 author: Amit Sharma
 date_added: "2026-12-22"
 tags: [writing, editing, email]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Portable writing profile
 
@@ -83,4 +80,4 @@ Work in the conversation using only text the user chooses to share. Do not reque
 
 ## Sources and related skills
 
-Adapted from Write Like Me by Amit Sharma under the included MIT licence. This exercise uses no scripts. For a general prose edit see `avoid-ai-writing`. For a team voice see `boring-marketing-brand-voice`.
+Adapted from [Write Like Me by Amit Sharma](https://github.com/HopLittleBunny/write-like-me/tree/0d07aa99fbb4a21662abad46c17fa54357021b3d/skills/write-like-me) under the included MIT licence. This exercise uses no scripts. For a general prose edit see `avoid-ai-writing`. For a team voice see `boring-marketing-brand-voice`.

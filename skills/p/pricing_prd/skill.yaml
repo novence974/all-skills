@@ -1,5 +1,0 @@
-name: "pricing_prd"
-title: "Pricing Prd"
-description: "Write the PRD for a pricing change: model and packaging, experiment design, grandfathering, communication and rollback thresholds Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

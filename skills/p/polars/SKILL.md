@@ -1,16 +1,13 @@
 ---
 name: polars
 description: Expression-based DataFrame library for Python and Rust. Use for eager or lazy tabular analytics, ETL, and pandas migration; streaming support and memory needs depend on the query.
-license: pola-rs/polars/blob/main/LICENSE
+license: https://github.com/pola-rs/polars/blob/main/LICENSE
 metadata:
     skill-author: K-Dense Inc.
 risk: critical
 source: community
 date_added: "2026-03-06"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 Use `import polars.selectors as cs` for selector examples.
 
 ## Bundled upstream support
@@ -408,7 +405,7 @@ This skill includes comprehensive reference documentation:
 
 Load these references as needed when users require detailed information about specific topics.
 
-For SQL-first analytical queries over Hive-partitioned Parquet files and zero-copy Polars-DuckDB handoffs, see DuckDB Analytics.
+For SQL-first analytical queries over Hive-partitioned Parquet files and zero-copy Polars-DuckDB handoffs, see [DuckDB Analytics](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/duckdb-analytics/SKILL.md).
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

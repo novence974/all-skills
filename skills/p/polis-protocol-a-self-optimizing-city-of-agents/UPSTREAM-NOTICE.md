@@ -1,10 +1,10 @@
 # Upstream helpers for polis-protocol-a-self-optimizing-city-of-agents
 
-The files listed below were recovered from ymxlx/polis-protocol at commit `eb7d3a9ca8cca5f719c1b0bd4ee657adb3c13dcd`. The repository ID is `1239920071`.
+The files listed below were recovered from [ymxlx/polis-protocol](https://github.com/ymxlx/polis-protocol) at commit `eb7d3a9ca8cca5f719c1b0bd4ee657adb3c13dcd`. The repository ID is `1239920071`.
 
 They retain the upstream **MIT** license reproduced in [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt). This notice applies to the listed support files; it does not replace the license metadata of other catalog files. Preserve the upstream license and this attribution when redistributing them.
 
-License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: ymxlx/polis-protocol/blob/eb7d3a9ca8cca5f719c1b0bd4ee657adb3c13dcd/LICENSE
+License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: https://github.com/ymxlx/polis-protocol/blob/eb7d3a9ca8cca5f719c1b0bd4ee657adb3c13dcd/LICENSE
 
 | Local file | Original upstream path | Original Git blob SHA | Import changes |
 | --- | --- | --- | --- |

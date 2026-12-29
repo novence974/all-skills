@@ -85,8 +85,8 @@ spec:
       name: Publish to GitHub
       action: publish:github
       input:
-        allowedHosts: [""]
-        repoUrl: ?owner=myorg&repo=${{ parameters.name }}
+        allowedHosts: ["github.com"]
+        repoUrl: github.com?owner=myorg&repo=${{ parameters.name }}
         repoVisibility: internal
         defaultBranch: main
         protectDefaultBranch: true
@@ -98,7 +98,7 @@ spec:
         appName: ${{ parameters.name }}
         argoInstance: main
         namespace: ${{ parameters.name }}
-        repoUrl: myorg/${{ parameters.name }}
+        repoUrl: https://github.com/myorg/${{ parameters.name }}
         path: deploy/k8s
     - id: register
       name: Register in Catalog
@@ -168,7 +168,7 @@ metadata:
   description: Handles order creation, fulfillment, and tracking.
   annotations:
     backstage.io/techdocs-ref: dir:.
-    project-slug: myorg/orders-service
+    github.com/project-slug: myorg/orders-service
     backstage.io/kubernetes-id: orders-service
     backstage.io/kubernetes-namespace: team-commerce
     argocd/app-name: orders-service
@@ -308,7 +308,7 @@ kubernetes:
 proxy:
   endpoints:
     /github-actions:
-      target: 
+      target: https://api.github.com
       headers:
         Authorization: Bearer ${GITHUB_TOKEN}
         Accept: application/vnd.github+json

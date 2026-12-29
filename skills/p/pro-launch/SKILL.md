@@ -11,11 +11,8 @@ author: jack-reson8
 tags: [product, launch, naming, ui, gtm]
 tools: [claude, codex, cursor]
 license: "MIT"
-license_source: "jack-reson8/pro-launch/blob/main/LICENSE"
+license_source: "https://github.com/jack-reson8/pro-launch/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # pro-launch · 产品全生命周期（审美优先）
 
@@ -86,7 +83,7 @@ license_source: "jack-reson8/pro-launch/blob/main/LICENSE"
 
 ## Runtime prerequisite
 
-Pinned upstream reference: jack-reson8/pro-launch at 3422b3f89fffb1b6917610f1dc5a3c6e576d8705.
+Pinned upstream reference: [jack-reson8/pro-launch at 3422b3f89fffb1b6917610f1dc5a3c6e576d8705](https://github.com/jack-reson8/pro-launch/tree/3422b3f89fffb1b6917610f1dc5a3c6e576d8705).
 
 This catalog entry bundles documentation, templates, and `LICENSE` only; the `scripts/` helpers (`phase_gate.py`, `appstore_refs.py`, `ref_archive.py`, `domain_check.py`, `cutout_vector.sh`, `cut.swift`, `vectorize.js`) are not bundled. Perform phase-gate checks directly against the required artifact files, or obtain user consent before fetching and inspecting the upstream scripts at the pinned commit above.
 
@@ -116,13 +113,3 @@ This catalog entry bundles documentation, templates, and `LICENSE` only; the `sc
 
 - It guides process and produces artifacts; it does not register trademarks, publish, or pay for anything on the user's behalf.
 - Domain, trademark and store checks are research aids and not legal advice.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/cut.swift` — executable script not bundled in this catalog entry.
-- `scripts/cutout_vector.sh` — executable script not bundled in this catalog entry.
-- `scripts/domain_check.py` — executable script not bundled in this catalog entry.
-- `scripts/phase_gate.py` — executable script not bundled in this catalog entry.
-- `scripts/vectorize.js` — executable script not bundled in this catalog entry.

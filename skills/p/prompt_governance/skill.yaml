@@ -1,5 +1,0 @@
-name: "prompt_governance"
-title: "Prompt Governance"
-description: "Audits a prompt file for injection, bias, safety and quality patterns and keeps approved prompts in a versioned local catalog Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

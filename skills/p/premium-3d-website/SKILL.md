@@ -10,12 +10,9 @@ author: Rsmiyani
 tags: [threejs, webgl, shaders, post-processing, creative-coding, premium-design]
 tools: [claude, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/e4d89c13b78c16d4b384fb38ef88e1826cb74aba/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/e4d89c13b78c16d4b384fb38ef88e1826cb74aba/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #751. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Premium 3D Website
 
@@ -139,9 +136,3 @@ The material fragment requires a mesh, sufficiently subdivided geometry and an a
 - `@3d-web-experience` - Core WebGL, Three.js, and Spline concepts.
 - `@scroll-experience` - Integrating 3D animation with scroll controllers.
 - `@performance-optimizer` - General code execution performance tuning.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/passes` — runtime or user-project path, created during use.

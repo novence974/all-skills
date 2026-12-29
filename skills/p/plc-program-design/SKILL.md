@@ -5,11 +5,8 @@ risk: none
 source: self
 date_added: 2026-11-26
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/pull/2605"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2605"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PLC Program Design: five gated stages
 
@@ -100,13 +97,13 @@ Knowledge-only: this skill runs no commands, writes no files and makes no networ
 
 ## Boundaries (provenance, licence, commercial affiliation)
 
-- **Provenance**: original work by the authors of this skill; no upstream project is copied. Licence **CC BY 4.0**. Repo: tia-forge/plc-program-design.
+- **Provenance**: original work by the authors of this skill; no upstream project is copied. Licence **CC BY 4.0**. Repo: [tia-forge/plc-program-design](https://github.com/tia-forge/plc-program-design).
 - **Commercial affiliation (disclosed)**: the optional gateway path in step 3 points to [TiaLink](https://tia.hubwiz.com/tia-link), commercial software maintained by the same authors (hubwiz.com). It is not required for stages 1–2, and it is not affiliated with or endorsed by Siemens AG.
 - **Prohibited without site-specific engineering approval**: deploying generated logic to a real machine or production controller; using generated logic to implement safety functions (E-stop, light curtain, safe torque off, overpressure); treating a simulation PASS as a site acceptance test.
 - **No side effects from this skill itself**: it runs no commands, writes no files, makes no network calls. Any gateway use is a separate action the user performs knowingly.
 
 ## Sources and related skills
 
-- Skill repository: tia-forge/plc-program-design (CC BY 4.0), including a worked example under `examples/conveyor-sort.md`.
+- Skill repository: [tia-forge/plc-program-design](https://github.com/tia-forge/plc-program-design) (CC BY 4.0), including a worked example under `examples/conveyor-sort.md`.
 - Optional for stages 3–4 inside a real TIA Portal project: an Openness/MCP gateway — [TiaLink](https://tia.hubwiz.com/tia-link) (commercial, maintained by the same authors as this skill). Not required for the design stages.
 - Optional for stage 4 with no project available: a cloud PLC simulator that executes SCL scan by scan and returns per-case PASS/FAIL reports.

@@ -1,5 +1,0 @@
-name: "product_strategist"
-title: "Product Strategist"
-description: "Audits and cascades company OKRs from a JSON file (flags activity-style or unmeasurable key results, orphaned KRs and idle teams, then computes product and team targets), plus PESTEL and TAM-SAM-SOM templates Use when this method fits the requested task."
-category: "product-team"
-include_in_prompt: false

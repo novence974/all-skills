@@ -2,16 +2,13 @@
 name: product-marketing
 description: "When the user wants to create or update their product marketing context document."
 risk: critical
-source: coreyhaines31/marketingskills/tree/main/skills/product-marketing
+source: https://github.com/coreyhaines31/marketingskills/tree/main/skills/product-marketing
 source_repo: coreyhaines31/marketingskills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: coreyhaines31/marketingskills/blob/main/LICENSE
+license_source: https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Product Marketing Context
 ## When to Use

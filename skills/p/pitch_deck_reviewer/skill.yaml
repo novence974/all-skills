@@ -1,5 +1,0 @@
-name: "pitch_deck_reviewer"
-title: "Pitch Deck Reviewer"
-description: "Review a pitch deck summary for missing slides and evidence-free slides at seed or Series A, with a rewrite for each gap Use when this method fits the requested task."
-category: "personal-productivity"
-include_in_prompt: false

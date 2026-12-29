@@ -15,11 +15,8 @@ tags:
 tools:
   - claude
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/260"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/260"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Progressive Estimation
 
@@ -90,9 +87,9 @@ Do not derive P50/P75/P90 directly from the mean or label a range a confidence i
 
 ## Additional Resources
 
-- Source Repository
-- Installation Guide
-- Research References
+- [Source Repository](https://github.com/Enreign/progressive-estimation)
+- [Installation Guide](https://github.com/Enreign/progressive-estimation/blob/main/INSTALLATION.md)
+- [Research References](https://github.com/Enreign/progressive-estimation/tree/main/references)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

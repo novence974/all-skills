@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [product-photography, ecommerce, text-to-image, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/ai-product-photography-skill/blob/5c64090847d96830e49927924281f04bd576253d/LICENSE"
+license_source: "https://github.com/beatra-ai/ai-product-photography-skill/blob/5c64090847d96830e49927924281f04bd576253d/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI Product Photography Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `product-photo-studio` `0.2.8` |
-| Source commit | `beatra-ai/ai-product-photography-skill@5c64090` (full SHA `5c64090847d96830e49927924281f04bd576253d`) |
+| Source commit | [`beatra-ai/ai-product-photography-skill@5c64090`](https://github.com/beatra-ai/ai-product-photography-skill/tree/5c64090847d96830e49927924281f04bd576253d/skills/product-photo-studio) (full SHA `5c64090847d96830e49927924281f04bd576253d`) |
 | Package tree | `01d27d7718401abe6b680d01d1bb12331b75f955` (Git tree ID of `skills/product-photo-studio` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -52,7 +49,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -60,7 +57,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/ai-product-photography-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/ai-product-photography-skill.git src
 git -C src checkout --quiet 5c64090847d96830e49927924281f04bd576253d -- skills/product-photo-studio
 test "$(git -C src rev-parse '5c64090847d96830e49927924281f04bd576253d:skills/product-photo-studio')" = '01d27d7718401abe6b680d01d1bb12331b75f955' && echo TREE-OK
 ```
@@ -289,14 +286,6 @@ Beatra Console under Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/ai-product-photography-skill/tree/5c64090847d96830e49927924281f04bd576253d/skills/product-photo-studio)
 - [Product page](https://beatra.ai/skills/product-photo-studio)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

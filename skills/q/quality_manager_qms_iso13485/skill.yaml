@@ -1,5 +1,0 @@
-name: "quality_manager_qms_iso13485"
-title: "Quality Manager Qms Iso13485"
-description: "ISO 13485 Quality Management System implementation and maintenance for medical device organizations: QMS design, document control, internal audit, CAPA and certification support Use when this method fits the requested task."
-category: "ra-qm-team"
-include_in_prompt: false

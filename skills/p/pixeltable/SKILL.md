@@ -11,11 +11,8 @@ author: pierrebrunelle
 tags: [pixeltable, multimodal, embeddings, rag, computed-columns, vector-search]
 tools: [claude, cursor, gemini]
 license: Apache-2.0
-license_source: "pixeltable/pixeltable-skill/blob/bec2243db83bab21db06a7988a58322761defd2e/LICENSE"
+license_source: "https://github.com/pixeltable/pixeltable-skill/blob/bec2243db83bab21db06a7988a58322761defd2e/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Pixeltable
 
@@ -310,6 +307,6 @@ Commands in this skill change a local Pixeltable catalog under `${PIXELTABLE_HOM
 - [Why Pixeltable](https://docs.pixeltable.com/overview/pixeltable)
 - [CLI](https://docs.pixeltable.com/platform/cli)
 - [Configuration](https://docs.pixeltable.com/platform/configuration)
-- Developer MCP
+- [Developer MCP](https://github.com/pixeltable/mcp-server-pixeltable-developer)
 - [Cloud MCP](https://pixeltable.com/developers/mcp-cloud)
 - [Docs corpus](https://docs.pixeltable.com/llms-full.txt)

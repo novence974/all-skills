@@ -3,7 +3,7 @@ name: postgres-readonly-queries
 description: "Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth write protection."
 category: data
 risk: critical
-source: sanjay3290/ai-skills/tree/main/skills/postgres
+source: https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres
 source_repo: sanjay3290/ai-skills
 source_type: community
 date_added: "2026-07-09"
@@ -11,11 +11,8 @@ author: sanjay3290
 tags: [postgres, sql, database, read-only]
 tools: [claude, cursor, gemini]
 license: "Apache-2.0"
-license_source: "sanjay3290/ai-skills/blob/main/LICENSE"
+license_source: "https://github.com/sanjay3290/ai-skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PostgreSQL Read-Only Query Skill
 

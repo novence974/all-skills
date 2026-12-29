@@ -3,7 +3,7 @@ name: procedural-modeling
 description: Procedural asset creation for rocks, buildings, vegetation, roads, terrain, pipes, cables, and sci-fi panels using Geometry Nodes and modifier-based workflows in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -129,7 +129,3 @@ Test at parameter extremes:
 |-------|-----------|-----------|
 | Geo nodes patterns | `../geometry-nodes/SKILL.md` | Node setup |
 | Environment integration | `../environment-artist/SKILL.md` | Scene placement |
-
-
----
-Source: arjun988/blender-skills (skill `procedural-modeling`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -2,22 +2,19 @@
 name: "product-demo-video"
 description: "Use for product demo video requests such as “make a product demo video”, “create an app demo video”."
 risk: "critical"
-source: "iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/SKILL.md"
+source: "https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/SKILL.md"
 source_repo: "iart-ai/ecommerce-video-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/LICENSE"
+license_source: "https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Product Demo Video
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/ecommerce-video-skills/tree/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
 Turn static product screenshots or designs into a polished, animated demo — no screen recorder, no jittery real cursor, no UI version drift. Frame each screen, glide a synthetic cursor to the exact pixel, ripple the click, then zoom to the part that matters and caption the feature. Because the input is static and the motion is code, every value is deterministic and re-renders identically when the screenshot changes.
 
@@ -36,7 +33,7 @@ Turn static product screenshots or designs into a polished, animated demo — no
 | UI changes mid-take, mouse hunts | Each screen is a clean, final-state asset |
 | Hard to zoom without pixelation | Export screenshots at 2× (DPR 2) → crisp zooms |
 
-Capture inputs at twice the display size (retina / `deviceScaleFactor: 2`) so a 2× zoom stays sharp. See `references/screenshot-demo.md` for a Playwright capture script.
+Capture inputs at twice the display size (retina / `deviceScaleFactor: 2`) so a 2× zoom stays sharp. See [`references/screenshot-demo.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/references/screenshot-demo.md) for a Playwright capture script.
 
 ## The demo loop
 

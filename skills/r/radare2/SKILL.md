@@ -2,16 +2,13 @@
 name: radare2
 description: "Drive the radare2 CLI for binary reconnaissance, disassembly, analysis, function locating, export, and lightweight patching (r2/rabin2/rasm2/radiff2) without a GUI."
 risk: critical
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
@@ -19,7 +16,7 @@ This catalog copy contains the inline guidance below, but does not include the f
 - `<support-root>/scripts/recon.ps1`
 - `reverse-engineering/references/re-agent-workflow.md`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/zhaoxuya520/reverse-skill), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 # radare2
 ## When to Use
@@ -431,7 +428,7 @@ radare2-skills 项目（radareorg/radare2-skills）提供了更完整的生态�
 
 ## 按需自举（On-Demand Bootstrap）
 
-本副本没有入口脚本或自动安装器。缺少工具时报告前提，先确认所需平台与版本；经用户授权后从 radareorg/radare2/releases 取得并校验对应发布包。不得声称安装已完成或自动运行未随包提供的 bootstrap 脚本。
+本副本没有入口脚本或自动安装器。缺少工具时报告前提，先确认所需平台与版本；经用户授权后从 https://github.com/radareorg/radare2/releases 取得并校验对应发布包。不得声称安装已完成或自动运行未随包提供的 bootstrap 脚本。
 
 
 ## 任务完成自检（声称完成前 MUST 通过）
@@ -448,14 +445,8 @@ radare2-skills 项目（radareorg/radare2-skills）提供了更完整的生态�
 - Steep learning curve; terse commands reward experienced users.
 - High-level decompilation needs r2ghidra/pdc plugins for readability.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).
 
 ## Analysis boundaries
 
 Analyze only authorized files in an isolated environment; parsers can contain vulnerabilities even during static inspection. Never execute or dynamically debug unknown samples on the host. Empty imports alone do not prove packing or dynamic loading; report uncertainty and keep unavailable dynamic steps blocked. Patch a verified copy, record its hash/offset/architecture, ensure replacement instruction lengths fit and re-disassemble; patches may invalidate signatures. Never start the HTTP command server or install plugins without specific authorization and a reviewed local-only configuration. Upstream tool-index, RULES and dynamic workflows are external and unavailable in this bundle.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/recon.ps1` — executable script not bundled in this catalog entry.

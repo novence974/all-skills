@@ -29,7 +29,7 @@ The point of a build is pacing: show each element when the narration reaches it,
 | Stagger between bullets | 0.15–0.4s | Sequential, not a wall of text |
 | Avoid | fly-in, spin, bounce, typewriter | Reads as decoration; competes with the voice |
 
-Drive the stagger off `useCurrentFrame()` so it stays in lockstep with the rendered audio (see `references/slide-components.md` for the full component).
+Drive the stagger off `useCurrentFrame()` so it stays in lockstep with the rendered audio (see [`references/slide-components.md`](https://github.com/iart-ai/data-animation-skills/blob/49b0d47ab08621292daaf61ef4074f8532b5535f/skills/presentation-video/references/slide-components.md) for the full component).
 
 ```tsx
 import { useCurrentFrame, interpolate, spring, useVideoConfig } from "remotion";
@@ -73,7 +73,7 @@ import { fade } from "@remotion/transitions/fade";
 </TransitionSeries>
 ```
 
-Reserve a bigger transition (a slide/push) for **section dividers** only — it signals "new topic" and earns the extra motion. A transition borrows frames from both neighbors, so add its length back into the slide budget if a slide's narration must play in full. See `references/sequencing.md`.
+Reserve a bigger transition (a slide/push) for **section dividers** only — it signals "new topic" and earns the extra motion. A transition borrows frames from both neighbors, so add its length back into the slide budget if a slide's narration must play in full. See [`references/sequencing.md`](https://github.com/iart-ai/data-animation-skills/blob/49b0d47ab08621292daaf61ef4074f8532b5535f/skills/presentation-video/references/sequencing.md).
 
 ## Title & section dividers
 
@@ -156,5 +156,5 @@ npx remotion render Deck out/deck.mp4 --props='{"slides":[...]}'
 
 ## Reference files
 
-- `references/slide-components.md` — complete runnable Remotion `Slide`, staggered `BulletList`, animated `TitleCard`, and `SectionDivider` components with a shared theme and per-slide narration mounted via `<Audio>`.
-- `references/sequencing.md` — the full deck sequencer: `calculateMetadata` that measures every narration clip and sets total + per-slide durations, `<TransitionSeries>` assembly, transition frame-budget accounting, and a JSON deck-schema → video data flow.
+- [`references/slide-components.md`](https://github.com/iart-ai/data-animation-skills/blob/49b0d47ab08621292daaf61ef4074f8532b5535f/skills/presentation-video/references/slide-components.md) — complete runnable Remotion `Slide`, staggered `BulletList`, animated `TitleCard`, and `SectionDivider` components with a shared theme and per-slide narration mounted via `<Audio>`.
+- [`references/sequencing.md`](https://github.com/iart-ai/data-animation-skills/blob/49b0d47ab08621292daaf61ef4074f8532b5535f/skills/presentation-video/references/sequencing.md) — the full deck sequencer: `calculateMetadata` that measures every narration clip and sets total + per-slide durations, `<TransitionSeries>` assembly, transition frame-budget accounting, and a JSON deck-schema → video data flow.

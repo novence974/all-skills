@@ -22,4 +22,4 @@ Use @privacy-by-design to review our database schema for PII
 
 ---
 
-**Contributor:** @Abdeltoto
+**Contributor:** [@Abdeltoto](https://github.com/Abdeltoto)

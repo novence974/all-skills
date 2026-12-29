@@ -3,7 +3,7 @@ name: ponder
 description: "Run coverage-gated multi-pass code, architecture, security, UI, or product reviews where every file must be graded and 4 perspectives deliberate to convergence."
 category: development
 risk: safe
-source: "Quinnod345/ponder/blob/5f81a6db4586a42bd554d9a3d5279d4b587ff018/skills/ponder/SKILL.md"
+source: "https://github.com/Quinnod345/ponder/blob/5f81a6db4586a42bd554d9a3d5279d4b587ff018/skills/ponder/SKILL.md"
 source_repo: "Quinnod345/ponder"
 source_type: official
 date_added: "2026-11-01"
@@ -11,17 +11,14 @@ author: Quinnod345
 tags: [code-review, audit, deliberation, security-review, architecture, testing]
 tools: [claude, cursor, codex, gemini]
 license: "MIT"
-license_source: "Quinnod345/ponder/blob/5f81a6db4586a42bd554d9a3d5279d4b587ff018/LICENSE"
+license_source: "https://github.com/Quinnod345/ponder/blob/5f81a6db4586a42bd554d9a3d5279d4b587ff018/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Ponder
 
 ## Overview
 
-Ponder (`Quinnod345/ponder`) is a zero-dependency Node.js CLI and agent skill that enforces a coverage-gated, multi-pass deliberative review loop. Instead of relying on a single-pass opinion or an unstructured multi-pass loop that invents nitpicks on later passes, Ponder separates enumerating units on disk (`units.json`), grading each unit across lens dimensions (`findings.json`), and arguing across four structured perspectives (`skeptic`, `builder`, `dreamer`, `empath`) from mutating ledger state (`deltas.jsonl`).
+Ponder (`https://github.com/Quinnod345/ponder`) is a zero-dependency Node.js CLI and agent skill that enforces a coverage-gated, multi-pass deliberative review loop. Instead of relying on a single-pass opinion or an unstructured multi-pass loop that invents nitpicks on later passes, Ponder separates enumerating units on disk (`units.json`), grading each unit across lens dimensions (`findings.json`), and arguing across four structured perspectives (`skeptic`, `builder`, `dreamer`, `empath`) from mutating ledger state (`deltas.jsonl`).
 
 While `coverage < 1.0`, `ponder judge` returns `blocked` and `ponder decide stop` exits `2`, naming every ungraded unit. Once every unit is graded and two consecutive passes verify the evidence with near-zero churn (`novelty < 0.05`, `churn < 0.10`), the loop reaches `stop (converged)` and exports Markdown, GitHub PR review comment (`pr-comment`), or SARIF 2.1.0 (`sarif`) reports without modifying the reviewed source files.
 
@@ -38,7 +35,7 @@ While `coverage < 1.0`, `ponder judge` returns `blocked` and `ponder decide stop
 - **Optional CLI installation (requires explicit user approval):** If `ponder` is not already on `PATH`, ask the user for approval before downloading, pin to the reviewed commit `5f81a6db4586a42bd554d9a3d5279d4b587ff018`, clone into a temporary directory first, and inspect the files before running or symlinking:
 
 ```bash
-git clone Quinnod345/ponder.git /tmp/ponder-review
+git clone https://github.com/Quinnod345/ponder.git /tmp/ponder-review
 git -C /tmp/ponder-review checkout 5f81a6db4586a42bd554d9a3d5279d4b587ff018
 ls -la /tmp/ponder-review/bin /tmp/ponder-review/lib /tmp/ponder-review/lenses
 PONDER_OCA=off /tmp/ponder-review/bin/ponder doctor
@@ -124,6 +121,6 @@ These outputs are illustrative; actual findings depend on the target repository.
 
 ## Sources and related skills
 
-- Upstream repository (MIT): Quinnod345/ponder, pinned at `5f81a6db4586a42bd554d9a3d5279d4b587ff018`.
-- Upstream specification: Quinnod345/ponder/blob/5f81a6db4586a42bd554d9a3d5279d4b587ff018/SPEC.md
+- Upstream repository (MIT): https://github.com/Quinnod345/ponder, pinned at `5f81a6db4586a42bd554d9a3d5279d4b587ff018`.
+- Upstream specification: https://github.com/Quinnod345/ponder/blob/5f81a6db4586a42bd554d9a3d5279d4b587ff018/SPEC.md
 - Related skills in this catalog: `code-reviewer`, `security-auditor`, `architecture-review`.

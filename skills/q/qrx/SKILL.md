@@ -3,7 +3,7 @@ name: qrx
 description: "Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link needs a QR code that looks like artwork or matches a brand for print, packaging, signs, slides or event badges, and to list or re-point QRX codes. Not for plain QR codes the agent makes locally."
 category: design
 risk: critical
-source: qrxcodes/qrx-mcp/tree/main/skills/qrx
+source: https://github.com/qrxcodes/qrx-mcp/tree/main/skills/qrx
 source_repo: qrxcodes/qrx-mcp
 source_type: official
 date_added: "2026-10-10"
@@ -11,11 +11,8 @@ author: QRX
 tags: [qr-code, design, branding, mcp, rest-api, print]
 tools: [claude, codex, cursor, copilot, gemini]
 license: MIT
-license_source: qrxcodes/qrx-mcp/blob/main/LICENSE
+license_source: https://github.com/qrxcodes/qrx-mcp/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # QRX: art QR codes to validate before use
 

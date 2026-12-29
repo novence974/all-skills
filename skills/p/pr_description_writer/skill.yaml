@@ -1,5 +1,0 @@
-name: "pr_description_writer"
-title: "Pr Description Writer"
-description: "Write PR descriptions with evidence, verification steps and a one-way/two-way merge-risk call, and lint the body against the real changed files Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

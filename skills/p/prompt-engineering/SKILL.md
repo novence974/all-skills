@@ -1,16 +1,14 @@
 ---
 name: prompt-engineering
-description: "Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when user wants to improve prompts, learn prompting strategies, or debug agent behavior."
-risk: safe
-source: community
-date_added: "2026-02-27"
+description: Expert guide on prompt engineering patterns, best practices, and optimization techniques. Use when user wants to improve prompts, learn prompting strategies, or debug agent behavior.
 license: GPL-3.0-only
-license_source: "NeoLabHQ/context-engineering-kit/blob/49be11a06d5e2a8c31e924ef55a771d9229fbca2/LICENSE"
-license_attribution: "Adapted for AAS from NeoLabHQ/context-engineering-kit (plugins/customaize-agent/skills/prompt-engineering/SKILL.md). Modified for the AAS catalog. Preserve the GPLv3 terms in LICENSE and the change history in UPSTREAM-NOTICE.md."
+metadata:
+  aas-risk: safe
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/NeoLabHQ/context-engineering-kit/blob/49be11a06d5e2a8c31e924ef55a771d9229fbca2/LICENSE
+  aas-license-attribution: Adapted for AAS from NeoLabHQ/context-engineering-kit (plugins/customaize-agent/skills/prompt-engineering/SKILL.md). Modified for the AAS catalog. Preserve the GPLv3 terms in LICENSE and the change history in UPSTREAM-NOTICE.md.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Prompt Engineering Patterns
 

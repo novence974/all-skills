@@ -1,6 +1,6 @@
 # Upstream notice
 
-This guide adapts the NeoLabHQ source under [GNU GPL version 3](LICENSE). AAS edited and reformatted the documentation for this catalog. Keep these notices with the source.
+This guide adapts the [NeoLabHQ source](https://github.com/NeoLabHQ/context-engineering-kit/blob/49be11a06d5e2a8c31e924ef55a771d9229fbca2/plugins/customaize-agent/skills/prompt-engineering/SKILL.md) under [GNU GPL version 3](LICENSE). AAS edited and reformatted the documentation for this catalog. Keep these notices with the source.
 
 ## AAS modification dates
 

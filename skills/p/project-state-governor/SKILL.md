@@ -11,11 +11,8 @@ author: Ghost011118
 tags: [project-state, project-memory, documentation, governance, context-engineering, multi-agent]
 tools: [claude, cursor, gemini, codex, copilot, opencode]
 license: "Apache-2.0"
-license_source: "Ghost011118/project-state-governor/blob/main/LICENSE"
+license_source: "https://github.com/Ghost011118/project-state-governor/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Project State Governor
 

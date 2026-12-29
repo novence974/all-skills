@@ -208,11 +208,11 @@ all = [
 ]
 
 [project.urls]
-Homepage = "username/my-awesome-package"
+Homepage = "https://github.com/username/my-awesome-package"
 Documentation = "https://my-awesome-package.readthedocs.io"
-Repository = "username/my-awesome-package"
-"Bug Tracker" = "username/my-awesome-package/issues"
-Changelog = "username/my-awesome-package/blob/main/CHANGELOG.md"
+Repository = "https://github.com/username/my-awesome-package"
+"Bug Tracker" = "https://github.com/username/my-awesome-package/issues"
+Changelog = "https://github.com/username/my-awesome-package/blob/main/CHANGELOG.md"
 
 [project.scripts]
 my-cli = "my_package.cli:main"
@@ -690,7 +690,7 @@ rm -rf test-env
 
 [![PyPI version](https://badge.fury.io/py/my-package.svg)](https://pypi.org/project/my-package/)
 [![Python versions](https://img.shields.io/pypi/pyversions/my-package.svg)](https://pypi.org/project/my-package/)
-![Tests](username/my-package/actions)
+[![Tests](https://github.com/username/my-package/workflows/Tests/badge.svg)](https://github.com/username/my-package/actions)
 
 Brief description of your package.
 
@@ -721,7 +721,7 @@ Full documentation: https://my-package.readthedocs.io
 ## Development
 
 ```bash
-git clone username/my-package.git
+git clone https://github.com/username/my-package.git
 cd my-package
 pip install -e ".[dev]"
 pytest

@@ -66,7 +66,7 @@ export const Cursor = ({ from, to, startFrame, dur, clickAt }) => {
 };
 ```
 
-The cursor uses **smoothstep** so it accelerates out of rest and decelerates into the target (a linear cursor reads as robotic). Fire the ripple *and* the screen's state change on the same `clickAt` frame so cause and effect line up. See `references/screenshot-demo.md` for the full composition wiring multiple clicks across multiple screens.
+The cursor uses **smoothstep** so it accelerates out of rest and decelerates into the target (a linear cursor reads as robotic). Fire the ripple *and* the screen's state change on the same `clickAt` frame so cause and effect line up. See [`references/screenshot-demo.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/references/screenshot-demo.md) for the full composition wiring multiple clicks across multiple screens.
 
 ## Zoom to a region (Ken Burns for UI)
 
@@ -96,7 +96,7 @@ Annotate the inflection, then let it clear. A callout is a label + a connector (
 - **Caption** one benefit per beat — short noun phrase ("Real-time analytics"), not a sentence. Enter on the zoom, exit before the next step.
 - **Keep captions in the lower third** and inside the title-safe area so they survive crops to 9:16.
 
-See `references/annotation-and-transitions.md` for spotlight masks, arrow connectors, and a typed caption track.
+See [`references/annotation-and-transitions.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/references/annotation-and-transitions.md) for spotlight masks, arrow connectors, and a typed caption track.
 
 ## Screen-to-screen transitions
 
@@ -109,7 +109,7 @@ Between steps, move screens with one consistent language. Pick one and keep it:
 | Crossfade | calm, neutral | Switching context (settings → dashboard) |
 | Match-cut on a shared element | seamless | Same card persists across screens |
 
-Hold the outgoing screen until its click resolves, then transition — never cut mid-motion. See `references/annotation-and-transitions.md`.
+Hold the outgoing screen until its click resolves, then transition — never cut mid-motion. See [`references/annotation-and-transitions.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/references/annotation-and-transitions.md).
 
 ## Output checklist
 
@@ -160,5 +160,5 @@ npx remotion render ProductDemo out/demo.gif --props=demo.json --codec=gif   # R
 
 ## Reference files
 
-- `references/screenshot-demo.md` — a complete runnable Remotion demo: capturing screenshots at 2× with Playwright, the browser/phone frame components, a multi-step composition that walks a cursor across several screens with click ripples, and a render command.
-- `references/annotation-and-transitions.md` — spotlight masks, arrow/circle callout connectors, a typed feature-caption track, and the four screen-to-screen transitions with frame-driven implementations and multi-aspect (16:9 / 9:16) safe-area notes.
+- [`references/screenshot-demo.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/references/screenshot-demo.md) — a complete runnable Remotion demo: capturing screenshots at 2× with Playwright, the browser/phone frame components, a multi-step composition that walks a cursor across several screens with click ripples, and a render command.
+- [`references/annotation-and-transitions.md`](https://github.com/iart-ai/ecommerce-video-skills/blob/18bdc66e5bceb440dfeb48a933de5bce1bb33312/skills/product-demo-video/references/annotation-and-transitions.md) — spotlight masks, arrow/circle callout connectors, a typed feature-caption track, and the four screen-to-screen transitions with frame-driven implementations and multi-aspect (16:9 / 9:16) safe-area notes.

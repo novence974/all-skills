@@ -1,5 +1,0 @@
-name: "qms_audit_expert"
-title: "Qms Audit Expert"
-description: "ISO 13485 internal audit expertise for medical device QMS, with a script that checks an audit program (overdue, never-audited, repeat-finding and uncovered clauses) and builds a risk-based schedule Use when this method fits the requested task."
-category: "ra-qm-team"
-include_in_prompt: false

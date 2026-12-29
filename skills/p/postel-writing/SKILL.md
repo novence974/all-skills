@@ -3,19 +3,16 @@ name: postel-writing
 description: "Find posts going viral in the user's niche, write their own version in their voice for X (Twitter), LinkedIn, Bluesky or Mastodon, and schedule or publish it through the user's Postel account."
 category: marketing
 risk: critical
-source: "robinfaraj/postel-mcp/tree/fe2c6756d1989490f6c2b168c5ef27ea0a052571/skills/postel-writing"
+source: "https://github.com/robinfaraj/postel-mcp/tree/fe2c6756d1989490f6c2b168c5ef27ea0a052571/skills/postel-writing"
 source_repo: robinfaraj/postel-mcp
 source_type: official
 date_added: "2026-10-24"
 license: MIT
-license_source: "robinfaraj/postel-mcp/blob/fe2c6756d1989490f6c2b168c5ef27ea0a052571/LICENSE"
+license_source: "https://github.com/robinfaraj/postel-mcp/blob/fe2c6756d1989490f6c2b168c5ef27ea0a052571/LICENSE"
 author: robinfaraj
 tags: [linkedin, twitter, bluesky, mastodon, viral-posts, writing, scheduling, social-media, mcp]
 tools: [claude, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Postel: turn viral posts into your own, then schedule them
 

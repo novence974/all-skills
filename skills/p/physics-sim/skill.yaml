@@ -1,5 +1,0 @@
-name: physics-sim
-description: "Rigid body, soft body, and destruction setups in Blender including constraints, cell fracture debris, and baked caches via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

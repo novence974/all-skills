@@ -11,12 +11,9 @@ tags: [sme, accounting, audit, finance, database, csv, notion, sql, petty-cash, 
 tools: []
 source_repo: WHOISABHISHEKADHIKARI/sme-ops-system-builder
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/953f92a7f4b41bda97b57f954bd885c8028c3dff/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/953f92a7f4b41bda97b57f954bd885c8028c3dff/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1695. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Petty Cash Management
 
@@ -431,7 +428,7 @@ Petty cash keeps running out before the month ends and we never know by how much
 
 - @accounting-audit-system-builder - routes to this skill and the other 15 modules.
 - @day-book - the daily cash book the float is counted into.
-- payment-accounting - the replenishment, when it is made from bank.
+- [payment-accounting](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/payment-accounting/SKILL.md) - the replenishment, when it is made from bank.
 - @expense-accounting - where the expenses paid from the float are classified.
 - @source-document-filing - where the supporting documents behind each entry are held.
 - @salary-wage-accounting - wage sheets are one of the acceptable petty cash documents.

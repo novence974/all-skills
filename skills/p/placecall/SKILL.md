@@ -3,7 +3,7 @@ name: placecall
 description: "Place real outbound phone calls to US businesses through the PlaceCall API: book, ask, get quotes, then read the outcome and transcript."
 category: api-integration
 risk: critical
-source: "voygr-tech/placecall"
+source: "https://github.com/voygr-tech/placecall"
 source_repo: voygr-tech/placecall
 source_type: official
 date_added: "2026-10-02"
@@ -11,11 +11,8 @@ author: voygr-tech
 tags: [phone, calls, voice, telephony, reservations, rest-api, paid-api]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "voygr-tech/placecall/blob/main/LICENSE"
+license_source: "https://github.com/voygr-tech/placecall/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PlaceCall
 
@@ -27,7 +24,7 @@ and returns a structured outcome, the transcript and the recording. The agent wo
 menus and hold, and it can send the user a question in the middle of a call. When the user has no
 number, the API can first suggest businesses to call and write the call brief for each one. This
 skill teaches an agent to drive that API with `curl`. Adapted from the official PlaceCall skill:
-voygr-tech/placecall
+https://github.com/voygr-tech/placecall
 
 ## When to Use This Skill
 

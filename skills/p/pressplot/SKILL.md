@@ -7,14 +7,11 @@ source: community
 source_repo: tony-sha/pressplot
 source_type: community
 license: MIT
-license_source: tony-sha/pressplot/blob/611fbd887e84ea9703bcbe0ccbc81a3683c25021/LICENSE
+license_source: https://github.com/tony-sha/pressplot/blob/611fbd887e84ea9703bcbe0ccbc81a3683c25021/LICENSE
 date_added: "2026-12-21"
 author: tony-sha
 tags: [charts, svg, data-visualization, infographics, html-report, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PressPlot
 
@@ -146,14 +143,8 @@ Use an approved, verified package in an isolated workspace. Confirm downloads an
 
 ## Sources and related skills
 
-- **Upstream repository:** tony-sha/pressplot (pinned commit `611fbd887e84ea9703bcbe0ccbc81a3683c25021`, v0.2.0, MIT License)
-- **Retained license notice:** [`LICENSE`](LICENSE) (MIT, `tony-sha/pressplot/blob/611fbd887e84ea9703bcbe0ccbc81a3683c25021/LICENSE`)
+- **Upstream repository:** [tony-sha/pressplot](https://github.com/tony-sha/pressplot) (pinned commit `611fbd887e84ea9703bcbe0ccbc81a3683c25021`, v0.2.0, MIT License)
+- **Retained license notice:** [`LICENSE`](LICENSE) (MIT, `https://github.com/tony-sha/pressplot/blob/611fbd887e84ea9703bcbe0ccbc81a3683c25021/LICENSE`)
 - **Live interactive Playground:** https://tony-sha.github.io/pressplot/
 - **Package & registry:** [pressplot on npm](https://www.npmjs.com/package/pressplot) · [skills.sh listing](https://skills.sh/tony-sha/pressplot/pressplot)
 - **Related skills in this catalog:** `claude-d3js-skill` (interactive D3.js browser code), `animated-infographic` / `chart-animation` (animated visuals), `better-typography` (typographic craft), `chartquery-mcp` (chart querying)
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/assets` — runtime or user-project path, created during use.

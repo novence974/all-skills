@@ -1,5 +1,0 @@
-name: "procurement_optimizer"
-title: "Procurement Optimizer"
-description: "Cut software spend through seat-utilisation analysis, redundant-tool detection and renewal-timing leverage, from a JSON spend inventory Use when this method fits the requested task."
-category: "business-operations"
-include_in_prompt: false

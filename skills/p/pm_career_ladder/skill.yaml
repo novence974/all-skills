@@ -1,5 +1,0 @@
-name: "pm_career_ladder"
-title: "Pm Career Ladder"
-description: "Scores a PM against level rubrics from APM to VP/CPO, then builds a gap analysis, 6-month growth plan or promotion packet Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

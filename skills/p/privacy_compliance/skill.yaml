@@ -1,5 +1,0 @@
-name: "privacy_compliance"
-title: "Privacy Compliance"
-description: "Multi-regulation privacy compliance navigator (GDPR, CCPA, LGPD, POPIA, PIPEDA, PDPA, Privacy Act AU, PIPL, UK GDPR) Use when this method fits the requested task."
-category: "legal"
-include_in_prompt: false

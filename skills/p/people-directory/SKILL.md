@@ -11,12 +11,9 @@ tags: [sme, business, operations, database, csv, notion, sql, onboard]
 tools: []
 source_repo: WHOISABHISHEKADHIKARI/sme-ops-system-builder
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/953f92a7f4b41bda97b57f954bd885c8028c3dff/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/953f92a7f4b41bda97b57f954bd885c8028c3dff/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1695. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # People Directory
 
@@ -451,7 +448,7 @@ Our employee list lives in three spreadsheets and none agree.
 
 ## Related Skills
 
-- Module catalog - find the relevant module, then read its skill.
+- [Module catalog](https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md) - find the relevant module, then read its skill.
 - @people-directory - the employee master record most modules link to.
 - @notification-reminder-hub - turns due dates in this module into reminders.
 

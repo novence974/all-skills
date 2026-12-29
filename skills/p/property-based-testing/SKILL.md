@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [testing, property-based-testing, hypothesis, proptest, fast-check, invariants]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/7cb7c28153a6fa50afc9e8214f00972e543e13a8/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/7cb7c28153a6fa50afc9e8214f00972e543e13a8/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2655. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Property-Based Testing
 
@@ -65,7 +62,7 @@ Run property suites against in-memory data or isolated disposable fixtures. Neve
 
 ## Related Skills and Documentation
 
-- For Python `pytest` fixtures, mocking, and unit/integration organization, see Python Testing Patterns.
-- For building reliable verification gates and harnesses, see Test Harness.
-- For JavaScript/TypeScript test organization, see JavaScript Testing Patterns.
+- For Python `pytest` fixtures, mocking, and unit/integration organization, see [Python Testing Patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/python-testing-patterns/SKILL.md).
+- For building reliable verification gates and harnesses, see [Test Harness](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/test-harness/SKILL.md).
+- For JavaScript/TypeScript test organization, see [JavaScript Testing Patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/javascript-testing-patterns/SKILL.md).
 - See the official documentation for [Hypothesis](https://hypothesis.readthedocs.io/en/latest/), [proptest](https://proptest-rs.github.io/proptest/proptest/index.html), and [fast-check](https://fast-check.dev/).

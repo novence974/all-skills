@@ -2,16 +2,13 @@
 name: pwn-chain
 description: "Go from reverse engineering to a working exploit: stack/heap/kernel pwn workflows with pwntools, libc-database, ROP, and stabilization from CTF to authorized remote targets."
 risk: offensive
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -140,12 +137,12 @@ Step 6: 远程稳定化
 | 工具 | 用途 | 安装方式 |
 |------|------|---------|
 | pwntools | exploit 编写框架 | `pip install pwntools` |
-| GEF | gdb 增强（推荐内核 + 用户态） | `git clone bata24/gef` (fork 维护活跃) |
-| pwndbg | gdb 增强（堆调试体验最好） | `git clone pwndbg/pwndbg && ./setup.sh` |
+| GEF | gdb 增强（推荐内核 + 用户态） | `git clone https://github.com/bata24/gef` (fork 维护活跃) |
+| pwndbg | gdb 增强（堆调试体验最好） | `git clone https://github.com/pwndbg/pwndbg && ./setup.sh` |
 | ROPgadget | gadget 搜索 | `pip install ropgadget` |
 | Ropper | gadget 搜索（备选，支持架构多） | `pip install ropper` |
 | one_gadget | libc magic gadget 查找 | `gem install one_gadget`（需 ruby） |
-| libc-database | libc 指纹反查 | `git clone niklasb/libc-database && ./get` |
+| libc-database | libc 指纹反查 | `git clone https://github.com/niklasb/libc-database && ./get` |
 | qemu-system-x86_64 | 内核题调试 | `apt install qemu-system-x86` |
 | binwalk / cpio | initramfs 拆包 | `apt install binwalk cpio` |
 | patchelf | 切换 libc 版本 | `apt install patchelf` |
@@ -196,4 +193,4 @@ Step 6: 远程稳定化
 - Exploit development only on systems you are authorized to attack.
 - Mitigations (full RELRO, CFI, MTE) raise difficulty substantially.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).

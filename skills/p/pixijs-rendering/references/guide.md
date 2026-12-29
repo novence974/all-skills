@@ -140,7 +140,7 @@ still renders blank sprites.
 
 ## References
 
-- Read [`references/assets-and-display.md`](gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/pixijs-rendering/references/assets-and-display.md) when working
+- Read [[`references/assets-and-display.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/pixijs-rendering/references/assets-and-display.md)](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/web-engines/pixijs-rendering/references/assets-and-display.md) when working
   with sprite sheets and animations, background loading and unloading, `Graphics`, `Text`
   and `BitmapText`, `TilingSprite`, `ParticleContainer`, filters, or teardown and context
   loss.
@@ -165,8 +165,8 @@ Last verified: 2026-11-30 against pixi.js 8.23.0 (npm `latest`, released 2026-11
   checked in the 8.23.0 build.
 - PixiJS's Quick Start still says Vite 6.0.6 and older fail on top-level `await` in the boot
   code; on those versions wrap boot in an async function. Current Vite is 8.x.
-- Sources: v8.23.0 release notes,
-  v8.22.0 release notes,
+- Sources: [v8.23.0 release notes](https://github.com/pixijs/pixijs/releases/tag/v8.23.0),
+  [v8.22.0 release notes](https://github.com/pixijs/pixijs/releases/tag/v8.22.0),
   [PixiJS v8 migration guide](https://pixijs.com/8.x/guides/migrations/v8),
   [Quick Start](https://pixijs.com/8.x/guides/getting-started/quick-start),
   `npm view pixi.js dist-tags`.

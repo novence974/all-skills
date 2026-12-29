@@ -10,12 +10,9 @@ author: publora-team
 tags: [social-media, scheduling, linkedin, instagram, tiktok, mcp]
 tools: [claude, codex, cursor]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2533d5234ec0412aa65052f4913472ef0eccc8ad/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2533d5234ec0412aa65052f4913472ef0eccc8ad/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by publora-team in PR #2505. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Social Posting via Publora
 
@@ -112,5 +109,5 @@ Expected result: a draft postGroupId; nothing is published.
 ## Sources and related skills
 
 - Publora MCP server and tools: https://docs.publora.com/guides/mcp-server
-- Publora skills for each network (MIT): publora/skills
+- Publora skills for each network (MIT): https://github.com/publora/skills
 - Related: `linkedin-post-writer`, `boring-marketing-social-content`, `post`

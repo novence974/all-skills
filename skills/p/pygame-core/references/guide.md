@@ -102,7 +102,7 @@ that the loop, loading and drawing work; it cannot show frame pacing or how inpu
 
 ## References
 
-- Read `references/sprites-and-collision.md` when the game needs more than one `Group`:
+- Read [`references/sprites-and-collision.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/pygame-core/references/sprites-and-collision.md) when the game needs more than one `Group`:
   `GroupSingle` and `LayeredUpdates` z-order, circle and mask (pixel-perfect) collision,
   spritesheet slicing, frame animation, sound effects and music, and cached text.
 
@@ -124,5 +124,5 @@ Last verified: 2026-11-30.
   pygame/pygame-ce install clash were run with pygame-ce 2.5.8 on Python 3.12 and the SDL
   dummy drivers.
 - Sources: [pygame-ce on PyPI](https://pypi.org/project/pygame-ce/),
-  pygame-ce releases,
+  [pygame-ce releases](https://github.com/pygame-community/pygame-ce/releases),
   [pygame-ce docs](https://pyga.me/docs/), [pygame on PyPI](https://pypi.org/project/pygame/).

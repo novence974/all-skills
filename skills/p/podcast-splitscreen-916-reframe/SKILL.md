@@ -10,11 +10,8 @@ date_added: "2026-12-15"
 author: rhinorescuejason-cpu
 tags: [ffmpeg, ffprobe, podcast, video, youtube-shorts, tiktok, reels, split-screen, reframe, lufs]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/6f9bbee064bc6b1f147cf86f99bd43a8e7a07cad/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/6f9bbee064bc6b1f147cf86f99bd43a8e7a07cad/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Podcast 16:9 to 9:16 Stacked Split-Screen Reframe & Safe-Zone Skill
 
@@ -119,7 +116,7 @@ Illustrative expected result:
 
 ## Sources and related skills
 
-- Upstream MIT skill repository (pinned revision `6f9bbee064bc6b1f147cf86f99bd43a8e7a07cad`): rhinorescuejason-cpu/ai-video-agent-skills
-- Optional companion zero-dependency MIT MCP servers: video-qc-mcp · podcast-srt-mcp
+- Upstream MIT skill repository (pinned revision `6f9bbee064bc6b1f147cf86f99bd43a8e7a07cad`): [rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/6f9bbee064bc6b1f147cf86f99bd43a8e7a07cad/skills/podcast-splitscreen-916-reframe/SKILL.md)
+- Optional companion zero-dependency MIT MCP servers: [video-qc-mcp](https://github.com/rhinorescuejason-cpu/video-qc-mcp) · [podcast-srt-mcp](https://github.com/rhinorescuejason-cpu/podcast-srt-mcp)
 - Free local `1080x1920` Safe-Zone Overlay Checker: [ShortsCutAI Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker)
 - Related merged skills: `ffmpeg-lufs-voiceover-mastering`, `openshorts-local-clip-pipeline`, `faster-whisper-karaoke-silence-cutter`, `whisperx-diarized-captions`

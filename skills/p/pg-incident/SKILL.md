@@ -3,18 +3,15 @@ name: pg-incident
 description: "Diagnose a PostgreSQL database that is slow, blocked or out of connections right now: find the root session and the action for a person to take. Needs a PostgreSQL MCP server."
 category: data
 risk: critical
-source: a-lafon/postgres-steward-mcp/tree/main/skills/pg-incident
+source: https://github.com/a-lafon/postgres-steward-mcp/tree/main/skills/pg-incident
 source_repo: a-lafon/postgres-steward-mcp
 source_type: community
 date_added: "2026-12-21"
 author: a-lafon
 tags: [postgres, postgresql, incident, locks, dba, mcp]
 license: "MIT"
-license_source: "a-lafon/postgres-steward-mcp/blob/main/LICENSE"
+license_source: "https://github.com/a-lafon/postgres-steward-mcp/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # PostgreSQL live incident
 
@@ -31,7 +28,7 @@ Find what is wrong on a PostgreSQL database now, name the session at the root of
 
 ## Prerequisites
 
-- A PostgreSQL MCP server that provides `analyze_locks`, `analyze_db_health` and `get_top_queries`, registered in the client under any name. One that provides them: a-lafon/postgres-steward-mcp#install
+- A PostgreSQL MCP server that provides `analyze_locks`, `analyze_db_health` and `get_top_queries`, registered in the client under any name. One that provides them: https://github.com/a-lafon/postgres-steward-mcp#install
 - A database role for that server that sees the sessions of other users (member of `pg_read_all_stats`). Without it, the queries of other sessions are hidden.
 - What the tools return goes to the model provider: user names, application names, and query texts with their literals erased.
 - No step writes to the database, costs money or needs another account.
@@ -105,6 +102,6 @@ The skill reads only: session activity, locks and health counters, through the M
 
 ## Sources and related skills
 
-- Imported from a-lafon/postgres-steward-mcp at commit `4816f355910d3a58bba97dd263f46dacb6e5f7c9`, MIT license, and reorganized into this repository's sections.
+- Imported from [a-lafon/postgres-steward-mcp](https://github.com/a-lafon/postgres-steward-mcp/tree/4816f355910d3a58bba97dd263f46dacb6e5f7c9/skills/pg-incident) at commit `4816f355910d3a58bba97dd263f46dacb6e5f7c9`, MIT license, and reorganized into this repository's sections.
 - PostgreSQL documentation: [server signaling functions](https://www.postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADMIN-SIGNAL), [the `pg_stat_activity` view](https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-ACTIVITY-VIEW), [explicit locking](https://www.postgresql.org/docs/current/explicit-locking.html).
 - Related skills: `incident-runbook-templates` for the runbook around the diagnosis, `postgresql-optimization` for query tuning outside an incident.
