@@ -1,0 +1,5 @@
+name: "doc_drift_detector"
+title: "Doc Drift Detector"
+description: "Finds documentation that no longer matches the code: git-history drift, a heuristic staleness score, Python API docs checked against the AST, and broken links/anchors, each finding quoted with a fix Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

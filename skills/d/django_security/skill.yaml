@@ -1,0 +1,5 @@
+name: "django_security"
+title: "Django Security Hardening"
+description: "Security audit protocols for Django: CSRF protection, SQL injection prevention, CORS, and auth hardening. Use when this method fits the requested task."
+category: "Privacy"
+include_in_prompt: false

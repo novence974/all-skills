@@ -1,0 +1,5 @@
+name: "diagramming-code"
+title: "Diagramming Code"
+description: "Generate accurate architecture/call diagrams from code structure."
+category: "Development"
+include_in_prompt: false

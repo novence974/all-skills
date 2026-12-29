@@ -1,0 +1,5 @@
+name: "dossier"
+title: "Dossier"
+description: "Builds structured intelligence dossiers on companies, people, markets or domains and checks the research behind them: source triangulation, fact vs inference labelling, cited repo research notes Use when this method fits the requested task."
+category: "research"
+include_in_prompt: false

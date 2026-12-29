@@ -1,0 +1,5 @@
+name: "dimensional-analysis"
+title: "Dimensional Analysis of Code"
+description: "Annotate units/dimensions in formulas to detect unit mismatches and scaling bugs."
+category: "Development"
+include_in_prompt: false

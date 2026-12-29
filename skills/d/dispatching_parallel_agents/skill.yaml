@@ -1,0 +1,5 @@
+name: "dispatching_parallel_agents"
+title: "Dispatching Parallel Agents"
+description: "Concurrent task dispatching across multiple background agents for rapid parallel benchmarking and research. Use when this method fits the requested task."
+category: "Learning and customization"
+include_in_prompt: false

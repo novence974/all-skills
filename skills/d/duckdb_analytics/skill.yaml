@@ -1,0 +1,5 @@
+name: "duckdb_analytics"
+title: "DuckDB Analytics"
+description: "Attach DuckDB databases and run SQL analytics over local files and tables. Use when this specific workflow fits the requested task."
+category: "Data"
+include_in_prompt: false

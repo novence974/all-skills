@@ -1,0 +1,5 @@
+name: "devops_workflow_engineer"
+title: "Devops Workflow Engineer"
+description: "Generate GitHub Actions workflows, audit existing workflow files, and plan blue-green, canary or rolling rollouts Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

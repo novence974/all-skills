@@ -1,0 +1,5 @@
+name: "doc_coauthoring"
+title: "Collaborative Document Co-Authoring"
+description: "Iterative document drafting framework with tone adaptation, structured outlining, and executive editing. Use when this method fits the requested task."
+category: "Communication"
+include_in_prompt: false

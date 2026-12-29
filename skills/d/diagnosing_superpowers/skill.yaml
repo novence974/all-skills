@@ -1,0 +1,5 @@
+name: "diagnosing_superpowers"
+title: "Superpowers Skill Diagnostics"
+description: "Diagnose, inspect, and benchmark installed superpowers agent skills for syntax, triggers, and execution. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

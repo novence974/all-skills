@@ -1,0 +1,5 @@
+name: "domain_name_brainstormer"
+title: "Domain Name Brainstormer"
+description: "Generate and score candidate brand, product, and domain names for memorability and pronounceability from seed words, and filter out names that are too long, hard to say or contain digits Use when this method fits the requested task."
+category: "personal-productivity"
+include_in_prompt: false

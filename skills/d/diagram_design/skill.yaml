@@ -1,0 +1,5 @@
+name: "diagram_design"
+title: "Editorial Architecture & Engineering Diagrams"
+description: "Generates 52 semantic diagram types-architecture, ER/database schemas, sequence flows, and state machines-as self-contained HTML/SVG/PNG visuals. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

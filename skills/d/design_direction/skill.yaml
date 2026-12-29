@@ -1,0 +1,5 @@
+name: "design_direction"
+title: "Design Direction"
+description: "Turns a product brief into a design-system spec: style direction, contrast-checked palette, type pairing, tokens, UX rules and chart choices Use when this method fits the requested task."
+category: "product-team"
+include_in_prompt: false

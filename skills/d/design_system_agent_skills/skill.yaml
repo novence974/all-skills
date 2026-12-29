@@ -1,0 +1,5 @@
+name: "design_system_agent_skills"
+title: "Design System Agent Skills"
+description: "Use design-system and UI skills for designers working with AI agents. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

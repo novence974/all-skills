@@ -1,0 +1,5 @@
+name: "digital_forensics_investigation"
+title: "Digital Forensics Investigation"
+description: "Perform digital forensics analysis and investigation with chain-of-custody discipline. Use when this specific workflow fits the requested task."
+category: "Security"
+include_in_prompt: false
