@@ -1,0 +1,5 @@
+name: "pci_dss_specialist"
+title: "Pci Dss Specialist"
+description: "PCI DSS v4.0 control gap check and SAQ/CDE scoping from your own JSON answers Use when this method fits the requested task."
+category: "ra-qm-team"
+include_in_prompt: false

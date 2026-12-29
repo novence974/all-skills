@@ -1,0 +1,5 @@
+name: "people_analytics"
+title: "People Analytics"
+description: "People analytics for HR data: rank flight-risk employees with a rule-based heuristic, analyze engagement surveys (category scores, drivers, segments, prior-period change) and project quarterly headcount from growth and attrition rates Use when this method fits the requested task."
+category: "hr-operations"
+include_in_prompt: false

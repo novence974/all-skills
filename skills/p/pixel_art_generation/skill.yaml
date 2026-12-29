@@ -1,0 +1,5 @@
+name: "pixel_art_generation"
+title: "Pixel Art Generation"
+description: "Make, fix and export pixel-art sprites, tiles, effects and short animations from JSON recipes. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "performance_optimization"
+title: "Full-Stack Performance Optimization"
+description: "Profile and optimize database queries, network waterfalls, bundle sizes, and CPU hot loops. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

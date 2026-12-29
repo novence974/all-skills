@@ -1,0 +1,5 @@
+name: "planning_and_task_breakdown"
+title: "Engineering Task Breakdown"
+description: "Decompose ambitious engineering epics into small, estimable, independently deployable tasks. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

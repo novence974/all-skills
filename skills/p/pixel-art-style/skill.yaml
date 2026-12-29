@@ -1,0 +1,5 @@
+name: pixel-art-style
+description: "Pixel-art and texel-constrained art direction for Blender assets destined for pixel rendering, low-res textures, or HD-2D-adjacent pixel reads."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT
