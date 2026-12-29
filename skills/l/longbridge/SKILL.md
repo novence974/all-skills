@@ -11,15 +11,12 @@ author: longbridge
 tags: [finance, stocks, trading, portfolio, market-data]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "longbridge/skills/blob/main/LICENSE"
+license_source: "https://github.com/longbridge/skills/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
     claude: blocked
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Longbridge
 
@@ -27,7 +24,7 @@ plugin:
 
 Longbridge is the official skill collection for Longbridge Securities, covering a separately maintained set of skills across real-time market data, chart analysis, company fundamentals, portfolio management, options, sector screening, and more. Supports HK, US, A-share (SH/SZ), and SG markets. All skills are trilingual (Simplified Chinese / Traditional Chinese / English).
 
-Source repository: longbridge/skills (verify the selected revision and license)
+Source repository: [github.com/longbridge/skills](https://github.com/longbridge/skills) (verify the selected revision and license)
 
 ## When to Use This Skill
 
@@ -81,7 +78,7 @@ longbridge auth login --trade  # Portfolio and account features
 /plugin marketplace add longbridge/skills
 
 # Or via npx
-npx skills add longbridge/skills
+npx skills add https://github.com/longbridge/skills
 ```
 
 ## MCP Fallback

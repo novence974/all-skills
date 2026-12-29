@@ -1,15 +1,14 @@
 ---
 name: makepad-widgets
-description: "Select and compose Makepad widgets, configure their properties and styling, and debug widget behavior against a pinned makepad-widgets version."
-risk: safe
-source: community
-date_added: "2026-03-06"
+description: Select and compose Makepad widgets, configure their properties and styling, and debug widget behavior against a pinned makepad-widgets version.
 license: MIT
-license_source: "zhanghandong/makepad-skills/blob/b648a3637a0b603a9c2375c773cc9a783e742782/README.md"
-license_attribution: "Adapted from zhanghandong/makepad-skills (skills/makepad-widgets/SKILL.md). License declared in the upstream README."
+metadata:
+  aas-risk: safe
+  aas-source: community
+  aas-date-added: '2026-03-06'
+  aas-license-source: https://github.com/zhanghandong/makepad-skills/blob/b648a3637a0b603a9c2375c773cc9a783e742782/README.md
+  aas-license-attribution: Adapted from zhanghandong/makepad-skills (skills/makepad-widgets/SKILL.md). License declared in the upstream README.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
 
 ## Supporting material availability
 

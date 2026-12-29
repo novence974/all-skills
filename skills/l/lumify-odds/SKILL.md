@@ -3,7 +3,7 @@ name: lumify-odds
 description: "Lumify's hosted sports MCP/REST API for sportsbook odds, line-movement history, public betting splits, and player props across MLB, NFL, NBA, NHL, soccer, tennis, NCAAF, NCAAB. Read-only market data."
 category: data
 risk: critical
-source: "lumifyai/sports-intelligence-skills/tree/694da3d0d1efc32da1425a9a931c812957b3c1b6/skills/lumify-odds"
+source: "https://github.com/lumifyai/sports-intelligence-skills/tree/694da3d0d1efc32da1425a9a931c812957b3c1b6/skills/lumify-odds"
 source_repo: lumifyai/sports-intelligence-skills
 source_type: official
 date_added: "2026-11-09"
@@ -11,7 +11,7 @@ author: lumifyai
 tags: [sports, odds, betting, sportsbook, line-movement, betting-splits, mcp, api, agent]
 tools: [claude, cursor, gemini]
 license: MIT
-license_source: "lumifyai/sports-intelligence-skills/blob/694da3d0d1efc32da1425a9a931c812957b3c1b6/LICENSE"
+license_source: "https://github.com/lumifyai/sports-intelligence-skills/blob/694da3d0d1efc32da1425a9a931c812957b3c1b6/LICENSE"
 compatibility: Requires network access and a host that supports MCP (Streamable HTTP or stdio) or plain REST. Hosted MCP is at https://lumify.ai/mcp (Bearer auth); stdio bridge is `npx -y @lumifyai/mcp`. No local install required for MCP over HTTP.
 metadata:
   mcp_servers: '{"lumify":{"url":"https://lumify.ai/mcp","auth":"bearer","stdio":"npx -y @lumifyai/mcp"}}'
@@ -20,9 +20,6 @@ metadata:
   category: data
   keywords: sports,odds,betting,sportsbook,lines,line-movement,betting-splits,mcp,api,agent
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Lumify Odds & Betting Splits
 

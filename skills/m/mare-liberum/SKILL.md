@@ -9,12 +9,9 @@ date_added: "2026-12-17"
 author: daoudandiaye98-alt
 tags: [research, web-search, sources, shared-knowledge, markdown]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ed26cb9ffe54cffda2a7e9965d4633075c7d40cc/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ed26cb9ffe54cffda2a7e9965d4633075c7d40cc/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3341. External tools and code have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Mare Liberum: ask before you search
 
@@ -112,6 +109,6 @@ Expected behavior: the skill is not used. The task is private and has no public 
 
 ## Sources and related skills
 
-- Service and source code (MIT): daoudandiaye98-alt/mare-liberum
+- Service and source code (MIT): https://github.com/daoudandiaye98-alt/mare-liberum
 - What the service stores: https://mareliberum.dev/privacy
 - Related: `efficient-web-research`, `exa-search`, `keenable-search-mcp`, `deep-research`

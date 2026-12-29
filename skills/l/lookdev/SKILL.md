@@ -23,14 +23,11 @@ tools:
   - gemini-cli
   - codex-cli
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 
 Use when the user says "lookdev", or asks to tune / dial in / iterate on the look of something, compare variations by feel, or review / edit / annotate a blog post, doc, copy, or media set. Use whenever "show me, I'll pick" beats asking the user to specify a number, and whenever you'd otherwise hand back a static grid or a wall of prose for review.
 
-_Source: connerkward/lookdev-studio-skill (MIT)._
+_Source: [connerkward/lookdev-studio-skill](https://github.com/connerkward/lookdev-studio-skill) (MIT)._
 
 # Lookdev
 
@@ -234,10 +231,3 @@ UI, numbers not vibes). The family it chains with:
 - Lookdev is useful only when the user can inspect or mark up rendered variants; it is overkill for small deterministic edits.
 - A studio must faithfully mirror production fonts, media, containers, and constraints, otherwise the chosen settings can be misleading.
 - Human preference remains the source of truth, so the workflow cannot guarantee a universally "best" design or media treatment.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/.lookdev-` — placeholder path pattern, created at runtime.
-- `scripts/.preview-` — placeholder path pattern, created at runtime.

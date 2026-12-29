@@ -3,7 +3,7 @@ name: marketing-mindset
 description: "Use when a user asks how to win first customers, whether doing X will produce Y, how to write an ad or judge a marketing test — a marketer's decision framework, not a tactic library."
 category: marketing
 risk: safe
-source: axelfreeman/marketing-mindset
+source: https://github.com/axelfreeman/marketing-mindset
 source_repo: axelfreeman/marketing-mindset
 source_type: community
 date_added: 2026-09-21
@@ -11,11 +11,8 @@ author: axelfreeman
 tags: [marketing, growth, positioning, cold-email, decision-making]
 tools: [claude-code, cursor, codex-cli, gemini-cli]
 license: MIT
-license_source: axelfreeman/marketing-mindset/blob/master/LICENSE
+license_source: https://github.com/axelfreeman/marketing-mindset/blob/master/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Marketing Mindset
 
@@ -98,4 +95,4 @@ The skill asks for the client count and the offer. With zero clients, it redirec
 
 ## Source and License
 
-Adapted with permission-compatible terms from the MIT-licensed Marketing Mindset skill by Axel Freeman.
+Adapted with permission-compatible terms from the MIT-licensed [Marketing Mindset](https://github.com/axelfreeman/marketing-mindset) skill by Axel Freeman.

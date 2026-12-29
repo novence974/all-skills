@@ -2,16 +2,13 @@
 name: longbridge-content
 description: "Latest news articles, regulatory filings, community discussion topics for listed stocks, and SEC EDGAR filing analysis (10-K/10-Q/8-K/proxy/Form 4) via Longbridge."
 risk: critical
-source: longbridge/skills/tree/main/skills/longbridge-content
+source: https://github.com/longbridge/skills/tree/main/skills/longbridge-content
 source_repo: longbridge/skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: longbridge/skills/blob/main/LICENSE
+license_source: https://github.com/longbridge/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -54,7 +51,7 @@ Read-only public commands may work without login depending on version. Topic cre
 ## Frameworks
 
 ### SEC EDGAR Filing Analysis
-10-K risk factors, MD&A, non-recurring items, Form 4 insider signals. See references/sec-filings.md.
+10-K risk factors, MD&A, non-recurring items, Form 4 insider signals. See [references/sec-filings.md](https://github.com/longbridge/skills/tree/main/skills/longbridge-content/references/sec-filings.md).
 
 ## Error handling
 

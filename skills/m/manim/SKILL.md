@@ -2,22 +2,19 @@
 name: "manim"
 description: "Use for manim requests such as “make a math animation”, “animate an equation”."
 risk: "critical"
-source: "iart-ai/manim-skills/blob/94205f2533c999da05ea5061ca1eb14ad7e89179/skills/manim/SKILL.md"
+source: "https://github.com/iart-ai/manim-skills/blob/94205f2533c999da05ea5061ca1eb14ad7e89179/skills/manim/SKILL.md"
 source_repo: "iart-ai/manim-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/manim-skills/blob/94205f2533c999da05ea5061ca1eb14ad7e89179/LICENSE"
+license_source: "https://github.com/iart-ai/manim-skills/blob/94205f2533c999da05ea5061ca1eb14ad7e89179/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Manim (Programmatic Math Animation)
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/manim-skills/blob/94205f2533c999da05ea5061ca1eb14ad7e89179/skills/manim/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/manim-skills/tree/94205f2533c999da05ea5061ca1eb14ad7e89179/skills/manim). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
 Manim (Mathematical Animation Engine, Community Edition) renders explanatory math/physics/CS videos from Python — the engine behind 3Blue1Brown-style motion. Every scene is declarative: you build vector objects, play timed animations over them, and render a deterministic MP4/GIF from the CLI. Best-in-class for moving equations, transforming formulas, animated graphs, and geometric intuition.
 

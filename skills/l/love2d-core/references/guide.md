@@ -116,7 +116,7 @@ cannot open a sound device there, point `ALSA_CONFIG_PATH` at a file containing
 
 ## References
 
-- Read `references/state-stack.md` when the game needs menus, pause overlays or several
+- Read [`references/state-stack.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/love2d-core/references/state-stack.md) when the game needs menus, pause overlays or several
   screens: a complete push/pop screen manager with delegated callbacks and example screens.
 
 ## Related skills
@@ -136,9 +136,9 @@ Last verified: 2026-11-30.
   `colorFromBytes`, key repeat) were run with the official LÖVE 11.5 x86_64 AppImage under
   Xvfb. Taken from the wiki only: `t.window.vsync` is a number since 11.0 and
   `love.math.colorFromBytes` arrived in 11.3.
-- Sources: LÖVE releases,
-  [love2d.org](https://love2d.org/), 11.5 `love.run`
-  source,
+- Sources: [LÖVE releases](https://github.com/love2d/love/releases),
+  [love2d.org](https://love2d.org/), [11.5 `love.run`
+  source](https://github.com/love2d/love/blob/11.5/src/modules/love/callbacks.lua),
   [love.filesystem](https://love2d.org/wiki/love.filesystem),
   [love.graphics.setDefaultFilter](https://love2d.org/wiki/love.graphics.setDefaultFilter),
   [Config Files](https://love2d.org/wiki/Config_Files).

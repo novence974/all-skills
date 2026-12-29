@@ -3,18 +3,15 @@ name: lintlang-audit
 description: Lint SKILL.md, AGENTS.md, CLAUDE.md, Cursor rules and Python prompts. Audit agent instructions for direct conflicts and check tool descriptions and schemas in named local files.
 category: development
 risk: safe
-source: hermes-labs-ai/lintlang/tree/c0cab00048220286858f227aaf4b13cc043f718b/integrations/claude-code/skills/lintlang-audit
+source: https://github.com/hermes-labs-ai/lintlang/tree/c0cab00048220286858f227aaf4b13cc043f718b/integrations/claude-code/skills/lintlang-audit
 source_repo: hermes-labs-ai/lintlang
 source_type: official
 date_added: "2026-09-26"
 author: Hermes Labs
 tags: [ai-agents, linting, prompts, static-analysis]
 license: Apache-2.0
-license_source: hermes-labs-ai/lintlang/blob/c0cab00048220286858f227aaf4b13cc043f718b/LICENSE
+license_source: https://github.com/hermes-labs-ai/lintlang/blob/c0cab00048220286858f227aaf4b13cc043f718b/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Audit agent instructions with LintLang
 
@@ -24,13 +21,13 @@ Use this skill to check a named agent instruction file, tool definition, or
 supported Python prompt for ambiguous choices, conflicting requirements, schema
 gaps, and missing bounds before an agent runs. It runs LintLang 0.10.0 locally and
 reports actionable finding codes and locations without editing files or calling
-a model. This adapts the upstream LintLang audit
-skill;
+a model. This adapts the [upstream LintLang audit
+skill](https://github.com/hermes-labs-ai/lintlang/tree/c0cab00048220286858f227aaf4b13cc043f718b/integrations/claude-code/skills/lintlang-audit);
 the Apache-2.0 notice is retained at the pinned
-upstream LICENSE.
-The catalog adaptation pins the 0.10.0 runner,
+[upstream LICENSE](https://github.com/hermes-labs-ai/lintlang/blob/c0cab00048220286858f227aaf4b13cc043f718b/LICENSE).
+The catalog adaptation pins the [0.10.0 runner](https://github.com/hermes-labs-ai/lintlang/tree/cdc8a88c1fb212a5384728ab0a2f5e4ca74107c9),
 keeps the named-file scope and adds an optional
-cross-file check.
+[cross-file check](https://github.com/hermes-labs-ai/lintlang/blob/a4ac3721149496aa3cd0fdde9e2a25b0f4083ab5/.agents/skills/lintlang/SKILL.md#check-for-conflicting-instructions-across-files).
 
 ## When to Use
 
@@ -98,7 +95,7 @@ findings by rule code and severity. Mark coverage incomplete for missing,
 skipped or errored inputs or a nonempty `not_inspected` list. If there is no
 usable report, say so and stop. Omit filenames, locations, source, free text
 from the scan and stderr. This adapts the
-upstream review format.
+[upstream review format](https://github.com/hermes-labs-ai/lintlang/blob/de1c0c07c0a9a32ef9170ce2cfa0c00cf5420216/skills/lintlang/SKILL.md#a-review-note-for-someone-else).
 
 For example, a complete scan with one unbounded retry could yield:
 

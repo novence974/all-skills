@@ -1,5 +1,0 @@
-name: lod-pipeline
-description: "Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

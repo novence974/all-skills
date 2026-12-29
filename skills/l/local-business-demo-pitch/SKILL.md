@@ -3,18 +3,15 @@ name: local-business-demo-pitch
 description: "Run demo-first local business outreach: verify a shop's facts, build a demo site, draft a pitch for human approval, and track follow-ups. Use to find first website clients."
 category: marketing
 risk: critical
-source: yahyaghourab/local-business-demo-toolkit/tree/02595fbccd4e8dafb50a43581b4084528e0bd5e1/skills/local-business-demo-pitch
+source: https://github.com/yahyaghourab/local-business-demo-toolkit/tree/02595fbccd4e8dafb50a43581b4084528e0bd5e1/skills/local-business-demo-pitch
 source_repo: yahyaghourab/local-business-demo-toolkit
 source_type: community
 date_added: "2026-12-17"
 author: yahyaghourab
 tags: [local-business, outreach, web-design, demo-first, small-business]
 license: MIT
-license_source: yahyaghourab/local-business-demo-toolkit/blob/02595fbccd4e8dafb50a43581b4084528e0bd5e1/LICENSE
+license_source: https://github.com/yahyaghourab/local-business-demo-toolkit/blob/02595fbccd4e8dafb50a43581b4084528e0bd5e1/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Local Business Demo Pitch
 
@@ -193,9 +190,9 @@ approved sends change external state, even though every send is gated.
 
 - Source repository (playbook, templates, tracker, companion
   `demo-site-design` and `pitch-copy` skills):
-  yahyaghourab/local-business-demo-toolkit
+  https://github.com/yahyaghourab/local-business-demo-toolkit
 - Pinned upstream revision:
   `02595fbccd4e8dafb50a43581b4084528e0bd5e1`
 - License: MIT, retained in `LICENSE` alongside this skill;
   license_source:
-  yahyaghourab/local-business-demo-toolkit/blob/02595fbccd4e8dafb50a43581b4084528e0bd5e1/LICENSE
+  https://github.com/yahyaghourab/local-business-demo-toolkit/blob/02595fbccd4e8dafb50a43581b4084528e0bd5e1/LICENSE

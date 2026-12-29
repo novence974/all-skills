@@ -887,7 +887,7 @@ dataset = {
     "name": "SWE-bench Lite",
     "version": "1.0",
     "description": "300 real-world GitHub issues for evaluation",
-    "source": "SWE-bench/SWE-bench",
+    "source": "https://github.com/SWE-bench/SWE-bench",
     "problems": 300,
     "status": "PLACEHOLDER",
     "setup": "Use a reviewed, isolated evaluation environment.",

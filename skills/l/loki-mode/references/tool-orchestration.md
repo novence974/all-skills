@@ -671,7 +671,7 @@ Based on [Measurement Imbalance research (arXiv 2506.02064)](https://arxiv.org/a
 - [Tracing Documentation](https://openai.github.io/openai-agents-python/tracing/) - Span types and observability
 
 **Efficiency & Orchestration:**
-- NVIDIA ToolOrchestra - Multi-turn tool orchestration with RL
+- [NVIDIA ToolOrchestra](https://github.com/NVlabs/ToolOrchestra) - Multi-turn tool orchestration with RL
 - [ToolScale Dataset](https://huggingface.co/datasets/nvidia/ToolScale) - Training data synthesis
 
 **Evaluation Frameworks:**

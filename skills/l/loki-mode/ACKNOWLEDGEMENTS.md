@@ -100,9 +100,9 @@ AWS Bedrock's multi-agent collaboration patterns inform Loki Mode's routing and 
 
 | Resource | Contribution |
 |----------|--------------|
-| NVIDIA ToolOrchestra | Efficiency metrics, three-reward signal framework, dynamic agent selection |
-| LerianStudio/ring | Subagent-driven-development pattern |
-| Awesome Agentic Patterns | 105+ production patterns catalog |
+| [NVIDIA ToolOrchestra](https://github.com/NVlabs/ToolOrchestra) | Efficiency metrics, three-reward signal framework, dynamic agent selection |
+| [LerianStudio/ring](https://github.com/LerianStudio/ring) | Subagent-driven-development pattern |
+| [Awesome Agentic Patterns](https://github.com/nibzard/awesome-agentic-patterns) | 105+ production patterns catalog |
 
 ### Best Practices Guides
 

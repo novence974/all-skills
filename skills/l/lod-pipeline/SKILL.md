@@ -3,7 +3,7 @@ name: lod-pipeline
 description: Dedicated LOD generation, naming, screen-size targets, and validation for game meshes in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -91,7 +91,3 @@ Collection: `COL_LODs_[Asset]`
 |-------|-----------|----------|
 | Lod Budgets | `references/lod-budgets.md` | When needed |
 | Lod Validation | `references/lod-validation.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `lod-pipeline`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

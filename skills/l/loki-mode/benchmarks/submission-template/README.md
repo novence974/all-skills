@@ -64,7 +64,7 @@ After timeout optimization, the multi-agent RARV pipeline matches single-agent p
 
 ## Repository
 
-- **GitHub**: asklokesh/loki-mode
+- **GitHub**: [asklokesh/loki-mode](https://github.com/asklokesh/loki-mode)
 - **License**: MIT
 - **Version**: 2.25.0
 
@@ -72,7 +72,7 @@ After timeout optimization, the multi-agent RARV pipeline matches single-agent p
 
 ```bash
 # Clone the repository
-git clone asklokesh/loki-mode.git
+git clone https://github.com/asklokesh/loki-mode.git
 
 # Run SWE-bench with Loki Mode
 ./benchmarks/run-benchmarks.sh swebench --execute --loki
@@ -108,6 +108,6 @@ evaluation/lite/20260105_loki_mode/
 
 ## Contact
 
-- GitHub: @asklokesh
+- GitHub: [@asklokesh](https://github.com/asklokesh)
 
 Historical generation artifacts do not establish resolved issue accuracy or official leaderboard acceptance. Evaluate patches against the exact dataset/base commits with the official isolated harness before submission; redact and authorize publication of logs and source data.

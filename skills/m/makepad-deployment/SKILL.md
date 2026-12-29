@@ -1,20 +1,24 @@
 ---
 name: makepad-deployment
-description: |
-  CRITICAL: Use for Makepad packaging and deployment. Triggers on:
-  deploy, package, APK, IPA, 打包, 部署,
-  cargo-packager, cargo-makepad, WASM, Android, iOS,
-  distribution, installer, .deb, .dmg, .nsis,
-  GitHub Actions, CI, action, marketplace
-risk: critical
-source: community
-date_added: "2026-03-06"
-license: MIT
-license_source: "zhanghandong/makepad-skills/blob/187342353fd983ac24dc789645739f0e8d0766c6/LICENSE"
-license_attribution: "Adapted for AAS from Project Robius, zhanghandong/makepad-skills (skills/makepad-deployment/SKILL.md). Retain the original notice in LICENSE."
----
+description: 'CRITICAL: Use for Makepad packaging and deployment. Triggers on:
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
+  deploy, package, APK, IPA, 打包, 部署,
+
+  cargo-packager, cargo-makepad, WASM, Android, iOS,
+
+  distribution, installer, .deb, .dmg, .nsis,
+
+  GitHub Actions, CI, action, marketplace
+
+  '
+license: MIT
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-03-06'
+  aas-license-source: https://github.com/zhanghandong/makepad-skills/blob/187342353fd983ac24dc789645739f0e8d0766c6/LICENSE
+  aas-license-attribution: Adapted for AAS from Project Robius, zhanghandong/makepad-skills (skills/makepad-deployment/SKILL.md). Retain the original notice in LICENSE.
+---
 
 ## Supporting material availability
 
@@ -93,7 +97,7 @@ cargo install cargo-packager --locked
 
 # Install robius-packaging-commands (v0.2.1)
 cargo install --version 0.2.1 --locked \
-    --git project-robius/robius-packaging-commands.git \
+    --git https://github.com/project-robius/robius-packaging-commands.git \
     robius-packaging-commands
 ```
 
@@ -219,7 +223,7 @@ Mobile platforms use `cargo-makepad` for building and packaging.
 ### Install cargo-makepad
 
 ```bash
-cargo install --force --git makepad/makepad.git \
+cargo install --force --git https://github.com/makepad/makepad.git \
     --branch dev cargo-makepad
 ```
 
@@ -322,7 +326,7 @@ version = "1.0.0"
 edition = "2024"
 
 [dependencies]
-makepad-widgets = { git = "makepad/makepad", branch = "dev" }
+makepad-widgets = { git = "https://github.com/makepad/makepad", branch = "dev" }
 
 [profile.release]
 opt-level = 3
@@ -391,8 +395,8 @@ appdata_paths = ["$LOCALAPPDATA/$PRODUCTNAME"]
 | Task | Command |
 |------|---------|
 | Install desktop packager | `cargo install cargo-packager --locked` |
-| Install resource helper | `cargo install --version 0.2.1 --locked --git project-robius/robius-packaging-commands.git robius-packaging-commands` |
-| Install mobile packager | `cargo install --force --git makepad/makepad.git --branch dev cargo-makepad` |
+| Install resource helper | `cargo install --version 0.2.1 --locked --git https://github.com/project-robius/robius-packaging-commands.git robius-packaging-commands` |
+| Install mobile packager | `cargo install --force --git https://github.com/makepad/makepad.git --branch dev cargo-makepad` |
 | GitHub Actions packaging | `uses: Project-Robius-China/makepad-packaging-action@v1` |
 | Package for Linux | `cargo packager --release` |
 | Package for Windows | `cargo packager --release --formats nsis` |
@@ -437,9 +441,9 @@ cargo makepad android install-toolchain --full-ndk
 ## External References
 
 - [cargo-packager docs](https://docs.crabnebula.dev/packager/)
-- robius-packaging-commands
-- cargo-makepad
-- makepad-packaging-action
+- [robius-packaging-commands](https://github.com/project-robius/robius-packaging-commands)
+- [cargo-makepad](https://github.com/makepad/makepad)
+- [makepad-packaging-action](https://github.com/marketplace/actions/makepad-packaging-action)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

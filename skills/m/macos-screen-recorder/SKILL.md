@@ -30,14 +30,11 @@ plugin:
     summary: "Screen/audio/input capture requires sensitive macOS permissions; keep out of plugin-safe bundles."
     docs: SKILL.md
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 
 Use when you need to script a screen recording WITH system sound on macOS from the CLI (demos, captures, voice-demo recording) — the case QuickTime and `screencapture -v` can't cover without a virtual audio device.
 
-_Source: connerkward/macos-screen-recorder-system-audio (MIT)._
+_Source: [connerkward/macos-screen-recorder-system-audio](https://github.com/connerkward/macos-screen-recorder-system-audio) (MIT)._
 
 # macos-screen-recorder (sck-record)
 
@@ -57,7 +54,7 @@ Studio" tool — it fills exactly the headless-CLI-with-system-audio gap.
 `sck-record` is the raw capture primitive — it records, nothing more. To polish a
 recording afterward (idle speed-up, auto-zoom, keystroke chips, smoothed cursor,
 vertical export), pair it with
-screenstudio-alternative-skill:
+[screenstudio-alternative-skill](https://github.com/connerkward/screenstudio-alternative-skill):
 record with `sck-record --no-cursor <out.mp4> <seconds>`, then run its post-production
 pass on the resulting mp4. (Auto-zoom and keystroke overlays additionally need an
 input-event log captured *during* recording, which that skill supplies; `sck-record`'s

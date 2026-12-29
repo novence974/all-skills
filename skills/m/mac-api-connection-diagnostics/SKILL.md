@@ -9,12 +9,9 @@ date_added: "2026-11-01"
 author: seifip
 tags: [macos, networking, api, debugging, kilobat]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/0efd5d7b4e2b2ec966ec4010729c74ab3a2c64ff/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0efd5d7b4e2b2ec966ec4010729c74ab3a2c64ff/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2234. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Mac API Connection Diagnostics
 
@@ -103,9 +100,9 @@ Keep certificate validation enabled. Do not send diagnostics or credentials to t
 
 ## Sources and Related Skills
 
-- Kilobat CLI installation, requirements and agent setup.
-- Public CLI 0.20.0 source.
-- Network Engineer for cloud and infrastructure networking.
-- Systematic Debugging for the broader debugging process.
+- [Kilobat CLI installation, requirements and agent setup](https://github.com/seifip/kilobat-cli/blob/v0.20.0/README.md).
+- [Public CLI 0.20.0 source](https://github.com/seifip/kilobat-cli/tree/9bf0b7aaeddcff288db0195b47da6cc579b30376).
+- [Network Engineer](https://github.com/sickn33/agentic-awesome-skills/blob/6f819e34e3847c4a9a4715409ec4d76b0ad42bdb/skills/network-engineer/SKILL.md) for cloud and infrastructure networking.
+- [Systematic Debugging](https://github.com/sickn33/agentic-awesome-skills/blob/6f819e34e3847c4a9a4715409ec4d76b0ad42bdb/skills/systematic-debugging/SKILL.md) for the broader debugging process.
 
 These are original instructions contributed on behalf of Kilobat's builder. They do not copy or relicense the separate `kilobat-skills` repository.

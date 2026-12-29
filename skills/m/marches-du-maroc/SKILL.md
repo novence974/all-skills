@@ -10,12 +10,9 @@ author: walidboulanouar
 tags: [mcp, morocco, public-procurement, tenders, government-data]
 tools: [claude, cursor, gemini, codex]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/b23efd46bb62b50d5864b0ea14c47d9c7b0a750d/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/b23efd46bb62b50d5864b0ea14c47d9c7b0a750d/LICENSE-CONTENT"
 license_attribution: "Guide submitted by walidboulanouar in PR #3151. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Marchés du Maroc
 
@@ -113,7 +110,7 @@ All 14 tools are read only: `search_tenders`, `get_tender`, `tender_documents`, 
 ## Sources and related skills
 
 - Server page and sign-in: https://marchesdumaroc.com/mcp
-- Client configs and tool reference: walidboulanouar/marches-du-maroc-mcp
+- Client configs and tool reference: https://github.com/walidboulanouar/marches-du-maroc-mcp
 - Official MCP registry name: `com.marchesdumaroc/mcp`
 - Official data source: https://www.marchespublics.gov.ma
 - Related: `find-matching-tenders` (Australia and New Zealand).

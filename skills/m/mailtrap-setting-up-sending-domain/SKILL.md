@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-06-19"
 license: MIT
-license_source: "mailtrap/mailtrap-skills/blob/13969f6c46e9c99a4f8d63957f522e2dc9d402a4/LICENSE"
+license_source: "https://github.com/mailtrap/mailtrap-skills/blob/13969f6c46e9c99a4f8d63957f522e2dc9d402a4/LICENSE"
 license_attribution: "Adapted from mailtrap/mailtrap-skills (skills/setting-up-sending-domain/SKILL.md). See LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Setting up a Mailtrap sending domain
 

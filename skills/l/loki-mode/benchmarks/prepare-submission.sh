@@ -181,9 +181,9 @@ cat > "$SUBMISSION_DIR/SUBMISSION_CHECKLIST.md" << 'CHECKLIST'
 
 3. **Fork and create PR:**
    ```bash
-   # Fork SWE-bench/experiments
+   # Fork https://github.com/SWE-bench/experiments
    # Clone your fork
-   git clone YOUR_USERNAME/experiments.git
+   git clone https://github.com/YOUR_USERNAME/experiments.git
    cd experiments
 
    # Copy submission
@@ -204,7 +204,7 @@ cat > "$SUBMISSION_DIR/SUBMISSION_CHECKLIST.md" << 'CHECKLIST'
 ## Contact
 
 For questions about this submission, open an issue at:
-asklokesh/loki-mode/issues
+https://github.com/asklokesh/loki-mode/issues
 CHECKLIST
 
 # Final summary

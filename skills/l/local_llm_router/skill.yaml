@@ -1,5 +1,0 @@
-name: "local_llm_router"
-title: "Local LLM Router (Offline/Air-Gapped)"
-description: "Route coding queries to local LLMs in offline or air-gapped setups: model selection by task, context packing, fallback rules. Use for local-only LLM workflows."
-category: "Agents"
-include_in_prompt: false

@@ -4,7 +4,7 @@
 
 **Date:** 2025-12-28
 **Version:** 2.5.0
-**Repository:** asklokesh/loki-mode
+**Repository:** https://github.com/asklokesh/loki-mode
 
 ---
 

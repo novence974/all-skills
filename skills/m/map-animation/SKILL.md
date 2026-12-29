@@ -2,22 +2,19 @@
 name: "map-animation"
 description: "Use for map animation requests such as “make a Vox-style map animation”, “animate a map zoom”."
 risk: "critical"
-source: "iart-ai/map-animation-skills/blob/b612231d0c3b084dca47cc244c6802728d68d4c1/skills/map-animation/SKILL.md"
+source: "https://github.com/iart-ai/map-animation-skills/blob/b612231d0c3b084dca47cc244c6802728d68d4c1/skills/map-animation/SKILL.md"
 source_repo: "iart-ai/map-animation-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/map-animation-skills/blob/b612231d0c3b084dca47cc244c6802728d68d4c1/LICENSE"
+license_source: "https://github.com/iart-ai/map-animation-skills/blob/b612231d0c3b084dca47cc244c6802728d68d4c1/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Map Animation
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/map-animation-skills/blob/b612231d0c3b084dca47cc244c6802728d68d4c1/skills/map-animation/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/map-animation-skills/tree/b612231d0c3b084dca47cc244c6802728d68d4c1/skills/map-animation). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
 Build editorial, "Vox-style" animated maps: a camera that zooms, orbits, and pans over a base map while location pins drop, routes draw on, regions highlight, and labels call out — all snapped to a deliberate 12fps stutter so motion reads as graphic, not photographic. Two production paths: photoreal base motion from **Google Earth Studio** composited in After Effects, and code-renderable **vector maps** (GeoJSON/SVG) driven from a coordinates array in Remotion or D3.
 

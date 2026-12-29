@@ -35,6 +35,6 @@ node render.mjs page.html maya-chen-4k.webm --scale 2       # 3840x2160
 node render.mjs page.html maya-chen-green.mp4 --ground '#00ff00'
 ```
 
-The script refuses an MP4 without `--ground` (H.264 has no alpha) and confirms that WebM and `.mov` files really carry an alpha channel, by decoding a frame from the hold. Hand over the files, the page (they can change a name and re-render), and how to use them in their tool from `references/delivery.md`, in two or three lines (a web page also needs the Safari file described there). Say what you chose that they didn't ask for.
+The script refuses an MP4 without `--ground` (H.264 has no alpha) and confirms that WebM and `.mov` files really carry an alpha channel, by decoding a frame from the hold. Hand over the files, the page (they can change a name and re-render), and how to use them in their tool from [`references/delivery.md`](https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/lower-thirds/references/delivery.md), in two or three lines (a web page also needs the Safari file described there). Say what you chose that they didn't ask for.
 
 Needs: Node 18+, `npm i playwright-core` in the working folder or any folder above it, ffmpeg, and Chrome (or `npx playwright install chromium`).

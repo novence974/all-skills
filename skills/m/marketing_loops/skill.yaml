@@ -1,5 +1,0 @@
-name: "marketing_loops"
-title: "Marketing Loops for Agents"
-description: "Design recurring marketing jobs an AI agent runs on a cadence/trigger: what it checks, remembers, reports and escalates. Use for scheduled agent marketing routines."
-category: "Marketing"
-include_in_prompt: false

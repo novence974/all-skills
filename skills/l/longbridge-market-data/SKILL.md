@@ -2,16 +2,13 @@
 name: longbridge-market-data
 description: "Real-time quotes, K-line charts, order book, trade ticks, intraday capital flow, market sentiment temperature, trading session schedule, security lists, exchange rates, and IPO calendar for HK/US/A-share/SG via Longbridge. Also covers ADR premium and FX carry frameworks."
 risk: critical
-source: longbridge/skills/tree/main/skills/longbridge-market-data
+source: https://github.com/longbridge/skills/tree/main/skills/longbridge-market-data
 source_repo: longbridge/skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: longbridge/skills/blob/main/LICENSE
+license_source: https://github.com/longbridge/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -85,10 +82,10 @@ Run `longbridge --help` to list all subcommands. Run `longbridge <cmd> --help` f
 ## Frameworks
 
 ### ADR Premium Analysis
-Cross-market pricing between US ADR, HK H-share, and A-shares. See references/adr-premium.md.
+Cross-market pricing between US ADR, HK H-share, and A-shares. See [references/adr-premium.md](https://github.com/longbridge/skills/tree/main/skills/longbridge-market-data/references/adr-premium.md).
 
 ### FX Carry Trade
-Carry trade opportunity analysis using spot rates, forward points, and interest rate differentials. See references/fx-carry.md.
+Carry trade opportunity analysis using spot rates, forward points, and interest rate differentials. See [references/fx-carry.md](https://github.com/longbridge/skills/tree/main/skills/longbridge-market-data/references/fx-carry.md).
 
 ## Error handling
 

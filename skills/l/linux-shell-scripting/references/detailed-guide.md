@@ -267,7 +267,7 @@ done
 **Website Uptime Checker**
 ```bash
 #!/bin/bash
-websites=("https://google.com" "")
+websites=("https://google.com" "https://github.com")
 log_file="uptime_log.txt"
 
 echo "Website Uptime Check - $(date)" >> "$log_file"

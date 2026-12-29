@@ -7,12 +7,9 @@ source: community
 date_added: '2026-09-21'
 risk: unknown
 license: MIT
-license_source: "zhanghandong/makepad-skills/blob/6e16c8d5beefcb410d57e83a799014beb2957977/README.md"
+license_source: "https://github.com/zhanghandong/makepad-skills/blob/6e16c8d5beefcb410d57e83a799014beb2957977/README.md"
 license_attribution: "Adapted from zhanghandong/makepad-skills (skills/makepad-2.0-events/SKILL.md). License declared in the upstream README."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Limitations
 - Pin the Makepad Git revision from Cargo.lock and use that revision’s source/examples for every macro, event and widget method. “2.0” alone is not an API compatibility guarantee; these imported snippets span a changing development branch.
 - Do not run bundled scripts without explicit user approval.

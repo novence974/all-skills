@@ -7,15 +7,12 @@ source: community
 date_added: '2026-09-21'
 risk: unknown
 license: MIT
-license_source: "zhanghandong/makepad-skills/blob/6e16c8d5beefcb410d57e83a799014beb2957977/README.md"
+license_source: "https://github.com/zhanghandong/makepad-skills/blob/6e16c8d5beefcb410d57e83a799014beb2957977/README.md"
 license_attribution: "Adapted from zhanghandong/makepad-skills (skills/makepad-2.0-widgets/SKILL.md). License declared in the upstream README."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 - Choose Makepad widgets or diagnose widget properties, list virtualization, dialogs or custom drawing in an existing Makepad project.
-- Establish the exact dependency revision and DSL first; these imported dev-branch notes are not a stable 2.0 API contract or a compiled example suite. Check the matching official Makepad source before changing a working project.
+- Establish the exact dependency revision and DSL first; these imported dev-branch notes are not a stable 2.0 API contract or a compiled example suite. Check the matching [official Makepad source](https://github.com/makepad/makepad) before changing a working project.
 
 # Makepad 2.0 Widget Catalog Skill
 

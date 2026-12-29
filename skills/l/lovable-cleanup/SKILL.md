@@ -12,17 +12,14 @@ version: "2.0.0"
 tags: [lovable, cleanup, vite, react, shadcn, devtools, vercel, favicon]
 tools: [claude, cursor, codex, antigravity, gemini-cli]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/a5b38cfb65da4c1155033adeb2a576133950171f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/a5b38cfb65da4c1155033adeb2a576133950171f/LICENSE-CONTENT"
 license_attribution: "Guide submitted by WHOISABHISHEKADHIKARI in PR #683. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # lovable-cleanup
 
 > Remove unwanted Lovable scaffolding while preserving required attribution, licenses and useful project history.
-> Made with agentic-awesome-skills · author: **whoisabhishekadhikari**
+> Made with [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · author: **whoisabhishekadhikari**
 
 ---
 
@@ -421,7 +418,7 @@ Vercel CDN purge only if the response remains stale — see Area 15.
 - [Lovable docs](https://docs.lovable.dev)
 - [shadcn/ui component list](https://ui.shadcn.com/docs/components)
 - [Radix UI primitives](https://www.radix-ui.com/primitives)
-- agentic-awesome-skills
+- [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
 ---
 
@@ -442,7 +439,7 @@ After completing the audit, produce a cleanup report:
 
 ---
 
-*Made with agentic-awesome-skills · author: whoisabhishekadhikari*
+*Made with [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) · author: [whoisabhishekadhikari](https://github.com/whoisabhishekadhikari)*
 
 ## Audit limits and authority
 

@@ -5,12 +5,9 @@ risk: safe
 source: original
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/df0d54e6955d9de8d350f5dd3843cf4e55fae0a5/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/df0d54e6955d9de8d350f5dd3843cf4e55fae0a5/LICENSE"
 license_attribution: "Original guide submitted by talesperito in PR #154. Retain the MIT notice in LICENSE. Later AAS additions and referenced material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Local Legal SEO Audit
 

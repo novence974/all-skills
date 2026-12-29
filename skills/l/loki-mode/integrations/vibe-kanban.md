@@ -1,6 +1,6 @@
 # Vibe Kanban Integration
 
-Loki Mode can optionally integrate with Vibe Kanban to provide a visual dashboard for monitoring autonomous execution.
+Loki Mode can optionally integrate with [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) to provide a visual dashboard for monitoring autonomous execution.
 
 ## Why Use Vibe Kanban with Loki Mode?
 

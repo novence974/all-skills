@@ -9,8 +9,8 @@ Based on my analysis of the issue and understanding of pylint's codebase, here i
 +++ b/pylint/lint/expand_modules.py
 @@ -1,6 +1,7 @@
  # Licensed under the GPL: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
- # For details: pylint-dev/pylint/blob/main/LICENSE
- # Copyright (c) pylint-dev/pylint/blob/main/CONTRIBUTORS.txt
+ # For details: https://github.com/pylint-dev/pylint/blob/main/LICENSE
+ # Copyright (c) https://github.com/pylint-dev/pylint/blob/main/CONTRIBUTORS.txt
 +from __future__ import annotations
  
  import os

@@ -3,20 +3,17 @@ name: magic-ui
 description: Use when adding, customizing or troubleshooting Magic UI components in React or Next.js with the shadcn registry.
 category: development
 risk: critical
-source: magicuidesign/magicui/tree/e5cde3180ee339fccdebdd572cf0aaed60d0304f/skills/magic-ui
+source: https://github.com/magicuidesign/magicui/tree/e5cde3180ee339fccdebdd572cf0aaed60d0304f/skills/magic-ui
 source_repo: magicuidesign/magicui
 source_type: community
 license: MIT
-license_source: magicuidesign/magicui/blob/e5cde3180ee339fccdebdd572cf0aaed60d0304f/LICENSE.md
+license_source: https://github.com/magicuidesign/magicui/blob/e5cde3180ee339fccdebdd572cf0aaed60d0304f/LICENSE.md
 date_added: "2026-12-18"
 author: Magic UI
 tags: [react, nextjs, tailwindcss, shadcn]
 metadata:
   short-description: Build and customize UIs with Magic UI components
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Magic UI
 

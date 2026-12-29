@@ -1,6 +1,6 @@
 # Logo to Stickers: worked evidence
 
-The source session produced fifteen accepted images, five each for Qunxue, MultiPush and Windup. The original logos, exact generation prompts and image downloads are public in the source repository.
+The source session produced fifteen accepted images, five each for Qunxue, MultiPush and Windup. The original logos, exact generation prompts and image downloads are public in [the source repository](https://github.com/huyanxius/logo-to-stickers).
 
 Qunxue uses shape fragments as a cast; MultiPush uses a publishing ability as a many-armed character; Windup preserves its existing mechanical bird and changes its actions. The source design-method document explains these separate choices.
 

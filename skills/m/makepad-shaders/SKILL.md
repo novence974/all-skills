@@ -1,19 +1,22 @@
 ---
 name: makepad-shaders
-description: |
-  CRITICAL: Use for Makepad shader system. Triggers on:
-  makepad shader, makepad draw_bg, Sdf2d, makepad pixel,
-  makepad glsl, makepad sdf, draw_quad, makepad gpu,
-  makepad 着色器, makepad shader 语法, makepad 绘制
-risk: critical
-source: community
-date_added: "2026-03-06"
-license: MIT
-license_source: "zhanghandong/makepad-skills/blob/b648a3637a0b603a9c2375c773cc9a783e742782/README.md"
-license_attribution: "Adapted from zhanghandong/makepad-skills (skills/makepad-shaders/SKILL.md). License declared in the upstream README."
----
+description: 'CRITICAL: Use for Makepad shader system. Triggers on:
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
+  makepad shader, makepad draw_bg, Sdf2d, makepad pixel,
+
+  makepad glsl, makepad sdf, draw_quad, makepad gpu,
+
+  makepad 着色器, makepad shader 语法, makepad 绘制
+
+  '
+license: MIT
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-03-06'
+  aas-license-source: https://github.com/zhanghandong/makepad-skills/blob/b648a3637a0b603a9c2375c773cc9a783e742782/README.md
+  aas-license-attribution: Adapted from zhanghandong/makepad-skills (skills/makepad-shaders/SKILL.md). License declared in the upstream README.
+---
 
 ## Supporting material availability
 

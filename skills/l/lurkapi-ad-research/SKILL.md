@@ -3,7 +3,7 @@ name: lurkapi-ad-research
 description: "Tear down the ads a brand or market runs in the Meta, Google, LinkedIn and TikTok ad libraries via LurkAPI: live ads, long-running winners, angles, hooks, offers and tests."
 category: marketing
 risk: critical
-source: "mesmerlord/lurkapi-claude-plugin/tree/3bf0959a706d8e966cb372b2694f3dc4466250a3/skills/ad-research"
+source: "https://github.com/mesmerlord/lurkapi-claude-plugin/tree/3bf0959a706d8e966cb372b2694f3dc4466250a3/skills/ad-research"
 source_repo: mesmerlord/lurkapi-claude-plugin
 source_type: official
 date_added: "2026-11-04"
@@ -11,11 +11,8 @@ author: mesmerlord
 tags: [ads, ad-library, meta-ads, google-ads, linkedin-ads, tiktok-ads, competitive-intelligence, mcp]
 tools: [claude, claude-code, codex, cursor, gemini]
 license: "MIT"
-license_source: "mesmerlord/lurkapi-claude-plugin/blob/main/LICENSE"
+license_source: "https://github.com/mesmerlord/lurkapi-claude-plugin/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # LurkAPI Ad Research
 
@@ -130,7 +127,7 @@ Expected result (illustrative): a table of live ads per library, the longest-run
 
 ## Sources and related skills
 
-- Upstream: `skills/ad-research/SKILL.md` in mesmerlord/lurkapi-claude-plugin (MIT), commit `3bf0959a706d8e966cb372b2694f3dc4466250a3`, adapted to this repository's template.
+- Upstream: `skills/ad-research/SKILL.md` in https://github.com/mesmerlord/lurkapi-claude-plugin (MIT), commit `3bf0959a706d8e966cb372b2694f3dc4466250a3`, adapted to this repository's template.
 - LurkAPI docs: https://lurkapi.com/docs. Every tool's parameters and a real response: https://lurkapi.com/docs/facebook/company-ads and the pages linked from there.
 - Related skills: `competitor-ad-intelligence`, `apify-facebook-ads-library-scraper`.
 

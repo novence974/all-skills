@@ -1,6 +1,6 @@
 # CLI Reference & JSON Interpretation Guide
 
-Reference for flags, protocol mappings, and structured JSON interpretation in `yiios/llm-api-purity-check` (pinned source 1.4.0).
+Reference for flags, protocol mappings, and structured JSON interpretation in [`yiios/llm-api-purity-check`](https://github.com/yiios/llm-api-purity-check/tree/e15901a8ca4ffed288246b7184896df0890185a5) (pinned source 1.4.0).
 
 ## CLI Options Summary
 

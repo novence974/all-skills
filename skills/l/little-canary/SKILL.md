@@ -3,18 +3,15 @@ name: little-canary
 description: Screen inbound untrusted text with Little Canary and interpret routing decisions separately from behavioral coverage.
 category: security
 risk: safe
-source: hermes-labs-ai/little-canary
+source: https://github.com/hermes-labs-ai/little-canary
 source_repo: hermes-labs-ai/little-canary
 source_type: community
 license: Apache-2.0
-license_source: hermes-labs-ai/little-canary/blob/07cf44a9ac28858169c4026b8d835e4106fdf44e/skills/little-canary/LICENSE
+license_source: https://github.com/hermes-labs-ai/little-canary/blob/07cf44a9ac28858169c4026b8d835e4106fdf44e/skills/little-canary/LICENSE
 date_added: '2026-12-10'
 author: Hermes Labs
 tags: [prompt-injection, defense, screening]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Little Canary inbound screening
 
@@ -39,7 +36,7 @@ Python 3.9+ and Little Canary 0.5.1 are required. The replay below fetches the p
    uvx --from little-canary==0.5.1 little-canary demo --replay
    ```
 
-3. Report `RUN_KIND`, verdict and coverage together. `REPLAY VERIFIED` tests the analyzer using recorded model output; the canary was not exercised in this run. `REPLAY UNAVAILABLE`, a failed check, or missing coverage is a hold, not evidence of safe input. For actual integration use the upstream documentation and explicitly inspect `degraded`, `canary_status` (demo: `run_canary_status`) and `analysis_status`. A live attempt may fail or be unavailable. The default structural block can skip the canary.
+3. Report `RUN_KIND`, verdict and coverage together. `REPLAY VERIFIED` tests the analyzer using recorded model output; the canary was not exercised in this run. `REPLAY UNAVAILABLE`, a failed check, or missing coverage is a hold, not evidence of safe input. For actual integration use the [upstream documentation](https://github.com/hermes-labs-ai/little-canary/tree/07cf44a9ac28858169c4026b8d835e4106fdf44e) and explicitly inspect `degraded`, `canary_status` (demo: `run_canary_status`) and `analysis_status`. A live attempt may fail or be unavailable. The default structural block can skip the canary.
 4. Apply the application's independently authorized routing policy. A pass is a sensor result, not authorization for a tool call or a guarantee of safety. Retain isolation and tool permission checks.
 
 ## Examples
@@ -62,4 +59,4 @@ The pinned command may download a package and dependencies; review and approve t
 
 ## Sources and related skills
 
-Adapted from the canonical upstream skill at commit 07cf44a9ac28858169c4026b8d835e4106fdf44e, Apache-2.0; the upstream license is retained. Local adaptation narrows the workflow to inbound screening and offline replay, adds repository-specific safety boundaries, and omits the live setup commands. See also `prompt-injection-defense` for broader application controls.
+Adapted from the [canonical upstream skill at commit 07cf44a9ac28858169c4026b8d835e4106fdf44e](https://github.com/hermes-labs-ai/little-canary/blob/07cf44a9ac28858169c4026b8d835e4106fdf44e/skills/little-canary/SKILL.md), Apache-2.0; the upstream license is retained. Local adaptation narrows the workflow to inbound screening and offline replay, adds repository-specific safety boundaries, and omits the live setup commands. See also `prompt-injection-defense` for broader application controls.

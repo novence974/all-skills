@@ -315,7 +315,7 @@ echo ""
 echo -e "  ${CYAN}claude${NC}"
 echo -e "  ${CYAN}> Loki Mode with PRD at $PROJECT_DIR/$PRD_FILE${NC}"
 echo ""
-echo "Documentation: asklokesh/loki-mode"
+echo "Documentation: https://github.com/asklokesh/loki-mode"
 echo ""
 
 # Cleanup prompt

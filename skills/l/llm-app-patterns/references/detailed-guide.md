@@ -754,7 +754,7 @@ llm_client = LLMWithFallback(
 
 ## Resources
 
-- Dify Platform
+- [Dify Platform](https://github.com/langgenius/dify)
 - [LangChain Docs](https://python.langchain.com/)
 - [LlamaIndex](https://www.llamaindex.ai/)
-- Anthropic Cookbook
+- [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook)

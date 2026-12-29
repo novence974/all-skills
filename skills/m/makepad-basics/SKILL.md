@@ -1,19 +1,22 @@
 ---
 name: makepad-basics
-description: |
-  CRITICAL: Use for Makepad getting started and app structure. Triggers on:
-  makepad, makepad getting started, makepad tutorial, live_design!, app_main!,
-  makepad project setup, makepad hello world, "how to create makepad app",
-  makepad 入门, 创建 makepad 应用, makepad 教程, makepad 项目结构
-risk: critical
-source: "makepad/makepad"
-date_added: "2026-03-06"
-license: MIT
-license_source: "zhanghandong/makepad-skills/blob/187342353fd983ac24dc789645739f0e8d0766c6/LICENSE"
-license_attribution: "Adapted for AAS from Project Robius, zhanghandong/makepad-skills (skills/makepad-basics/SKILL.md). Retain the original notice in LICENSE."
----
+description: 'CRITICAL: Use for Makepad getting started and app structure. Triggers on:
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
+  makepad, makepad getting started, makepad tutorial, live_design!, app_main!,
+
+  makepad project setup, makepad hello world, "how to create makepad app",
+
+  makepad 入门, 创建 makepad 应用, makepad 教程, makepad 项目结构
+
+  '
+license: MIT
+metadata:
+  aas-risk: critical
+  aas-source: https://github.com/makepad/makepad
+  aas-date-added: '2026-03-06'
+  aas-license-source: https://github.com/zhanghandong/makepad-skills/blob/187342353fd983ac24dc789645739f0e8d0766c6/LICENSE
+  aas-license-attribution: Adapted for AAS from Project Robius, zhanghandong/makepad-skills (skills/makepad-basics/SKILL.md). Retain the original notice in LICENSE.
+---
 
 ## Supporting material availability
 
@@ -22,7 +25,7 @@ This catalog copy contains the inline guidance below, but does not include the f
 - `./references/app-structure.md`
 - `./references/event-handling.md`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/makepad/makepad), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 
 # Makepad Basics Skill
@@ -111,7 +114,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-makepad-widgets = { git = "makepad/makepad", rev = "<reviewed-full-commit>" }
+makepad-widgets = { git = "https://github.com/makepad/makepad", rev = "<reviewed-full-commit>" }
 ```
 
 Examples target a historical dev API and require a verified Rust/toolchain/platform setup; replace the commit placeholder before use. Button/label/input examples require matching named widgets in live_design and the pinned revision's event API. Platform package lists and web tooling are illustrative, not a current install guarantee.

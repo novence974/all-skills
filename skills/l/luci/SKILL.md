@@ -3,18 +3,15 @@ name: luci
 description: "Search and summarize local desktop screen history, app activity, and bot-free meeting transcripts via the Luci CLI and ~/.Life notes."
 category: memory
 risk: critical
-source: "Memories-ai-labs/Luci-skills/blob/0e6460244c04e6eba50b7ff488bbcd6d169898c5/skills/official/luci/SKILL.md"
+source: "https://github.com/Memories-ai-labs/Luci-skills/blob/0e6460244c04e6eba50b7ff488bbcd6d169898c5/skills/official/luci/SKILL.md"
 source_repo: Memories-ai-labs/Luci-skills
 source_type: official
 date_added: "2026-12-08"
 author: Memories-ai-labs
 tags: [luci, memory, desktop-history, meetings, transcripts, local-first, cli]
 license: "MIT"
-license_source: "Memories-ai-labs/Luci-skills/blob/0e6460244c04e6eba50b7ff488bbcd6d169898c5/LICENSE"
+license_source: "https://github.com/Memories-ai-labs/Luci-skills/blob/0e6460244c04e6eba50b7ff488bbcd6d169898c5/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Luci Personal History CLI
 
@@ -128,7 +125,7 @@ Expected result (illustrative): Lists key decisions, participants, and open foll
 
 ## Sources and related skills
 
-- Upstream skill: `skills/official/luci/SKILL.md` (MIT License, pinned at commit `0e6460244c04e6eba50b7ff488bbcd6d169898c5`)
-- Upstream repository: Memories-ai-labs/Luci-skills
+- Upstream skill: [`skills/official/luci/SKILL.md`](https://github.com/Memories-ai-labs/Luci-skills/blob/0e6460244c04e6eba50b7ff488bbcd6d169898c5/skills/official/luci/SKILL.md) (MIT License, pinned at commit `0e6460244c04e6eba50b7ff488bbcd6d169898c5`)
+- Upstream repository: [Memories-ai-labs/Luci-skills](https://github.com/Memories-ai-labs/Luci-skills)
 - Companion desktop app: [LUCI](https://luci.memories.ai)
 - Related skills in this catalog: `deja-history`, `agent-memory-mcp`, `meeting-notes`

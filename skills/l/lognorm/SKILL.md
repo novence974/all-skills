@@ -3,7 +3,7 @@ name: lognorm
 description: "Work a site's SEO and AI-visibility (GEO) backlog through the hosted LogNorm MCP server: audits, fixes, content, AI-answer tracking."
 risk: critical
 category: seo
-source: "lognorm/lognorm-mcp/tree/main/skills/lognorm"
+source: "https://github.com/lognorm/lognorm-mcp/tree/main/skills/lognorm"
 source_repo: lognorm/lognorm-mcp
 source_type: official
 date_added: "2026-10-03"
@@ -11,11 +11,8 @@ author: lognorm
 tags: [seo, geo, ai-visibility, mcp, content, growth]
 tools: [claude-code, codex, cursor]
 license: "MIT"
-license_source: "lognorm/lognorm-mcp/blob/main/LICENSE"
+license_source: "https://github.com/lognorm/lognorm-mcp/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # LogNorm teammate
 

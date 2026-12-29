@@ -1,10 +1,10 @@
 # Upstream helpers for longbridge-content
 
-The files listed below were recovered from longbridge/skills at commit `66f45635ac0c7000b714ed0f34ab400b6818be74`. The repository ID is `1224163986`.
+The files listed below were recovered from [longbridge/skills](https://github.com/longbridge/skills) at commit `66f45635ac0c7000b714ed0f34ab400b6818be74`. The repository ID is `1224163986`.
 
 They retain the upstream **MIT** license reproduced in [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt). This notice applies to the listed support files; it does not replace the license metadata of other catalog files. Preserve the upstream license and this attribution when redistributing them.
 
-License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: longbridge/skills/blob/66f45635ac0c7000b714ed0f34ab400b6818be74/LICENSE
+License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: https://github.com/longbridge/skills/blob/66f45635ac0c7000b714ed0f34ab400b6818be74/LICENSE
 
 | Local file | Original upstream path | Original Git blob SHA | Import changes |
 | --- | --- | --- | --- |

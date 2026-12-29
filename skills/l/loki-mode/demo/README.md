@@ -124,7 +124,7 @@ bash demo/run-demo.sh full-stack
 
 ## Archived demo
 
-The historical GIF is optional. The VHS output path above is for newly generated recordings. Inspect recordings for secrets and obtain approval before sharing. Timings are illustrative.
+The [historical GIF](https://github.com/sickn33/agentic-awesome-skills/blob/main/docs/skill-demos/loki-mode/loki-demo.gif) is optional. The VHS output path above is for newly generated recordings. Inspect recordings for secrets and obtain approval before sharing. Timings are illustrative.
 
 ## Creating Final Video
 

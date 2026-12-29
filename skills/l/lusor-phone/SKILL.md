@@ -3,18 +3,15 @@ name: lusor-phone
 description: "Pick the right Lusor MCP tool to read app data, search videos, run agent tasks, check a phone connection, or tap and fill on the user's iPhone or Android."
 category: automation
 risk: critical
-source: lusor-ai/plugins/tree/f0d0529b966066a3d4dabc6de51e49d86516d1fe/plugins/lusor/skills/lusor
+source: https://github.com/lusor-ai/plugins/tree/f0d0529b966066a3d4dabc6de51e49d86516d1fe/plugins/lusor/skills/lusor
 source_repo: lusor-ai/plugins
 source_type: official
 license: MIT
-license_source: lusor-ai/plugins/blob/f0d0529b966066a3d4dabc6de51e49d86516d1fe/LICENSE
+license_source: https://github.com/lusor-ai/plugins/blob/f0d0529b966066a3d4dabc6de51e49d86516d1fe/LICENSE
 date_added: "2026-12-08"
 author: lusor-ai
 tags: [mcp, iphone, android, mobile-automation]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Lusor Phone
 
@@ -134,6 +131,6 @@ Expected result: three video records with captions, accounts, and comment summar
 
 ## Sources and related skills
 
-- Upstream skills: `plugins/lusor/skills/lusor/SKILL.md`, `phone-app-data`, `phone-setup`, and `phone-tasks` in lusor-ai/plugins at commit `f0d0529b966066a3d4dabc6de51e49d86516d1fe`, MIT. They are summarized into this single skill so it stays standalone in this catalog.
+- Upstream skills: `plugins/lusor/skills/lusor/SKILL.md`, `phone-app-data`, `phone-setup`, and `phone-tasks` in [lusor-ai/plugins](https://github.com/lusor-ai/plugins) at commit `f0d0529b966066a3d4dabc6de51e49d86516d1fe`, MIT. They are summarized into this single skill so it stays standalone in this catalog.
 - Setup guides: https://docs.lusor.ai/connect and https://docs.lusor.ai/help/install-the-iphone-app
 - Related skills: `rexphone` (live phone panes inside Superlogical Rex on macOS), `mobilebox-cloud-phones`, `appium-skill`, `android_ui_verification`.

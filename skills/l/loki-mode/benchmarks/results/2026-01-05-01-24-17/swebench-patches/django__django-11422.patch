@@ -20,6 +20,6 @@ Here's the patch:
 +            if hasattr(module, '__file__'):
 +                sys_file_paths.append(module.__file__)
 +            continue
-         # dir. See fabioz/PyDev.Debugger/blob/2d5b98f0/
+         # dir. See https://github.com/fabioz/PyDev.Debugger/blob/2d5b98f0/
          # _pydevd_bundle/pydevd_filtering.py#L25
          if getattr(module, "__spec__", None) is None:

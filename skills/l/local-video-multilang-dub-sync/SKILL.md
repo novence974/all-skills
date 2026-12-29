@@ -10,13 +10,10 @@ date_added: '2026-12-21'
 author: rhinorescuejason-cpu
 tags: [ffmpeg, ffprobe, dubbing, voiceover, atempo, adelay, audio-video-sync, lufs, multilingual]
 license: 'MIT'
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/LICENSE"
 license_attribution: "Copyright (c) 2026 ShortsCutAI (shortscutai.com); MIT notice retained verbatim in LICENSE."
 upstream_commit: "14619c7dd95345dc8d88f8372c11cc6f90607635"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Local Multilingual Video Dubbing & `atempo` Sync Guard Skill
 
@@ -112,6 +109,6 @@ Expected result (illustrative): Step 1 reports the segment duration so ratio = 3
 
 ## Sources and related skills
 
-- Upstream MIT skill (pinned revision `14619c7dd95345dc8d88f8372c11cc6f90607635`): rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/skills/local-video-multilang-dub-sync/SKILL.md
-- Optional companion MCP server for A/V sync drift audits: rhinorescuejason-cpu/astra-video-guard
-- Optional companion MCP server for loudness QC: rhinorescuejason-cpu/video-qc-mcp
+- Upstream MIT skill (pinned revision `14619c7dd95345dc8d88f8372c11cc6f90607635`): https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/skills/local-video-multilang-dub-sync/SKILL.md
+- Optional companion MCP server for A/V sync drift audits: https://github.com/rhinorescuejason-cpu/astra-video-guard
+- Optional companion MCP server for loudness QC: https://github.com/rhinorescuejason-cpu/video-qc-mcp

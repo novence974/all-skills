@@ -231,7 +231,7 @@ bash autonomy/run.sh ./docs/requirements.md
 
 ```bash
 # Clone to your Claude Code skills directory
-git clone asklokesh/loki-mode.git ~/.claude/skills/loki-mode
+git clone https://github.com/asklokesh/loki-mode.git ~/.claude/skills/loki-mode
 ```
 
 See [INSTALLATION.md](INSTALLATION.md) for other installation methods (Web, API Console, minimal curl install).
@@ -291,7 +291,7 @@ Seriously. Go get coffee. It'll be deployed when you get back.
 
 Loki Mode has **37 predefined agent types** organized into **7 specialized swarms**. The orchestrator spawns only what you need—simple projects use 5-10 agents, complex startups spawn 100+.
 
-<img width="5309" height="979" alt="Agent Swarms Visualization" src="user-attachments/assets/7d18635d-a606-401f-8d9f-430e6e4ee689" />
+<img width="5309" height="979" alt="Agent Swarms Visualization" src="https://github.com/user-attachments/assets/7d18635d-a606-401f-8d9f-430e6e4ee689" />
 
 ### **Engineering (8 types)**
 `eng-frontend` `eng-backend` `eng-database` `eng-mobile` `eng-api` `eng-qa` `eng-perf` `eng-infra`
@@ -450,7 +450,7 @@ channels:
 
 ### **Vibe Kanban (Visual Dashboard)**
 
-Integrate with Vibe Kanban for a visual kanban board:
+Integrate with [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) for a visual kanban board:
 
 ```bash
 # Install Vibe Kanban
@@ -517,7 +517,7 @@ Loki Mode incorporates research and patterns from leading AI labs and practition
 | [DeepMind: Scalable Oversight via Debate](https://deepmind.google/research/publications/34920/) | Debate-based verification |
 | [DeepMind: SIMA 2](https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/) | Self-improvement loop |
 | [OpenAI: Agents SDK](https://openai.github.io/openai-agents-python/) | Guardrails, tripwires, tracing |
-| NVIDIA ToolOrchestra | Efficiency metrics, reward signals |
+| [NVIDIA ToolOrchestra](https://github.com/NVlabs/ToolOrchestra) | Efficiency metrics, reward signals |
 | [CONSENSAGENT (ACL 2025)](https://aclanthology.org/2025.findings-acl.1141/) | Anti-sycophancy, blind review |
 | [GoalAct](https://arxiv.org/abs/2504.16563) | Hierarchical planning |
 
@@ -529,8 +529,8 @@ Loki Mode incorporates research and patterns from leading AI labs and practition
 
 ### Inspirations
 
-- LerianStudio/ring - Subagent-driven-development pattern
-- Awesome Agentic Patterns - 105+ production patterns
+- [LerianStudio/ring](https://github.com/LerianStudio/ring) - Subagent-driven-development pattern
+- [Awesome Agentic Patterns](https://github.com/nibzard/awesome-agentic-patterns) - 105+ production patterns
 
 **[Full Acknowledgements](ACKNOWLEDGEMENTS.md)** - Complete list of 50+ research papers, articles, and resources
 
@@ -541,7 +541,7 @@ Built for the [Claude Code](https://claude.ai) ecosystem, powered by Anthropic's
 **Ready to build a startup while you sleep?**
 
 ```bash
-git clone asklokesh/loki-mode.git ~/.claude/skills/loki-mode
+git clone https://github.com/asklokesh/loki-mode.git ~/.claude/skills/loki-mode
 bash autonomy/run.sh your-prd.md
 ```
 

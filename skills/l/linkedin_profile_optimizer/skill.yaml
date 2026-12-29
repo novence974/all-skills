@@ -1,5 +1,0 @@
-name: "linkedin_profile_optimizer"
-title: "Linkedin Profile Optimizer"
-description: "Audits and rewrites a LinkedIn profile from pasted text: headline, About, experience, skills, Featured, banner and photo Use when this method fits the requested task."
-category: "tools"
-include_in_prompt: false

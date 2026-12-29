@@ -7,19 +7,16 @@ source: community
 date_added: '2026-09-21'
 risk: unknown
 license: MIT
-license_source: "zhanghandong/makepad-skills/blob/6e16c8d5beefcb410d57e83a799014beb2957977/README.md"
+license_source: "https://github.com/zhanghandong/makepad-skills/blob/6e16c8d5beefcb410d57e83a799014beb2957977/README.md"
 license_attribution: "Adapted from zhanghandong/makepad-skills (skills/makepad-2.0-layout/SKILL.md). License declared in the upstream README."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Limitations
 - Verify against current Makepad 2.0 docs; upstream APIs change frequently.
 - Do not run bundled scripts without explicit user approval.
 ## When to Use
 - Build or diagnose Makepad layouts using the project's installed Splash/script DSL.
 - Investigate sizing, flow, clipping, scrolling or overlay-placement problems.
-First identify the exact Makepad revision and DSL in the project. These sketches assume the imported 2.0-style syntax and are not compiled test fixtures; do not migrate a working application wholesale to match them. See the official Makepad repository for matching widget/source examples.
+First identify the exact Makepad revision and DSL in the project. These sketches assume the imported 2.0-style syntax and are not compiled test fixtures; do not migrate a working application wholesale to match them. See the [official Makepad repository](https://github.com/makepad/makepad) for matching widget/source examples.
 # Makepad 2.0 Layout System
 Makepad uses a **layout turtle** system -- not CSS flexbox, not CSS grid. The turtle walks
 through children one by one, placing each widget according to two core concepts:

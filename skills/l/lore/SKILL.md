@@ -11,11 +11,8 @@ author: TheaDust
 tags: [memory, knowledge-base, project-context, monorepo, markdown, conventions, adr, agent-skills]
 tools: [claude, cursor, gemini, codex, copilot, opencode, cline, aider]
 license: MIT
-license_source: "TheaDust/lore/blob/25111dead1b54053d65124e43c35d307951c1844/LICENSE"
+license_source: "https://github.com/TheaDust/lore/blob/25111dead1b54053d65124e43c35d307951c1844/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # lore — Framework-agnostic Memory Management
 

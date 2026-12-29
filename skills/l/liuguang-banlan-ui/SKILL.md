@@ -10,12 +10,9 @@ author: 3516027002att-ui
 tags: [ui, frontend, oklch, webgl, accessibility]
 tools: [codex, claude, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/3ff3635944bfe705a36726a2a89522ebf3038359/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/3ff3635944bfe705a36726a2a89522ebf3038359/LICENSE-CONTENT"
 license_attribution: "Guide submitted by 3516027002att-ui in PR #1154. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # 流光斑斓 UI 工坊
 

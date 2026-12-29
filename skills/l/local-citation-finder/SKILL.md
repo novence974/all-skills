@@ -11,12 +11,9 @@ author: WHOISABHISHEKADHIKARI
 tags: [seo, tool]
 tools: [codex]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2697af57c1f486eb404f4bf402e4372ad75a743a/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2697af57c1f486eb404f4bf402e4372ad75a743a/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2129. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Local Citation Finder
 
 ## Overview

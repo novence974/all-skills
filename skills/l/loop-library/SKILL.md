@@ -9,7 +9,7 @@ source_type: official
 date_added: "2026-06-19"
 author: Forward Future
 license: MIT
-license_source: "Forward-Future/loop-library/blob/main/LICENSE"
+license_source: "https://github.com/Forward-Future/loop-library/blob/main/LICENSE"
 tags:
   - ai-agents
   - workflows
@@ -23,9 +23,6 @@ tools:
   - gemini-cli
   - codex-cli
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Loop Library
 
@@ -41,7 +38,7 @@ iterative improvement process, existing Loop Library recommendation, or help
 turning an outcome into a bounded copy-ready loop through a short question-led
 design session.
 
-_Source: Forward-Future/loop-library (MIT)._
+_Source: [Forward-Future/loop-library](https://github.com/Forward-Future/loop-library) (MIT)._
 
 ## Route the request
 

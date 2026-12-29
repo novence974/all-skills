@@ -3,22 +3,19 @@ name: magic-hour-image-to-video
 description: "Animate a still frame into video with Magic Hour MCP or API: inspect the start frame first, direct subject and camera motion, and verify the rendered clip."
 category: media
 risk: critical
-source: magichourhq/skills/tree/bd8fe959ecf739c7d91e0eff0eb6d13f39bdedf4/skills/magic-hour-image-to-video
+source: https://github.com/magichourhq/skills/tree/bd8fe959ecf739c7d91e0eff0eb6d13f39bdedf4/skills/magic-hour-image-to-video
 source_repo: magichourhq/skills
 source_type: official
 license: MIT
-license_source: magichourhq/skills/blob/bd8fe959ecf739c7d91e0eff0eb6d13f39bdedf4/skills/magic-hour-image-to-video/LICENSE.txt
+license_source: https://github.com/magichourhq/skills/blob/bd8fe959ecf739c7d91e0eff0eb6d13f39bdedf4/skills/magic-hour-image-to-video/LICENSE.txt
 date_added: "2026-12-16"
 author: magichourhq
 tags: [magic-hour, image-to-video, video-generation, ai-video, media-api]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Magic Hour Image to Video
 
-Adapted from the official Magic Hour Skills bundle under the [MIT License](LICENSE). Produce a usable short video by validating the appearance of the start frame first, then directing motion and verifying the finished clip.
+Adapted from the official [Magic Hour Skills](https://github.com/magichourhq/skills/tree/bd8fe959ecf739c7d91e0eff0eb6d13f39bdedf4/skills/magic-hour-image-to-video) bundle under the [MIT License](LICENSE). Produce a usable short video by validating the appearance of the start frame first, then directing motion and verifying the finished clip.
 
 ## When to Use
 
@@ -106,9 +103,9 @@ Expected result (illustrative): One video project ID returned by create_video_fr
 
 ## Sources and Related Skills
 
-- Official upstream skill (pinned commit): magichourhq/skills — magic-hour-image-to-video
+- Official upstream skill (pinned commit): [magichourhq/skills — magic-hour-image-to-video](https://github.com/magichourhq/skills/tree/bd8fe959ecf739c7d91e0eff0eb6d13f39bdedf4/skills/magic-hour-image-to-video)
 - Retained upstream license: [MIT License](LICENSE)
 - Product documentation: [Magic Hour Image to Video](https://magichour.ai/products/image-to-video)
 - API schema reference: [Magic Hour OpenAPI Specification](https://docs.magichour.ai/api-reference/openapi.json)
-- MCP authentication guide: magichourhq/magic-hour-mcp user guide
+- MCP authentication guide: [magichourhq/magic-hour-mcp user guide](https://github.com/magichourhq/magic-hour-mcp/blob/main/user.md)
 - Related catalog skills: `atlas-cloud-media`, `ad-creative-video`

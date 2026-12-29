@@ -20,7 +20,7 @@ Looking at the Django migration autodetector, the fix needs to be in the `genera
      def generate_removed_indexes(self):
          for (app_label, model_name), alt_indexes in self.altered_indexes.items():
 
-Wait, let me reconsider. The issue is specifically about the ordering of operations. Looking at the PR mentioned in the hints (iurisilvio/django), I need to understand the exact fix location.
+Wait, let me reconsider. The issue is specifically about the ordering of operations. Looking at the PR mentioned in the hints (https://github.com/iurisilvio/django), I need to understand the exact fix location.
 
 The `_order` field is created by `AlterOrderWithRespectTo`. When an index includes `_order`, the `AddIndex` operation needs to depend on the `AlterOrderWithRespectTo` operation.
 

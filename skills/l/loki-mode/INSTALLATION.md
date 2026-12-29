@@ -21,7 +21,7 @@ Complete installation instructions for all platforms and use cases.
 
 ```bash
 # Clone to your skills directory
-git clone asklokesh/loki-mode.git ~/.claude/skills/loki-mode
+git clone https://github.com/asklokesh/loki-mode.git ~/.claude/skills/loki-mode
 ```
 
 **Done!** Skip to [Verify Installation](#verify-installation).
@@ -36,7 +36,7 @@ Loki Mode can be installed for Claude Code in three ways:
 
 **Personal installation (available in all projects):**
 ```bash
-git clone asklokesh/loki-mode.git ~/.claude/skills/loki-mode
+git clone https://github.com/asklokesh/loki-mode.git ~/.claude/skills/loki-mode
 ```
 
 **Project-specific installation:**
@@ -45,7 +45,7 @@ git clone asklokesh/loki-mode.git ~/.claude/skills/loki-mode
 cd /path/to/your/project
 
 # Clone to local skills directory
-git clone asklokesh/loki-mode.git .claude/skills/loki-mode
+git clone https://github.com/asklokesh/loki-mode.git .claude/skills/loki-mode
 ```
 
 ### Option B: Download from Releases
@@ -55,10 +55,10 @@ git clone asklokesh/loki-mode.git .claude/skills/loki-mode
 cd ~/.claude/skills
 
 # Get latest version number
-VERSION=$(curl -s repos/asklokesh/loki-mode/releases/latest | grep tag_name | cut -d'"' -f4 | tr -d 'v')
+VERSION=$(curl -s https://api.github.com/repos/asklokesh/loki-mode/releases/latest | grep tag_name | cut -d'"' -f4 | tr -d 'v')
 
 # Download and extract
-curl -L -o loki-mode.zip "asklokesh/loki-mode/releases/download/v${VERSION}/loki-mode-claude-code-${VERSION}.zip"
+curl -L -o loki-mode.zip "https://github.com/asklokesh/loki-mode/releases/download/v${VERSION}/loki-mode-claude-code-${VERSION}.zip"
 unzip loki-mode.zip && rm loki-mode.zip
 ```
 
@@ -76,7 +76,7 @@ For using Loki Mode on the Claude.ai web interface:
 
 ### Step 1: Download the Skill Package
 
-1. Go to Releases
+1. Go to [Releases](https://github.com/asklokesh/loki-mode/releases)
 2. Download **either**:
    - `loki-mode-X.X.X.zip` (standard format)
    - `loki-mode-X.X.X.skill` (skill format)
@@ -101,7 +101,7 @@ For using Loki Mode through the Anthropic API Console (console.anthropic.com):
 
 ### Step 1: Download the API Package
 
-1. Go to Releases
+1. Go to [Releases](https://github.com/asklokesh/loki-mode/releases)
 2. Download **`loki-mode-api-X.X.X.zip`** (note the `-api-` version)
 
    **Important:** The API version has a different file structure than the web version.
@@ -348,14 +348,14 @@ After installation:
 
 3. **Create Your First PRD:** See the Quick Start section in README
 
-4. **Join the Community:** Report issues or contribute at GitHub
+4. **Join the Community:** Report issues or contribute at [GitHub](https://github.com/asklokesh/loki-mode)
 
 ---
 
 ## Need Help?
 
-- **Issues/Bugs:** GitHub Issues
-- **Discussions:** GitHub Discussions
+- **Issues/Bugs:** [GitHub Issues](https://github.com/asklokesh/loki-mode/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/asklokesh/loki-mode/discussions)
 - **Documentation:** [README.md](README.md)
 
 ---

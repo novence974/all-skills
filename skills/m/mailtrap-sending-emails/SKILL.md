@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-06-19"
 license: MIT
-license_source: "mailtrap/mailtrap-skills/blob/13969f6c46e9c99a4f8d63957f522e2dc9d402a4/LICENSE"
+license_source: "https://github.com/mailtrap/mailtrap-skills/blob/13969f6c46e9c99a4f8d63957f522e2dc9d402a4/LICENSE"
 license_attribution: "Adapted from mailtrap/mailtrap-skills (skills/sending-emails/SKILL.md). See LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Sending emails (Mailtrap)
 
@@ -147,13 +144,13 @@ Use the same API operations as non-template sends.
 
 ### SDKs
 
-- Node.js
-- Python
-- PHP
-- Ruby
-- Java
-- .NET
-- CLI
+- [Node.js](https://github.com/mailtrap/mailtrap-nodejs)
+- [Python](https://github.com/mailtrap/mailtrap-python)
+- [PHP](https://github.com/mailtrap/mailtrap-php)
+- [Ruby](https://github.com/mailtrap/mailtrap-ruby)
+- [Java](https://github.com/mailtrap/mailtrap-java)
+- [.NET](https://github.com/mailtrap/mailtrap-dotnet)
+- [CLI](https://github.com/mailtrap/mailtrap-cli)
 
 ## Suppressions
 

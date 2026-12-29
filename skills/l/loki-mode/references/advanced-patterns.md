@@ -452,4 +452,4 @@ Level 4: Hierarchical Planning + Decomposition
 - [A-Mem: Agentic Memory System](https://arxiv.org/html/2502.12110v11)
 - [Multi-Agent Reflexion (MAR)](https://arxiv.org/html/2512.20845)
 - [Iter-VF: Iterative Verification-First](https://arxiv.org/html/2511.21734v1)
-- Awesome Agentic Patterns
+- [Awesome Agentic Patterns](https://github.com/nibzard/awesome-agentic-patterns)

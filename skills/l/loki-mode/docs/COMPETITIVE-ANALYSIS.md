@@ -35,7 +35,7 @@ Loki Mode has **unique differentiation** in business operations automation but f
 ## Detailed Competitor Analysis
 
 ### Claude-Flow (10.7K Stars)
-**Repository:** ruvnet/claude-flow
+**Repository:** [ruvnet/claude-flow](https://github.com/ruvnet/claude-flow)
 
 **Strengths:**
 - 64+ agent system with hive-mind coordination
@@ -59,7 +59,7 @@ Loki Mode has **unique differentiation** in business operations automation but f
 ---
 
 ### MetaGPT (62.4K Stars)
-**Repository:** FoundationAgents/MetaGPT
+**Repository:** [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT)
 **Paper:** ICLR 2024 Oral (Top 1.8%)
 
 **Strengths:**
@@ -84,7 +84,7 @@ Loki Mode has **unique differentiation** in business operations automation but f
 ---
 
 ### CrewAI (25K+ Stars, $18M Raised)
-**Repository:** crewAIInc/crewAI
+**Repository:** [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)
 
 **Strengths:**
 - 5.76x faster than LangGraph
@@ -321,10 +321,10 @@ Loki Mode has **unique differentiation** in business operations automation but f
 
 ## Sources
 
-- Claude-Flow GitHub
-- MetaGPT GitHub
+- [Claude-Flow GitHub](https://github.com/ruvnet/claude-flow)
+- [MetaGPT GitHub](https://github.com/FoundationAgents/MetaGPT)
 - [MetaGPT Paper (ICLR 2024)](https://openreview.net/forum?id=VtmBAGCN7o)
-- CrewAI GitHub
+- [CrewAI GitHub](https://github.com/crewAIInc/crewAI)
 - [CrewAI Framework 2025 Review](https://latenode.com/blog/ai-frameworks-technical-infrastructure/crewai-framework/crewai-framework-2025-complete-review-of-the-open-source-multi-agent-ai-platform)
 - [Cursor AI Review 2025](https://skywork.ai/blog/cursor-ai-review-2025-agent-refactors-privacy/)
 - [Cursor 2.0 Features](https://cursor.com/changelog/2-0)

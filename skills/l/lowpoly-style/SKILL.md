@@ -3,7 +3,7 @@ name: lowpoly-style
 description: Low-poly art direction for Blender inspired by PS1/PS2, Lethal Company, Mouthwashing, and Fear to Fathom. Use for readable silhouettes, minimal polygons, simple materials, and strong atmosphere.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -130,7 +130,3 @@ Before approving any asset:
 |-------|-----------|-----------|
 | PS1 techniques | `references/ps1-aesthetic.md` | Retro authentic look |
 | Asset budgets | `../references/polycount-budgets.md` | Budget setting |
-
-
----
-Source: arjun988/blender-skills (skill `lowpoly-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

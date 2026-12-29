@@ -11,9 +11,6 @@ author: instax-dutta
 tags: [idea-validation, market-research, voice-of-customer, reddit, competitive-analysis, evidence]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Market Validator
 
 ## Overview
@@ -163,8 +160,8 @@ proprietary details, an unreleased product name or a customer name.
 
 ## Sources and related skills
 
-- agent-reach: Panniantong/Agent-Reach
+- agent-reach: <https://github.com/Panniantong/Agent-Reach>
 - Upstream skill repository:
-  instax-dutta/market-validator
+  <https://github.com/instax-dutta/market-validator>
 - Follow with `darpa-audit` to test the idea's internal logic, or
   `master-pitcher` when the evidence becomes a fundraising narrative.

@@ -3,24 +3,21 @@ name: llm-api-purity-check
 description: "Audit third-party LLM API proxies and gateways locally for hidden prompt injection, model substitution, broken Prompt Caching, unexpected thinking-signature behavior, and token billing inflation."
 category: security
 risk: critical
-source: "yiios/llm-api-purity-check"
+source: "https://github.com/yiios/llm-api-purity-check"
 source_repo: yiios/llm-api-purity-check
 source_type: community
 license: MIT
-license_source: "yiios/llm-api-purity-check/blob/e15901a8ca4ffed288246b7184896df0890185a5/LICENSE"
+license_source: "https://github.com/yiios/llm-api-purity-check/blob/e15901a8ca4ffed288246b7184896df0890185a5/LICENSE"
 date_added: "2026-12-03"
 author: yiios
 tags: [llm-security, api-gateway, prompt-injection, prompt-caching, fingerprinting, audit]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # LLM API Purity Check
 
 ## Overview
 
-Run local, pre-flight security and fidelity audits against third-party OpenAI Chat (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), and Anthropic Messages (`/v1/messages`) API proxies, relays, and gateways using the zero-dependency MIT CLI `yiios/llm-api-purity-check`.
+Run local, pre-flight security and fidelity audits against third-party OpenAI Chat (`/v1/chat/completions`), OpenAI Responses (`/v1/responses`), and Anthropic Messages (`/v1/messages`) API proxies, relays, and gateways using the zero-dependency MIT CLI [`yiios/llm-api-purity-check`](https://github.com/yiios/llm-api-purity-check).
 
 Outputs a structured JSON report (or secret-redacted Markdown summary card) covering hidden/conditional prompt injection, `/v1/responses` instruction and tool tampering, SSE streaming integrity and output-token billing inflation (with thinking-model exemption), two-round real Prompt Caching verification, dynamic anti-downgrade logic probes, 38-model 1–355 numerical fingerprinting, plus optional Anthropic Thinking cryptographic signature roundtrip and 64x64 PNG multimodal vision pass-through checks.
 
@@ -88,7 +85,7 @@ An operator reports zero cache hits on repeated synthetic inputs. Record the rou
 
 ## Sources and related skills
 
-- Upstream repository (pinned revision): `yiios/llm-api-purity-check` (`v1.4.0`, MIT)
+- Upstream repository (pinned revision): [`yiios/llm-api-purity-check`](https://github.com/yiios/llm-api-purity-check/tree/e15901a8ca4ffed288246b7184896df0890185a5) (`v1.4.0`, MIT)
 - Upstream license & notices: [LICENSE](LICENSE) and [Third-Party Notices](references/third-party-notices.md)
 - Detailed CLI & JSON reference: [CLI Reference and JSON Interpretation Guide](references/cli-and-interpretation.md)
 - Optional browser-based hosted verifier (separate from local CLI): [AIAPIPK Detect](https://www.aiapipk.com/detect/)

@@ -7,15 +7,12 @@ source: community
 source_repo: hyhmrright/logic-lens
 source_type: community
 license: "MIT"
-license_source: "hyhmrright/logic-lens/blob/main/LICENSE"
+license_source: "https://github.com/hyhmrright/logic-lens/blob/main/LICENSE"
 date_added: "2026-04-29"
 author: hyhmrright
 tags: [code-review, logic-analysis, debugging, security-review, claude-code]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Logic Lens
 
@@ -115,16 +112,10 @@ The upstream contributor reports benchmark benefits, but this tree bundles no co
 
 ## Additional Resources
 
-- GitHub Repository
+- [GitHub Repository](https://github.com/hyhmrright/logic-lens)
 - [Dev.to Article: Why AI Code Review Misses the Most Dangerous Bugs](https://dev.to/hyhmrright/why-ai-code-review-misses-the-most-dangerous-bugs-logic-lens-fixes-that-4a8l)
 - [Claude Code Skills Documentation](https://docs.anthropic.com/claude-code)
 
 ## Limitations
 
 Use this skill only when the task clearly matches the scope described above (code review and logic analysis). Logic Lens provides AI-powered analysis and should be combined with human review for production-critical decisions. Do not treat the output as a substitute for environment-specific testing or security audits.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/control` — runtime or user-project path, created during use.

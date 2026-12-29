@@ -2,16 +2,13 @@
 name: loopy
 description: "Discover, find, compare, audit, repair, adapt, craft, run, debrief, and prepare repeatable AI-agent loops for publication."
 risk: critical
-source: Forward-Future/loop-library/tree/main/skills/loopy
+source: https://github.com/Forward-Future/loop-library/tree/main/skills/loopy
 source_repo: Forward-Future/loop-library
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: Forward-Future/loop-library/blob/main/LICENSE
+license_source: https://github.com/Forward-Future/loop-library/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Loopy
 ## When to Use

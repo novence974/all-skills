@@ -9,12 +9,9 @@ date_added: "2026-12-09"
 author: sickn33
 tags: [macos, storage, diagnostics, maintenance]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/66eae964df7a276b746f40db7d6d73baf755fea9/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/66eae964df7a276b746f40db7d6d73baf755fea9/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2984. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # macOS Maintenance
 
@@ -30,7 +27,7 @@ license_attribution: "Original AAS prose contributed in PR #2984. Code and third
 
 Use macOS and Python 3. Run `python3 scripts/mds --help` from this skill's directory, or use the absolute path to the bundled launcher. Trash previews, moves, and restores also require the Apple Swift toolchain. The launcher compiles the bundled helper in a temporary directory. The core workflow runs locally and requires no account.
 
-DiskPilot is an optional graphical alternative. If it is already installed and permitted by macOS, select the requested root and verify the completed scan's root, date, and inaccessible folders. Mole is an optional CLI for a second estimate. Check `mo --version` and the installed command's help before use. The bundled CLI works independently. Respect Gatekeeper and macOS privacy permissions.
+[DiskPilot](https://github.com/Devanshgoel-123/diskpilot/releases) is an optional graphical alternative. If it is already installed and permitted by macOS, select the requested root and verify the completed scan's root, date, and inaccessible folders. [Mole](https://github.com/tw93/Mole) is an optional CLI for a second estimate. Check `mo --version` and the installed command's help before use. The bundled CLI works independently. Respect Gatekeeper and macOS privacy permissions.
 
 ## Read-only diagnosis
 
@@ -86,4 +83,4 @@ For custom exclusions, use `~/Library/Application Support/mac-disk-search/keep-p
 
 ## Sources
 
-Original skill by Niccolò Lucioli (@sickn33). The storage target catalog adapts path rules from Juba Kitiashvili's mac-storage-cleaner and Yiqi Feng's CleanMyMac. The bundled catalog measures paths with local classifications. See the [mac-storage-cleaner license](references/storage-targets-LICENSE) and [CleanMyMac license](references/storage-targets-feng-LICENSE).
+Original skill by Niccolò Lucioli (@sickn33). The storage target catalog adapts path rules from [Juba Kitiashvili's mac-storage-cleaner](https://github.com/JubaKitiashvili/mac-storage-cleaner/tree/e680613523f2557e3f5aebd422eb5efff6ab42d9) and [Yiqi Feng's CleanMyMac](https://github.com/fengyiqicoder/CleanMyMac/tree/d2485b07546aa3e927342076cd9966aac60e2910). The bundled catalog measures paths with local classifications. See the [mac-storage-cleaner license](references/storage-targets-LICENSE) and [CleanMyMac license](references/storage-targets-feng-LICENSE).
