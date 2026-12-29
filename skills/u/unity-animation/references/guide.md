@@ -94,7 +94,7 @@ public static class BuildLocomotionController
 
 ## References
 
-- Read `references/blend-trees-and-ik.md` when setting up 1D or 2D blend trees, layers with
+- Read [`references/blend-trees-and-ik.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-animation/references/blend-trees-and-ik.md) when setting up 1D or 2D blend trees, layers with
   Avatar Masks, humanoid IK (`OnAnimatorIK`, look-at, foot IK), or additive reference poses.
 
 ## Related skills

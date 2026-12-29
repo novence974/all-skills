@@ -1,5 +1,0 @@
-name: "vercel_optimize"
-title: "Vercel Performance & Edge Optimization"
-description: "Fine-tune Vercel Edge Middleware, Image Optimization CDN, asset cache headers, and cold start reduction. Use when this method fits the requested task."
-category: "Privacy"
-include_in_prompt: false

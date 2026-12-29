@@ -11,11 +11,8 @@ date_added: "2026-12-10"
 tags: [video-review, video-annotation, mcp, ffmpeg, remotion, manim, qa, frame-accurate]
 tools: [claude, codex, cursor, antigravity, gemini]
 license: "MIT"
-license_source: "oldsixxiaolv/video-annotator/blob/c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b/LICENSE"
+license_source: "https://github.com/oldsixxiaolv/video-annotator/blob/c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Video Annotator
 
@@ -31,9 +28,9 @@ This entry is a reviewed pointer, not an executable bundle. It contains no scrip
 
 | Pinned identity | Value |
 | --- | --- |
-| Upstream repository | `oldsixxiaolv/video-annotator` |
+| Upstream repository | [`oldsixxiaolv/video-annotator`](https://github.com/oldsixxiaolv/video-annotator) |
 | Release tag | `v0.9.5` |
-| Commit SHA | `c88ccadf` (`c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b`) |
+| Commit SHA | [`c88ccadf`](https://github.com/oldsixxiaolv/video-annotator/tree/c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b) (`c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b`) |
 | Root tree SHA | `5c2725c77808663e75aad2c7cb75a7e52d0a7afd` |
 | npm package | `video-annotator@0.9.5` (shasum `3ff2fc3a68ca625f77d84461f44b74146cb74aff`) |
 | MCP Registry ID | `io.github.oldsixxiaolv/video-annotator` (`0.9.5`) |
@@ -49,18 +46,18 @@ This entry is a reviewed pointer, not an executable bundle. It contains no scrip
 
 - Node.js `>= 20` (no external runtime npm dependencies).
 - Local `ffmpeg` and `ffprobe` on `PATH` for frame extraction, transcoding non-H.264 codecs, FFmpeg QC, and burned-in MP4 export. If FFmpeg is missing, the tool does not download binaries silently; it asks for explicit confirmation before fetching pinned portable FFmpeg archives.
-- No cloud account, API key, or paid service is required. Fetching the upstream repo during setup requires network access to ``.
+- No cloud account, API key, or paid service is required. Fetching the upstream repo during setup requires network access to `github.com`.
 
 ## Setup (pinned and user-approved)
 
 ### 1. Clone and verify the pinned commit before activating
 
-Tell the user this downloads commit `c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b` from `` into a temporary directory for inspection, and wait for confirmation before running:
+Tell the user this downloads commit `c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b` from `github.com` into a temporary directory for inspection, and wait for confirmation before running:
 
 ```bash
 set -e
 review_dir="$(mktemp -d)"
-git clone --quiet --filter=blob:none --no-checkout oldsixxiaolv/video-annotator.git "$review_dir/src"
+git clone --quiet --filter=blob:none --no-checkout https://github.com/oldsixxiaolv/video-annotator.git "$review_dir/src"
 git -C "$review_dir/src" checkout --quiet c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b
 test "$(git -C "$review_dir/src" rev-parse 'c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b^{tree}')" = '5c2725c77808663e75aad2c7cb75a7e52d0a7afd' && echo TREE-OK
 ```
@@ -147,12 +144,6 @@ Expected result (illustrative): export_annotations(video_path="./renders/cut_v2.
 
 ## Sources and related skills
 
-- Upstream repository (MIT, pinned commit `c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b`): oldsixxiaolv/video-annotator; MIT notice retained at `skills/video-annotator/LICENSE`.
+- Upstream repository (MIT, pinned commit `c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b`): [oldsixxiaolv/video-annotator](https://github.com/oldsixxiaolv/video-annotator/tree/c88ccadf3fcc7f9a216ef72fd80fa1c708bdb91b); MIT notice retained at `skills/video-annotator/LICENSE`.
 - Related catalog skills: `remotion`, `cinetic`, `ultrafast` (video generation), `chatcut-video-editor` (hosted transcript editing), `reelcue` (video scoring), `lookdev` (general parameter tuning studio).
 - Affiliation: I (`oldsixxiaolv`) am the author and maintainer of the upstream `oldsixxiaolv/video-annotator` repository.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/pre_invocation_hook.mjs` — executable script not bundled in this catalog entry.

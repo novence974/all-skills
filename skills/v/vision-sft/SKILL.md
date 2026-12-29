@@ -1,15 +1,7 @@
 ---
-name: "vision-sft"
-description: "Fine-tune vision-language models (VLMs) with supervised learning on image+text data. Use when adapting a VLM to a visual domain or task, configuring frozen-vision-tower LoRA, or debugging a VLM fine-tune that trains without learning."
+name: vision-sft
+description: Fine-tune vision-language models (VLMs) with supervised learning on image+text data. Use when adapting a VLM to a visual domain or task, configuring frozen-vision-tower LoRA, or debugging a VLM fine-tune that trains without learning.
 ---
-
-# Vision Sft
-
-## Purpose
-
-Fine-tune vision-language models (VLMs) with supervised learning on image+text data. Use when adapting a VLM to a visual domain or task, configuring frozen-vision-tower LoRA, or debugging a VLM fine-tune that trains without learning.
-
-## Method
 
 # Vision-Language SFT
 
@@ -216,13 +208,3 @@ text-only LoRA fundamentals this skill
 specializes; `grpo-rlvr-training` covers VLM-RL
 (reference-only); `dataset-curation` covers
 image+text dataset preparation this skill doesn't.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `vision-sft` in plugin `llm-finetuning` of wshobson/agents (`plugins/llm-finetuning/skills/vision-sft/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

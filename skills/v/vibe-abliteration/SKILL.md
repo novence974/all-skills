@@ -11,14 +11,11 @@ author: instax-dutta
 tags: [abliteration, heretic, model-editing, refusal-removal, optuna, model-cards]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Vibe Abliteration
 
 ## Overview
 
-Automate directional ablation with Heretic, a
+Automate directional ablation with [Heretic](https://github.com/p-e-w/heretic), a
 tool that edits a model's weights to reduce refusals while measuring the cost in
 KL divergence from the base model.
 
@@ -162,9 +159,9 @@ that boundary once, plainly, then continue.
 
 ## Sources and related skills
 
-- Heretic: p-e-w/heretic
+- Heretic: <https://github.com/p-e-w/heretic>
 - The ablation method (Arditi et al., 2024): <https://arxiv.org/abs/2406.11717>
 - Upstream skill repository:
-  instax-dutta/vibe-abliteration
+  <https://github.com/instax-dutta/vibe-abliteration>
 - For the training-side alternative, use `finetune-llm`; for measuring whether a
   model actually changed, use an evaluation skill.

@@ -3,7 +3,7 @@ name: vfx-fx
 description: Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -85,7 +85,3 @@ Brief (silhouette + timing) → Proxy emitter → Sim/GN prototype
 | Fx Timing Brief | `references/fx-timing-brief.md` | When needed |
 | Volume Domain Rules | `references/volume-domain-rules.md` | When needed |
 | Game Fx Export | `references/game-fx-export.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `vfx-fx`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

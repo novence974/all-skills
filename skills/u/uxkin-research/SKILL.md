@@ -3,7 +3,7 @@ name: uxkin-research
 description: "Research how real products handle a screen, flow or visual style before designing it: search UXKIN's real iOS screens, user journeys and website design systems, compare several and report what they share."
 category: frontend
 risk: safe
-source: uxkin/agent/tree/main/skills/uxkin-research
+source: https://github.com/uxkin/agent/tree/main/skills/uxkin-research
 source_repo: uxkin/agent
 source_type: official
 date_added: "2026-10-09"
@@ -11,11 +11,8 @@ author: UXKIN
 tags: [ui, ux, design, research, mcp, design-system]
 tools: [claude, codex, cursor, copilot, gemini]
 license: MIT
-license_source: uxkin/agent/blob/main/LICENSE
+license_source: https://github.com/uxkin/agent/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # UXKIN research
 

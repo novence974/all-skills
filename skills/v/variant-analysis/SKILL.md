@@ -5,12 +5,9 @@ risk: offensive
 source: community
 date_added: "2026-03-06"
 license: CC-BY-SA-4.0
-license_source: "trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
-license_attribution: "Adapted for AAS from Trail of Bits. Original: trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/variant-analysis/skills/variant-analysis/SKILL.md. See LICENSE for the ShareAlike terms."
+license_source: "https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
+license_attribution: "Adapted for AAS from Trail of Bits. Original: https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/variant-analysis/skills/variant-analysis/SKILL.md. See LICENSE for the ShareAlike terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
@@ -177,10 +174,3 @@ Ready-to-use templates in `resources/`:
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `resources/codeql` — runtime or user-project path, created during use.
-- `resources/semgrep` — runtime or user-project path, created during use.

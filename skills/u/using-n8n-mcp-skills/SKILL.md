@@ -2,17 +2,14 @@
 name: using-n8n-mcp-skills
 description: Route n8n MCP workflow design, editing, validation, testing, deployment, credential, execution, and debugging tasks to specialist guidance.
 risk: critical
-source: czlonkowski/n8n-skills/tree/main/skills/using-n8n-mcp-skills
+source: https://github.com/czlonkowski/n8n-skills/tree/main/skills/using-n8n-mcp-skills
 source_repo: czlonkowski/n8n-skills
 source_type: community
 date_added: "2026-07-21"
 author: Romuald Czlonkowski
 license: MIT
-license_source: czlonkowski/n8n-skills/blob/main/LICENSE
+license_source: https://github.com/czlonkowski/n8n-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Using the n8n-mcp Skills
 

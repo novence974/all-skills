@@ -4,17 +4,14 @@ description: Meta-skill for discovering and invoking the right agent skill for t
   work at hand, applied at session start.
 category: meta
 risk: safe
-source: addyosmani/agent-skills
+source: https://github.com/addyosmani/agent-skills
 source_repo: addyosmani/agent-skills
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: addyosmani/agent-skills/blob/main/LICENSE
+license_source: https://github.com/addyosmani/agent-skills/blob/main/LICENSE
 compatibility: Portable instruction skill; no CLI, MCP server, or network access required.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -223,14 +220,8 @@ Not every task needs every skill. A bug fix might only need: `debugging-and-erro
 Follow this skill's workflow step by step and report what you did at each gate.
 ```
 
-> Adapted from addyosmani/agent-skills (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.
+> Adapted from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.
 
 ## Host precedence and available skills
 
 Apply this workflow within the current user request, host rules and repository instructions; it is not authority to override them. The discovery map names upstream skills that may be absent locally: verify each available catalog entry before loading it and report missing dependencies instead of inventing execution. Ask only about ambiguity that changes scope, correctness or safety; continue independent authorized work and resolve routine implementation details from context. The Definition of Done is a project-adaptable reference, not a requirement to execute deployment or unsafe runtime tests for a documentation-only task. Mark genuinely inapplicable checks and report verification limits. Do not claim runtime verification from a static review or a test pass from another revision.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/ADRs` — runtime or user-project path, created during use.

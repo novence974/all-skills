@@ -3,20 +3,17 @@ name: untangle-codebase
 description: Untangle a whole codebase in one pass, so agents working in it read less per change, break less without noticing, and debug faster.
 category: development
 risk: critical
-source: caldoai/skills
+source: https://github.com/caldoai/skills
 source_repo: caldoai/skills
 source_type: community
 license: MIT
-license_source: caldoai/skills/blob/f3cf47774975a7d9fca45730babf4ff7ad765ada/LICENSE
+license_source: https://github.com/caldoai/skills/blob/f3cf47774975a7d9fca45730babf4ff7ad765ada/LICENSE
 author: caldoai
 upstream_commit: f3cf47774975a7d9fca45730babf4ff7ad765ada
 date_added: "2026-11-05"
 disable-model-invocation: true
 argument-hint: "[optional area or concern to focus on]"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Untangle Codebase
 
@@ -179,4 +176,4 @@ Illustrative request: "Untangle our checkout module while preserving public beha
 
 ## Sources
 
-Adapted from caldoai/skills, pinned upstream commit `f3cf47774975a7d9fca45730babf4ff7ad765ada`. MIT copyright notice is retained in LICENSE. Local adaptations add AAS metadata, explicit scope, safety boundaries, examples and limitations.
+Adapted from [caldoai/skills](https://github.com/caldoai/skills), pinned upstream commit `f3cf47774975a7d9fca45730babf4ff7ad765ada`. MIT copyright notice is retained in LICENSE. Local adaptations add AAS metadata, explicit scope, safety boundaries, examples and limitations.

@@ -11,11 +11,8 @@ author: A-ryanVAT-S
 tags: [unsloth, fine-tuning, lora, qlora, grpo, gguf, vram]
 tools: [claude, cursor, gemini]
 license: "Apache-2.0"
-license_source: "unslothai/unsloth/blob/main/LICENSE"
+license_source: "https://github.com/unslothai/unsloth/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unsloth Fine-Tuning
 
@@ -419,4 +416,4 @@ Examples use current TRL `processing_class`/SFTConfig conventions; pin a mutuall
 - [Unsloth documentation](https://unsloth.ai/docs)
 - [Reinforcement learning guide (GRPO, DPO)](https://unsloth.ai/docs/get-started/reinforcement-learning-rl-guide)
 - [Saving to GGUF](https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-gguf)
-- unslothai/unsloth on GitHub
+- [unslothai/unsloth on GitHub](https://github.com/unslothai/unsloth)

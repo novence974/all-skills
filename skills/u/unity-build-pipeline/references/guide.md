@@ -112,7 +112,7 @@ public static class ProfileBuild
 
 - For a complete **multi-platform CI build script** (`-buildTarget` per platform, version
   stamping, argument parsing, exit codes), building a Build Profile from the command line, and
-  an Addressables content-build call, read `references/ci-build-script.md`.
+  an Addressables content-build call, read [`references/ci-build-script.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-build-pipeline/references/ci-build-script.md).
 - Primary docs: `ScriptReference/BuildPipeline.BuildPlayer`, `ScriptReference/BuildPlayerWithProfileOptions`,
   the Manual pages "Editor command line arguments" and "Manage scenes in a build", and Unity
   Manual build sections (player settings, managed code stripping). For the forward-looking

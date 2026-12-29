@@ -172,10 +172,10 @@ uv add --dev pytest pytest-cov
 uv add --optional docs sphinx
 
 # Add from reviewed immutable git commit
-uv add "git+user/repo.git@<reviewed-full-commit>"
+uv add "git+https://github.com/user/repo.git@<reviewed-full-commit>"
 
 # Add from git with specific ref
-uv add "git+user/repo.git@<reviewed-full-commit>"
+uv add "git+https://github.com/user/repo.git@<reviewed-full-commit>"
 
 # Add from local path
 uv add ./local-package
@@ -306,7 +306,7 @@ dev-dependencies = [
 
 [tool.uv.sources]
 # Custom package sources
-my-package = { git = "user/repo.git" }
+my-package = { git = "https://github.com/user/repo.git" }
 ```
 
 ### Pattern 11: Using uv with Existing Projects
@@ -592,7 +592,7 @@ uv run ruff check .
 
 ```bash
 # Clone repository
-git clone user/project.git
+git clone https://github.com/user/project.git
 cd project
 
 # Install dependencies (creates venv automatically)
@@ -804,7 +804,7 @@ uv --version                # Show version
 ## Resources
 
 - **Official documentation**: https://docs.astral.sh/uv/
-- **GitHub repository**: astral-sh/uv
+- **GitHub repository**: https://github.com/astral-sh/uv
 - **Astral blog**: https://astral.sh/blog
 - **Migration guides**: https://docs.astral.sh/uv/guides/
 - **Comparison with other tools**: https://docs.astral.sh/uv/pip/compatibility/

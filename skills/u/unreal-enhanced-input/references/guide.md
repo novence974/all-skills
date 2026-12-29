@@ -80,7 +80,7 @@ Say which of these you ran.
 
 ## References
 
-- Read `references/cpp-setup.md` for a complete third-person Character (header, source,
+- Read [`references/cpp-setup.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unreal/unreal-enhanced-input/references/cpp-setup.md) for a complete third-person Character (header, source,
   Build.cs, the IMC asset checklist) and the runtime rebinding steps with
   `UEnhancedInputUserSettings`.
 - Epic docs: [Enhanced Input](https://dev.epicgames.com/documentation/unreal-engine/enhanced-input-in-unreal-engine),

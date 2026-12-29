@@ -107,6 +107,6 @@ Connectors, on web, desktop and mobile) and the ChatGPT app use.
 ## This skill
 
 This copy is the catalog's. The skill is maintained in `skills/ultrafast/`
-of ultrafastmov/ultrafast, which also publishes a Claude
+of https://github.com/ultrafastmov/ultrafast, which also publishes a Claude
 Code plugin that bundles it with the `uf mcp` server. Don't install the
 upstream skill or plugin over this copy unless the person asks for it.

@@ -1,5 +1,0 @@
-name: "using_superpowers"
-title: "Superpowers Agent Framework"
-description: "Harness the full superpowers skill library to augment coding agents with systematic workflows. Use when this method fits the requested task."
-category: "Learning and customization"
-include_in_prompt: false

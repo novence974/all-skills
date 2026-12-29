@@ -3,22 +3,19 @@ name: veida-image-studio
 description: "Compose structured text-to-image and photo-edit prompts, and connect MCP-capable agents to the hosted Veida AI endpoint for image generation and photo editing."
 category: development
 risk: critical
-source: Kirandai/veida-image-studio/tree/5fd1da916a1214c6735b8bb7338da23313ef259a/skills/veida-image-studio
+source: https://github.com/Kirandai/veida-image-studio/tree/5fd1da916a1214c6735b8bb7338da23313ef259a/skills/veida-image-studio
 source_repo: Kirandai/veida-image-studio
 source_type: official
 license: MIT
-license_source: Kirandai/veida-image-studio/blob/5fd1da916a1214c6735b8bb7338da23313ef259a/LICENSE
+license_source: https://github.com/Kirandai/veida-image-studio/blob/5fd1da916a1214c6735b8bb7338da23313ef259a/LICENSE
 date_added: "2026-12-10"
 author: Kirandai
 tags: [ai-image-generation, photo-editing, mcp, prompt-engineering, image-to-image]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Veida Image Studio
 
-> **Provenance**: adapted from the upstream skill at `Kirandai/veida-image-studio`, pinned to commit `5fd1da916a1214c6735b8bb7338da23313ef259a` (tag `v0.1.0`). The upstream author also maintains the hosted `veida.ai` service this skill calls, so the endpoint and plan guidance below is vendor documentation rather than an independent evaluation. The retained upstream `LICENSE` is MIT and names `Kavel (https://www.kavel.ai)` as the copyright holder.
+> **Provenance**: adapted from the upstream skill at [`Kirandai/veida-image-studio`](https://github.com/Kirandai/veida-image-studio/tree/5fd1da916a1214c6735b8bb7338da23313ef259a/skills/veida-image-studio), pinned to commit `5fd1da916a1214c6735b8bb7338da23313ef259a` (tag `v0.1.0`). The upstream author also maintains the hosted `veida.ai` service this skill calls, so the endpoint and plan guidance below is vendor documentation rather than an independent evaluation. The retained upstream `LICENSE` is MIT and names `Kavel (https://www.kavel.ai)` as the copyright holder.
 
 ## Overview
 

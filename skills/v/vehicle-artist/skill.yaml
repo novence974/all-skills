@@ -1,5 +1,0 @@
-name: vehicle-artist
-description: "Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

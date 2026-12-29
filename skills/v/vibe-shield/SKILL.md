@@ -6,14 +6,11 @@ risk: safe
 source: self
 source_type: self
 license: MIT
-license_source: avivgerz-hue/vibe-shield/blob/81cc23361ab7f147487ea68ba17bd6f23cbbade7/LICENSE
+license_source: https://github.com/avivgerz-hue/vibe-shield/blob/81cc23361ab7f147487ea68ba17bd6f23cbbade7/LICENSE
 date_added: "2026-11-17"
 author: avivgerz-hue
 tags: [security, static-analysis, mcp, owasp, cwe, supabase, nextjs, prompt-injection]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Vibe-Shield Static Security & Agent Skill Auditor
 
@@ -92,6 +89,6 @@ Expected result (illustrative output):
 
 ## Sources and related skills
 
-- **Primary source repository**: `avivgerz-hue/vibe-shield` (author's original work, MIT License, pinned release `v2.1.3` / commit `81cc233`).
-- **2026 Empirical Benchmark**: `avivgerz-hue/vibe-shield/blob/main/BENCHMARK-2026.md`
+- **Primary source repository**: `https://github.com/avivgerz-hue/vibe-shield` (author's original work, MIT License, pinned release `v2.1.3` / commit `81cc233`).
+- **2026 Empirical Benchmark**: `https://github.com/avivgerz-hue/vibe-shield/blob/main/BENCHMARK-2026.md`
 - **Related skills in this catalog**: `security-Scan` (general Semgrep wrapper), `skill-vetter` (Python-based skill parser).

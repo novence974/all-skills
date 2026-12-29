@@ -22,7 +22,7 @@ export MISTRAL_API_KEY="..."    # or set it in the environment
 
 Upstream Vibe works on Windows but officially supports and targets UNIX. This repository has not
 smoke-tested the relay's native Windows launch; consult the
-official Mistral Vibe documentation for Windows guidance.
+[official Mistral Vibe documentation](https://github.com/mistralai/mistral-vibe) for Windows guidance.
 
 ## Dispatching
 

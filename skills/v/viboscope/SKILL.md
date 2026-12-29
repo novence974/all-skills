@@ -9,12 +9,9 @@ author: ivanschmidt
 tags: [matching, psychology, compatibility, networking, collaboration]
 tools: [claude, cursor, codex, gemini, windsurf]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/825984543274c8d375606e0fd7ad783db9c288dd/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/825984543274c8d375606e0fd7ad783db9c288dd/LICENSE-CONTENT"
 license_attribution: "Guide submitted by ivankoriako in PR #415. Credited to ivanschmidt. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Viboscope
 
@@ -68,7 +65,7 @@ When someone opens it with their AI agent, both see a compatibility breakdown.
 ## Links
 
 - Website: https://viboscope.com
-- GitHub: ivankoriako/viboscope
+- GitHub: https://github.com/ivankoriako/viboscope
 - API: https://viboscope.com/api/v1
 
 ## Limitations

@@ -71,7 +71,7 @@ change is lost on the next reload.
 
 ## References
 
-- Read `references/event-channels.md` when adding an event channel (a `GameEvent` SO with
+- Read [`references/event-channels.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-scriptableobjects/references/event-channels.md) when adding an event channel (a `GameEvent` SO with
   listeners, typed payloads) or a runtime set that replaces `FindObjectsByType` scans.
 
 ## Related skills

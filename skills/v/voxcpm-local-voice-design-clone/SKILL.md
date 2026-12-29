@@ -10,11 +10,8 @@ date_added: "2026-12-12"
 author: rhinorescuejason-cpu
 tags: [voxcpm, tts, voice-design, voice-cloning, audio, ffmpeg, speech-synthesis, video]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/ea11fcbb9f043e5ff7712f0cfb04f597667815a4/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/ea11fcbb9f043e5ff7712f0cfb04f597667815a4/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # VoxCPM2 Local Voice Design & Controllable Cloning
 
@@ -160,7 +157,7 @@ Illustrative expected result:
 
 ## Sources and related skills
 
-- Upstream MIT repository (pinned revision `ea11fcbb9f043e5ff7712f0cfb04f597667815a4`): rhinorescuejason-cpu/ai-video-agent-skills
+- Upstream MIT repository (pinned revision `ea11fcbb9f043e5ff7712f0cfb04f597667815a4`): [rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/ea11fcbb9f043e5ff7712f0cfb04f597667815a4/skills/voxcpm-local-voice-design-clone/SKILL.md)
 - Companion documentation & free local 9:16 safe-zone overlay checker: [ShortsCutAI — VoxCPM2 Local Voice Design & Clone](https://shortscutai.com/skills/voxcpm-local-voice-design-clone) · [9:16 Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker)
-- Upstream TTS framework & weights (Apache-2.0): OpenBMB/VoxCPM · [openbmb/VoxCPM2](https://huggingface.co/openbmb/VoxCPM2)
+- Upstream TTS framework & weights (Apache-2.0): [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) · [openbmb/VoxCPM2](https://huggingface.co/openbmb/VoxCPM2)
 - Related merged skills: `ffmpeg-lufs-voiceover-mastering`, `faster-whisper-karaoke-silence-cutter`, `whisperx-diarized-captions`

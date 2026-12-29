@@ -97,7 +97,7 @@ check.
 
 ## References
 
-- Read `references/components-and-gc.md` when creating or attaching components at runtime,
+- Read [`references/components-and-gc.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unreal/unreal-cpp-gameplay/references/components-and-gc.md) when creating or attaching components at runtime,
   choosing between `TObjectPtr`, `TWeakObjectPtr`, `TStrongObjectPtr` and `FGCObject`, adding
   `USTRUCT`/`UENUM` data, or replicating a property with `OnRep_`.
 - Epic docs: [Gameplay Framework](https://dev.epicgames.com/documentation/unreal-engine/gameplay-framework-in-unreal-engine),

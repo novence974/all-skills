@@ -3,7 +3,7 @@ name: voxel-style
 description: Voxel and Minecraft-adjacent art direction for Blender with block grid modeling, limited palettes, and chunk-friendly assets.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -71,7 +71,3 @@ Choose voxel size → Block occupancy → Merge cubes
 |-------|-----------|----------|
 | Voxel Grid | `references/voxel-grid.md` | When needed |
 | Voxel Characters | `references/voxel-characters.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `voxel-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

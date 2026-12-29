@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [voice-cloning, custom-voice, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/ai-voice-cloning-skill/blob/96df577b88e66fd49cc31ce1b290b2eae87fae53/LICENSE"
+license_source: "https://github.com/beatra-ai/ai-voice-cloning-skill/blob/96df577b88e66fd49cc31ce1b290b2eae87fae53/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI Voice Cloning Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `voice-cloning-studio` `0.2.9` |
-| Source commit | `beatra-ai/ai-voice-cloning-skill@96df577` (full SHA `96df577b88e66fd49cc31ce1b290b2eae87fae53`) |
+| Source commit | [`beatra-ai/ai-voice-cloning-skill@96df577`](https://github.com/beatra-ai/ai-voice-cloning-skill/tree/96df577b88e66fd49cc31ce1b290b2eae87fae53/skills/voice-cloning-studio) (full SHA `96df577b88e66fd49cc31ce1b290b2eae87fae53`) |
 | Package tree | `b2ac85862fd40f449eccceeabab60d60af4e68ae` (Git tree ID of `skills/voice-cloning-studio` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -52,7 +49,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -60,7 +57,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/ai-voice-cloning-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/ai-voice-cloning-skill.git src
 git -C src checkout --quiet 96df577b88e66fd49cc31ce1b290b2eae87fae53 -- skills/voice-cloning-studio
 test "$(git -C src rev-parse '96df577b88e66fd49cc31ce1b290b2eae87fae53:skills/voice-cloning-studio')" = 'b2ac85862fd40f449eccceeabab60d60af4e68ae' && echo TREE-OK
 ```
@@ -290,14 +287,6 @@ Beatra Console under Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/ai-voice-cloning-skill/tree/96df577b88e66fd49cc31ce1b290b2eae87fae53/skills/voice-cloning-studio)
 - [Product page](https://beatra.ai/skills/voice-cloning-studio)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

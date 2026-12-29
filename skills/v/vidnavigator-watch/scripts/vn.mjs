@@ -11,7 +11,7 @@
 //   node vn.mjs setup            check the API key, the connection and the credit balance
 //
 // Each skill that calls VidNavigator ships the same file, because a skill is installed as one folder.
-// Its source is skills/watch/scripts/vn.mjs in vidnavigator/skills. At run time it reads
+// Its source is skills/watch/scripts/vn.mjs in github.com/vidnavigator/skills. At run time it reads
 // the API key and writes only the output files named with --out or --transcript.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';

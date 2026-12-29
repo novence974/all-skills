@@ -11,9 +11,6 @@ author: ultrafastmov
 tags: [video, motion-graphics, captions, mcp, gpu]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # ultrafast
 
 ## Overview
@@ -373,7 +370,7 @@ is gone at 5 s." Apply this batch with `ultrafast_edit` or
 
 ## Sources and related skills
 
-- Source: ultrafastmov/ultrafast, `skills/ultrafast/`
+- Source: https://github.com/ultrafastmov/ultrafast, `skills/ultrafast/`
   at tag v0.2.0 (`b5a8c0ee91b8fcfc0e7cea89bcbe1906ee932edf`), licensed
   Apache-2.0 OR MIT; both texts are in [LICENSE](LICENSE). Adapted for this
   catalog: the sections follow the catalog template, `examples/` moved to

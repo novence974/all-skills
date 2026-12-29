@@ -3,7 +3,7 @@ name: unified-ai-gateway
 description: Operate and evaluate Unified AI System through fifteen governed MCP tools, including provider-free prompt enhancement, while preserving fake-provider, authorization, and evidence boundaries.
 category: ai-ml
 risk: critical
-source: happy520ai/unified-ai-system/tree/master/skills/unified-ai-gateway
+source: https://github.com/happy520ai/unified-ai-system/tree/master/skills/unified-ai-gateway
 source_repo: happy520ai/unified-ai-system
 source_type: official
 date_added: "2026-08-01"
@@ -11,11 +11,8 @@ author: happy520ai
 tags: [ai-gateway, codex, mcp, self-hosted, governance]
 tools: [codex]
 license: Apache-2.0
-license_source: happy520ai/unified-ai-system/blob/master/LICENSE
+license_source: https://github.com/happy520ai/unified-ai-system/blob/master/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unified AI Gateway
 
@@ -32,11 +29,11 @@ installations require the manual setup below.
 These are two different things and they are not equal today:
 
 - **Historical referenced release: `v0.8.0`.** It declares and ships fifteen tool names, and the
-  60-second demo command
+  [60-second demo command](https://github.com/happy520ai/unified-ai-system#try-it-in-60-seconds)
   in the README names that version. The upstream tools/verify-image-roster.mjs is not bundled; retrieve and review it before any use. Do not execute it merely to establish source review.
 - **Reviewed and pinned below: `0.4.9`.** The inspection procedure in this file
   pins that image's recorded digests because `0.4.9` is the newest version with a
-  completed content review.
+  completed [content review](https://github.com/happy520ai/unified-ai-system/blob/8561ec5c9e9d1ecf499c1be5aba0ba3720219074/docs/security/mcp-image-review-0.4.9.md).
   It carries 9 of the fifteen names: the model-backed enhancement, knowledge
   retrieval and workflow execution tools arrived at 0.5.0, and the three
   governance tools at 0.8.0.
@@ -110,7 +107,7 @@ delete only the task-owned review directory when cleanup is covered by the autho
 
 5. Inventories/pattern scans are navigation aids only. Read all application source, entrypoints, dependency/lifecycle code and security-relevant configuration, and compare the actual immutable image/source identities before claiming content review. Do not activate from grep output alone. Read every generated inventory and report the inspection before proceeding.
    Compare it with the versioned
-   image content review.
+   [image content review](https://github.com/happy520ai/unified-ai-system/blob/8561ec5c9e9d1ecf499c1be5aba0ba3720219074/docs/security/mcp-image-review-0.4.9.md).
    Require OCI index digest
    `sha256:751a0d32acd2d6b1da6ad9ac67987fbd1ff36ce26b7160014d8605f18b7907b3`.
    For linux/amd64, require manifest digest
@@ -121,7 +118,7 @@ delete only the task-owned review directory when cleanup is covered by the autho
    `sha256:90318b9e373820f863c1c1addc759be4b5ce186f2ecb6232ee502fad7c6613de`
    and config digest
    `sha256:c2047eb63fdc42bcb16d53fca17d78a4a6fb355cf6320b9aa6688e594371054f`.
-   Require source `happy520ai/unified-ai-system`, revision
+   Require source `https://github.com/happy520ai/unified-ai-system`, revision
    `342a47313927870bcc696be13c9e5fb922062dac`, version `0.4.9`, license
    `Apache-2.0`, entrypoint `docker-entrypoint.sh`, and command
    `node packages/mcp-server/src/index.js`.
@@ -287,7 +284,7 @@ Agent:
 
 ## Additional Resources
 
-- Unified AI System
-- 60-second Codex MCP quickstart
-- MCP server guide
-- MCP image content review
+- [Unified AI System](https://github.com/happy520ai/unified-ai-system)
+- [60-second Codex MCP quickstart](https://github.com/happy520ai/unified-ai-system/blob/master/docs/codex-mcp-quickstart.md)
+- [MCP server guide](https://github.com/happy520ai/unified-ai-system/blob/master/packages/mcp-server/README.md)
+- [MCP image content review](https://github.com/happy520ai/unified-ai-system/blob/8561ec5c9e9d1ecf499c1be5aba0ba3720219074/docs/security/mcp-image-review-0.4.9.md)

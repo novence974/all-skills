@@ -3,22 +3,19 @@ name: vietqr-emv-offline
 description: "Generate, decode, verify, and render offline EMVCo / Napas 247 VietQR payment payloads and SVG QR codes for 57 Vietnamese banks using zero-dependency pure Python."
 category: development
 risk: safe
-source: vutantai95/vietqr-emv-python/blob/42bf9aa781af43c9db24f35e654fbc5de9ee06f7/SKILL.md
+source: https://github.com/vutantai95/vietqr-emv-python/blob/42bf9aa781af43c9db24f35e654fbc5de9ee06f7/SKILL.md
 source_repo: vutantai95/vietqr-emv-python
 source_type: community
 date_added: "2026-12-05"
 author: vutantai95
 license: MIT
-license_source: vutantai95/vietqr-emv-python/blob/42bf9aa781af43c9db24f35e654fbc5de9ee06f7/LICENSE
+license_source: https://github.com/vutantai95/vietqr-emv-python/blob/42bf9aa781af43c9db24f35e654fbc5de9ee06f7/LICENSE
 tags: [vietqr, emvco, napas, vietnam, qr-code, svg, python, payments, offline]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # VietQR EMVCo Offline
 
-Adapted from vutantai95/vietqr-emv-python at commit `42bf9aa781af43c9db24f35e654fbc5de9ee06f7`. The upstream MIT notice is retained in `LICENSE`.
+Adapted from [vutantai95/vietqr-emv-python](https://github.com/vutantai95/vietqr-emv-python/tree/42bf9aa781af43c9db24f35e654fbc5de9ee06f7) at commit `42bf9aa781af43c9db24f35e654fbc5de9ee06f7`. The upstream MIT notice is retained in `LICENSE`.
 
 ## Overview
 
@@ -97,5 +94,5 @@ Expected result (illustrative): An EMVCo TLV string starting with "000201010212.
 
 ## Sources and related skills
 
-- Upstream repository: vutantai95/vietqr-emv-python (MIT License, commit `42bf9aa781af43c9db24f35e654fbc5de9ee06f7`).
+- Upstream repository: [vutantai95/vietqr-emv-python](https://github.com/vutantai95/vietqr-emv-python) (MIT License, commit `42bf9aa781af43c9db24f35e654fbc5de9ee06f7`).
 - Related browser tools: [PayDesk Studio](https://vutantai95.github.io/paydesk-tools/).

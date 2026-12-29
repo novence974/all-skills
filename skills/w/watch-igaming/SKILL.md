@@ -11,11 +11,8 @@ author: "Yevhen Sychov"
 tags: [video, transcription, ffmpeg, whisper, qa, screen-recording, timecodes]
 tools: [claude]
 license: "MIT"
-license_source: "igamingsychov/watch-igaming/blob/main/LICENSE"
+license_source: "https://github.com/igamingsychov/watch-igaming/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # watch-igaming: video review from transcript and frames
 
@@ -23,7 +20,7 @@ license_source: "igamingsychov/watch-igaming/blob/main/LICENSE"
 
 A Claude Code skill that reviews a transcript and sampled frames, rather than only the transcript. It takes subtitles with yt-dlp or transcribes speech locally with Whisper, extracts frames on scene changes with ffmpeg, matches what is said with what is on screen by timecode and returns a review or a table in the format the user picks.
 
-Source repository: igamingsychov/watch-igaming (MIT, author Yevhen Sychov). The detailed instructions after the English sections are the original skill text in Russian, adapted with the safety/coverage boundaries below. Support files used by the instructions: `templates/qa-table.md`, `templates/other-tables.md`, `examples/qa-review.html`.
+Source repository: https://github.com/igamingsychov/watch-igaming (MIT, author Yevhen Sychov). The detailed instructions after the English sections are the original skill text in Russian, adapted with the safety/coverage boundaries below. Support files used by the instructions: `templates/qa-table.md`, `templates/other-tables.md`, `examples/qa-review.html`.
 
 ## When to Use
 

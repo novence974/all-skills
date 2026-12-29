@@ -55,7 +55,7 @@ Say which of these you ran; describing a graph is not a test.
 
 ## References
 
-- Read `references/communication.md` when choosing between Cast, Interface and Event
+- Read [`references/communication.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unreal/unreal-blueprints/references/communication.md) when choosing between Cast, Interface and Event
   Dispatcher, or when wiring and unbinding a dispatcher and handling soft references.
 - Epic docs: [Blueprints Visual Scripting](https://dev.epicgames.com/documentation/unreal-engine/overview-of-blueprints-visual-scripting-in-unreal-engine).
 
@@ -76,4 +76,4 @@ Last verified: 2026-11-11.
   graphs, nodes and variables from scripts, and the editor MCP gains a Blueprints toolset.
 - Sources: [UE 5.8 release notes](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-8-release-notes?application_version=5.8),
   [UE 5.9 Preview release notes](https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes),
-  Epic unreal-mcp plugin.
+  [Epic unreal-mcp plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin).

@@ -9,12 +9,9 @@ author: antigravity-contributors
 tags: [clean-code, clean-architecture, solid, code-review, craftsmanship, uncle-bob]
 tools: [claude, cursor, gemini]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/563001b22ba64c8f3bdea29a5b41308388dd029e/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/563001b22ba64c8f3bdea29a5b41308388dd029e/LICENSE"
 license_attribution: "Guide submitted by sraphaz in PR #225. Credited to antigravity-contributors. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Uncle Bob Craft
 

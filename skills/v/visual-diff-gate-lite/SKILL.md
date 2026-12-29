@@ -3,7 +3,7 @@ name: visual-diff-gate-lite
 description: "Verify a visual claim (screen, page, render, image) against a real reference capture across eight defect classes before reporting it matching, correct, or fixed. MATCH, DEFECT, or UNVERIFIED."
 category: testing
 risk: none
-source: hangry-software/visual-diff-gate-lite/tree/e0265f3f27aaad937319cdd2c903d4f56c448754/visual-diff-gate-lite
+source: https://github.com/hangry-software/visual-diff-gate-lite/tree/e0265f3f27aaad937319cdd2c903d4f56c448754/visual-diff-gate-lite
 source_repo: hangry-software/visual-diff-gate-lite
 source_type: community
 upstream_commit: "e0265f3f27aaad937319cdd2c903d4f56c448754"
@@ -11,11 +11,8 @@ date_added: "2026-12-17"
 author: hangry-software
 tags: [visual-qa, verification, screenshots, ai-agents]
 license: MIT
-license_source: hangry-software/visual-diff-gate-lite/blob/e0265f3f27aaad937319cdd2c903d4f56c448754/LICENSE
+license_source: https://github.com/hangry-software/visual-diff-gate-lite/blob/e0265f3f27aaad937319cdd2c903d4f56c448754/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Visual Diff Gate — Lite
 
@@ -160,7 +157,7 @@ for harnesses that read it. It is not relabeled as Claude-native.
   tooling; this skill is the claim-vs-reference gate with an explicit
   MATCH/DEFECT/UNVERIFIED verdict.
 - License: MIT; license_source is the upstream root `LICENSE` pinned at
-  hangry-software/visual-diff-gate-lite/blob/e0265f3f27aaad937319cdd2c903d4f56c448754/LICENSE
+  https://github.com/hangry-software/visual-diff-gate-lite/blob/e0265f3f27aaad937319cdd2c903d4f56c448754/LICENSE
   and retained in full in this folder. Documentation: the Hangry Software
   skill library at https://hangrysoftware.com/skill-library (states the skill
   is free and MIT-licensed and lists the included LICENSE file).

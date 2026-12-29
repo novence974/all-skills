@@ -6,14 +6,11 @@ risk: safe
 source: self
 source_type: self
 license: MIT
-license_source: "Tomsabay/vibe-security-guard/blob/e34ffb1c6711b6ac3ae2eb891a8e8a87be5700c9/LICENSE"
+license_source: "https://github.com/Tomsabay/vibe-security-guard/blob/e34ffb1c6711b6ac3ae2eb891a8e8a87be5700c9/LICENSE"
 date_added: "2026-11-29"
 author: Tomsabay
 tags: [security, nextjs, supabase, static-analysis, pre-launch]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Vibe Security Guard (16-Rule Pre-Launch Checklist)
 
@@ -81,4 +78,4 @@ Read-only static code inspection (`risk: safe`). Performs no edits, network call
 
 ## Sources and related skills
 
-- MIT-licensed upstream reference. This checklist uses local source and synthetic examples.
+- [MIT-licensed upstream reference](https://github.com/Tomsabay/vibe-security-guard/tree/e34ffb1c6711b6ac3ae2eb891a8e8a87be5700c9). This checklist uses local source and synthetic examples.

@@ -631,5 +631,5 @@ public struct Disabled : IComponentData, IEnableableComponent { }
 ## Resources
 
 - [Unity DOTS Documentation](https://docs.unity3d.com/Packages/com.unity.entities@latest)
-- Unity DOTS Samples
+- [Unity DOTS Samples](https://github.com/Unity-Technologies/EntityComponentSystemSamples)
 - [Burst User Guide](https://docs.unity3d.com/Packages/com.unity.burst@latest)

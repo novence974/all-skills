@@ -8,9 +8,6 @@ risk: safe
 source: community
 date_added: "2026-03-06"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
@@ -211,9 +208,3 @@ See `/references/query_syntax.md` for comprehensive syntax documentation.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 The `uniprot_client.py` helper and the four `references/` files listed above are not bundled; they are prerequisites, not provided functionality. Independent REST examples can proceed using the official API documentation. Encode queries through HTTP client parameter support, set timeouts and pagination/result caps, and record accession, release/version, reviewed/unreviewed status and retrieval date. Sequence annotations are evidence with provenance, not clinical diagnoses or experimentally verified function in every case.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/uniprot_client.py` — executable script not bundled in this catalog entry.

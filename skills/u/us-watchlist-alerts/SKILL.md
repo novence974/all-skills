@@ -11,11 +11,8 @@ author: eli-alvarado
 tags: [stocks, watchlist, price-alerts, market-brief, finance]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "eli-alvarado/us-watchlist-alerts/blob/main/LICENSE"
+license_source: "https://github.com/eli-alvarado/us-watchlist-alerts/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Us Watchlist Alerts
 
@@ -38,4 +35,4 @@ Given a prior eligible quote of 98 and a current quote of 100, record an upward 
 
 Provider-specific actions need the corresponding configured tool and authorization. Report any unavailable source or operation.
 
-Upstream project: eli-alvarado/us-watchlist-alerts
+Upstream project: https://github.com/eli-alvarado/us-watchlist-alerts

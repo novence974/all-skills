@@ -13,14 +13,11 @@ tools: [claude, cursor, codex, gemini]
 license: MIT
 metadata:
   author: ReplyNodes
-  repository: replynodes/replynodes-agent-skills
+  repository: https://github.com/replynodes/replynodes-agent-skills
   docs: https://replynodes.com/markdown-api/
   endpoint: https://md.replynodes.com
   keywords: [web, markdown, URL, webpage, agent, read-only]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # URL to Markdown
 
@@ -65,7 +62,7 @@ with the returned text so citations and source references remain accurate.
 ## References
 
 - API documentation: https://replynodes.com/markdown-api/
-- Canonical skill source: replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
+- Canonical skill source: https://github.com/replynodes/replynodes-agent-skills/tree/main/skills/url-to-markdown
 
 ## Limitations
 

@@ -3,7 +3,7 @@ name: unreal-export
 description: Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -96,7 +96,3 @@ Smoothing: Face
 |-------|-----------|----------|
 | Unreal Checklist | `references/unreal-checklist.md` | When needed |
 | Ucx Naming | `references/ucx-naming.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `unreal-export`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

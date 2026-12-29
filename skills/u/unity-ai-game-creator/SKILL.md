@@ -10,12 +10,9 @@ author: Mann-Makhecha
 tags: [unity, game-development, ai-generation, asset-pipeline, scene-design, music-generation, game-design-document]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/e0d04d99f5cbf3e39b83f4df9c23a5323fe4986b/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/e0d04d99f5cbf3e39b83f4df9c23a5323fe4986b/LICENSE-CONTENT"
 license_attribution: "Guide submitted by Mann-Makhecha in PR #581. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unity AI Game Creator
 

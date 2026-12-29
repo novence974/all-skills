@@ -11,11 +11,8 @@ author: vidnavigator
 tags: [video, transcript, youtube, tiktok, instagram, scenes, mcp]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "vidnavigator/skills/blob/main/LICENSE"
+license_source: "https://github.com/vidnavigator/skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Watch a video
 
@@ -109,6 +106,6 @@ and a note that a price visible for an instant can be missed.
 
 ## Sources and related skills
 
-- Upstream: vidnavigator/skills, skill `skills/watch`, commit `2aba1a832380b4c4176fdbca55ad49d925183a85`. `scripts/vn.mjs` is the upstream file unchanged. The SKILL.md is adapted to this catalog's template.
+- Upstream: https://github.com/vidnavigator/skills, skill `skills/watch`, commit `2aba1a832380b4c4176fdbca55ad49d925183a85`. `scripts/vn.mjs` is the upstream file unchanged. The SKILL.md is adapted to this catalog's template.
 - Documentation: https://docs.vidnavigator.com (MCP server and tools: https://docs.vidnavigator.com/mcp-server).
 - Related skills: `youtube-transcript`, `getyoutubetranscript`, `apify-youtube-transcript-scraper`, `apify-tiktok-scraper`, `video-content-extractor`.

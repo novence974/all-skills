@@ -2,15 +2,12 @@
 name: vibers-code-review
 description: Human review workflow for AI-generated GitHub projects with spec-based feedback, security review, and follow-up PRs from the Vibers service.
 risk: critical
-source: marsiandeployer/vibers-action
+source: https://github.com/marsiandeployer/vibers-action
 date_added: "2026-03-17"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/2f39fc3851778ec09d99669b0441a63b581b4051/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2f39fc3851778ec09d99669b0441a63b581b4051/LICENSE"
 license_attribution: "Guide submitted by marsiandeployer in PR #325. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Vibers — Human Code Review for AI-Generated Projects
 
@@ -123,7 +120,7 @@ Only send feedback when the user explicitly requests sending it. Review the mess
 ```bash
 curl -X POST https://vibers.onout.org/feedback \
   -H 'Content-Type: application/json' \
-  -d '{"message": "Your question or issue", "repo": "you/your-repo"}'
+  -d '{"message": "Your question or issue", "repo": "https://github.com/you/your-repo"}'
 ```
 
 Both `message` and `repo` are required. Response: `{"status": "accepted"}`.
@@ -131,7 +128,7 @@ Both `message` and `repo` are required. Response: `{"status": "accepted"}`.
 Contacts:
 - Telegram: [@onoutnoxon](https://t.me/onoutnoxon)
 - Moltbook: [moltbook.com](https://moltbook.com) — user **noxon**
-- GitHub: marsiandeployer
+- GitHub: [marsiandeployer](https://github.com/marsiandeployer)
 
 ## FAQ
 

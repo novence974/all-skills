@@ -118,7 +118,7 @@ The output is a packaged, dated delivery folder plus the QC pass behind it (full
 
 ## Reference files
 
-- `references/platform-specs.md` — full per-platform spec sheet: exact pixels, durations, codecs, bitrates, audio, and file-size limits.
-- `references/safe-areas.md` — ASCII safe-area maps per ratio with pixel measurements for UI danger zones.
-- `references/repurposing-matrix.md` — full cutdown matrix and a step-by-step 16:9→9:16 reflow recipe.
-- `references/qc-checklist.md` — complete pre-delivery QC checklist plus the Collect-Files / handover packaging list and naming convention.
+- [`references/platform-specs.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/video-delivery-specs/references/platform-specs.md) — full per-platform spec sheet: exact pixels, durations, codecs, bitrates, audio, and file-size limits.
+- [`references/safe-areas.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/video-delivery-specs/references/safe-areas.md) — ASCII safe-area maps per ratio with pixel measurements for UI danger zones.
+- [`references/repurposing-matrix.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/video-delivery-specs/references/repurposing-matrix.md) — full cutdown matrix and a step-by-step 16:9→9:16 reflow recipe.
+- [`references/qc-checklist.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/video-delivery-specs/references/qc-checklist.md) — complete pre-delivery QC checklist plus the Collect-Files / handover packaging list and naming convention.

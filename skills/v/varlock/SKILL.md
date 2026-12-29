@@ -2,22 +2,19 @@
 name: varlock
 description: "Secure-by-default environment variable management for Claude Code sessions."
 risk: critical
-source: "dmno-dev/varlock"
+source: "https://github.com/dmno-dev/varlock"
 date_added: "2026-03-06"
 version: 1.0.0
 license: MIT
-license_source: "wrsmith108/varlock-claude-skill/blob/348a435345b7ddafb4d1002d41d9e2ef3f5b6992/LICENSE"
-license_attribution: "Adapted for AAS from wrsmith108/varlock-claude-skill. Original: wrsmith108/varlock-claude-skill/blob/348a435345b7ddafb4d1002d41d9e2ef3f5b6992/skills/varlock/SKILL.md. The source field points to the tool, not the guide."
+license_source: "https://github.com/wrsmith108/varlock-claude-skill/blob/348a435345b7ddafb4d1002d41d9e2ef3f5b6992/LICENSE"
+license_attribution: "Adapted for AAS from wrsmith108/varlock-claude-skill. Original: https://github.com/wrsmith108/varlock-claude-skill/blob/348a435345b7ddafb4d1002d41d9e2ef3f5b6992/skills/varlock/SKILL.md. The source field points to the tool, not the guide."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Varlock Security Skill
 
 Secure-by-default environment variable management for Claude Code sessions.
 
-> **Repository**: dmno-dev/varlock
+> **Repository**: https://github.com/dmno-dev/varlock
 > **Documentation**: https://varlock.dev
 
 ## When to Use

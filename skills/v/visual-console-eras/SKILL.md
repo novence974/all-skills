@@ -3,7 +3,7 @@ name: visual-console-eras
 description: Visual era art direction for Blender covering PS1–PS5 stylistic cues, retro arcade, DOS, CRT, VHS, and film-grain presentation.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -14,7 +14,3 @@ metadata:
 # Visual Console / Media Eras
 
 Match era constraints: polycount, texture filtering, lighting model, and post stack.
-
-
----
-Source: arjun988/blender-skills (skill `visual-console-eras`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

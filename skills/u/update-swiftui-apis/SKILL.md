@@ -2,16 +2,13 @@
 name: update-swiftui-apis
 description: "Scan Apple's SwiftUI documentation for deprecated APIs and update the SwiftUI Expert Skill with modern replacements."
 risk: critical
-source: AvdLee/SwiftUI-Agent-Skill/tree/main/.agents/skills/update-swiftui-apis
+source: https://github.com/AvdLee/SwiftUI-Agent-Skill/tree/main/.agents/skills/update-swiftui-apis
 source_repo: AvdLee/SwiftUI-Agent-Skill
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: AvdLee/SwiftUI-Agent-Skill/blob/main/LICENSE
+license_source: https://github.com/AvdLee/SwiftUI-Agent-Skill/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Update SwiftUI APIs
 ## When to Use

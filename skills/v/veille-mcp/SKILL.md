@@ -9,12 +9,9 @@ date_added: "2026-11-16"
 author: josselinlbe
 tags: [mcp, fraud-prevention, email-validation, vat, iban, ip-reputation]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2f880d829aeef9f1ee3e04873a61852a4a3ad77c/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2f880d829aeef9f1ee3e04873a61852a4a3ad77c/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by josselinlbe in PR #2361. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Veille MCP
 
@@ -54,7 +51,7 @@ with Streamable HTTP, and the user's API key in an `x-api-key` header. Keys are
 issued in the [Veille dashboard](https://app.veille.io). The same server is also
 published as the `@veilleio/mcp` npm package for stdio; it reads the key from the
 `VEILLE_API_KEY` environment variable. See the
-server README for client examples.
+[server README](https://github.com/veilleio/veille-mcp) for client examples.
 
 Client configuration formats differ. Get the user's approval before you change
 their agent configuration. Reference the key through the host's environment or
@@ -182,5 +179,5 @@ files.
 ## Additional Resources
 
 - [Veille](https://www.veille.io)
-- Veille MCP server source
+- [Veille MCP server source](https://github.com/veilleio/veille-mcp)
 - [`@veilleio/mcp` on npm](https://www.npmjs.com/package/@veilleio/mcp)

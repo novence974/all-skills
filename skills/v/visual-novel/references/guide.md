@@ -54,7 +54,7 @@ words still jump). Unity 6.3: `TMP_Text.maxVisibleCharacters`.
 
 ## References
 
-- `references/script-and-flow.md`: read when designing the script data model, choosing a
+- [`references/script-and-flow.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/genres/visual-novel/references/script-and-flow.md): read when designing the script data model, choosing a
   route structure, picking ending logic from flags, writing save-anywhere data (Ink, Yarn
   Spinner and Ren'Py specifics), backlog, skip and auto behaviour, staging conventions or
   localisation.
@@ -74,10 +74,10 @@ Last verified: 2026-11-30.
   https://www.renpy.org/doc/html/cli.html; test exit status:
   https://www.renpy.org/doc/html/testcases.html.
 - inklecate exits 1 on compile errors; `-s` only prints story stats (no JSON, exit 0 even on
-  errors) (inklecate/CommandLineTool.cs in inkle/ink, ink 1.2.1).
+  errors) (inklecate/CommandLineTool.cs in https://github.com/inkle/ink, ink 1.2.1).
 - inkjs 2.4.0 typings: `Continue()`, `canContinue`, `currentChoices`, `currentTags`,
   `ChooseChoiceIndex()`, `state.ToJson()`, `state.LoadJson()`.
 - Yarn Spinner for Unity 3.3.2 is the latest release (2026-11-17,
-  YarnSpinnerTool/YarnSpinner-Unity/releases/tag/v3.3.2);
+  https://github.com/YarnSpinnerTool/YarnSpinner-Unity/releases/tag/v3.3.2);
   `DialogueRunner.Dialogue.CurrentNode` (refs §4) still exists in it.
 - Reading speed and words-per-hour figures are rough design estimates.

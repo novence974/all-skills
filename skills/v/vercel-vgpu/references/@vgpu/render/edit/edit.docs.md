@@ -2,47 +2,43 @@
 
 # @vgpu/render/edit — Mesh Editing
 
-CPU-side triangle mesh editing built on the render package's half-edge kernel:
-convert a render mesh (or raw arrays) into an `EditableMeshValue`, select
-topology, run edit operators, then bake back to a render mesh once at the end
-of the pipeline — not after every operator. The kernel is triangle-only;
-higher-order fills are represented as deterministic triangles. All imports are
-from `@vgpu/render/edit` (except `Device`, from `@vgpu/core`).
+CPU-side triangle mesh editing built on the render package's half-edge kernel. Use this entrypoint to convert render meshes into `EditableMesh`, select topology, run edit operators, and bake back to render meshes after the edit pipeline.
 
-Operators return new `EditableMeshValue` objects. Selections are mesh-local:
-do not reuse a selection from an input mesh on an operator result unless the
-result explicitly returns that selection for the new mesh. Unless noted
-otherwise, an operator throws `MeshEditError` with `WRONG_DOMAIN` when its
-selection domain does not match, and `EMPTY_SELECTION` when `count === 0`.
-Options marked "unused in v1" are accepted by the type but have no effect.
+## Index
+
+- Creation and conversion: [EditableMesh](#editablemesh), [toEditable](#toeditable), [toEditableWithDiagnostics](#toeditablewithdiagnostics)
+- Selection and views: [EditableMeshValue](#editablemeshvalue), [ElementDomain](#elementdomain), [ElementSelection](#elementselection), [ElementSet](#elementset), [ScoredSelection](#scoredselection), [VertexView](#vertexview), [EdgeView](#edgeview), [FaceView](#faceview), [KernelHandle](#kernelhandle)
+- Shape editing: [extrude](#extrude), [bevel](#bevel), [inset](#inset)
+- Subdivision and cuts: [subdivideEdges](#subdivideedges), [subdivideFaces](#subdividefaces), [loopCut](#loopcut)
+- Topology fill/bridge: [bridge](#bridge), [fillHole](#fillhole), [gridFill](#gridfill)
+- Dissolve/weld/heal/bake: [dissolveVertices](#dissolvevertices), [dissolveEdges](#dissolveedges), [dissolveFaces](#dissolvefaces), [mergeByDistance](#mergebydistance), [healManifold](#healmanifold), [recomputeNormals](#recomputenormals)
+- Diagnostics: [MeshEditError](#meshediterror), [MeshEditWarning](#mesheditwarning)
+
+All imports in this file use the public edit entrypoint:
 
 ```ts
-import { EditableMesh, extrude, recomputeNormals } from "@vgpu/render/edit";
-
-const mesh = EditableMesh.fromArrays({
-  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
-  indices: new Uint32Array([0, 1, 2]),
-});
-const raised = extrude(mesh, mesh.faces.byIndex([0]), { distance: 0.2 });
-const finished = recomputeNormals(raised.mesh);
-// finished.toRenderMesh({ device }) — bake once, at the end
+import { EditableMesh } from "@vgpu/render/edit";
 ```
 
-## Creation and conversion
+## EditableMesh
 
-### EditableMesh
+Factory object for creating and baking `EditableMeshValue` instances. Use `fromArrays` when you already have typed geometry arrays; use `EditableMesh.toRenderMesh` or `mesh.toRenderMesh` only after the final edit step.
 
-Factory for creating and baking editable meshes. `fromArrays` takes typed
-geometry arrays; bake with `EditableMesh.toRenderMesh(em, { device })` or
-`mesh.toRenderMesh({ device })`, which return the render `Mesh` (typed
-`unknown`). No `MeshEditError` is thrown directly, but invalid or mismatched
-raw arrays can still produce invalid geometry at JavaScript/WebGPU boundaries,
-and `toRenderMesh` can fail there if passed an invalid `Device`.
+## Import
 
 ```ts
+import { EditableMesh } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { Device } from "@vgpu/core";
+import type { EditableMeshValue } from "@vgpu/render/edit";
+
 declare const EditableMesh: {
   fromArrays(opts: {
-    readonly positions: Float32Array;            // required, XYZ triples
+    readonly positions: Float32Array;
     readonly normals?: Float32Array;
     readonly uvs?: Float32Array;
     readonly colors?: Float32Array;
@@ -55,88 +51,323 @@ declare const EditableMesh: {
 };
 ```
 
-- Vertices with identical XYZ are welded by position during kernel build.
-- `indices` are triangle indices (length must represent triangles); default
-  is sequential `0..positions.length / 3 - 1`.
-- `normals` / `uvs` / `colors` are preserved only as the `hasNormals` /
-  `hasUVs` / `hasVertexColors` flags; operators recompute face topology and
-  may drop seams.
-- `sharpEdges` is a per-edge sharp mask in kernel edge order and overrides
-  auto-sharp detection. Without it, edges are auto-marked sharp using
-  `creaseAngle` radians (default `Math.PI / 6`).
-- `useSmooth` is per-face smoothing flags; default all faces smooth (`1`).
+## Parameters
 
-### toEditable / toEditableWithDiagnostics
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| opts.positions | Float32Array | ✔ | — | XYZ triples. Vertices with identical XYZ are welded by position during kernel build. |
+| opts.indices | Uint16Array \| Uint32Array | ✖ | sequential `0..positions.length / 3 - 1` | Triangle indices; length must represent triangles. |
+| opts.normals | Float32Array | ✖ | omitted | Preserved only as `hasNormals`; edit operators recompute face topology. |
+| opts.uvs | Float32Array | ✖ | omitted | Preserved only as `hasUVs`; operators may drop seams. |
+| opts.colors | Float32Array | ✖ | omitted | Preserved only as `hasVertexColors`. |
+| opts.sharpEdges | Uint8Array | ✖ | auto from `creaseAngle` | Per-edge sharp mask in kernel edge order; if present it overrides auto-sharp detection. |
+| opts.useSmooth | Uint8Array | ✖ | all faces smooth (`1`) | Per-face smoothing flags. |
+| opts.creaseAngle | number | ✖ | `Math.PI / 6` | Radians used to auto-mark sharp edges when `sharpEdges` is omitted. |
+| em | EditableMeshValue | ✔ | — | Mesh to bake for static `EditableMesh.toRenderMesh`. |
+| opts.device | Device | ✔ | — | Device used to create the render mesh buffers. |
 
-Convert a render `Mesh` into an editable half-edge mesh:
-`toEditable(mesh, opts?)` returns the `EditableMeshValue` and discards
-diagnostics; `toEditableWithDiagnostics(mesh, opts?)` returns
-`{ mesh, warnings: readonly MeshEditWarning[] }`. Prefer the diagnostics form
-at import/conversion boundaries so render-layer data is not silently lost.
-`opts.creaseAngle` (radians, default `Math.PI / 6` via `fromArrays`) drives
-auto-sharp detection. Source arrays are used when available; otherwise a
-bounding-box fallback mesh is built. The current explicit warning is
-`TANGENTS_STRIPPED`, emitted when `mesh.attributes.tangent` exists (hidden by
-plain `toEditable`). Neither throws `MeshEditError` directly.
+**Returns:** `EditableMeshValue` from `fromArrays`; render `Mesh` from `toRenderMesh`.
+**Throws:** — no `MeshEditError` is thrown directly. Invalid or mismatched raw arrays can still produce invalid geometry at JavaScript/WebGPU boundaries.
+
+## Examples
+
+```ts
+import { EditableMesh } from "@vgpu/render/edit";
+
+const editableMeshExample = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+  indices: new Uint32Array([0, 1, 2]),
+});
+
+const editableFaceCount: number = editableMeshExample.faceCount;
+```
+
+## Notes
+
+- The editable kernel is triangle-only; higher-order fills are represented as deterministic triangles.
+- Bake once at the end of a pipeline instead of after every operator.
+- **See also:** `toEditable`, `toEditableWithDiagnostics`, `EditableMeshValue`, `recomputeNormals`.
+
+## toEditable
+
+Converts a render `Mesh` into an editable half-edge mesh and discards diagnostics. Use when warnings are not important; otherwise call `toEditableWithDiagnostics`.
+
+## Import
+
+```ts
+import { toEditable } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import { toEditable } from "@vgpu/render/edit";
+import type { EditableMeshValue } from "@vgpu/render/edit";
+
+type EditableInputMesh = Parameters<typeof toEditable>[0];
+declare function toEditableSignature(mesh: EditableInputMesh, opts?: { readonly creaseAngle?: number }): EditableMeshValue;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| mesh | Mesh | ✔ | — | Render mesh-like object with attributes and bounds. Source arrays are used when available; otherwise a bbox box fallback is built. |
+| opts.creaseAngle | number | ✖ | `Math.PI / 6` through `EditableMesh.fromArrays` | Radians for auto-sharp edge detection. |
+
+**Returns:** `EditableMeshValue` — editable mesh ready for selections/operators.
+**Throws:** — no `MeshEditError` is thrown directly.
+
+## Examples
+
+```ts
+import { toEditable } from "@vgpu/render/edit";
+
+const renderMeshForEdit = {
+  vertexBuffer: {},
+  vertexCount: 3,
+  attributes: { stride: 12, position: { offset: 0, format: "float32x3" as const } },
+  bbox: { min: new Float32Array([0, 0, 0]), max: new Float32Array([1, 1, 1]) },
+} as unknown as Parameters<typeof toEditable>[0];
+const toEditableMesh = toEditable(renderMeshForEdit, { creaseAngle: Math.PI / 4 });
+```
+
+## Notes
+
+- Tangent-stripping warnings are hidden by this convenience function.
+- **See also:** `toEditableWithDiagnostics`, `EditableMesh`, `MeshEditWarning`.
+
+## toEditableWithDiagnostics
+
+Converts a render `Mesh` and returns warnings such as stripped tangents. Use this at import/conversion boundaries so LLM-generated pipelines do not silently lose render-layer data.
+
+## Import
+
+```ts
+import { toEditableWithDiagnostics } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import { toEditableWithDiagnostics } from "@vgpu/render/edit";
+import type { EditableMeshValue, MeshEditWarning } from "@vgpu/render/edit";
+
+type DiagnosticInputMesh = Parameters<typeof toEditableWithDiagnostics>[0];
+declare function toEditableWithDiagnosticsSignature(
+  mesh: DiagnosticInputMesh,
+  opts?: { readonly creaseAngle?: number },
+): { readonly mesh: EditableMeshValue; readonly warnings: readonly MeshEditWarning[] };
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| mesh | Mesh | ✔ | — | Render mesh-like object. If edit-source arrays are absent, bbox fallback arrays are generated. |
+| opts.creaseAngle | number | ✖ | `Math.PI / 6` through `EditableMesh.fromArrays` | Radians for auto-sharp edge detection. |
+
+**Returns:** `{ mesh, warnings }` — `warnings` is an array of `MeshEditWarning` objects.
+**Throws:** — no `MeshEditError` is thrown directly.
+
+## Examples
+
+```ts
+import { toEditableWithDiagnostics } from "@vgpu/render/edit";
+
+const renderMeshWithDiagnostics = {
+  vertexBuffer: {},
+  vertexCount: 3,
+  attributes: { stride: 12, position: { offset: 0, format: "float32x3" as const } },
+  bbox: { min: new Float32Array([0, 0, 0]), max: new Float32Array([1, 1, 1]) },
+} as unknown as Parameters<typeof toEditableWithDiagnostics>[0];
+const diagnostics = toEditableWithDiagnostics(renderMeshWithDiagnostics);
+const diagnosticsWarnings = diagnostics.warnings.map((warning) => warning.code);
+```
+
+## Notes
+
+- Current explicit warning source is `TANGENTS_STRIPPED` when `mesh.attributes.tangent` exists.
+- **See also:** `toEditable`, `MeshEditWarning`, `EditableMesh`.
 
 ## EditableMeshValue
 
-Runtime shape of an editable mesh (`Vec3` below is `Float32Array`):
+Runtime shape of an editable mesh. It exposes counts, bounds, typed element sets, material/topology flags, hard-edge selection, an opaque kernel handle, and `toRenderMesh`.
+
+## Import
 
 ```ts
-interface EditableMeshValue {
+import type { EditableMeshValue } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { Device } from "@vgpu/core";
+import type { ElementSelection, ElementSet, KernelHandle } from "@vgpu/render/edit";
+
+type Vec3 = Float32Array;
+
+declare interface EditableMeshValue {
   readonly vertexCount: number;
   readonly edgeCount: number;
   readonly faceCount: number;
-  readonly bounds: { readonly min: Vec3; readonly max: Vec3 }; // from positions
+  readonly bounds: { readonly min: Vec3; readonly max: Vec3 };
   readonly vertices: ElementSet<"vertex">;
   readonly edges: ElementSet<"edge">;
   readonly faces: ElementSet<"face">;
-  readonly isManifold: boolean;        // every edge has two incident faces
+  readonly isManifold: boolean;
   readonly hasUVs: boolean;
   readonly hasNormals: boolean;
   readonly hasVertexColors: boolean;
-  readonly hardEdges: ElementSelection; // edges whose kernel isSharp mask is nonzero
+  readonly hardEdges: ElementSelection;
   readonly gpu: { readonly halfEdgeKernel: KernelHandle };
   toRenderMesh(opts: { readonly device: Device }): unknown;
 }
 ```
 
-The `has*` flags are copied from the input arrays; most operators rebuild the
-topology arrays. `KernelHandle` is an opaque branded type
-(`{ readonly [kernelBrand]: never }`): do not construct, mutate, or serialize
-it — use the public operators.
+## Parameters
 
-## Selection and views
+| Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| vertexCount / edgeCount / faceCount | number | ✔ | — | Counts in the current immutable editable mesh value. |
+| bounds.min / bounds.max | Vec3 | ✔ | — | Axis-aligned bounds computed from positions. |
+| vertices / edges / faces | ElementSet | ✔ | — | Selection factories and traversal helpers for each domain. |
+| isManifold | boolean | ✔ | — | `true` only when every edge has two incident faces in the current kernel. |
+| hasUVs / hasNormals / hasVertexColors | boolean | ✔ | — | Flags copied from input arrays; most operators rebuild topology arrays. |
+| hardEdges | ElementSelection | ✔ | — | Edge selection where the kernel `isSharp` mask is nonzero. |
+| gpu.halfEdgeKernel | KernelHandle | ✔ | — | Opaque handle; do not construct or mutate directly. |
+| toRenderMesh | function | ✔ | — | Bakes the editable mesh with `{ device }`. |
 
-### ElementDomain, ElementSelection
+**Returns:** N/A — this is an interface/type export.
+**Throws:** N/A — `toRenderMesh` can fail at render/WebGPU boundaries if passed an invalid `Device`.
 
-`ElementDomain = "vertex" | "edge" | "face" | "loop"`. `"loop"` is declared
-only; the public element sets operate on vertex/edge/face. Passing a selection
-of the wrong domain to an operator throws `WRONG_DOMAIN`.
+## Examples
 
 ```ts
-interface ElementSelection {
+import { EditableMesh, type EditableMeshValue } from "@vgpu/render/edit";
+
+const editableValueExample: EditableMeshValue = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const editableBoundsMin = editableValueExample.bounds.min;
+```
+
+## Notes
+
+- Operators return new `EditableMeshValue` objects; do not assume selections from an old mesh are valid on a new mesh unless the result explicitly returns them.
+- **See also:** `ElementSet`, `ElementSelection`, `KernelHandle`, `EditableMesh`.
+
+## ElementDomain
+
+String union naming the selectable topology domains.
+
+## Import
+
+```ts
+import type { ElementDomain } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+export type ElementDomain = "vertex" | "edge" | "face" | "loop";
+```
+
+## Parameters
+
+| Variant | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| `"vertex"` | ElementDomain | ✔ | — | Vertex selections and `VertexView`. |
+| `"edge"` | ElementDomain | ✔ | — | Edge selections, loops, rings, bridge/fill boundaries. |
+| `"face"` | ElementDomain | ✔ | — | Face selections for extrusion/inset/dissolve. |
+| `"loop"` | ElementDomain | ✔ | — | Declared domain variant; public element sets currently operate on vertex/edge/face. |
+
+**Returns:** N/A — type alias.
+**Throws:** N/A.
+
+## Examples
+
+```ts
+import type { ElementDomain } from "@vgpu/render/edit";
+
+const selectedDomain: ElementDomain = "edge";
+```
+
+## Notes
+
+- Operator validation is strict: passing a selection with the wrong domain throws `WRONG_DOMAIN`.
+- **See also:** `ElementSelection`, `ElementSet`.
+
+## ElementSelection
+
+Immutable selection object passed to operators. Use `ElementSet` helpers (`mesh.faces.byIndex`, `mesh.edges.loop`, etc.) instead of hand-building selections unless you need an ordered boundary loop.
+
+## Import
+
+```ts
+import type { ElementSelection } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { ElementDomain } from "@vgpu/render/edit";
+
+declare interface ElementSelection {
   readonly domain: ElementDomain;
-  readonly indices: ReadonlyArray<number>; // in the mesh that owns the selection
-  readonly count: number;                  // usually indices.length
-  readonly ordered?: boolean;              // must be true for bridge/fillHole/gridFill
+  readonly indices: ReadonlyArray<number>;
+  readonly count: number;
+  readonly ordered?: boolean;
 }
 ```
 
-Prefer `ElementSet` helpers (`mesh.faces.byIndex`, `mesh.edges.loop`, …) over
-hand-building selections, except for an ordered boundary loop.
+## Parameters
 
-### ElementSet
+| Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| domain | ElementDomain | ✔ | — | Must match the operator target domain. |
+| indices | ReadonlyArray<number> | ✔ | — | Element indices in the mesh that owns the selection. |
+| count | number | ✔ | — | Usually `indices.length`; operators check `count === 0` for empty selections. |
+| ordered | boolean | ✖ | omitted / `false` | Required as `true` for loop-boundary operators (`bridge`, `fillHole`, `gridFill`). |
 
-Available as `mesh.vertices`, `mesh.edges`, `mesh.faces`; creates validated
-selections and adjacency expansions. No method throws `MeshEditError` directly.
+**Returns:** N/A — interface.
+**Throws:** N/A.
+
+## Examples
 
 ```ts
-type ElementView<D extends ElementDomain> =
-  D extends "vertex" ? VertexView : D extends "edge" ? EdgeView : D extends "face" ? FaceView : never;
+import { EditableMesh, type ElementSelection } from "@vgpu/render/edit";
 
-interface ElementSet<D extends ElementDomain> {
+const selectionMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const oneFaceSelection: ElementSelection = selectionMesh.faces.byIndex([0]);
+```
+
+## Notes
+
+- Selections are mesh-local. Do not reuse a selection from the input mesh against an operator result unless the operator returned that selection for the new mesh.
+- **See also:** `ElementSet`, `ScoredSelection`, `MeshEditError`.
+
+## ElementSet
+
+Domain-specific helper collection available as `mesh.vertices`, `mesh.edges`, and `mesh.faces`. Use it to create validated selections and compute simple adjacency expansions.
+
+## Import
+
+```ts
+import type { ElementSet } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { ElementDomain, ElementSelection, EdgeView, FaceView, ScoredSelection, VertexView } from "@vgpu/render/edit";
+
+type ElementView<D extends ElementDomain> = D extends "vertex" ? VertexView : D extends "edge" ? EdgeView : D extends "face" ? FaceView : never;
+
+declare interface ElementSet<D extends ElementDomain> {
   readonly domain: D;
   readonly count: number;
   where(pred: (e: ElementView<D>) => boolean): ElementSelection;
@@ -144,8 +375,8 @@ interface ElementSet<D extends ElementDomain> {
   byIndex(indices: readonly number[]): ElementSelection;
   all(): ElementSelection;
   none(): ElementSelection;
-  loop(seedEdge: number): /* edge sets only */ ElementSelection;
-  ring(seedEdge: number): /* edge sets only */ ElementSelection;
+  loop(seedEdge: number): D extends "edge" ? ElementSelection : never;
+  ring(seedEdge: number): D extends "edge" ? ElementSelection : never;
   grow(sel: ElementSelection, layers?: number): ElementSelection;
   shrink(sel: ElementSelection, layers?: number): ElementSelection;
   boundaryOf(sel: ElementSelection): ElementSelection;
@@ -153,243 +384,1286 @@ interface ElementSet<D extends ElementDomain> {
 }
 ```
 
-- `where` receives a `VertexView` / `EdgeView` / `FaceView` per domain;
-  returned indices are sorted and deduped. `scoreBy` ranks by score descending.
-- `byIndex` filters out out-of-range indices.
-- `loop` / `ring` are typed for edge sets only (do not call on `vertices` or
-  `faces`); the current implementation returns a connected edge walk with
-  `ordered: true`.
-- `grow` / `shrink` expand or contract by adjacency `layers` (default `1`).
-- `boundaryOf` returns an edge selection around a face/vertex selection; edge
-  input returns itself. `connectedComponentOf` flood-fills adjacent elements
-  in the same domain.
+## Parameters
 
-### ScoredSelection
+| Method/Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| domain | D | ✔ | — | `"vertex"`, `"edge"`, or `"face"` for the owning set. |
+| count | number | ✔ | — | Number of elements in the owning domain. |
+| where.pred | function | ✔ | — | Called with `VertexView`, `EdgeView`, or `FaceView`; returned indices are sorted/deduped. |
+| scoreBy.score | function | ✔ | — | Produces a `ScoredSelection` sorted by score descending. |
+| byIndex.indices | readonly number[] | ✔ | — | Out-of-range indices are filtered out. |
+| loop.seedEdge / ring.seedEdge | number | ✔ | — | For edge sets only; current implementation returns connected edge walk with `ordered: true`. |
+| grow.layers / shrink.layers | number | ✖ | `1` | Number of adjacency layers to expand or contract. |
+| boundaryOf.sel | ElementSelection | ✔ | — | Returns an edge selection around face/vertex selections; edge input returns itself. |
+| connectedComponentOf.seed | number | ✔ | — | Flood-fills adjacent elements in the same domain. |
 
-Returned by `ElementSet.scoreBy`: `{ domain, entries }` where `entries` is
-`ReadonlyArray<{ index, score }>` sorted by score descending, then index
-ascending. `top()` / `bottom()` equal `topN(1)` / `bottomN(1)`; negative `n`
-clamps to `0`; `threshold(min)` keeps entries with `score >= min`. `bottomN`
-re-sorts ascending at call time while `entries` remains descending. Ranking
-methods return `ElementSelection`; none throws `MeshEditError` directly.
+**Returns:** `ElementSelection` or `ScoredSelection` depending on the method.
+**Throws:** — no `MeshEditError` is thrown directly by the public methods.
 
-### VertexView / EdgeView / FaceView
+## Examples
 
-Read-only per-element snapshots passed to `where` / `scoreBy` callbacks. Do
-not store them as stable handles across edits.
+```ts
+import { EditableMesh } from "@vgpu/render/edit";
 
-- `VertexView`: `index`, `position`, `normal` (kernel-computed), `valence`
-  (incident edge count), `isBoundary` (any incident edge is boundary),
-  `isManifold` (local incident topology is manifold).
-- `EdgeView`: `index`, `midpoint`, `length` (Euclidean), `direction`,
-  `vertexA`, `vertexB`, `faceA`, `faceB` (`number | null`; `faceB === null`
-  indicates boundary), `isBoundary` (one-sided), `isManifold`, `isSharp`.
-  Use `mesh.hardEdges` when only the sharp-edge selection is needed.
-- `FaceView`: `index`, `center`, `normal`, `area`, `vertexCount` (always `3`
-  in the triangle-only kernel, kept so future kernels stay source-compatible),
-  `vertexIndices`, `edgeIndices`, `useSmooth`.
+const elementSetMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const longEdges = elementSetMesh.edges.where((edge) => edge.length > 0.5);
+```
 
-## Shape editing
+## Notes
 
-### extrude(em, faces, opts)
+- `loop` and `ring` are typed for edge sets; do not call them on `vertices` or `faces`.
+- **See also:** `ElementSelection`, `ScoredSelection`, `VertexView`, `EdgeView`, `FaceView`.
 
-Extrudes selected faces (raised panels, shells, block-outs). Source faces are
-removed; each selected triangle is extruded independently.
+## ScoredSelection
 
-- `opts.distance` (required): offset along each face normal, or along
-  `opts.direction` (`readonly [number, number, number]`, normalized
-  internally; a zero vector behaves as length-`1` denominator).
-- `opts.inset` (default `0`): fraction toward each face center before lifting;
-  no clamp is applied.
-- `opts.mode`: `"region" | "individual"`, accepted but unused in v1.
-- Returns `{ mesh, sideFaces, capFaces, boundaryEdges, warnings? }`, with the
-  selections on the result mesh.
+Ranked selection helper returned by `ElementSet.scoreBy`. Use it to pick strongest or weakest candidates without manually sorting indices.
 
-### bevel(em, edges, opts)
+## Import
 
-Softens hard edges by shrinking incident faces and inserting strip faces;
-v1 supports a single segment. Boundary edges are processed on their one
-incident face and reported with `NON_MANIFOLD_EDGE_SKIPPED` warnings.
+```ts
+import type { ScoredSelection } from "@vgpu/render/edit";
+```
 
-- `opts.offset` (required): fraction toward each incident face center, clamped
-  to `[0, 0.49]`.
-- `opts.segments` (default `1`): any other value emits
-  `BEVEL_SEGMENTS_CLAMPED`; geometry remains one segment.
-- `opts.profile`, `opts.affect` (`"edges" | "vertices"`): unused in v1.
-- `opts.markSharp` (default `true`): marks selected original/profile edges sharp.
-- Returns `{ mesh, newFaces, originalFaces, profileLoops, warnings? }` —
-  strip faces, shrunken original faces, and profile-loop edge selections
-  (`readonly ElementSelection[]`).
+## Signature
 
-### inset(em, faces, opts)
+```ts
+import type { ElementDomain, ElementSelection } from "@vgpu/render/edit";
 
-Adds an inner triangle and boundary rim faces per selected face; use before
-`extrude` for panel-like forms, chaining
-`extrude(result.mesh, result.insetFaces, …)`.
+declare interface ScoredSelection {
+  readonly domain: ElementDomain;
+  readonly entries: ReadonlyArray<{ readonly index: number; readonly score: number }>;
+  top(): ElementSelection;
+  topN(n: number): ElementSelection;
+  threshold(min: number): ElementSelection;
+  bottom(): ElementSelection;
+  bottomN(n: number): ElementSelection;
+}
+```
 
-- `opts.thickness` (required): fraction toward face center, clamped to
-  `[0, 0.49]`; clamping emits `INSET_OVERLAP_CLAMPED`.
-- `opts.depth` (default `0`): offset along each face normal after insetting.
-- `opts.individual`: unused in v1; triangles are processed individually.
-- Returns `{ mesh, insetFaces, boundaryFaces, rimEdges, warnings? }`.
+## Parameters
 
-## Subdivision and cuts
+| Method/Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| domain | ElementDomain | ✔ | — | Domain of all ranked entries. |
+| entries | ReadonlyArray | ✔ | — | Sorted by score descending, then index ascending. |
+| top / bottom | function | ✔ | — | Equivalent to `topN(1)` / `bottomN(1)`. |
+| topN.n / bottomN.n | number | ✔ | — | Negative values clamp to `0`. |
+| threshold.min | number | ✔ | — | Keeps entries with `score >= min`. |
 
-### subdivideEdges(em, edges, opts?)
+**Returns:** `ElementSelection` from ranking methods.
+**Throws:** — no `MeshEditError` is thrown directly.
 
-Splits selected edges and retriangulates incident triangles, adding local
-resolution. `opts.cuts` (default `1`, floored, minimum `1`) inserts that many
-points per selected edge. Sharp selected edges propagate sharpness to child
-edges. Returns `{ mesh, newVertices, newEdges }`.
+## Examples
 
-### subdivideFaces(em, faces, opts?)
+```ts
+import { EditableMesh, type ScoredSelection } from "@vgpu/render/edit";
 
-Subdivides each selected triangle into four via edge midpoints per cut
-iteration. `opts.cuts` (default `1`, floored, minimum `1`) repeats on the
-newly created faces. Original sharp face edges split into sharp child edges.
-Returns `{ mesh, newFaces, newEdges }` (descendant faces, new edges).
+const scoredMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 2, 0, 0, 0, 1, 0]),
+});
+const scoredEdges: ScoredSelection = scoredMesh.edges.scoreBy((edge) => edge.length);
+const longestEdge = scoredEdges.top();
+```
 
-### loopCut(em, seedEdge, opts?)
+## Notes
 
-Cuts an edge loop/ring through coplanar triangle pairs. When continuation is
-ambiguous it warns `LOOP_CUT_AMBIGUOUS_CONTINUATION` and falls back to cutting
-only the seed edge (via `subdivideEdges`). An out-of-range `seedEdge`
-(not `0 <= seedEdge < em.edgeCount`) throws `EMPTY_SELECTION`.
+- `bottomN` re-sorts ascending at call time; `entries` remains descending.
+- **See also:** `ElementSet`, `ElementSelection`.
 
-- `opts.cuts` (default `1`): used only in the fallback.
-- `opts.slide` (default `0`): split factor `0.5 + slide * 0.5`, clamped to
-  `[0.001, 0.999]`.
-- `opts.markSharp` (default `false`): marks inserted loop edges sharp, only in
-  successful ring cuts.
-- Returns `{ mesh, insertedLoop, warnings? }` with an ordered edge selection.
+## VertexView
 
-## Bridge and fill
+Read-only per-vertex data passed to vertex `where`/`scoreBy` callbacks.
 
-These take a non-empty **ordered** edge selection; loop validation throws
-`WRONG_DOMAIN`, `EMPTY_SELECTION`, or `NOT_ORDERED`, and invalid loop vertices
-can propagate `AMBIGUOUS_TOPOLOGY` / `DEGENERATE_RESULT`.
+## Import
 
-### bridge(em, sel, opts?)
+```ts
+import type { VertexView } from "@vgpu/render/edit";
+```
 
-Creates faces between the two ordered edge loops in one selection (connecting
-holes or separated boundary rings). Different loop lengths are allowed via
-modulo correspondence, with a `BRIDGE_LOOP_LENGTH_MISMATCH` warning. Throws
-`AMBIGUOUS_TOPOLOGY` when the selection cannot be split into two loops.
+## Signature
 
-- `opts.twist`: shift applied to second-loop correspondence; default is chosen
-  by shortest squared endpoint distance. Returned as `chosenTwist`, positive
-  modulo loop length.
-- `opts.mode`: `"faces"` (default) or `"merge"`; `"merge"` throws
-  `UNSUPPORTED_INPUT` in the triangle-only kernel.
-- Returns `{ mesh, bridgeFaces, chosenTwist, warnings? }`.
+```ts
+type Vec3 = Float32Array;
 
-### fillHole(em, boundary, opts?)
+declare interface VertexView {
+  readonly index: number;
+  readonly position: Vec3;
+  readonly normal: Vec3;
+  readonly valence: number;
+  readonly isBoundary: boolean;
+  readonly isManifold: boolean;
+}
+```
 
-Fills an ordered boundary loop with a triangle fan. Non-planar loops warn
-`FILL_NON_PLANAR_BOUNDARY` and are still triangulated. `opts.method` is
-`"triangulate"` (default), `"ngon"`, or `"beautify"`; non-triangulate methods
-still emit a triangle fan and warn `FILL_HOLE_TRIANGULATED`. Returns
-`{ mesh, newFaces, warnings? }`.
+## Parameters
 
-### gridFill(em, boundary, opts?)
+| Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| index | number | ✔ | — | Vertex index in the current mesh. |
+| position | Vec3 | ✔ | — | XYZ position. |
+| normal | Vec3 | ✔ | — | Kernel-computed vertex normal. |
+| valence | number | ✔ | — | Number of incident edges. |
+| isBoundary | boolean | ✔ | — | True if any incident edge is boundary. |
+| isManifold | boolean | ✔ | — | True when local incident topology is manifold. |
 
-Grid-fill semantics represented deterministically as triangles around the
-boundary center. Always emits `GRID_FILL_TRIANGULATED`; odd loop lengths also
-warn with `FILL_NON_PLANAR_BOUNDARY` wording. `opts.spanMode` is `"auto"`
-(default, used for warning text) or a number; a numeric value `< 1` throws
-`DEGENERATE_RESULT`, and all modes triangulate. Returns
-`{ mesh, newFaces, warnings? }`.
+**Returns:** N/A — interface.
+**Throws:** N/A.
 
-## Dissolve, weld, heal, normals
+## Examples
 
-### dissolveVertices(em, vertices, opts?)
+```ts
+import { EditableMesh, type VertexView } from "@vgpu/render/edit";
 
-Dissolves selected non-boundary vertices by dissolving their surrounding
-faces. Boundary vertices are skipped with `NON_MANIFOLD_VERTEX_SKIPPED`.
-`opts.useFaceSplit` and `opts.useBoundaryTear` are unused in v1. Returns
-`{ mesh, surroundingFaces, warnings? }`.
+const vertexViewMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const boundaryVertices = vertexViewMesh.vertices.where((vertex: VertexView) => vertex.isBoundary);
+```
 
-### dissolveEdges(em, edges, opts?)
+## Notes
 
-Removes selected internal edges, merging each adjacent face pair and
-retriangulating with a deterministic diagonal. Boundary or overlapping jobs
-are skipped with warnings; successful jobs emit
-`DISSOLVE_FACES_RETRIANGULATED` because the merged quad remains two triangles.
-`opts.useVerts` is unused in v1. Returns `{ mesh, mergedFaces, warnings? }`.
+- Views are snapshots produced by callbacks; do not store them as stable handles across edits.
+- **See also:** `ElementSet`, `EdgeView`, `FaceView`.
 
-### dissolveFaces(em, faces)
+## EdgeView
 
-Removes selected face regions and retriangulates each region boundary as a
-fan; connected components are dissolved independently. Degenerate regions warn
-`DEGENERATE_FACE_DROPPED`; multi-face or n-gon regions warn
-`DISSOLVE_FACES_RETRIANGULATED`. Returns `{ mesh, resultFace, warnings? }`.
+Read-only per-edge data passed to edge `where`/`scoreBy` callbacks.
 
-### mergeByDistance(em, opts?)
+## Import
 
-Welds vertices within a threshold, removes collapsed faces
-(`MERGE_DEGENERATE_FACES_REMOVED`), and returns
-`{ mesh, mergeMap, weldedCount, warnings? }`, where `mergeMap` is a
-`ReadonlyMap<number, number>` from old to new vertex index (`-1` for unused).
+```ts
+import type { EdgeView } from "@vgpu/render/edit";
+```
 
-- `opts.threshold` (default `1e-4`): Euclidean position distance for clustering.
-- `opts.selection`: vertex selection (default `em.vertices.all()`); only
-  selected vertices are clustered, but all faces are remapped. A wrong-domain
-  or empty selection throws `WRONG_DOMAIN` / `EMPTY_SELECTION`.
-- `opts.key`: `"position" | "full-vertex"`; clustering is position-based in
-  v1 and the default behaves as `"full-vertex"` for warning purposes.
-  `"position"` emits `SEAM_DESTROYED` when UV/normal/color flags exist.
+## Signature
 
-### healManifold(em)
+```ts
+type Vec3 = Float32Array;
 
-Deterministic cleanup removing duplicate, degenerate, and overused-edge faces
-where possible. Returns `{ mesh, report, warnings? }`; `report` has
-`nonManifoldEdgesFixed` and `duplicateFacesRemoved`, while
-`nonManifoldVerticesFixed` and `holesFixed` are currently always `0`.
-Remaining non-manifold residue is reported as `HEAL_NON_MANIFOLD_RESIDUE`.
-Throws no `MeshEditError` directly.
+declare interface EdgeView {
+  readonly index: number;
+  readonly midpoint: Vec3;
+  readonly length: number;
+  readonly direction: Vec3;
+  readonly vertexA: number;
+  readonly vertexB: number;
+  readonly faceA: number | null;
+  readonly faceB: number | null;
+  readonly isBoundary: boolean;
+  readonly isManifold: boolean;
+  readonly isSharp: boolean;
+}
+```
 
-### recomputeNormals(em, opts?)
+## Parameters
 
-Rebuilds the mesh and recomputes face normals from smoothing components and
-sharp edges; run after topology-changing operators if downstream code relies
-on smooth normals. Returns a new `EditableMeshValue`, or the same mesh when
-`faceCount === 0`. `opts.weighting` is `"angle"` (default), `"area"`, or
-`"uniform"`. Without `opts.creaseAngle` the current sharp-edge mask is
-preserved; providing it rebuilds sharp edges from that angle. Throws no
-`MeshEditError` directly.
+| Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| index | number | ✔ | — | Edge index in current mesh. |
+| midpoint / direction | Vec3 | ✔ | — | Derived from endpoints. |
+| length | number | ✔ | — | Euclidean length. |
+| vertexA / vertexB | number | ✔ | — | Endpoint vertex indices. |
+| faceA / faceB | number \| null | ✔ | — | Incident faces; `faceB === null` indicates boundary. |
+| isBoundary | boolean | ✔ | — | True for one-sided edges. |
+| isManifold | boolean | ✔ | — | True when the edge has manifold incidence. |
+| isSharp | boolean | ✔ | — | True when the kernel sharp mask is set. |
 
-## Diagnostics
+**Returns:** N/A — interface.
+**Throws:** N/A.
 
-### MeshEditError
+## Examples
 
-Thrown by validation and topology operators; catch with
-`instanceof MeshEditError` and branch on `code`. Constructor:
-`new MeshEditError({ code, message?, suggestion? })` — `message` defaults to
-the code, `name` is `"MeshEditError"`, and `code` / `suggestion` are readonly
-fields. Codes (`MeshEditErrorCode`): `NON_MANIFOLD`, `STALE_SELECTION`,
-`EMPTY_SELECTION`, `WRONG_DOMAIN`, `NOT_ORDERED`, `DEGENERATE_RESULT`,
-`AMBIGUOUS_TOPOLOGY`, `UNSUPPORTED_INPUT`. The common validation codes are
-`WRONG_DOMAIN`, `EMPTY_SELECTION`, and `NOT_ORDERED`.
+```ts
+import { EditableMesh, type EdgeView } from "@vgpu/render/edit";
 
-### MeshEditWarning
+const edgeViewMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const sharpEdges = edgeViewMesh.edges.where((edge: EdgeView) => edge.isSharp);
+```
 
-Non-fatal diagnostic in operator result `warnings` arrays, explaining
-deterministic fallbacks and data loss; operators still return a mesh, so treat
-warnings as actionable, not failures. Constructor:
-`new MeshEditWarning(code, reason, element?)` with readonly `code`, `reason`,
-and optional `element: { domain: "vertex" | "edge" | "face", index }`. Codes
-(`MeshEditWarningCode`): `NON_MANIFOLD_EDGE_SKIPPED`,
-`NON_MANIFOLD_VERTEX_SKIPPED`, `DEGENERATE_FACE_DROPPED`, `TANGENTS_STRIPPED`,
-`BEVEL_ACUTE_CLAMPED`, `BEVEL_SEGMENTS_CLAMPED`, `INSET_OVERLAP_CLAMPED`,
-`SEAM_DESTROYED`, `BRIDGE_LOOP_LENGTH_MISMATCH`, `FILL_NON_PLANAR_BOUNDARY`,
-`LOOP_CUT_AMBIGUOUS_CONTINUATION`, `FILL_HOLE_TRIANGULATED`,
-`GRID_FILL_TRIANGULATED`, `DISSOLVE_FACES_RETRIANGULATED`,
-`MERGE_DEGENERATE_FACES_REMOVED`, `HEAL_NON_MANIFOLD_RESIDUE`.
+## Notes
 
-## Detail Files
+- Use `mesh.hardEdges` when you just need the current sharp-edge selection.
+- **See also:** `VertexView`, `FaceView`, `bevel`, `subdivideEdges`.
 
-- `references/@vgpu/render/edit/edit-examples.md` (relative to the
-  `vercel-vgpu` skill root) — one worked example per export, including
-  hand-built ordered selections for `bridge` / `fillHole` / `gridFill` and
-  `MeshEditError` / `MeshEditWarning` construction. Open with `muse.read`
-  when you need copyable call shapes beyond the pipeline example above.
+## FaceView
+
+Read-only per-face data passed to face `where`/`scoreBy` callbacks.
+
+## Import
+
+```ts
+import type { FaceView } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+type Vec3 = Float32Array;
+
+declare interface FaceView {
+  readonly index: number;
+  readonly center: Vec3;
+  readonly normal: Vec3;
+  readonly area: number;
+  readonly vertexCount: number;
+  readonly vertexIndices: ReadonlyArray<number>;
+  readonly edgeIndices: ReadonlyArray<number>;
+  readonly useSmooth: boolean;
+}
+```
+
+## Parameters
+
+| Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| index | number | ✔ | — | Face index in current mesh. |
+| center / normal | Vec3 | ✔ | — | Derived from triangle vertices and face normal. |
+| area | number | ✔ | — | Triangle area. |
+| vertexCount | number | ✔ | — | Always `3` for the triangle-only editable kernel. |
+| vertexIndices / edgeIndices | ReadonlyArray<number> | ✔ | — | Triangle vertex/edge indices. |
+| useSmooth | boolean | ✔ | — | Per-face smoothing flag. |
+
+**Returns:** N/A — interface.
+**Throws:** N/A.
+
+## Examples
+
+```ts
+import { EditableMesh, type FaceView } from "@vgpu/render/edit";
+
+const faceViewMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const upwardFaces = faceViewMesh.faces.where((face: FaceView) => face.normal[2] > 0);
+```
+
+## Notes
+
+- `vertexCount` is still exposed so future kernels can remain source-compatible with code that checks it.
+- **See also:** `ElementSet`, `extrude`, `inset`, `dissolveFaces`.
+
+## KernelHandle
+
+Opaque branded handle to the internal half-edge kernel. It exists so editable values can carry kernel data without exposing mutation APIs.
+
+## Import
+
+```ts
+import type { KernelHandle } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+declare const kernelBrand: unique symbol;
+export type KernelHandle = { readonly [kernelBrand]: never };
+```
+
+## Parameters
+
+| Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| branded property | unique symbol | ✔ | — | Compile-time brand only; not constructible through public API. |
+
+**Returns:** N/A — type alias.
+**Throws:** N/A.
+
+## Examples
+
+```ts
+import { EditableMesh, type KernelHandle } from "@vgpu/render/edit";
+
+const kernelHandleMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const kernelHandle: KernelHandle = kernelHandleMesh.gpu.halfEdgeKernel;
+```
+
+## Notes
+
+- Do not serialize or construct a `KernelHandle`; use public operators instead.
+- **See also:** `EditableMeshValue`, `EditableMesh`.
+
+## extrude
+
+Extrudes selected faces along their face normals or an explicit direction. Use it for raised panels, shells, and block-out modeling.
+
+## Import
+
+```ts
+import { extrude } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface ExtrudeOptions {
+  readonly distance: number;
+  readonly inset?: number;
+  readonly direction?: readonly [number, number, number];
+  readonly mode?: "region" | "individual";
+}
+
+declare interface ExtrudeResult {
+  readonly mesh: EditableMeshValue;
+  readonly sideFaces: ElementSelection;
+  readonly capFaces: ElementSelection;
+  readonly boundaryEdges: ElementSelection;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function extrude(em: EditableMeshValue, faces: ElementSelection, opts: ExtrudeOptions): ExtrudeResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| faces | ElementSelection | ✔ | — | Must be a non-empty face selection from `em`. |
+| opts.distance | number | ✔ | — | Offset distance along selected face normal or normalized `direction`. |
+| opts.inset | number | ✖ | `0` | Fraction toward each face center before lifting. No clamp is applied. |
+| opts.direction | `[number, number, number]` | ✖ | selected face normal | Normalized internally; zero vector behaves as length `1` denominator. |
+| opts.mode | `"region" \| "individual"` | ✖ | accepted but not used in v1 | Current implementation extrudes each selected triangle independently. |
+
+**Returns:** `ExtrudeResult` — edited mesh plus side, cap, and boundary-edge selections on the result mesh.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `faces.domain !== "face"`; `EMPTY_SELECTION` if `faces.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, extrude } from "@vgpu/render/edit";
+
+const extrudeMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const extruded = extrude(extrudeMesh, extrudeMesh.faces.byIndex([0]), { distance: 0.2, inset: 0.1 });
+```
+
+## Notes
+
+- Source faces are removed; new side and cap faces are returned for highlighting/chaining.
+- **See also:** `inset`, `bevel`, `recomputeNormals`.
+
+## bevel
+
+Bevels selected edges by shrinking incident faces and inserting strip faces. Use it to soften hard edges; v1 supports a single segment.
+
+## Import
+
+```ts
+import { bevel } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface BevelOptions {
+  readonly offset: number;
+  readonly segments?: number;
+  readonly profile?: number;
+  readonly affect?: "edges" | "vertices";
+  readonly markSharp?: boolean;
+}
+
+declare interface BevelResult {
+  readonly mesh: EditableMeshValue;
+  readonly newFaces: ElementSelection;
+  readonly originalFaces: ElementSelection;
+  readonly profileLoops: readonly ElementSelection[];
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function bevel(em: EditableMeshValue, edges: ElementSelection, opts: BevelOptions): BevelResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| edges | ElementSelection | ✔ | — | Must be a non-empty edge selection. |
+| opts.offset | number | ✔ | — | Fraction toward each incident face center; clamped to `[0, 0.49]`. |
+| opts.segments | number | ✖ | `1` | Any value other than `1` emits `BEVEL_SEGMENTS_CLAMPED`; geometry remains one segment. |
+| opts.profile | number | ✖ | accepted but not used in v1 | Present in type for future bevel profiles. |
+| opts.affect | `"edges" \| "vertices"` | ✖ | accepted but not used in v1 | Current implementation bevels selected edges/incident faces. |
+| opts.markSharp | boolean | ✖ | `true` | Marks selected original/profile edges sharp when true. |
+
+**Returns:** `BevelResult` — edited mesh, strip faces, shrunken original faces, and profile loop edge selections.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `edges.domain !== "edge"`; `EMPTY_SELECTION` if `edges.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, bevel } from "@vgpu/render/edit";
+
+const bevelMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const beveled = bevel(bevelMesh, bevelMesh.edges.byIndex([0]), { offset: 0.05 });
+```
+
+## Notes
+
+- Boundary edges are processed on their one incident face and reported with `NON_MANIFOLD_EDGE_SKIPPED` warnings.
+- **See also:** `extrude`, `inset`, `EdgeView`.
+
+## inset
+
+Insets selected faces by adding an inner triangle and boundary rim faces. Use it before `extrude` for panel-like forms.
+
+## Import
+
+```ts
+import { inset } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface InsetOptions {
+  readonly thickness: number;
+  readonly depth?: number;
+  readonly individual?: boolean;
+}
+
+declare interface InsetResult {
+  readonly mesh: EditableMeshValue;
+  readonly insetFaces: ElementSelection;
+  readonly boundaryFaces: ElementSelection;
+  readonly rimEdges: ElementSelection;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function inset(em: EditableMeshValue, faces: ElementSelection, opts: InsetOptions): InsetResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| faces | ElementSelection | ✔ | — | Must be a non-empty face selection. |
+| opts.thickness | number | ✔ | — | Fraction toward face center; clamped to `[0, 0.49]`. Clamp emits `INSET_OVERLAP_CLAMPED`. |
+| opts.depth | number | ✖ | `0` | Offset along each face normal after insetting. |
+| opts.individual | boolean | ✖ | accepted but not used in v1 | Current implementation processes selected triangles individually. |
+
+**Returns:** `InsetResult` — edited mesh plus inner faces, rim/boundary faces, and rim edges on the result mesh.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `faces.domain !== "face"`; `EMPTY_SELECTION` if `faces.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, inset } from "@vgpu/render/edit";
+
+const insetMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const insetResult = inset(insetMesh, insetMesh.faces.all(), { thickness: 0.2, depth: 0.05 });
+```
+
+## Notes
+
+- Follow with `extrude(result.mesh, result.insetFaces, ...)` for raised or recessed panels.
+- **See also:** `extrude`, `bevel`, `FaceView`.
+
+## subdivideEdges
+
+Splits selected edges and retriangulates incident triangles. Use it to add local resolution before detailed edits.
+
+## Import
+
+```ts
+import { subdivideEdges } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection } from "@vgpu/render/edit";
+
+declare interface SubdivideEdgesOptions { readonly cuts?: number }
+declare interface SubdivideEdgesResult {
+  readonly mesh: EditableMeshValue;
+  readonly newVertices: ElementSelection;
+  readonly newEdges: ElementSelection;
+}
+
+declare function subdivideEdges(em: EditableMeshValue, edges: ElementSelection, opts?: SubdivideEdgesOptions): SubdivideEdgesResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| edges | ElementSelection | ✔ | — | Must be a non-empty edge selection. |
+| opts | SubdivideEdgesOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.cuts | number | ✖ | `1` | Floored and clamped to minimum `1`; inserts this many points per selected edge. |
+
+**Returns:** `SubdivideEdgesResult` — edited mesh with selections for inserted vertices and child edges.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `edges.domain !== "edge"`; `EMPTY_SELECTION` if `edges.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, subdivideEdges } from "@vgpu/render/edit";
+
+const subdivideEdgesMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const edgeSubdivision = subdivideEdges(subdivideEdgesMesh, subdivideEdgesMesh.edges.byIndex([0]), { cuts: 2 });
+```
+
+## Notes
+
+- Sharp selected edges propagate sharpness to child edges.
+- **See also:** `subdivideFaces`, `loopCut`, `bevel`.
+
+## subdivideFaces
+
+Subdivides selected triangles into four triangles per cut iteration using edge midpoints.
+
+## Import
+
+```ts
+import { subdivideFaces } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection } from "@vgpu/render/edit";
+
+declare interface SubdivideFacesOptions { readonly cuts?: number }
+declare interface SubdivideFacesResult {
+  readonly mesh: EditableMeshValue;
+  readonly newFaces: ElementSelection;
+  readonly newEdges: ElementSelection;
+}
+
+declare function subdivideFaces(em: EditableMeshValue, faces: ElementSelection, opts?: SubdivideFacesOptions): SubdivideFacesResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| faces | ElementSelection | ✔ | — | Must be a non-empty face selection. |
+| opts | SubdivideFacesOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.cuts | number | ✖ | `1` | Floored and clamped to minimum `1`; repeated cut iterations apply to newly-created faces. |
+
+**Returns:** `SubdivideFacesResult` — edited mesh with selections for descendant faces and new edges.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `faces.domain !== "face"`; `EMPTY_SELECTION` if `faces.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, subdivideFaces } from "@vgpu/render/edit";
+
+const subdivideFacesMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const faceSubdivision = subdivideFaces(subdivideFacesMesh, subdivideFacesMesh.faces.all(), { cuts: 1 });
+```
+
+## Notes
+
+- Original sharp face edges are split into sharp child edges.
+- **See also:** `subdivideEdges`, `loopCut`, `FaceView`.
+
+## loopCut
+
+Attempts to cut an edge loop/ring through coplanar triangle pairs. Falls back to cutting only the seed edge when continuation is ambiguous.
+
+## Import
+
+```ts
+import { loopCut } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface LoopCutOptions {
+  readonly cuts?: number;
+  readonly slide?: number;
+  readonly markSharp?: boolean;
+}
+
+declare interface LoopCutResult {
+  readonly mesh: EditableMeshValue;
+  readonly insertedLoop: ElementSelection;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function loopCut(em: EditableMeshValue, seedEdge: number, opts?: LoopCutOptions): LoopCutResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| seedEdge | number | ✔ | — | Edge index; must be `0 <= seedEdge < em.edgeCount`. |
+| opts | LoopCutOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.cuts | number | ✖ | `1` in fallback only | Used only when ambiguous continuation falls back to `subdivideEdges`. |
+| opts.slide | number | ✖ | `0` | Maps to split factor `0.5 + slide * 0.5`, clamped to `[0.001, 0.999]`. |
+| opts.markSharp | boolean | ✖ | `false` | Marks inserted loop edges sharp only in successful ring cuts. |
+
+**Returns:** `LoopCutResult` — edited mesh plus ordered inserted-loop edge selection.
+**Throws:** `MeshEditError` `EMPTY_SELECTION` when `seedEdge` is out of range.
+
+## Examples
+
+```ts
+import { EditableMesh, loopCut } from "@vgpu/render/edit";
+
+const loopCutMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const loopCutResult = loopCut(loopCutMesh, 0, { slide: 0.25 });
+```
+
+## Notes
+
+- Ambiguous topology returns `LOOP_CUT_AMBIGUOUS_CONTINUATION` and cuts only the seed edge.
+- **See also:** `subdivideEdges`, `subdivideFaces`, `EdgeView`.
+
+## bridge
+
+Creates faces between two ordered edge loops in one selection. Use for connecting holes or separated boundary rings.
+
+## Import
+
+```ts
+import { bridge } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface BridgeOptions {
+  readonly twist?: number;
+  readonly mode?: "faces" | "merge";
+}
+
+declare interface BridgeResult {
+  readonly mesh: EditableMeshValue;
+  readonly bridgeFaces: ElementSelection;
+  readonly chosenTwist: number;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function bridge(em: EditableMeshValue, sel: ElementSelection, opts?: BridgeOptions): BridgeResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| sel | ElementSelection | ✔ | — | Must be a non-empty ordered edge selection containing two loops. |
+| opts | BridgeOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.twist | number | ✖ | auto by shortest squared endpoint distance | Shift applied to second loop correspondence; returned as positive modulo loop length. |
+| opts.mode | `"faces" \| "merge"` | ✖ | `"faces"` | `"merge"` throws `UNSUPPORTED_INPUT` in the triangle-only kernel. |
+
+**Returns:** `BridgeResult` — edited mesh, bridge face selection, chosen twist, optional length-mismatch warnings.
+**Throws:** `MeshEditError` `WRONG_DOMAIN`, `EMPTY_SELECTION`, or `NOT_ORDERED` from loop validation; `AMBIGUOUS_TOPOLOGY` when two loops cannot be split; `UNSUPPORTED_INPUT` for `mode: "merge"`; `DEGENERATE_RESULT` can propagate from invalid loop vertices.
+
+## Examples
+
+```ts
+import { EditableMesh, bridge, type ElementSelection } from "@vgpu/render/edit";
+
+const bridgeMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1, 0, 1, 1]),
+  indices: new Uint32Array([0, 1, 2, 3, 4, 5]),
+});
+const twoTriangleLoops: ElementSelection = { domain: "edge", indices: [0, 1, 2, 3, 4, 5], count: 6, ordered: true };
+const bridged = bridge(bridgeMesh, twoTriangleLoops, { twist: 0 });
+```
+
+## Notes
+
+- Different loop lengths are allowed; modulo correspondence is used and `BRIDGE_LOOP_LENGTH_MISMATCH` is emitted.
+- **See also:** `fillHole`, `gridFill`, `ElementSelection`.
+
+## fillHole
+
+Fills an ordered boundary loop with a triangle fan.
+
+## Import
+
+```ts
+import { fillHole } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface FillHoleOptions { readonly method?: "triangulate" | "ngon" | "beautify" }
+declare interface FillHoleResult {
+  readonly mesh: EditableMeshValue;
+  readonly newFaces: ElementSelection;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function fillHole(em: EditableMeshValue, boundary: ElementSelection, opts?: FillHoleOptions): FillHoleResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| boundary | ElementSelection | ✔ | — | Must be a non-empty ordered edge loop. |
+| opts | FillHoleOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.method | `"triangulate" \| "ngon" \| "beautify"` | ✖ | `"triangulate"` | Non-triangulate methods still emit a triangle fan and warn `FILL_HOLE_TRIANGULATED`. |
+
+**Returns:** `FillHoleResult` — edited mesh and newly-created faces.
+**Throws:** `MeshEditError` `WRONG_DOMAIN`, `EMPTY_SELECTION`, or `NOT_ORDERED` from loop validation; `AMBIGUOUS_TOPOLOGY`/`DEGENERATE_RESULT` can propagate from invalid loop vertices.
+
+## Examples
+
+```ts
+import { EditableMesh, fillHole, type ElementSelection } from "@vgpu/render/edit";
+
+const fillHoleMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const triangleBoundary: ElementSelection = { domain: "edge", indices: [0, 1, 2], count: 3, ordered: true };
+const filledHole = fillHole(fillHoleMesh, triangleBoundary);
+```
+
+## Notes
+
+- Non-planar loops warn `FILL_NON_PLANAR_BOUNDARY` and are still triangulated.
+- **See also:** `gridFill`, `bridge`, `ElementSet.boundaryOf`.
+
+## gridFill
+
+Deterministically represents a grid fill as triangles around the boundary center. Use it when callers request grid-fill semantics but the triangle-only kernel is acceptable.
+
+## Import
+
+```ts
+import { gridFill } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface GridFillOptions { readonly spanMode?: "auto" | number }
+declare interface GridFillResult {
+  readonly mesh: EditableMeshValue;
+  readonly newFaces: ElementSelection;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function gridFill(em: EditableMeshValue, boundary: ElementSelection, opts?: GridFillOptions): GridFillResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| boundary | ElementSelection | ✔ | — | Must be a non-empty ordered edge loop. |
+| opts | GridFillOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.spanMode | `"auto" \| number` | ✖ | `"auto"` for warning text | Numeric values `< 1` throw `DEGENERATE_RESULT`; all modes triangulate. |
+
+**Returns:** `GridFillResult` — edited mesh, new fan faces, and warnings.
+**Throws:** `MeshEditError` `WRONG_DOMAIN`, `EMPTY_SELECTION`, or `NOT_ORDERED` from loop validation; `DEGENERATE_RESULT` for numeric `spanMode < 1`; `AMBIGUOUS_TOPOLOGY` can propagate from invalid loop vertices.
+
+## Examples
+
+```ts
+import { EditableMesh, gridFill, type ElementSelection } from "@vgpu/render/edit";
+
+const gridFillMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const gridBoundary: ElementSelection = { domain: "edge", indices: [0, 1, 2], count: 3, ordered: true };
+const gridFilled = gridFill(gridFillMesh, gridBoundary, { spanMode: "auto" });
+```
+
+## Notes
+
+- Always emits `GRID_FILL_TRIANGULATED`; odd loop lengths also warn with `FILL_NON_PLANAR_BOUNDARY` wording.
+- **See also:** `fillHole`, `bridge`, `MeshEditWarning`.
+
+## dissolveVertices
+
+Dissolves selected non-boundary vertices by dissolving their surrounding faces.
+
+## Import
+
+```ts
+import { dissolveVertices } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface DissolveVerticesOptions {
+  readonly useFaceSplit?: boolean;
+  readonly useBoundaryTear?: boolean;
+}
+
+declare interface DissolveVerticesResult {
+  readonly mesh: EditableMeshValue;
+  readonly surroundingFaces: ElementSelection;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function dissolveVertices(em: EditableMeshValue, vertices: ElementSelection, opts?: DissolveVerticesOptions): DissolveVerticesResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| vertices | ElementSelection | ✔ | — | Must be a non-empty vertex selection. |
+| opts | DissolveVerticesOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.useFaceSplit | boolean | ✖ | accepted but not used in v1 | Present in type only. |
+| opts.useBoundaryTear | boolean | ✖ | accepted but not used in v1 | Boundary vertices are skipped with warnings. |
+
+**Returns:** `DissolveVerticesResult` — edited mesh and resulting surrounding face selection.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `vertices.domain !== "vertex"`; `EMPTY_SELECTION` if `vertices.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, dissolveVertices } from "@vgpu/render/edit";
+
+const dissolveVerticesMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const dissolvedVertices = dissolveVertices(dissolveVerticesMesh, dissolveVerticesMesh.vertices.byIndex([0]));
+```
+
+## Notes
+
+- Boundary vertices are skipped with `NON_MANIFOLD_VERTEX_SKIPPED`.
+- **See also:** `dissolveEdges`, `dissolveFaces`, `mergeByDistance`.
+
+## dissolveEdges
+
+Removes selected internal edges by merging each adjacent face pair and retriangulating with a deterministic diagonal.
+
+## Import
+
+```ts
+import { dissolveEdges } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface DissolveEdgesOptions { readonly useVerts?: boolean }
+declare interface DissolveEdgesResult {
+  readonly mesh: EditableMeshValue;
+  readonly mergedFaces: ElementSelection;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function dissolveEdges(em: EditableMeshValue, edges: ElementSelection, opts?: DissolveEdgesOptions): DissolveEdgesResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| edges | ElementSelection | ✔ | — | Must be a non-empty edge selection. Boundary/overlapping jobs are skipped with warnings. |
+| opts | DissolveEdgesOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.useVerts | boolean | ✖ | accepted but not used in v1 | Present in type only. |
+
+**Returns:** `DissolveEdgesResult` — edited mesh and merged face selection.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `edges.domain !== "edge"`; `EMPTY_SELECTION` if `edges.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, dissolveEdges } from "@vgpu/render/edit";
+
+const dissolveEdgesMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const dissolvedEdges = dissolveEdges(dissolveEdgesMesh, dissolveEdgesMesh.edges.byIndex([0]));
+```
+
+## Notes
+
+- Successful jobs emit `DISSOLVE_FACES_RETRIANGULATED` because the merged quad remains two triangles.
+- **See also:** `dissolveVertices`, `dissolveFaces`, `EdgeView`.
+
+## dissolveFaces
+
+Removes selected face regions and retriangulates each region boundary as a fan.
+
+## Import
+
+```ts
+import { dissolveFaces } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface DissolveFacesResult {
+  readonly mesh: EditableMeshValue;
+  readonly resultFace: ElementSelection;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function dissolveFaces(em: EditableMeshValue, faces: ElementSelection): DissolveFacesResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| faces | ElementSelection | ✔ | — | Must be a non-empty face selection. Connected components are dissolved independently. |
+
+**Returns:** `DissolveFacesResult` — edited mesh and result face selection.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `faces.domain !== "face"`; `EMPTY_SELECTION` if `faces.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, dissolveFaces } from "@vgpu/render/edit";
+
+const dissolveFacesMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const dissolvedFaces = dissolveFaces(dissolveFacesMesh, dissolveFacesMesh.faces.all());
+```
+
+## Notes
+
+- Degenerate regions warn `DEGENERATE_FACE_DROPPED`; multi-face or n-gon regions warn `DISSOLVE_FACES_RETRIANGULATED`.
+- **See also:** `dissolveEdges`, `dissolveVertices`, `fillHole`.
+
+## mergeByDistance
+
+Welds vertices whose positions are within a threshold, removes collapsed faces, and returns an old-to-new vertex map.
+
+## Import
+
+```ts
+import { mergeByDistance } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, ElementSelection, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface MergeByDistanceOptions {
+  readonly threshold?: number;
+  readonly selection?: ElementSelection;
+  readonly key?: "position" | "full-vertex";
+}
+
+declare interface MergeByDistanceResult {
+  readonly mesh: EditableMeshValue;
+  readonly mergeMap: ReadonlyMap<number, number>;
+  readonly weldedCount: number;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function mergeByDistance(em: EditableMeshValue, opts?: MergeByDistanceOptions): MergeByDistanceResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+| opts | MergeByDistanceOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.threshold | number | ✖ | `1e-4` | Euclidean position distance for clustering. |
+| opts.selection | ElementSelection | ✖ | `em.vertices.all()` | Must be a vertex selection. Only selected vertices are clustered; all faces are remapped. |
+| opts.key | `"position" \| "full-vertex"` | ✖ | warning mode equivalent to `"full-vertex"` | Clustering is position-based in v1. `"position"` emits `SEAM_DESTROYED` when UV/normal/color flags exist. |
+
+**Returns:** `MergeByDistanceResult` — welded mesh, old vertex index to new vertex index map (`-1` for unused), and welded count.
+**Throws:** `MeshEditError` `WRONG_DOMAIN` if `opts.selection.domain !== "vertex"`; `EMPTY_SELECTION` if `opts.selection.count === 0`.
+
+## Examples
+
+```ts
+import { EditableMesh, mergeByDistance } from "@vgpu/render/edit";
+
+const mergeMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 0.00001, 0, 0, 0, 1, 0]),
+});
+const merged = mergeByDistance(mergeMesh, { threshold: 0.001 });
+```
+
+## Notes
+
+- Collapsed faces are removed and reported with `MERGE_DEGENERATE_FACES_REMOVED`.
+- **See also:** `healManifold`, `dissolveVertices`, `recomputeNormals`.
+
+## healManifold
+
+Deterministic cleanup pass that removes duplicate, degenerate, and overused-edge faces where possible.
+
+## Import
+
+```ts
+import { healManifold } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue, MeshEditWarning } from "@vgpu/render/edit";
+
+declare interface HealManifoldReport {
+  readonly nonManifoldEdgesFixed: number;
+  readonly nonManifoldVerticesFixed: number;
+  readonly holesFixed: number;
+  readonly duplicateFacesRemoved: number;
+}
+
+declare interface HealManifoldResult {
+  readonly mesh: EditableMeshValue;
+  readonly report: HealManifoldReport;
+  readonly warnings?: readonly MeshEditWarning[];
+}
+
+declare function healManifold(em: EditableMeshValue): HealManifoldResult;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. |
+
+**Returns:** `HealManifoldResult` — cleaned mesh plus report. `nonManifoldVerticesFixed` and `holesFixed` are currently always `0`.
+**Throws:** — no `MeshEditError` is thrown directly.
+
+## Examples
+
+```ts
+import { EditableMesh, healManifold } from "@vgpu/render/edit";
+
+const healMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+  indices: new Uint32Array([0, 1, 2, 0, 1, 2]),
+});
+const healed = healManifold(healMesh);
+```
+
+## Notes
+
+- Remaining non-manifold residue is reported as `HEAL_NON_MANIFOLD_RESIDUE`.
+- **See also:** `mergeByDistance`, `recomputeNormals`, `MeshEditWarning`.
+
+## recomputeNormals
+
+Rebuilds the editable mesh and recomputes face normals using smoothing components and sharp edges or a new crease angle.
+
+## Import
+
+```ts
+import { recomputeNormals } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+import type { EditableMeshValue } from "@vgpu/render/edit";
+
+declare interface RecomputeNormalsOptions {
+  readonly weighting?: "angle" | "area" | "uniform";
+  readonly creaseAngle?: number;
+}
+
+declare function recomputeNormals(em: EditableMeshValue, opts?: RecomputeNormalsOptions): EditableMeshValue;
+```
+
+## Parameters
+
+| Param | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| em | EditableMeshValue | ✔ | — | Source mesh. Empty meshes are returned unchanged. |
+| opts | RecomputeNormalsOptions | ✖ | `{}` | Options object may be omitted. |
+| opts.weighting | `"angle" \| "area" \| "uniform"` | ✖ | `"angle"` | Weighting mode for smoothing component normals. |
+| opts.creaseAngle | number | ✖ | preserve current sharp-edge mask | If provided, rebuilds sharp edges from the crease angle instead of preserving `isSharp`. |
+
+**Returns:** `EditableMeshValue` — new mesh with recomputed kernel face normals, or the same mesh when `faceCount === 0`.
+**Throws:** — no `MeshEditError` is thrown directly.
+
+## Examples
+
+```ts
+import { EditableMesh, recomputeNormals } from "@vgpu/render/edit";
+
+const normalsMesh = EditableMesh.fromArrays({
+  positions: new Float32Array([0, 0, 0, 1, 0, 0, 0, 1, 0]),
+});
+const normalsRecomputed = recomputeNormals(normalsMesh, { weighting: "area" });
+```
+
+## Notes
+
+- Run after topology-changing operators if downstream code relies on smooth normals.
+- **See also:** `EditableMesh`, `mergeByDistance`, `healManifold`.
+
+## MeshEditError
+
+Error class thrown by validation and topology operators. Catch by `instanceof MeshEditError` and branch on `code`.
+
+## Import
+
+```ts
+import { MeshEditError } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+export type MeshEditErrorCode =
+  | "NON_MANIFOLD"
+  | "STALE_SELECTION"
+  | "EMPTY_SELECTION"
+  | "WRONG_DOMAIN"
+  | "NOT_ORDERED"
+  | "DEGENERATE_RESULT"
+  | "AMBIGUOUS_TOPOLOGY"
+  | "UNSUPPORTED_INPUT";
+
+declare class MeshEditError extends Error {
+  readonly code: MeshEditErrorCode;
+  readonly suggestion?: string;
+  constructor(opts: { readonly code: MeshEditErrorCode; readonly message?: string; readonly suggestion?: string });
+}
+```
+
+## Parameters
+
+| Param/Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| opts.code | MeshEditErrorCode | ✔ | — | Machine-readable error code. |
+| opts.message | string | ✖ | `opts.code` | Error message passed to `Error`. |
+| opts.suggestion | string | ✖ | omitted | Optional recovery hint. |
+| code | MeshEditErrorCode | ✔ | — | Public readonly field copied from constructor. |
+| suggestion | string | ✖ | omitted | Public readonly optional field. |
+| name | string | ✔ | `"MeshEditError"` | Set by constructor. |
+
+**Returns:** `MeshEditError` instance from `new MeshEditError(...)`.
+**Throws:** — constructor does not throw.
+
+## Examples
+
+```ts
+import { MeshEditError } from "@vgpu/render/edit";
+
+const meshEditError = new MeshEditError({ code: "EMPTY_SELECTION", suggestion: "Select at least one face." });
+const meshEditErrorCode = meshEditError.code;
+```
+
+## Notes
+
+- Common validation codes: `WRONG_DOMAIN`, `EMPTY_SELECTION`, `NOT_ORDERED`.
+- **See also:** `ElementSelection`, `bridge`, `gridFill`.
+
+## MeshEditWarning
+
+Non-fatal diagnostic emitted in operator result `warnings` arrays. Use warnings to explain deterministic fallbacks and data loss.
+
+## Import
+
+```ts
+import { MeshEditWarning } from "@vgpu/render/edit";
+```
+
+## Signature
+
+```ts
+export type MeshEditWarningCode =
+  | "NON_MANIFOLD_EDGE_SKIPPED"
+  | "NON_MANIFOLD_VERTEX_SKIPPED"
+  | "DEGENERATE_FACE_DROPPED"
+  | "TANGENTS_STRIPPED"
+  | "BEVEL_ACUTE_CLAMPED"
+  | "BEVEL_SEGMENTS_CLAMPED"
+  | "INSET_OVERLAP_CLAMPED"
+  | "SEAM_DESTROYED"
+  | "BRIDGE_LOOP_LENGTH_MISMATCH"
+  | "FILL_NON_PLANAR_BOUNDARY"
+  | "LOOP_CUT_AMBIGUOUS_CONTINUATION"
+  | "FILL_HOLE_TRIANGULATED"
+  | "GRID_FILL_TRIANGULATED"
+  | "DISSOLVE_FACES_RETRIANGULATED"
+  | "MERGE_DEGENERATE_FACES_REMOVED"
+  | "HEAL_NON_MANIFOLD_RESIDUE";
+
+declare class MeshEditWarning {
+  readonly code: MeshEditWarningCode;
+  readonly reason: string;
+  readonly element?: { readonly domain: "vertex" | "edge" | "face"; readonly index: number };
+  constructor(
+    code: MeshEditWarningCode,
+    reason: string,
+    element?: { readonly domain: "vertex" | "edge" | "face"; readonly index: number },
+  );
+}
+```
+
+## Parameters
+
+| Param/Field | Type | Required | Default | Notes |
+|---|---|---|---|---|
+| code | MeshEditWarningCode | ✔ | — | Machine-readable warning code. |
+| reason | string | ✔ | — | Human-readable explanation. |
+| element | `{ domain: "vertex" \| "edge" \| "face"; index: number }` | ✖ | omitted | Optional source element associated with the warning. |
+
+**Returns:** `MeshEditWarning` instance from `new MeshEditWarning(...)`.
+**Throws:** — constructor does not throw.
+
+## Examples
+
+```ts
+import { MeshEditWarning } from "@vgpu/render/edit";
+
+const meshEditWarning = new MeshEditWarning("GRID_FILL_TRIANGULATED", "Triangle-only output was used.");
+const warningReason = meshEditWarning.reason;
+```
+
+## Notes
+
+- Treat warnings as actionable diagnostics, not failures; operators still return a mesh.
+- **See also:** `toEditableWithDiagnostics`, `bevel`, `gridFill`, `healManifold`.

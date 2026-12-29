@@ -7,12 +7,9 @@ date_added: "2026-02-28"
 metadata:
   version: 2.0.0
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/67afd435bd1c058838739a95ea31af4deabc7e6e/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/67afd435bd1c058838739a95ea31af4deabc7e6e/LICENSE"
 license_attribution: "Original guide submitted by talesperito in PR #156. Retain the MIT notice in LICENSE. Later AAS additions and referenced material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Vibe Code Auditor
 
@@ -343,9 +340,3 @@ Before auditing, if not already provided, ask:
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/control` — runtime or user-project path, created during use.

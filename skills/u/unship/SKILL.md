@@ -11,15 +11,12 @@ author: Marcus Benhard
 tags: [ui-variants, frontend, local-first, coding-agents]
 tools: [claude-code, antigravity, cursor, gemini-cli, codex-cli, opencode]
 license: "MIT"
-license_source: "mbenhard/unship/blob/main/LICENSE"
+license_source: "https://github.com/mbenhard/unship/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
     claude: blocked
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unship
 

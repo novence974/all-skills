@@ -10,12 +10,9 @@ author: ShianMike
 tags: [weather, grib2, aws-s3, herbie, noaa, nwp]
 tools: [claude, cursor, gemini, codex]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/aae9646e6803eb77e1238590ef32f356d4355d81/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/aae9646e6803eb77e1238590ef32f356d4355d81/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1488. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Weather Model Data Fetching
 
@@ -276,7 +273,7 @@ bottleneck.
 ## Additional Resources
 
 - [Herbie documentation](https://herbie.readthedocs.io/)
-- Herbie source and model templates
+- [Herbie source and model templates](https://github.com/blaylockbk/Herbie)
 - [NOAA fast GRIB2 downloads with inventories](https://nomads.ncep.noaa.gov/info.php?page=fastdownload)
 - [Amazon S3 `GetObject` byte ranges](https://docs.aws.amazon.com/AmazonS3/latest/API/API_GetObject.html)
 - [NOAA HRRR on the AWS Registry of Open Data](https://registry.opendata.aws/noaa-hrrr-pds/)

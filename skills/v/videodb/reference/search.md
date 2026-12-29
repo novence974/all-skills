@@ -151,7 +151,7 @@ results = video.search(
 )
 ```
 
-See the scene_level_metadata_indexing cookbook for a full example of custom metadata indexing and filtered search.
+See the [scene_level_metadata_indexing cookbook](https://github.com/video-db/videodb-cookbook/blob/main/quickstart/scene_level_metadata_indexing.ipynb) for a full example of custom metadata indexing and filtered search.
 
 ## Working with Results
 

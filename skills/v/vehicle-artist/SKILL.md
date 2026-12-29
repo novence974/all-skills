@@ -3,7 +3,7 @@ name: vehicle-artist
 description: Dedicated vehicle modeling for cars, trucks, aircraft, ships, boats, mechs, and transit assets with proportion, panel flow, and game LOD awareness in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -92,7 +92,3 @@ Use `lod-pipeline` for generation and validation.
 | Proportion Blockout | `references/proportion-blockout.md` | When needed |
 | Vehicle Object Split | `references/vehicle-object-split.md` | When needed |
 | Vehicle Lod Targets | `references/vehicle-lod-targets.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `vehicle-artist`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

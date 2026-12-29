@@ -1,15 +1,11 @@
 ---
-name: "visual-edit-precision"
-description: "When visual context accompanies a change request (element selections, annotations, screenshots), make targeted, minimal edits. Precision over ambition: change exactly what was indicated, preserve everything else. When visual context is provided:"
+name: visual-edit-precision
+description: >-
+  Use when making UI/frontend changes guided by visual context, when the user
+  selects elements visually, draws annotations, or provides screenshots alongside
+  change requests. Also use when editing components where spatial context
+  (element identity, DOM references, layout data) supplements text instructions.
 ---
-
-# Visual Edit Precision
-
-## Purpose
-
-When visual context accompanies a change request (element selections, annotations, screenshots), make targeted, minimal edits. Precision over ambition: change exactly what was indicated, preserve everything else. When visual context is provided:
-
-## Method
 
 # Visual Edit Precision
 
@@ -55,13 +51,3 @@ When multiple visual edits arrive:
 - Breaking responsive behavior by adding fixed widths to match a selection
 - Ignoring specificity (user indicated ONE card, agent changed ALL cards)
 - Removing accessibility attributes (aria-*, role, tabindex) during visual edits
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `visual-edit-precision` in plugin `skill-forge-essentials` of wshobson/agents (`plugins/skill-forge-essentials/skills/visual-edit-precision/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

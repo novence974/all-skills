@@ -3,7 +3,7 @@ name: uiverify-triage-visual-changes
 description: "Triage a UI Verify visual regression build from your coding agent over MCP: sort changed screenshots into regressions, intended changes and noise, then accept baselines."
 category: testing
 risk: critical
-source: "uiverify/uiverify/tree/main/packages/skills/skills/triage-visual-changes"
+source: "https://github.com/uiverify/uiverify/tree/main/packages/skills/skills/triage-visual-changes"
 source_repo: uiverify/uiverify
 source_type: official
 date_added: "2026-10-19"
@@ -11,11 +11,8 @@ author: igrlk
 tags: [visual-testing, visual-regression, screenshot-testing, mcp, storybook, playwright, vitest]
 tools: [claude-code, codex, cursor, gemini]
 license: "MIT"
-license_source: "uiverify/uiverify/blob/main/LICENSE"
+license_source: "https://github.com/uiverify/uiverify/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Triage a UI Verify build from your agent
 

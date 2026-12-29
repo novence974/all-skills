@@ -1,5 +1,0 @@
-name: "ux_writing"
-title: "Ux Writing"
-description: "Audits interface microcopy in HTML, JSX/TSX, Vue or strings files: vague labels, blaming errors, empty states, glossary terms, case, translation overflow Use when this method fits the requested task."
-category: "product-team"
-include_in_prompt: false

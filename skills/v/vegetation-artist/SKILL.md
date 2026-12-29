@@ -3,7 +3,7 @@ name: vegetation-artist
 description: Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -75,7 +75,3 @@ Trunk/branch blockout → Branch levels → Leaf/card placement
 | Leaf Atlas | `references/leaf-atlas.md` | When needed |
 | Tree Lod | `references/tree-lod.md` | When needed |
 | Wind Vertex Colors | `references/wind-vertex-colors.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `vegetation-artist`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

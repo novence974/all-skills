@@ -1,5 +1,0 @@
-name: "ux_researcher_designer"
-title: "Ux Researcher Designer"
-description: "UX research toolkit: builds personas only from the interview and survey rows you supply (every attribute cites its rows, gaps are marked \"no evidence\"), plus journey mapping, usability-test planning and research synthesis methods Use when this method fits the requested task."
-category: "product-team"
-include_in_prompt: false

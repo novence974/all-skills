@@ -11,12 +11,9 @@ author: lewiswigmore
 tags: [vscode, extension, ide, typescript, marketplace]
 tools: [claude, cursor, copilot, codex, gemini]
 license: CC-BY-NC-SA-4.0
-license_source: "lewiswigmore/agent-skills/blob/1310460eb5161f7e449cfa5c62ab3ec815d5c198/skills/vscode-extension-guide-en/LICENSE.txt"
+license_source: "https://github.com/lewiswigmore/agent-skills/blob/1310460eb5161f7e449cfa5c62ab3ec815d5c198/skills/vscode-extension-guide-en/LICENSE.txt"
 license_attribution: "AAS adaptation of the English translation by lewiswigmore from yamapan (aktsmm/agent-skills). See LICENSE for changes, original terms and special permissions."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # VS Code Extension Guide (English)
 

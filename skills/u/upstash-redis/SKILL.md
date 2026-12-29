@@ -10,12 +10,9 @@ author: CahidArda
 tags: [upstash, redis, cache, serverless, edge, key-value]
 tools: [claude, codex, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/c9407d780a1861d6a8dbbdccca449bc016e12a94/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c9407d780a1861d6a8dbbdccca449bc016e12a94/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by CahidArda in PR #1307. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Upstash Redis
 
@@ -158,5 +155,5 @@ when commands must run as one unit.
 ## Additional Resources
 
 - [Upstash Redis documentation](https://upstash.com/docs/redis)
-- @upstash/redis on GitHub
+- [@upstash/redis on GitHub](https://github.com/upstash/redis-js)
 - [TypeScript SDK reference](https://upstash.com/docs/redis/sdks/ts/overview)

@@ -11,11 +11,8 @@ author: noamshorts22-prog
 tags: [tokens, usage, context, logs, cost, codex]
 tools: [claude, codex, cursor, gemini, opencode]
 license: "MIT"
-license_source: "noamshorts22-prog/usage-engineer/blob/main/LICENSE"
+license_source: "https://github.com/noamshorts22-prog/usage-engineer/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # usage-engineer
 

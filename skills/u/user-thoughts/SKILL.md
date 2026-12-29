@@ -5,7 +5,7 @@ description: >-
   Use on explicit /user-thoughts or /ustht requests, or within previously authorized
   project-memory capture scope.
 license: MIT
-source: "JularDepick/user-thoughts.SKILL"
+source: "https://github.com/JularDepick/user-thoughts.SKILL"
 source_repo: JularDepick/user-thoughts.SKILL
 source_type: community
 date_added: "2026-05-31"
@@ -19,9 +19,6 @@ metadata:
   category: productivity
   supported_agents: "[claude, cursor, gemini]"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # user-thoughts.SKILL
 

@@ -18,7 +18,7 @@
 
   A local stdio server is also published on npm (`staygreen`, Node 22 or later): `claude mcp add staygreen -- npx -y staygreen mcp`; the server inherits `STAYGREEN_API_TOKEN` from the environment Claude Code starts in, so the token never goes on a command line. Without a token only `scan_app` works.
 - **Codex:** no documented or tested command yet.
-- Setup notes kept by the product (its token commands write the value into the configuration; use the forms above): phuryn/staygreen#connect-an-agent-mcp.
+- Setup notes kept by the product (its token commands write the value into the configuration; use the forms above): [github.com/phuryn/staygreen#connect-an-agent-mcp](https://github.com/phuryn/staygreen#connect-an-agent-mcp).
 
 ## What it finds on its own
 

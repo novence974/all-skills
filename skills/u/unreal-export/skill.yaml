@@ -1,5 +1,0 @@
-name: unreal-export
-description: "Unreal Engine-specific Blender export for FBX scale, LODs, UCX collision, sockets, materials, and skeletal mesh workflows via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

@@ -95,7 +95,7 @@ Say which of these you actually ran; reading the assets is not a test.
 
 ## References
 
-- Read `references/custom-bttask.md` before writing a C++ `UBTTaskNode`: instant and latent
+- Read [`references/custom-bttask.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unreal/unreal-behavior-trees/references/custom-bttask.md) before writing a C++ `UBTTaskNode`: instant and latent
   tasks, per-AI node memory, `AbortTask`, typed Blackboard access, key selectors, and the base
   classes for custom services and decorators.
 - Epic docs: [Behavior Trees](https://dev.epicgames.com/documentation/unreal-engine/behavior-trees-in-unreal-engine),

@@ -9,13 +9,10 @@ source_type: community
 date_added: "2026-11-22"
 author: wilu222
 license: "MIT"
-license_source: "wilu222/unpolish-ai-writing/blob/main/LICENSE"
+license_source: "https://github.com/wilu222/unpolish-ai-writing/blob/main/LICENSE"
 tags: [writing, editing, ai-writing, humanize, deslop, typos, content-quality]
 tools: [claude-code, cursor, codex-cli, gemini-cli]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unpolish AI Writing
 
@@ -263,5 +260,5 @@ Expected result: deslopped rewrite, then either "imperfection: none" (common at 
 
 ## Sources and related skills
 
-- Upstream: wilu222/unpolish-ai-writing (MIT), pinned at commit `b167370983d10944fa3e094db527995a028957e1`. Install the upstream version with `npx skills add wilu222/unpolish-ai-writing`.
+- Upstream: https://github.com/wilu222/unpolish-ai-writing (MIT), pinned at commit `b167370983d10944fa3e094db527995a028957e1`. Install the upstream version with `npx skills add wilu222/unpolish-ai-writing`.
 - Related: `avoid-ai-writing`, `unslop`, `beautiful-prose`.

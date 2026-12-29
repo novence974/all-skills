@@ -74,7 +74,7 @@ Include /etc/nginx/modsec/crs/rules/*.conf
 ```bash
 # Download and install OWASP CRS
 cd /etc/nginx/modsec
-git clone --no-checkout coreruleset/coreruleset crs
+git clone --no-checkout https://github.com/coreruleset/coreruleset crs
 git -C crs checkout --detach <reviewed-full-commit-sha>
 cp crs/crs-setup.conf.example crs/crs-setup.conf
 

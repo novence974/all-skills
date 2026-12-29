@@ -1,5 +1,0 @@
-name: "vendor_due_diligence"
-title: "Vendor Due Diligence"
-description: "Score IT vendors and third-party partners across six risk dimensions from questionnaire JSON, list gaps with a fix each, and compare vendors side by side Use when this method fits the requested task."
-category: "legal"
-include_in_prompt: false

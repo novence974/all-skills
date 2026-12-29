@@ -4,20 +4,17 @@ description: Inspect the current product architecture, dependencies, and validat
   loops before planning or implementing a requested change.
 category: project-management
 risk: safe
-source: yylo-dev/yylo-skills
+source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community
 date_added: '2026-09-19'
 license: MIT
-license_source: yylo-dev/yylo-skills/blob/main/LICENSE
+license_source: https://github.com/yylo-dev/yylo-skills/blob/main/LICENSE
 compatibility: Requires read access to the product worktree and the `yy` CLI for task/spec
   reads through the canonical controller. Read-only inspection; no mutations.
 argument-hint: '[Main Task] [Constraints] [Ultimate Goal]'
 enable-shell-directives: true
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Understand the project
 
@@ -62,4 +59,4 @@ yy ledger search --status todo --limit 5
 yy ledger get TASK_ID
 ```
 
-> Adapted from yylo-dev/yylo-skills (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.
+> Adapted from [yylo-dev/yylo-skills](https://github.com/yylo-dev/yylo-skills) (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.

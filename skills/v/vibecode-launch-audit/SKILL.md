@@ -3,18 +3,15 @@ name: vibecode-launch-audit
 description: "Audit Next.js, Vite, React, Lovable, Bolt, or Supabase repos offline for secrets, missing RLS, security headers, OG/llms.txt, and JSX bugs."
 category: developer-tools
 risk: critical
-source: stqnbapxao-source/structmint-vibecoder-skills/tree/f06a0a3ef743e2b114e3de79d1961a8d51737358/skills/vibecode-launch-audit
+source: https://github.com/stqnbapxao-source/structmint-vibecoder-skills/tree/f06a0a3ef743e2b114e3de79d1961a8d51737358/skills/vibecode-launch-audit
 source_repo: stqnbapxao-source/structmint-vibecoder-skills
 source_type: community
 license: MIT
-license_source: stqnbapxao-source/structmint-vibecoder-skills/blob/f06a0a3ef743e2b114e3de79d1961a8d51737358/LICENSE
+license_source: https://github.com/stqnbapxao-source/structmint-vibecoder-skills/blob/f06a0a3ef743e2b114e3de79d1961a8d51737358/LICENSE
 date_added: "2026-12-20"
 author: structmint
 tags: [vibecoding, preflight, nextjs, supabase, rls, security, seo, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Vibecode Launch Audit
 
@@ -30,7 +27,7 @@ Runs deterministic, offline 30-point static launch preflight checks on Next.js, 
 
 ## Prerequisites
 
-- **Offline static check (default):** Node.js `>= 20` to run the commit-pinned MIT preflight CLI `vibecode-launch-preflight`. It scans with read-only filesystem access and no writes; its first `npx` run downloads the pinned package from GitHub into the npx cache (see the approval step below), after which the scan itself sends no data and costs nothing.
+- **Offline static check (default):** Node.js `>= 20` to run the commit-pinned MIT preflight CLI [`vibecode-launch-preflight`](https://github.com/stqnbapxao-source/vibecode-launch-preflight/tree/e48e35e9f5782c148e7b62bc5fe37cc05eb817d9). It scans with read-only filesystem access and no writes; its first `npx` run downloads the pinned package from GitHub into the npx cache (see the approval step below), after which the scan itself sends no data and costs nothing.
 - **Optional live post-deploy escalation (opt-in only):** Caller `APIFY_TOKEN` stored in the MCP host secret store (`$5/mo` free starter Apify credit) plus explicit user confirmation of target URLs and `maxTotalChargeUsd` spend cap before calling StructMint Remote MCP tools (`https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp?profile=vibecoder`).
 
 ## How It Works
@@ -82,6 +79,6 @@ Expected result: `vibecode-launch-preflight` reports score out of 30 across SEC-
 
 ## Sources and related skills
 
-- Upstream skill bundle (MIT, pinned): stqnbapxao-source/structmint-vibecoder-skills
-- Pinned preflight CLI (MIT): stqnbapxao-source/vibecode-launch-preflight
+- Upstream skill bundle (MIT, pinned): [stqnbapxao-source/structmint-vibecoder-skills](https://github.com/stqnbapxao-source/structmint-vibecoder-skills/tree/f06a0a3ef743e2b114e3de79d1961a8d51737358/skills/vibecode-launch-audit)
+- Pinned preflight CLI (MIT): [stqnbapxao-source/vibecode-launch-preflight](https://github.com/stqnbapxao-source/vibecode-launch-preflight/tree/e48e35e9f5782c148e7b62bc5fe37cc05eb817d9)
 - Related skills in catalog: `structmint-automation`

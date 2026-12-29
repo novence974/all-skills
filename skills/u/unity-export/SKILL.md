@@ -3,7 +3,7 @@ name: unity-export
 description: Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -90,7 +90,3 @@ Scale Factor: 1.0 (fix if model tiny/huge)
 |-------|-----------|----------|
 | Unity Checklist | `references/unity-checklist.md` | When needed |
 | Unity Materials | `references/unity-materials.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `unity-export`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

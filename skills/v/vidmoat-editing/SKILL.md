@@ -3,19 +3,16 @@ name: vidmoat-editing
 description: "Edit existing footage on a hosted Vidmoat timeline over MCP, adjust pacing, captions, motion and sound, then verify the saved edit against the brief."
 category: media
 risk: critical
-source: fredabila/vidmoat-skill/tree/2438a95560e53212df3b9392bdaf3da5e2c971e3
+source: https://github.com/fredabila/vidmoat-skill/tree/2438a95560e53212df3b9392bdaf3da5e2c971e3
 source_type: community
 source_repo: fredabila/vidmoat-skill
 license: CC-BY-4.0
-license_source: fredabila/vidmoat-skill/blob/2438a95560e53212df3b9392bdaf3da5e2c971e3/LICENSE
+license_source: https://github.com/fredabila/vidmoat-skill/blob/2438a95560e53212df3b9392bdaf3da5e2c971e3/LICENSE
 date_added: "2026-12-11"
 author: fredabila
 tags: [video-editing, video-editor, mcp, captions, pacing, motion, sound-design, vidmoat]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Editing Video with Vidmoat
 
@@ -23,7 +20,7 @@ tools: [claude, codex, cursor, gemini]
 
 Vidmoat is a hosted AI video editor. Through its remote MCP server (`https://api.vidmoat.com/api/mcp`, Streamable HTTP, OAuth or Bearer API key) an agent can create projects, import media, edit a real multi-track timeline, preview rendered frames and render MP4s. A person can open the same project in the Vidmoat web editor and keep editing by hand.
 
-This skill is about the craft of the edit, not the controls: the tool schemas describe what each command does, and this document describes how to turn a request into an edit that is paced, readable and checked. Adapted from the Vidmoat editing skill by Buzz Innovations Ltd under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The catalog version condenses the workflow and adds approval and verification guidance.
+This skill is about the craft of the edit, not the controls: the tool schemas describe what each command does, and this document describes how to turn a request into an edit that is paced, readable and checked. Adapted from the [Vidmoat editing skill](https://github.com/fredabila/vidmoat-skill) by Buzz Innovations Ltd under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The catalog version condenses the workflow and adds approval and verification guidance.
 
 This entry contains no executable code and makes no network requests by itself.
 

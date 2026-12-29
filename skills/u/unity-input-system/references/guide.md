@@ -117,7 +117,7 @@ children; Invoke Unity Events and Invoke C# Events need no naming convention.
 
 ## References
 
-- Read `references/rebinding.md` when adding "press a key to rebind", saving and loading
+- Read [`references/rebinding.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-input-system/references/rebinding.md) when adding "press a key to rebind", saving and loading
   binding overrides, or split-screen local multiplayer with `PlayerInputManager`.
 
 ## Related skills

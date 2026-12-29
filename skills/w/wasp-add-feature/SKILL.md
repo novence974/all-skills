@@ -3,18 +3,15 @@ name: wasp-add-feature
 description: "Add Wasp's built-in full-stack features (auth, PostgreSQL/SQLite database, email provider, Tailwind/shadcn styling, and app branding) to a Wasp app."
 category: development
 risk: critical
-source: wasp-lang/wasp-agent-plugins/blob/6708819f9d026f2b19c88f6612ded1592ebc82a7/plugins/wasp/skills/add-feature/SKILL.md
+source: https://github.com/wasp-lang/wasp-agent-plugins/blob/6708819f9d026f2b19c88f6612ded1592ebc82a7/plugins/wasp/skills/add-feature/SKILL.md
 source_repo: wasp-lang/wasp-agent-plugins
 source_type: official
 license: MIT
-license_source: wasp-lang/wasp-agent-plugins/blob/6708819f9d026f2b19c88f6612ded1592ebc82a7/plugins/wasp/LICENSE
+license_source: https://github.com/wasp-lang/wasp-agent-plugins/blob/6708819f9d026f2b19c88f6612ded1592ebc82a7/plugins/wasp/LICENSE
 date_added: "2026-12-03"
 author: wasp-lang
 tags: [wasp, full-stack, react, nodejs, prisma, authentication, tailwind, shadcn]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # add-feature
 
@@ -108,5 +105,5 @@ Expected result (illustrative): Agent reads ./references/authentication.md, upda
 
 ## Sources
 
-- Upstream skill: `wasp-lang/wasp-agent-plugins` (pinned commit `6708819f9d026f2b19c88f6612ded1592ebc82a7`)
-- License: MIT (upstream LICENSE, retained in `./LICENSE`)
+- Upstream skill: [`wasp-lang/wasp-agent-plugins`](https://github.com/wasp-lang/wasp-agent-plugins/tree/6708819f9d026f2b19c88f6612ded1592ebc82a7/plugins/wasp/skills/add-feature) (pinned commit `6708819f9d026f2b19c88f6612ded1592ebc82a7`)
+- License: MIT ([upstream LICENSE](https://github.com/wasp-lang/wasp-agent-plugins/blob/6708819f9d026f2b19c88f6612ded1592ebc82a7/plugins/wasp/LICENSE), retained in `./LICENSE`)

@@ -3,7 +3,7 @@ name: unpaid-intern
 description: "Turn user-supplied work notes into a local Markdown brief, decision log and action list."
 category: productivity
 risk: critical
-source: "kevinmmiddleton/unpaid-intern/tree/main/skills/unpaid-intern"
+source: "https://github.com/kevinmmiddleton/unpaid-intern/tree/main/skills/unpaid-intern"
 source_repo: kevinmmiddleton/unpaid-intern
 source_type: community
 date_added: "2026-10-19"
@@ -11,11 +11,8 @@ author: kevinmmiddleton
 tags: [second-brain, knowledge-work, meetings, follow-ups, project-status, markdown, productivity]
 tools: [claude, codex]
 license: "MIT"
-license_source: "kevinmmiddleton/unpaid-intern/blob/main/LICENSE"
+license_source: "https://github.com/kevinmmiddleton/unpaid-intern/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unpaid Intern
 
@@ -38,4 +35,4 @@ From an incident meeting transcript, write a local brief that links the rollback
 
 Provider-specific actions need the corresponding configured tool and authorization. Report any unavailable source or operation.
 
-Upstream project: kevinmmiddleton/unpaid-intern
+Upstream project: https://github.com/kevinmmiddleton/unpaid-intern

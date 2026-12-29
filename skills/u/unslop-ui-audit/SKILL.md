@@ -9,12 +9,9 @@ date_added: "2026-11-14"
 author: "@avivgerz-hue"
 tags: [ui, accessibility, design-system, frontend, css]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2396"
-license_attribution: "Author declaration in PR #2396. AAS adaptation of the guide from avivgerz-hue/unslop. See LICENSE from avivgerz-hue/unslop/blob/1528b4384b98dd126e54b8a897cda8cdbced2c63/LICENSE."
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2396"
+license_attribution: "Author declaration in PR #2396. AAS adaptation of the guide from avivgerz-hue/unslop. See LICENSE from https://github.com/avivgerz-hue/unslop/blob/1528b4384b98dd126e54b8a897cda8cdbced2c63/LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unslop UI Audit
 
@@ -44,4 +41,4 @@ Static checks cannot establish accessibility conformance or evaluate all rendere
 
 ## Sources
 
-- Unslop UI linter and preset documentation
+- [Unslop UI linter and preset documentation](https://github.com/avivgerz-hue/unslop)

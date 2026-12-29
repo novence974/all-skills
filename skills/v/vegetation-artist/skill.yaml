@@ -1,5 +1,0 @@
-name: vegetation-artist
-description: "Vegetation and foliage authoring for Blender including trees, plants, grass cards, canopy LODs, and game-friendly leaf atlases via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

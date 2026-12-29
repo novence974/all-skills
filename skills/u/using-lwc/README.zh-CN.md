@@ -10,7 +10,7 @@
   <a href="https://crates.io/crates/lwc"><img alt="crates.io: lwc" src="https://img.shields.io/crates/v/lwc.svg"></a>
   <img alt="Node.js 22 or newer" src="https://img.shields.io/badge/node-%3E%3D22-5FA04E?logo=nodedotjs">
   <img alt="平台：macOS、Linux、Windows" src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-666666">
-  <img alt="CI" src="JanYork/llm-wiki-cli/actions/workflows/ci.yml/badge.svg">
+  <a href="https://github.com/JanYork/llm-wiki-cli/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/JanYork/llm-wiki-cli/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://skills.sh/janyork/llm-wiki-cli/using-lwc"><img alt="skills.sh: using-lwc" src="https://img.shields.io/badge/skills.sh-using--lwc-000000?logo=vercel"></a>
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue.svg"></a>
 </p>
@@ -84,8 +84,8 @@ LWC 幂等 AgentTarget 安装器；只有尚未注册的 Agent 才按自身官�
 教程。
 
 权威来源：
-- JanYork/llm-wiki-cli
-- JanYork/llm-wiki-cli/tree/main/skills/using-lwc
+- https://github.com/JanYork/llm-wiki-cli
+- https://github.com/JanYork/llm-wiki-cli/tree/main/skills/using-lwc
 
 要求：
 1. 阅读本 README、`SECURITY.md` 和 `skills/using-lwc/SKILL.md`。如果 `lwc` 尚不能
@@ -112,10 +112,10 @@ LWC 幂等 AgentTarget 安装器；只有尚未注册的 Agent 才按自身官�
 ## 思想来源与致谢
 
 `lwc` 以 Andrej Karpathy 提出的
-LLM Wiki
+[LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 模式为核心准则：让 LLM 增量构建并持续维护一个持久、互联的 Wiki，而不是每次查询
 都从原始文档重新组织知识。项目的 CLI 架构与部分实现细节也参考了
-`nashsu/llm_wiki`。
+[`nashsu/llm_wiki`](https://github.com/nashsu/llm_wiki)。
 
 `lwc` 在此基础上采用 Rust 与 SQLite，实现面向 Agent 的本地命令行工具。
 
@@ -219,8 +219,8 @@ lwc source add OUTPUT.md
 `--trans-arg=<value>`。LWC 只会直接执行已选择的固定适配器，不会自动回退到另一个
 适配器；仅接受本地文件，输入输出均限制为 64 MiB，且绝不覆盖已有输出。凭证应由
 适配器从环境变量读取，不得写入 LWC 配置。格式和可选参数以
-Anydoc 与
-MarkItDown 官方文档为准。
+[Anydoc](https://github.com/firecrawl/anydoc) 与
+[MarkItDown](https://github.com/microsoft/markitdown) 官方文档为准。
 
 Grafeo 与嵌入式 SurrealDB 使用 `.lwc/` 下可重建的 sidecar。每个
 `graph-project` Work 会先完整提交一篇当前 Source/Page 及其自有链接、引用和显式关系，
@@ -257,7 +257,7 @@ cargo install --locked lwc
 ```bash
 installer="$(mktemp)"
 curl --proto '=https' --tlsv1.2 -fsSL \
-  JanYork/llm-wiki-cli/releases/download/v0.14.7/install.sh \
+  https://github.com/JanYork/llm-wiki-cli/releases/download/v0.14.7/install.sh \
   -o "$installer"
 less "$installer" # 执行前先检查脚本
 sh "$installer"
@@ -271,7 +271,7 @@ Release 文件的 SHA-256 后安装或更新 `lwc`。默认安装到 `~/.local/b
 ```bash
 installer="$(mktemp)"
 curl --proto '=https' --tlsv1.2 -fsSL \
-  JanYork/llm-wiki-cli/releases/download/v0.14.7/install.sh \
+  https://github.com/JanYork/llm-wiki-cli/releases/download/v0.14.7/install.sh \
   -o "$installer"
 less "$installer" # 执行前先检查脚本
 LWC_INSTALL_DIR="$HOME/bin" sh "$installer"
@@ -280,20 +280,20 @@ LWC_INSTALL_DIR="$HOME/bin" sh "$installer"
 也可以使用 Cargo 从 GitHub 源码构建并安装：
 
 ```bash
-cargo install --locked --git JanYork/llm-wiki-cli
+cargo install --locked --git https://github.com/JanYork/llm-wiki-cli
 ```
 
 也可以安装本地检出的源码：
 
 ```bash
-git clone JanYork/llm-wiki-cli.git
+git clone https://github.com/JanYork/llm-wiki-cli.git
 cd llm-wiki-cli
 cargo install --locked --path .
 ```
 
 ## 配套 Agent Skill
 
-仓库内置 `skills/using-lwc` Agent Skill，让 `lwc` 在有长期
+仓库内置 [`skills/using-lwc`](https://github.com/JanYork/llm-wiki-cli/blob/main/skills/using-lwc) Agent Skill，让 `lwc` 在有长期
 价值的会话中主动承担外部记忆层。可从
 [skills.sh](https://skills.sh/JanYork/llm-wiki-cli) 安装：
 
@@ -372,7 +372,7 @@ Pi 因官方没有内置 MCP，使用原生扩展桥接 LWC MCP。其余 Target 
 
 Target 接口、注册顺序、检测规则和 MCP 路径参考 CodeGraph 的 MIT 许可安装器适配设计；
 LWC 在其上增加统一 LWC MCP、逐能力状态、Skills、Hooks、共享文件所有权和精确回滚。
-许可证声明见 `THIRD_PARTY_NOTICES.md`。
+许可证声明见 [`THIRD_PARTY_NOTICES.md`](https://github.com/JanYork/llm-wiki-cli/blob/main/THIRD_PARTY_NOTICES.md)。
 
 新项目执行 `lwc init` 后，以及会话开始/上下文压缩 Hook 中，都会输出有界的
 `LWC_READINESS`：包括 Wiki、物理文档图、CodeGraph 全局运行时与项目索引状态，
@@ -568,7 +568,7 @@ lwc page show source-1
 7. 多命令 ingest 或大范围修订放进一个 changeset；先验证草稿，再原子发布。
 8. 用 `search`、`context`、`graph` 和 `lint` 持续维护 Wiki 的一致性。
 
-完整操作约定见 docs/agent-workflow.md。
+完整操作约定见 [docs/agent-workflow.md](https://github.com/JanYork/llm-wiki-cli/blob/main/docs/agent-workflow.md)。
 运行 `lwc --help` 或 `lwc <command> --help`，可以查看面向 Agent 编写的前置条件、状态变化、副作用和下一步动作。
 
 ## 原子化多命令变更
@@ -800,7 +800,7 @@ cargo test --test search_benchmark -- --ignored --nocapture
 
 常规 `cargo test --all-targets` 覆盖 page-first 搜索、type/kind 过滤、UTF-8
 来源窗口、ingest 完成门禁、图关系精度、迁移、lint 与 WAL compact。工作负载约定
-和公平前后对比规则见 benchmarks/README.md。
+和公平前后对比规则见 [benchmarks/README.md](https://github.com/JanYork/llm-wiki-cli/blob/main/benchmarks/README.md)。
 
 ## 限制与非目标
 
@@ -830,7 +830,7 @@ cargo test --test search_benchmark -- --ignored --nocapture
 - 持久化引用与页面维护约定；
 - 面向多语言技术语料的搜索质量。
 
-提交 Pull Request 前请阅读 CONTRIBUTING.md。安全问题请按照 SECURITY.md 报告。
+提交 Pull Request 前请阅读 [CONTRIBUTING.md](https://github.com/JanYork/llm-wiki-cli/blob/main/CONTRIBUTING.md)。安全问题请按照 [SECURITY.md](https://github.com/JanYork/llm-wiki-cli/blob/main/SECURITY.md) 报告。
 
 ## 许可证
 

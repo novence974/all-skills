@@ -2,22 +2,19 @@
 name: "unity-csharp-scripting"
 description: "Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and command-line tests."
 risk: "safe"
-source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-csharp-scripting/SKILL.md"
+source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-csharp-scripting/SKILL.md"
 source_repo: "gamedev-skills/awesome-gamedev-agent-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "Apache-2.0"
-license_source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
+license_source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unity C# Scripting (MonoBehaviour)
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Match the project’s engine version. Test the smallest playable case before integrating.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-csharp-scripting/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-csharp-scripting). Match the project’s engine version. Test the smallest playable case before integrating.
 
 Write correct gameplay scripts for Unity 6.3 LTS (6000.3), C# 9 on .NET Standard 2.1, keep the
 project's `.meta` files intact, and prove the result compiles and behaves without opening the
@@ -65,7 +62,7 @@ Animator parameters → `unity-animation`; building players → `unity-build-pip
    <project>`; otherwise a batch-mode import and `grep -E "error CS[0-9]{4}"` on its log.
 7. **Prove the behavior** with an EditMode or PlayMode test, or by reading the value back from
    the running Editor with `unity command script eval`. Read
-   `references/agent-checks.md` for the exact commands, the test `.asmdef` and how to read the
+   [`references/agent-checks.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-csharp-scripting/references/agent-checks.md) for the exact commands, the test `.asmdef` and how to read the
    results. Report which checks ran and which could not.
 
 ## Continue the workflow
@@ -73,9 +70,3 @@ Animator parameters → `unity-animation`; building players → `unity-build-pip
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Patterns · Gotchas · References
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/check_unity_project.py` — executable script not bundled in this catalog entry.

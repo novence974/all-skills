@@ -59,7 +59,7 @@ esac
 
 target="${architecture}-${platform}"
 archive="lwc-${version}-${target}.${archive_extension}"
-release_url="${repository}/releases/download/${tag}"
+release_url="https://github.com/${repository}/releases/download/${tag}"
 
 case "$archive" in
   lwc-0.14.7-aarch64-apple-darwin.tar.gz)

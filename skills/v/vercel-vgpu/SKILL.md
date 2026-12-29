@@ -1,19 +1,17 @@
 ---
-name: "vercel-vgpu"
-description: "Build and profile WGSL shaders and WebGPU passes using the installed vgpu package and version-matched documentation."
-category: "development"
-risk: "critical"
-source: "vercel-labs/vgpu/tree/61779b7d15cc40a0058e4ade0457b8dbf717319e/skills/vgpu"
-source_repo: "vercel-labs/vgpu"
-source_type: "community"
-license: "MIT"
-license_source: "vercel-labs/vgpu/blob/61779b7d15cc40a0058e4ade0457b8dbf717319e/LICENSE"
-author: "Vercel, Inc."
-date_added: "2026-11-19"
+name: vercel-vgpu
+description: Build and profile WGSL shaders and WebGPU passes using the installed vgpu package and version-matched documentation.
+license: MIT
+metadata:
+  aas-category: development
+  aas-risk: critical
+  aas-source: https://github.com/vercel-labs/vgpu/tree/61779b7d15cc40a0058e4ade0457b8dbf717319e/skills/vgpu
+  aas-source-repo: vercel-labs/vgpu
+  aas-source-type: community
+  aas-license-source: https://github.com/vercel-labs/vgpu/blob/61779b7d15cc40a0058e4ade0457b8dbf717319e/LICENSE
+  aas-author: Vercel, Inc.
+  aas-date-added: '2026-11-19'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Build and Profile vgpu WebGPU Apps
 
@@ -42,6 +40,6 @@ The complete vgpu 0.3.1 [reference index](reference-index.md) and docs are inclu
 
 ## Source
 
-Adapted from the pinned skill tree. See the [MIT license](LICENSE).
+Adapted from the [pinned skill tree](https://github.com/vercel-labs/vgpu/tree/61779b7d15cc40a0058e4ade0457b8dbf717319e/skills/vgpu). See the [MIT license](LICENSE).
 
-See the Sybil-hosted generated snapshot.
+See the [Sybil-hosted generated snapshot](https://github.com/sybil-solutions/local-studio-site/tree/2d1d6a9752477aafa39588dc1ec0f9e5b97e2e77/.agents/skills/vgpu).

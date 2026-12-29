@@ -1,5 +1,0 @@
-name: "vector-forge"
-title: "Vector Forge"
-description: "Forge test vectors for parsers/protocols to probe edge cases defensively."
-category: "Security"
-include_in_prompt: false

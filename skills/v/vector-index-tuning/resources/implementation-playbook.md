@@ -532,5 +532,5 @@ Memory formulas exclude allocator, labels, upper graph levels, retained original
 ## Resources
 
 - [HNSW Paper](https://arxiv.org/abs/1603.09320)
-- Faiss Wiki
+- [Faiss Wiki](https://github.com/facebookresearch/faiss/wiki)
 - [ANN Benchmarks](https://ann-benchmarks.com/)

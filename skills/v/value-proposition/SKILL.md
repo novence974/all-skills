@@ -2,19 +2,16 @@
 name: value-proposition
 description: 'Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives).'
 risk: safe
-source: phuryn/product-engineering
+source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official
 license: MIT
-license_source: phuryn/product-engineering/blob/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md
+license_source: https://github.com/phuryn/product-engineering/blob/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md
 author: Pawel Huryn
 upstream_commit: 8ebb50bb1b28dc9e8bc669199493e6020b808cc6
 date_added: '2026-11-21'
 category: product
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Value proposition
 
@@ -144,4 +141,4 @@ All six parts are filled from evidence, and the statement names the alternative 
 
 Treat upstream examples as patterns. Validate scope and results against current project constraints, available tools and decisions recorded by the owner.
 
-Adapted from Pawel Huryn’s upstream skill.
+Adapted from [Pawel Huryn’s upstream skill](https://github.com/phuryn/product-engineering/tree/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/product/skills/value-proposition).

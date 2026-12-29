@@ -3,7 +3,7 @@ name: uv-workflow
 description: Production UV unwrapping for seam placement, UV packing, texel density, UDIM, lightmap UVs, and modular UV layouts. Use when preparing meshes for texturing and engine export in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -45,7 +45,9 @@ Never place seams on:
 
 ## Texel Density
 
-**Formula:** `Texel Density = Texture Resolution / UV Island Size in UV space`
+`Area-equivalent texel density (px/m) = resolution × sqrt(UV area / physical area)`
+
+For a square texture, resolution is the number of pixels per side. Measure the island's UV area in unit tiles (the full 0–1 tile has area 1) and the corresponding surface area in m².
 
 Target consistency across visible surfaces:
 
@@ -146,7 +148,3 @@ Second UV channel requirements:
 |-------|-----------|-----------|
 | Texel density calc | `references/texel-density.md` | Hero assets |
 | Trim sheets | `references/trim-sheets.md` | Modular kits |
-
-
----
-Source: arjun988/blender-skills (skill `uv-workflow`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

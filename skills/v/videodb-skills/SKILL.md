@@ -7,12 +7,9 @@ source: community
 tags: "[video, editing, transcription, subtitles, search, streaming, ai-generation, media]"
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/c08ba90288dff96cbee3cbb1e46fe495c78f6eb8/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c08ba90288dff96cbee3cbb1e46fe495c78f6eb8/LICENSE"
 license_attribution: "Guide submitted by 0xrohitgarg in PR #161. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # VideoDB Skills
 
@@ -123,10 +120,10 @@ Before sending media, confirm the user has rights to the source and authorizatio
 
 ## Repository
 
-video-db/skills
+https://github.com/video-db/skills
 
 **Version:** 1.1.0
-**Maintained By:** VideoDB
+**Maintained By:** [VideoDB](https://github.com/video-db)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

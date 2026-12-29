@@ -4,19 +4,16 @@ description: "Plan a game launch across web, mobile and PC stores. Check regiona
 category: game-development
 technologies: [app-store, google-play, html5, itch-io, steamworks]
 risk: safe
-source: LumioGames/vibe-game-publishing/tree/8a3dea94a8007d88f37b58c34f22748ce9046649/skills/vibe-game-publishing
+source: https://github.com/LumioGames/vibe-game-publishing/tree/8a3dea94a8007d88f37b58c34f22748ce9046649/skills/vibe-game-publishing
 source_repo: LumioGames/vibe-game-publishing
 upstream_commit: 8a3dea94a8007d88f37b58c34f22748ce9046649
 source_type: community
 license: MIT
-license_source: LumioGames/vibe-game-publishing/blob/8a3dea94a8007d88f37b58c34f22748ce9046649/LICENSE
+license_source: https://github.com/LumioGames/vibe-game-publishing/blob/8a3dea94a8007d88f37b58c34f22748ce9046649/LICENSE
 date_added: "2026-12-23"
 author: LumioGames
 tags: [gamedev, game-publishing, html5-games, indie-games, steam, mobile-games, monetization]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Vibe Game Publishing
 
@@ -101,6 +98,6 @@ Expected result (illustrative, not a measured run):
 
 ## Sources and related skills
 
-- **Upstream source (MIT), adapted by AAS for store verification and release planning**: `LumioGames/vibe-game-publishing` · retained [`LICENSE`](./LICENSE) (upstream MIT license).
+- **Upstream source (MIT), adapted by AAS for store verification and release planning**: [`LumioGames/vibe-game-publishing`](https://github.com/LumioGames/vibe-game-publishing/tree/8a3dea94a8007d88f37b58c34f22748ce9046649/skills/vibe-game-publishing) · retained [`LICENSE`](./LICENSE) ([upstream MIT license](https://github.com/LumioGames/vibe-game-publishing/blob/8a3dea94a8007d88f37b58c34f22748ce9046649/LICENSE)).
 - **Public documentation endpoints**: [`wiki.lumio.games`](https://wiki.lumio.games/) (EN/JA/KO) and [`wiki.lumiogames.cn`](https://wiki.lumiogames.cn/) (ZH).
 - **Related skills in this catalog**: `itch-publish` (itch.io `butler` CLI uploads), `steam-publish` (Steamworks + SteamPipe deployment), `game-development`, and `gamedev-router`.

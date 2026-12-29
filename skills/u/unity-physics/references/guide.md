@@ -67,7 +67,7 @@ Same rules, different types. The traps a 3D habit walks into:
 For a kinematic 2D character, `Rigidbody2D.Slide` moves the body along surfaces with gravity
 and slope limits, which saves writing your own cast-and-slide loop. Patterns for the ground
 check with a `ContactFilter2D`, one-way platforms and `Slide` are in
-`references/physics-2d.md`.
+[`references/physics-2d.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-physics/references/physics-2d.md).
 
 ## Verify
 
@@ -133,9 +133,9 @@ Pick the first path that is available and say which one you used.
 
 ## References
 
-- Read `references/physics-2d.md` when writing 2D movement, ground checks, one-way platforms
+- Read [`references/physics-2d.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-physics/references/physics-2d.md) when writing 2D movement, ground checks, one-way platforms
   or kinematic `Slide` controllers.
-- Read `references/raycasting-and-joints.md` when you need 3D cast variants (`SphereCast`,
+- Read [`references/raycasting-and-joints.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/unity/unity-physics/references/raycasting-and-joints.md) when you need 3D cast variants (`SphereCast`,
   `RaycastAll`, `OverlapSphere`, non-allocating buffers), `LayerMask` bit math or 3D joints.
 
 ## Related skills
@@ -155,7 +155,7 @@ Last verified: 2026-11-30, against Unity 6000.3.29f1.
   with an API Updater path in 6.3; `PhysicMaterial` is an error. Source: Unity C# reference
   source at tag 6000.3.29f1, `Modules/Physics/ScriptBindings/*.deprecated.cs` and
   `Modules/Physics2D/ScriptBindings/Physics2D.deprecated.cs`
-  (Unity-Technologies/UnityCsReference/tree/6000.3.29f1).
+  (https://github.com/Unity-Technologies/UnityCsReference/tree/6000.3.29f1).
 - Unity 6.3 also ships a separate low-level 2D API, `UnityEngine.LowLevelPhysics2D`
   (`PhysicsWorld`, `PhysicsBody`), with its own worlds; it is not the `Rigidbody2D` system.
   Unity 6.5 renamed it Physics Core 2D, namespace `Unity.U2D.Physics`. Use it only when the

@@ -5,7 +5,7 @@ Configure a CSS framework and/or component libraries for your Wasp app.
 ## Prerequisites
 
 - Fetch the list of available CSS frameworks and styling options from the Wasp docs
-- External library guides can be found here: wasp-lang/wasp/tree/release/web/docs/guides/libraries
+- External library guides can be found here: https://github.com/wasp-lang/wasp/tree/release/web/docs/guides/libraries
   - Use raw.githubusercontent.com to fetch specific guides
 
 ## Steps
