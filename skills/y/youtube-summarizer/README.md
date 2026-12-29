@@ -181,7 +181,7 @@ Every summary follows this comprehensive structure:
 
 - **Python 3.x** (usually pre-installed on macOS/Linux)
 - **pip** (Python package manager)
-- **youtube-transcript-api** by Julien Depoix (installed only when authorized, in a project virtual environment)
+- **[youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api)** by [Julien Depoix](https://github.com/jdepoix) (installed only when authorized, in a project virtual environment)
 
 ### Manual Installation (Optional)
 
@@ -314,7 +314,7 @@ Install the skill globally to use it across all projects:
 
 ```bash
 # Clone the repository
-git clone ericgandrade/cli-ai-skills.git
+git clone https://github.com/ericgandrade/cli-ai-skills.git
 cd cli-ai-skills
 
 # Run the install script
@@ -355,7 +355,7 @@ MIT License - see LICENSE for details.
 
 ## Acknowledgments
 
-- **youtube-transcript-api** by Julien Depoix - Python library for extracting YouTube video transcripts
+- **[youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api)** by [Julien Depoix](https://github.com/jdepoix) - Python library for extracting YouTube video transcripts
 - **Anthropic STAR/R-I-S-E frameworks** - For structured summarization
 
 ---

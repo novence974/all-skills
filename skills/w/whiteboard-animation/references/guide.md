@@ -97,5 +97,5 @@ For a narrated, frame-deterministic export, port the same draw-on (drive `stroke
 
 ## Reference files
 
-- `references/draw-on-recipes.md` — runnable draw-on mechanics: `getTotalLength`/`getPointAtLength` hand-follows-path, GSAP `DrawSVGPlugin` and `MotionPathPlugin` variants, multi-stroke staggering, per-glyph handwriting, fill-after-outline, erase/wipe and reverse-draw transitions, and the Remotion frame-driven port.
-- `references/whiteboard-pipeline.md` — turning art into drawable single-stroke SVGs, draw-order authoring, handwriting/stroke fonts, the marker hand asset and nib calibration, pacing draw time to the VO line, and the storyboard-to-board build sequence.
+- [`references/draw-on-recipes.md`](https://github.com/iart-ai/explainer-video-skills/blob/9daaea4699611882d85b250ac75a9ae28ffc399e/skills/whiteboard-animation/references/draw-on-recipes.md) — runnable draw-on mechanics: `getTotalLength`/`getPointAtLength` hand-follows-path, GSAP `DrawSVGPlugin` and `MotionPathPlugin` variants, multi-stroke staggering, per-glyph handwriting, fill-after-outline, erase/wipe and reverse-draw transitions, and the Remotion frame-driven port.
+- [`references/whiteboard-pipeline.md`](https://github.com/iart-ai/explainer-video-skills/blob/9daaea4699611882d85b250ac75a9ae28ffc399e/skills/whiteboard-animation/references/whiteboard-pipeline.md) — turning art into drawable single-stroke SVGs, draw-order authoring, handwriting/stroke fonts, the marker hand asset and nib calibration, pacing draw time to the VO line, and the storyboard-to-board build sequence.

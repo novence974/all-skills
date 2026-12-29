@@ -11,11 +11,8 @@ author: work0r-ai
 tags: [job-search, hiring, recruiting, talent-marketplace, mcp]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "work0r-ai/agent-kit/blob/main/skills/workorai/LICENSE.txt"
+license_source: "https://github.com/work0r-ai/agent-kit/blob/main/skills/workorai/LICENSE.txt"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # WorkorAI
 
@@ -137,6 +134,6 @@ Agent: employer.search_candidates_for_job(jobId)
 
 ## Additional Resources
 
-- Source repository — full skill
+- [Source repository](https://github.com/work0r-ai/agent-kit) — full skill
   with reference files and agents (npm: `@workorai/agent-kit`)
 - [WorkorAI MCP endpoint](https://workorai.com/mcp)

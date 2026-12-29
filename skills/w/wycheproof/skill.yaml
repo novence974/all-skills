@@ -1,5 +1,0 @@
-name: "wycheproof"
-title: "Wycheproof Crypto Tests"
-description: "Test cryptographic implementations against Wycheproof vectors."
-category: "Security"
-include_in_prompt: false

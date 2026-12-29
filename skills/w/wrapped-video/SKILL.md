@@ -2,22 +2,19 @@
 name: "wrapped-video"
 description: "Use for wrapped video requests such as “make a Spotify Wrapped style video”, “build a year in review / year-in-review video”."
 risk: "critical"
-source: "iart-ai/explainer-video-skills/blob/9daaea4699611882d85b250ac75a9ae28ffc399e/skills/wrapped-video/SKILL.md"
+source: "https://github.com/iart-ai/explainer-video-skills/blob/9daaea4699611882d85b250ac75a9ae28ffc399e/skills/wrapped-video/SKILL.md"
 source_repo: "iart-ai/explainer-video-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/explainer-video-skills/blob/9daaea4699611882d85b250ac75a9ae28ffc399e/LICENSE"
+license_source: "https://github.com/iart-ai/explainer-video-skills/blob/9daaea4699611882d85b250ac75a9ae28ffc399e/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Wrapped Video
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/explainer-video-skills/blob/9daaea4699611882d85b250ac75a9ae28ffc399e/skills/wrapped-video/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/explainer-video-skills/tree/9daaea4699611882d85b250ac75a9ae28ffc399e/skills/wrapped-video). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
 Build a "Spotify Wrapped"-style recap: take a row of data about one person (or account, team, year) and turn it into a punchy, shareable vertical video. The core idea is **one template × a data table → many personalized videos**. Write the template once, then render a unique film for every row.
 
@@ -48,7 +45,7 @@ A Wrapped is a fixed sequence of short scene *types*, each ~2.5–4s. Pick 5–7
 | Time/heatmap | "your busiest month was March" | series or peak |
 | Outro / share card | Logo + handle + CTA, holds still | name, handle |
 
-Order as a crescendo: small context first, biggest/most personal stat as the climax, then the still share card. See `references/scene-grammar.md` for a full 7-scene storyboard with timings.
+Order as a crescendo: small context first, biggest/most personal stat as the climax, then the still share card. See [`references/scene-grammar.md`](https://github.com/iart-ai/explainer-video-skills/blob/9daaea4699611882d85b250ac75a9ae28ffc399e/skills/wrapped-video/references/scene-grammar.md) for a full 7-scene storyboard with timings.
 
 ## Continue the workflow
 

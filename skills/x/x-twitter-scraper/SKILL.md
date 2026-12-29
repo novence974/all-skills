@@ -10,15 +10,12 @@ author: Xquik
 tags: [twitter, x, social-media, x-api, tweet-search, follower-export, automation, mcp, sdk, webhooks]
 date_added: "2026-02-28"
 license: MIT
-license_source: Xquik-dev/x-twitter-scraper/blob/master/LICENSE
+license_source: https://github.com/Xquik-dev/x-twitter-scraper/blob/master/LICENSE
 plugin:
   targets:
     codex: blocked
     claude: blocked
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # X (Twitter) Scraper - Xquik
 
@@ -55,7 +52,7 @@ reviewed revision to a temporary directory and inspect every bundled file:
 
 ```bash
 review_dir="$(mktemp -d)"
-git clone --filter=blob:none Xquik-dev/x-twitter-scraper.git "$review_dir/x-twitter-scraper"
+git clone --filter=blob:none https://github.com/Xquik-dev/x-twitter-scraper.git "$review_dir/x-twitter-scraper"
 git -C "$review_dir/x-twitter-scraper" checkout --detach 0aa909b40f341b28d8b58766e251e44e080df998
 git -C "$review_dir/x-twitter-scraper" ls-files
 ```
@@ -168,7 +165,7 @@ export XQUIK_API_KEY
 
 ## Repository
 
-Xquik-dev/x-twitter-scraper
+https://github.com/Xquik-dev/x-twitter-scraper
 
 **Maintained By:** [Xquik](https://xquik.com)
 

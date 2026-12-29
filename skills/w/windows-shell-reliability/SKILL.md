@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-03-19"
 license: NOASSERTION
-license_source: "sickn33/agentic-awesome-skills/blob/c66ecff720fb1e49a1ab8865cb3a3de56a7091dd/skills/windows-shell-reliability/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c66ecff720fb1e49a1ab8865cb3a3de56a7091dd/skills/windows-shell-reliability/SKILL.md"
 license_attribution: "PR #386 by terryspitz was submitted from an MIT-only tree after the target added separate content terms. Confirm the applicable terms for the guide."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Windows Shell Reliability Patterns
 

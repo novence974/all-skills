@@ -11,7 +11,7 @@ source_type: "community"
 date_added: "2026-06-19"
 author: "Yao Team"
 license: "MIT"
-license_source: "yaojingang/yao-meta-skill/blob/main/LICENSE"
+license_source: "https://github.com/yaojingang/yao-meta-skill/blob/main/LICENSE"
 tags:
   - skill-authoring
   - agent-skills
@@ -24,9 +24,6 @@ tools:
   - gemini-cli
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Yao Meta Skill
 
 ## When to Use
@@ -34,7 +31,7 @@ tools:
 Use when this workflow matches the user request: Create, refactor, evaluate, and package agent skills from workflows, prompts, transcripts, docs, or notes. Use for skill creation, reusable workflow packaging, skill improvement, evals, and team-ready distribution.
 
 
-_Source: yaojingang/yao-meta-skill (MIT)._
+_Source: [yaojingang/yao-meta-skill](https://github.com/yaojingang/yao-meta-skill) (MIT)._
 
 ## Router Rules
 
@@ -116,9 +113,3 @@ Primary: [Method](references/skill-engineering-method.md), [Artifact Design](ref
 - Never run unreviewed scripts even with `--help`; top-level code can have effects.
 - This is a guidance-only adaptation; upstream software and its runtime security
   claims were not tested or bundled in this catalog review.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/yao.py` — executable script not bundled in this catalog entry.

@@ -463,4 +463,4 @@ Credential attempts, shell uploads and editor changes above are separate high-im
 ## Primary Sources
 
 - [WordPress Abilities API](https://developer.wordpress.org/apis/abilities-api/)
-- WPScan user documentation
+- [WPScan user documentation](https://github.com/wpscanteam/wpscan/wiki/WPScan-User-Documentation)

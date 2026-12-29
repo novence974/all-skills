@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-03-11"
 license: MIT
-license_source: "sstklen/yes.md/blob/47521489a4fc0537b633339372dcd7514032acfb/LICENSE"
-license_attribution: "Guide adapted for AAS from sstklen/yes.md. Original: sstklen/yes.md/blob/47521489a4fc0537b633339372dcd7514032acfb/skills/yes/SKILL.md. See LICENSE."
+license_source: "https://github.com/sstklen/yes.md/blob/47521489a4fc0537b633339372dcd7514032acfb/LICENSE"
+license_attribution: "Guide adapted for AAS from sstklen/yes.md. Original: https://github.com/sstklen/yes.md/blob/47521489a4fc0537b633339372dcd7514032acfb/skills/yes/SKILL.md. See LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # YES.md — AI Governance Engine
 

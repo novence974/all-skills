@@ -9,12 +9,9 @@ date_added: "2026-12-05"
 author: ShianMike
 tags: [spreadsheet, xlsx, data, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # XLSX Formula Cache Verification
 
@@ -69,4 +66,4 @@ The fixture generates and reads a synthetic macro-free XLSX in memory. It requir
 - [SpreadsheetML formula and stored values](https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/working-with-formulas)
 - [XlsxWriter formula results](https://xlsxwriter.readthedocs.io/working_with_formulas.html#formula-results)
 - [openpyxl workbook loading](https://openpyxl.readthedocs.io/en/stable/tutorial.html#loading-from-a-file)
-- Spreadsheet manual build covers broader workbook delivery.
+- [Spreadsheet manual build](https://github.com/sickn33/agentic-awesome-skills/blob/6c7b341823618ce04329bd675b5059e80235691e/skills/spreadsheet-manual-build/SKILL.md) covers broader workbook delivery.

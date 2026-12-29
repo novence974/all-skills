@@ -9,7 +9,7 @@ Guide for using the Weaviate Python async client in production applications (Fas
 - **Primary Reference**: [Weaviate Async API Documentation](https://docs.weaviate.io/weaviate/client-libraries/python/async)
 - **Python Client Reference**: [Weaviate Python Client Docs](https://docs.weaviate.io/weaviate/client-libraries/python)
 - **API Reference**: [ReadTheDocs - Python Client](https://weaviate-python-client.readthedocs.io/en/stable/)
-- **Troubleshooting**: [Community Forum](https://forum.weaviate.io/) | GitHub Issues
+- **Troubleshooting**: [Community Forum](https://forum.weaviate.io/) | [GitHub Issues](https://github.com/weaviate/weaviate-python-client/issues)
 
 > **Note**: The async client (`WeaviateAsyncClient`) is available in `weaviate-client` v4.7.0+.
 
@@ -391,8 +391,8 @@ async def test_weaviate_connection():
 
 | Issue                                                 | Solution                                            | Reference                                                                         |
 | ----------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------------------------------------- |
-| Connection hangs indefinitely                         | Use context manager or ensure proper `.close()`     | GitHub #753      |
-| Multi-worker conflicts (Gunicorn)                     | Use lifespan management, not startup hooks          | GitHub #1292    |
+| Connection hangs indefinitely                         | Use context manager or ensure proper `.close()`     | [GitHub #753](https://github.com/weaviate/weaviate-python-client/issues/753)      |
+| Multi-worker conflicts (Gunicorn)                     | Use lifespan management, not startup hooks          | [GitHub #1292](https://github.com/weaviate/weaviate-python-client/issues/1292)    |
 | `TypeError: object NoneType can't be used in 'await'` | Use `use_async_with_*` not `connect_to_*`           | [Async API Docs](https://docs.weaviate.io/weaviate/client-libraries/python/async) |
 | Port conflicts with Weaviate Cloud                    | Use helper functions, not manual `ConnectionParams` | See "Common Pitfalls #4" above                                                    |
 
@@ -402,7 +402,7 @@ async def test_weaviate_connection():
 
 1. Check the [Common Pitfalls](#common-pitfalls) section above
 2. Search [Community Forum](https://forum.weaviate.io/) for similar issues
-3. Check GitHub Issues for known bugs
+3. Check [GitHub Issues](https://github.com/weaviate/weaviate-python-client/issues) for known bugs
 4. Refer to [official async documentation](https://docs.weaviate.io/weaviate/client-libraries/python/async)
 5. Review [Python client best practices](https://docs.weaviate.io/weaviate/client-libraries/python/notes-best-practices)
 
@@ -423,5 +423,5 @@ async def test_weaviate_connection():
 ### Community
 
 - [Weaviate Community Forum](https://forum.weaviate.io/)
-- Python Client GitHub
+- [Python Client GitHub](https://github.com/weaviate/weaviate-python-client)
 - [Weaviate Blog](https://weaviate.io/blog)

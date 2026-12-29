@@ -1,7 +1,7 @@
 # Upstream provenance
 
 Adapted from Weaviate's agent-skills repository:
-weaviate/agent-skills . The included BSD-3-Clause license
+https://github.com/weaviate/agent-skills . The included BSD-3-Clause license
 retains Weaviate B.V. copyright and conditions. Upstream identity is attribution,
 not endorsement of these catalog modifications.
 

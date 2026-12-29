@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [xiaohongshu, rednote, copywriting, social-media, social-data, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/xiaohongshu-copywriter-skill/blob/313358800e2c5abc992fffb27b6ba66192a771eb/LICENSE"
+license_source: "https://github.com/beatra-ai/xiaohongshu-copywriter-skill/blob/313358800e2c5abc992fffb27b6ba66192a771eb/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Xiaohongshu Copywriter Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `zhongcao-note-copywriter` `0.2.6` |
-| Source commit | `beatra-ai/xiaohongshu-copywriter-skill@3133588` (full SHA `313358800e2c5abc992fffb27b6ba66192a771eb`) |
+| Source commit | [`beatra-ai/xiaohongshu-copywriter-skill@3133588`](https://github.com/beatra-ai/xiaohongshu-copywriter-skill/tree/313358800e2c5abc992fffb27b6ba66192a771eb/skills/zhongcao-note-copywriter) (full SHA `313358800e2c5abc992fffb27b6ba66192a771eb`) |
 | Package tree | `ad06fe8adc4ef41f2f77063b011dbfad67b40467` (Git tree ID of `skills/zhongcao-note-copywriter` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -53,7 +50,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -61,7 +58,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/xiaohongshu-copywriter-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/xiaohongshu-copywriter-skill.git src
 git -C src checkout --quiet 313358800e2c5abc992fffb27b6ba66192a771eb -- skills/zhongcao-note-copywriter
 test "$(git -C src rev-parse '313358800e2c5abc992fffb27b6ba66192a771eb:skills/zhongcao-note-copywriter')" = 'ad06fe8adc4ef41f2f77063b011dbfad67b40467' && echo TREE-OK
 ```
@@ -300,16 +297,8 @@ Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/xiaohongshu-copywriter-skill/tree/313358800e2c5abc992fffb27b6ba66192a771eb/skills/zhongcao-note-copywriter)
 - [Product page](https://beatra.ai/skills/zhongcao-note-copywriter)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Proofread the note and the cover text character by character, and check claims, prices and disclosures against the user's facts, before publishing. Looked-up notes and comments are other people's public content: use them as research, not as copy.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

@@ -10,11 +10,8 @@ author: zambodotdev
 tags: [mcp, tools, handover, receipts, memory, continuity]
 tools: [claude, cursor, codex, gemini]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2184"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2184"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Zambo
 
@@ -100,8 +97,8 @@ Never put secrets in tool arguments. Receipts are public, shareable records and 
 
 ## Sources and related skills
 
-- Public repo: zambodotdev/zambo-mcp
-- This skill's home repo: zambodotdev/zambo-skills. This text is original to the Zambo project (frontmatter `source: self`); it is not an adaptation of another skill. The home repo is the canonical source for the skill and publishes it under the MIT License; see the LICENSE file in that repo.
+- Public repo: https://github.com/zambodotdev/zambo-mcp
+- This skill's home repo: https://github.com/zambodotdev/zambo-skills. This text is original to the Zambo project (frontmatter `source: self`); it is not an adaptation of another skill. The home repo is the canonical source for the skill and publishes it under the MIT License; see the LICENSE file in that repo.
 - Agent docs: https://zambo.dev/.well-known/llms.txt
 - Human docs: https://zambo.dev/for-agents/ and https://zambo.dev/install
 - Receipt format: AER-1, IETF draft-zambo-aer1-26, https://datatracker.ietf.org/doc/draft-zambo-aer1/26/

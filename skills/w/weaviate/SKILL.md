@@ -11,11 +11,8 @@ author: Weaviate
 tags: [weaviate, vector-database, semantic-search, hybrid-search, data-import]
 tools: [python, weaviate]
 license: "BSD-3-Clause"
-license_source: "weaviate/agent-skills/blob/main/LICENSE"
+license_source: "https://github.com/weaviate/agent-skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Weaviate Database Operations
 

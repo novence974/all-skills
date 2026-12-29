@@ -10,11 +10,8 @@ date_added: "2026-12-18"
 author: rhinorescuejason-cpu
 tags: [ffmpeg, ffprobe, youtube-shorts, video-qc, hook, blackdetect, silencedetect, lufs]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # YouTube Shorts First-3-Second Hook & Clean Export Audit Skill
 
@@ -95,6 +92,6 @@ Expected result (illustrative): Step 1 reports silence_start: 0 with a 0.65s ope
 
 ## Sources and related skills
 
-- Upstream MIT skill (pinned revision `14619c7dd95345dc8d88f8372c11cc6f90607635`): rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/skills/youtube-shorts-originality-firstframe-audit/SKILL.md
-- Optional companion MCP server: rhinorescuejason-cpu/social-video-packager-mcp
+- Upstream MIT skill (pinned revision `14619c7dd95345dc8d88f8372c11cc6f90607635`): https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/skills/youtube-shorts-originality-firstframe-audit/SKILL.md
+- Optional companion MCP server: https://github.com/rhinorescuejason-cpu/social-video-packager-mcp
 - Free YouTube Shorts safe-zone checker: https://shortscutai.com/calculators/youtube-shorts-safe-zone-checker

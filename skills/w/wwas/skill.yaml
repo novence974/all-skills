@@ -1,5 +1,0 @@
-name: "wwas"
-title: "Wwas"
-description: "Writes and grades Why-What-Acceptance backlog items so each one traces to an OKR and passes INVEST before a sprint Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

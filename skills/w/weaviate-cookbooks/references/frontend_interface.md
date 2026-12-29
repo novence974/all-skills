@@ -94,7 +94,7 @@ Use the actual backend host when not local.
 
 ## Docs (verify against current versions)
 
-- [FastAPI](https://fastapi.tiangolo.com/) | GitHub
+- [FastAPI](https://fastapi.tiangolo.com/) | [GitHub](https://github.com/fastapi/fastapi)
 - [Node.js](https://nodejs.org/en)
 - [Next.js](https://nextjs.org/docs)
 - [Tailwind (Next.js)](https://tailwindcss.com/docs/installation/framework-guides/nextjs)

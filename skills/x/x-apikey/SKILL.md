@@ -3,22 +3,19 @@ name: x-apikey
 description: "Discover live models and pricing on x-apikey.com and call unified OpenAI-compatible LLMs, 4K image generation, embeddings, and XVoice Studio TTS via curl or Python SDK."
 category: ai-ml
 risk: critical
-source: thieuhoangviet/openclaw-x-apikey/blob/c9b3cfaf83503f9a012280ba3056ee2938d61038/SKILL.md
+source: https://github.com/thieuhoangviet/openclaw-x-apikey/blob/c9b3cfaf83503f9a012280ba3056ee2938d61038/SKILL.md
 source_repo: thieuhoangviet/openclaw-x-apikey
 source_type: official
 date_added: "2026-12-10"
 author: thieuhoangviet
 license: MIT
-license_source: thieuhoangviet/openclaw-x-apikey/blob/c9b3cfaf83503f9a012280ba3056ee2938d61038/LICENSE
+license_source: https://github.com/thieuhoangviet/openclaw-x-apikey/blob/c9b3cfaf83503f9a012280ba3056ee2938d61038/LICENSE
 tags: [ai-gateway, openai-compatible, llm, image-generation, tts, embeddings, x-apikey]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # X-APIKEY Unified AI Gateway
 
-Adapted from thieuhoangviet/openclaw-x-apikey at commit `c9b3cfaf83503f9a012280ba3056ee2938d61038`. The upstream MIT notice is retained in `LICENSE`.
+Adapted from [thieuhoangviet/openclaw-x-apikey](https://github.com/thieuhoangviet/openclaw-x-apikey/tree/c9b3cfaf83503f9a012280ba3056ee2938d61038) at commit `c9b3cfaf83503f9a012280ba3056ee2938d61038`. The upstream MIT notice is retained in `LICENSE`.
 
 ## Overview
 
@@ -147,13 +144,7 @@ Expected result (illustrative): Lists active models from the live JSON (e.g., de
 
 ## Sources and related skills
 
-- Upstream skill repository: thieuhoangviet/openclaw-x-apikey (MIT License).
-- Official MCP server: thieuhoangviet/x-apikey-mcp.
+- Upstream skill repository: [thieuhoangviet/openclaw-x-apikey](https://github.com/thieuhoangviet/openclaw-x-apikey/tree/c9b3cfaf83503f9a012280ba3056ee2938d61038) (MIT License).
+- Official MCP server: [thieuhoangviet/x-apikey-mcp](https://github.com/thieuhoangviet/x-apikey-mcp).
 - Gateway portal and live pricing: [x-apikey.com](https://x-apikey.com).
 - Related skill: `unified-ai-gateway` (use for local self-hosted Docker MCP gateway setups rather than hosted Pay-As-You-Go API access).
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `prompts/text` — runtime or user-project path, created during use.

@@ -3,12 +3,12 @@ name: webly
 description: "Publish a website or share files at a live URL in seconds with no account, then let the person claim it, edit it over Webly's MCP server, and publish drafts they approve."
 category: devops
 risk: critical
-source: "Webly-AI/webly-plugin/tree/main/skills/webly"
+source: "https://github.com/Webly-AI/webly-plugin/tree/main/skills/webly"
 source_repo: "Webly-AI/webly-plugin"
 source_type: official
 date_added: "2026-10-24"
 license: "Apache-2.0"
-license_source: "Webly-AI/webly-plugin/blob/main/LICENSE"
+license_source: "https://github.com/Webly-AI/webly-plugin/blob/main/LICENSE"
 author: Webly
 tags: [deploy, static-site, hosting, publish, file-sharing, mcp]
 tools: [claude, codex, cursor, gemini]
@@ -19,9 +19,6 @@ metadata:
   api-contract: https://api.webly.ai/llms.txt
   mcp-server: https://api.webly.ai/v1/mcp
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Webly
 
@@ -44,7 +41,7 @@ skill's folder (zero dependencies, Node 20+). Below, `webly` means
 `node <this skill's folder>/scripts/webly.mjs`.
 
 > Adapted from the official Webly skill
-> (Webly-AI/webly-plugin/blob/e98872ddbc10361a1412289b4e843166a058dca2/skills/webly/SKILL.md),
+> (https://github.com/Webly-AI/webly-plugin/blob/e98872ddbc10361a1412289b4e843166a058dca2/skills/webly/SKILL.md),
 > Apache-2.0, see `LICENSE` in this folder. Changes: repository frontmatter and
 > the **When to Use This Skill**, **Runtime prerequisite**, **Examples**, and **Limitations** sections were added; the
 > catalog bundles documentation and `LICENSE` only (`scripts/webly.mjs` is referenced at the pinned upstream commit below).
@@ -66,7 +63,7 @@ skill's folder (zero dependencies, Node 20+). Below, `webly` means
 
 ## Runtime prerequisite
 
-Pinned upstream reference: Webly-AI/webly-plugin at e98872ddbc10361a1412289b4e843166a058dca2.
+Pinned upstream reference: [Webly-AI/webly-plugin at e98872ddbc10361a1412289b4e843166a058dca2](https://github.com/Webly-AI/webly-plugin/tree/e98872ddbc10361a1412289b4e843166a058dca2).
 
 This catalog entry bundles documentation and `LICENSE` only; `scripts/webly.mjs` is not bundled. Before using local CLI steps (`webly doctor`, `webly deploy`, `webly share`, `webly claim-link`), obtain user consent to fetch the pinned upstream helper from the immutable commit above, inspect its source, and verify its digest before running it, or use an already configured Webly MCP connection.
 
@@ -431,9 +428,3 @@ Read [references/mcp-and-domains.md](references/mcp-and-domains.md) for the full
   first, then create the second over MCP and `webly link` it.
 - A folder belongs to the site in its `.webly/project.json`. Never deploy it
   to, or claim, a different site unless the person asks.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/webly.mjs` — executable script not bundled in this catalog entry.

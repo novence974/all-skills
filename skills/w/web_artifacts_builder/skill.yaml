@@ -1,5 +1,0 @@
-name: "web_artifacts_builder"
-title: "Standalone Web Artifacts Builder"
-description: "Assemble self-contained interactive HTML/CSS/JS artifacts that run standalone in any browser iframe. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

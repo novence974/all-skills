@@ -11,11 +11,8 @@ author: agent-frontier
 tags: [build-loop, spec-driven, ralph-loop, self-improving, agentic-development, methodology]
 tools: [claude, cursor, gemini, copilot, codex]
 license: "MIT"
-license_source: "agent-frontier/wgm/blob/main/LICENSE"
+license_source: "https://github.com/agent-frontier/wgm/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # wgm
 
@@ -136,6 +133,6 @@ wgm writes the specs and plan, then hard-stops at the Plan-exit gate without sta
 
 ## Additional Resources
 
-- Repository
-- Full protocol (`SKILL.md`)
-- Reference library
+- [Repository](https://github.com/agent-frontier/wgm)
+- [Full protocol (`SKILL.md`)](https://github.com/agent-frontier/wgm/blob/main/SKILL.md)
+- [Reference library](https://github.com/agent-frontier/wgm/tree/main/references)

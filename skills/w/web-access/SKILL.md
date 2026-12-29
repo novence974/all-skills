@@ -3,20 +3,17 @@ name: web-access
 description: "Use Treg for public web or platform data only when existing search, browser and connected tools cannot cover the task, with explicit cost and data boundaries."
 category: development
 risk: critical
-source: superdesigndev/treg
+source: https://github.com/superdesigndev/treg
 source_repo: superdesigndev/treg
 source_type: official
 license: LicenseRef-Treg
-license_source: superdesigndev/treg/blob/cf3955032ef8f15dfeff90a84ae24e31583e93e8/LICENSE
+license_source: https://github.com/superdesigndev/treg/blob/cf3955032ef8f15dfeff90a84ae24e31583e93e8/LICENSE
 author: superdesigndev
 upstream_commit: cf3955032ef8f15dfeff90a84ae24e31583e93e8
 date_added: "2026-11-06"
 metadata:
   summary: Reaches the web data your own tools can't. Pages a normal fetch can't read, and structured data from platforms like X, LinkedIn, Reddit, YouTube and Amazon, starting with free tools.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Web access
 
@@ -173,6 +170,6 @@ tell the user; don't hammer it.
 
 ## Limitations and provenance
 
-This is a locally adapted import of the canonical `skills/web-access/SKILL.md` at the pinned upstream revision. The complete upstream license is retained in [LICENSE](LICENSE): Apache 2.0 **with additional terms**, including restrictions on hosted/managed/embedded services; it is not unmodified Apache-2.0 and is not relicensed under AAS's MIT license. Only client workflow documentation is imported, not the registry server. Review those terms before redistribution or service embedding.
+This is a locally adapted import of the canonical `skills/web-access/SKILL.md` at [the pinned upstream revision](https://github.com/superdesigndev/treg/tree/cf3955032ef8f15dfeff90a84ae24e31583e93e8/skills/web-access). The complete upstream license is retained in [LICENSE](LICENSE): Apache 2.0 **with additional terms**, including restrictions on hosted/managed/embedded services; it is not unmodified Apache-2.0 and is not relicensed under AAS's MIT license. Only client workflow documentation is imported, not the registry server. Review those terms before redistribution or service embedding.
 
 Connected behavior requires compatible CLI/MCP capabilities, authorization and potentially paid providers. Source/schema validation does not establish live provider availability, current prices or task success. No live account, payment, outreach, media generation or memory installation was tested during this import.

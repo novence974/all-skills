@@ -3,18 +3,15 @@ name: yolf
 description: "Set up, verify, and use YOLF for training-free adaptive small-object detection on high-resolution, aerial, satellite, and surveillance imagery."
 category: development
 risk: safe
-source: auraflaa/yolf/tree/51845de4e2fb6db3e7b150405853e7fe9761f719
+source: https://github.com/auraflaa/yolf/tree/51845de4e2fb6db3e7b150405853e7fe9761f719
 source_repo: auraflaa/yolf
 source_type: community
 license: Apache-2.0
-license_source: auraflaa/yolf/blob/51845de4e2fb6db3e7b150405853e7fe9761f719/LICENSE
+license_source: https://github.com/auraflaa/yolf/blob/51845de4e2fb6db3e7b150405853e7fe9761f719/LICENSE
 date_added: "2026-12-16"
 author: auraflaa
 tags: [computer-vision, object-detection, yolo, adaptive-inference, tiling]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # YOLF
 
@@ -195,7 +192,7 @@ YOLF run
 ## Boundaries & official links
 
 Do not use for YOLO training, generic non-YOLF inference, YOLF repo development, or reproducing paper benchmarks without the benchmark protocol.
-- Repo: auraflaa/yolf
+- Repo: https://github.com/auraflaa/yolf
 - Docs: https://auraflaa.github.io/yolf/ (CLI `/cli/`, API `/api/`, Variants `/variants/`, Hyperparameters `/hyperparameters/`, Benchmarks `/benchmarks/`, YOLF vs. SAHI `/guide/yolf-vs-sahi/`, Troubleshooting `/troubleshooting/`)
 - Launch Film: https://www.youtube.com/watch?v=V5PcCd1wqD8
 - Colab Quickstart: https://colab.research.google.com/github/auraflaa/yolf/blob/main/notebooks/yolf_quickstart.ipynb

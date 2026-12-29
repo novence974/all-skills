@@ -4,21 +4,18 @@ description: Create and maintain validated YYLO Ledger workflow Records while ke
   storage, execution, and run evidence as separate explicit boundaries.
 category: project-management
 risk: safe
-source: yylo-dev/yylo-skills
+source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community
 date_added: '2026-09-19'
 license: MIT
-license_source: yylo-dev/yylo-skills/blob/main/LICENSE
+license_source: https://github.com/yylo-dev/yylo-skills/blob/main/LICENSE
 compatibility: Requires the `yy` CLI with the `workflow` record group installed. Ledger
   stores and validates workflow data; execution needs a separately selected runner
   plus explicit authority.
 argument-hint: '[workflow to find/create/update or execution question]'
 enable-shell-directives: true
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Use YYLO workflow Records
 
@@ -107,4 +104,4 @@ yy ledger workflow search --text "release verification" --projection summary --l
 yy ledger workflow get RECORD_ID --validated
 ```
 
-> Adapted from yylo-dev/yylo-skills (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.
+> Adapted from [yylo-dev/yylo-skills](https://github.com/yylo-dev/yylo-skills) (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.

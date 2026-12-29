@@ -327,7 +327,7 @@ response, _ = tree(
 )
 ```
 
-Elysia includes built-in error handling, self-healing, and automatic retry. Also available as a standalone app with a frontend UI: weaviate/elysia
+Elysia includes built-in error handling, self-healing, and automatic retry. Also available as a standalone app with a frontend UI: https://github.com/weaviate/elysia
 
 
 ## Customisation Points

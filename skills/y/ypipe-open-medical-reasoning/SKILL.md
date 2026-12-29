@@ -4,26 +4,23 @@ description: "Inspect YPipe research module schemas, units and primary-source ci
 category: health
 technologies: [mcp, ypipe]
 risk: critical
-source: "neurosymbolic-ai/open-medical-reasoning/blob/63d3639605d08b6bc83cfab9dc3ceef9aa291906/SKILL.md"
+source: "https://github.com/neurosymbolic-ai/open-medical-reasoning/blob/63d3639605d08b6bc83cfab9dc3ceef9aa291906/SKILL.md"
 source_repo: "neurosymbolic-ai/open-medical-reasoning"
 upstream_commit: 63d3639605d08b6bc83cfab9dc3ceef9aa291906
 source_type: official
 date_added: "2026-12-23"
 author: "iunera Research"
 license: CC-BY-4.0
-license_source: "neurosymbolic-ai/open-medical-reasoning/blob/63d3639605d08b6bc83cfab9dc3ceef9aa291906/LICENSES/CC-BY-4.0.txt"
+license_source: "https://github.com/neurosymbolic-ai/open-medical-reasoning/blob/63d3639605d08b6bc83cfab9dc3ceef9aa291906/LICENSES/CC-BY-4.0.txt"
 license_attribution: "Adapted from neurosymbolic-ai/open-medical-reasoning (commit 63d3639605d08b6bc83cfab9dc3ceef9aa291906, SKILL.md) under CC-BY-4.0."
 tags: [healthcare, medical, clinical-guidelines, who-atc, neuro-symbolic, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # YPipe Open Medical Reasoning
 
 ## Overview
 
-Inspect public metadata from Open Medical Reasoning and trace its sources. AAS adapted the upstream guide for research use with synthetic examples. Module licenses vary. This bundle contains a guide and attribution notices, with no rules, patient data or clinical datasets.
+Inspect public metadata from [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) and trace its sources. AAS adapted the upstream guide for research use with synthetic examples. Module licenses vary. This bundle contains a guide and attribution notices, with no rules, patient data or clinical datasets.
 
 ## When to Use
 
@@ -73,6 +70,6 @@ and the module's research disclaimer. Flag missing sources. Do not evaluate a pa
 
 ## Sources and related skills
 
-- Upstream repository: neurosymbolic-ai/open-medical-reasoning (pinned commit `63d3639605d08b6bc83cfab9dc3ceef9aa291906`, `CC-BY-4.0`)
+- Upstream repository: [neurosymbolic-ai/open-medical-reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) (pinned commit `63d3639605d08b6bc83cfab9dc3ceef9aa291906`, `CC-BY-4.0`)
 - MCP documentation: [https://ypipe.com/mcp/](https://ypipe.com/mcp/)
 - Related skills in catalog: `claude-ally-health`, `family-health-analyzer`, `fda-medtech-compliance-auditor`

@@ -4,12 +4,12 @@ description: Delegate coding tasks to the Z.AI ZCode CLI only when the user expl
   requests it, while the orchestrator retains review and landing responsibility.
 risk: critical
 category: agent-orchestration
-source: amElnagdy/delegate-skills
+source: https://github.com/amElnagdy/delegate-skills
 source_repo: amElnagdy/delegate-skills
 source_type: community
 date_added: '2026-08-26'
 license: MIT
-license_source: amElnagdy/delegate-skills/blob/master/LICENSE
+license_source: https://github.com/amElnagdy/delegate-skills/blob/master/LICENSE
 compatibility: Requires the `zcode` CLI (Z.AI ZCode) with a configured model provider,
   Node 18+, and git. ZCode ships its CLI inside the desktop app rather than on PATH
   or npm — see Prerequisites. The orchestrating agent must be able to run shell commands
@@ -18,9 +18,6 @@ compatibility: Requires the `zcode` CLI (Z.AI ZCode) with a configured model pro
 metadata:
   version: 0.5.0
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -208,6 +205,6 @@ correct completion needs going beyond the brief, ask). The full treatment is in
 - Runtime helper `scripts/relay.mjs` is bundled from the revision recorded in `UPSTREAM-NOTICE.md`. Requires the corresponding installed and authenticated CLI, Node 18+, and git.
 - Relay never commits — it only returns structured result JSON; you review and land the commit.
 
-> Adapted from amElnagdy/delegate-skills (MIT). The relay runtime and support references are bundled; the authenticated ZCode CLI is not.
+> Adapted from [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) (MIT). The relay runtime and support references are bundled; the authenticated ZCode CLI is not.
 
 Run artifacts use a fresh private temporary directory by default. A supplied `--out-dir` must be a new path; existing directories and links are rejected to preserve prior briefs/results. The directory is owner-only on POSIX; verify equivalent ACLs on Windows.

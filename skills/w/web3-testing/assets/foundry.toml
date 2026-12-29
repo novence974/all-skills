@@ -1,4 +1,0 @@
-# Bundled template: replace placeholder values before use.
-[profile.default]
-src = "src"
-out = "out"

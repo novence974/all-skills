@@ -11,11 +11,8 @@ author: stas4000
 tags: [code-review, refactoring, testing, blast-radius, verification]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "stas4000/what-could-break/blob/main/LICENSE"
+license_source: "https://github.com/stas4000/what-could-break/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # What Could Break
 
@@ -126,7 +123,7 @@ is false and the design changes before any code is written.
 
 ## Credits
 
-Adapted from stas4000/what-could-break (MIT).
+Adapted from [stas4000/what-could-break](https://github.com/stas4000/what-could-break) (MIT).
 Includes material adapted from pstack by Lauren Tan (MIT); its notice ships here in
 [references/LICENSE-pstack.txt](references/LICENSE-pstack.txt).
 

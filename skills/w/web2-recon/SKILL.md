@@ -1,22 +1,19 @@
 ---
 name: web2-recon
-description: "⚠️ AUTHORIZED USE ONLY This skill is for educational purposes or authorized security assessments only. You must have explicit, written permission from the system owner before using this tool. Misuse of this tool is illegal and strictly proh"
+description: Web2 recon pipeline
 category: security
 risk: offensive
-source: elementalsouls/Claude-BugHunter
+source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: elementalsouls/Claude-BugHunter/blob/main/LICENSE
+license_source: https://github.com/elementalsouls/Claude-BugHunter/blob/main/LICENSE
 compatibility: Requires explicit written authorization for a target scope plus the
   relevant testing tools for this technique. Docs-only; helper scripts and commands
   not bundled.
 sources: community, public_research
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -160,7 +157,7 @@ cat /tmp/urls.txt | grep -E "/oauth|/login|/auth|/sso|/saml|/oidc|/callback|/tok
 ### gf Patterns (Quick Classification)
 
 ```bash
-# Install gf patterns: tomnomnom/gf
+# Install gf patterns: https://github.com/tomnomnom/gf
 cat /tmp/urls.txt | gf xss | tee /tmp/xss-candidates.txt
 cat /tmp/urls.txt | gf ssrf | tee /tmp/ssrf-candidates.txt
 cat /tmp/urls.txt | gf idor | tee /tmp/idor-candidates.txt
@@ -342,14 +339,14 @@ fi
 REPO="TargetOrg/target-app"
 LAST_SHA="/tmp/$REPO-last-sha.txt"
 
-CURRENT=$(curl -s "repos/$REPO/commits?per_page=1" | jq -r '.[0].sha')
+CURRENT=$(curl -s "https://api.github.com/repos/$REPO/commits?per_page=1" | jq -r '.[0].sha')
 KNOWN=$(cat $LAST_SHA 2>/dev/null)
 
 if [ "$CURRENT" != "$KNOWN" ]; then
   echo "New commit on $REPO: $CURRENT"
   echo $CURRENT > $LAST_SHA
   # Get changed files
-  curl -s "repos/$REPO/commits/$CURRENT" \
+  curl -s "https://api.github.com/repos/$REPO/commits/$CURRENT" \
     | jq -r '.files[].filename' | grep -E "auth|middleware|route|permission|role|admin"
 fi
 
@@ -395,7 +392,7 @@ grep -rn "api_key\|apiKey\|client_secret\|access_token\|private_key\|AWS_SECRET\
 # Search GitHub for hardcoded secrets before hunting the app
 TARGET_ORG="TargetOrgName"  # Check their GitHub org
 
-# Useful dorks (search on ):
+# Useful dorks (search on github.com):
 # org:TARGET_ORG password
 # org:TARGET_ORG api_key
 # org:TARGET_ORG "Authorization: Bearer"
@@ -437,7 +434,7 @@ python3 ~/tools/GitDorker/GitDorker.py -t GITHUB_TOKEN -d ~/tools/GitDorker/Dork
 cat scope.txt  # target list from the authorized engagement brief
 ```
 
-> Adapted from elementalsouls/Claude-BugHunter (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
+> Adapted from [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: executable helpers, commands, engine, and research assets not bundled.
 
 ## Operational corrections
 

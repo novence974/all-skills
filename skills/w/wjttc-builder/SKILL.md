@@ -2,16 +2,13 @@
 name: wjttc-builder
 description: "PLAN and GENERATE WJTTC (Championship-Grade) test suites for any project. Analyzes the codebase, classifies components across the WJTTC five tiers (Brake · Engine · Aero · Tyre · Pit), writes a tiered test plan, and scaffolds executable test files."
 risk: critical
-source: Wolfe-Jam/faf-skills/tree/main/skills/wjttc-builder
+source: https://github.com/Wolfe-Jam/faf-skills/tree/main/skills/wjttc-builder
 source_repo: Wolfe-Jam/faf-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: Wolfe-Jam/faf-skills/blob/main/LICENSE
+license_source: https://github.com/Wolfe-Jam/faf-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # WJTTC Builder - Championship Test Suite Generator
 

@@ -10,11 +10,8 @@ date_added: "2026-12-20"
 author: rhinorescuejason-cpu
 tags: [ffmpeg, ffprobe, x-twitter, native-video, h264, yuv420p, lanczos, lufs, faststart]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # X (Twitter) Native Video Packager Skill
 
@@ -96,5 +93,5 @@ Expected result (illustrative): Step 1 writes x_video_out/x_native_landscape.mp4
 
 ## Sources and related skills
 
-- Upstream MIT skill (pinned revision `14619c7dd95345dc8d88f8372c11cc6f90607635`): rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/skills/x-phoenix-native-video-packager/SKILL.md
-- Optional companion MCP server: rhinorescuejason-cpu/social-video-packager-mcp
+- Upstream MIT skill (pinned revision `14619c7dd95345dc8d88f8372c11cc6f90607635`): https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/14619c7dd95345dc8d88f8372c11cc6f90607635/skills/x-phoenix-native-video-packager/SKILL.md
+- Optional companion MCP server: https://github.com/rhinorescuejason-cpu/social-video-packager-mcp

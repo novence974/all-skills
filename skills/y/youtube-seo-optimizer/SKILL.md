@@ -11,12 +11,9 @@ author: whoisabhishekadhikari
 date_added: "2026-06-15"
 allowed-tools: web_search web_fetch
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/889821562cec6aeb9cc8d6449d749d8ec60be00f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/889821562cec6aeb9cc8d6449d749d8ec60be00f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by WHOISABHISHEKADHIKARI in PR #698. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # YouTube & Podcast SEO Optimizer
 

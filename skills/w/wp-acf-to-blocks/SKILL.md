@@ -2,12 +2,12 @@
 name: wp-acf-to-blocks
 description: "Inventory WordPress ACF fields, repeaters and Flexible Content before migrating to Gutenberg blocks and Block Bindings while preserving existing post metadata."
 risk: safe
-source: Guerrier-florian/wp-acf-to-blocks
+source: https://github.com/Guerrier-florian/wp-acf-to-blocks
 source_repo: Guerrier-florian/wp-acf-to-blocks
 source_type: community
 author: Florian Guerrier
 license: MIT
-license_source: Guerrier-florian/wp-acf-to-blocks/blob/main/LICENSE
+license_source: https://github.com/Guerrier-florian/wp-acf-to-blocks/blob/main/LICENSE
 date_added: '2026-11-24'
 category: development
 tags:
@@ -18,9 +18,6 @@ tags:
   - block-theme
   - php
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Migrate an ACF theme to native blocks
 

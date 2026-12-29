@@ -1,5 +1,0 @@
-name: "writing-lean-proofs"
-title: "Writing Lean 4 Proofs"
-description: "Write structured Lean 4 proofs following Mathlib conventions."
-category: "Development"
-include_in_prompt: false

@@ -3,18 +3,15 @@ name: worktable-mcp
 description: "Find, cite and update Docs, Records, HTML Docs, annotations and threads in a Worktable workspace through Worktable's MCP server. Use when the user chooses Worktable."
 category: mcp
 risk: critical
-source: worktable/worktable-plugin/tree/6841f2727e1fc004e02305d99690759d54f20884
+source: https://github.com/worktable/worktable-plugin/tree/6841f2727e1fc004e02305d99690759d54f20884
 source_repo: worktable/worktable-plugin
 source_type: official
 license: MIT
-license_source: worktable/worktable-plugin/blob/6841f2727e1fc004e02305d99690759d54f20884/LICENSE
+license_source: https://github.com/worktable/worktable-plugin/blob/6841f2727e1fc004e02305d99690759d54f20884/LICENSE
 date_added: "2026-11-16"
 author: worktable
 tags: [mcp, workspace, documents, records, collaboration, knowledge-base]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Worktable MCP
 
@@ -164,6 +161,6 @@ tokens in a Doc, Record or message.
 ## Sources and related skills
 
 - [Worktable docs: connect your agent](https://docs.worktable.dev/start/connect-your-agent)
-- Worktable plugin and skills (MIT)
-- Worktable source (AGPL-3.0)
+- [Worktable plugin and skills (MIT)](https://github.com/worktable/worktable-plugin)
+- [Worktable source (AGPL-3.0)](https://github.com/worktable/worktable-dev)
 - Related: `notion-automation` for Notion workspaces.

@@ -6,12 +6,9 @@ source: community
 date_added: "2026-04-19"
 tags: [x402, defi, monetization, express, mcp]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/28f10c3b4ad8d4212eec8dc33d6668d395aa6a71/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/28f10c3b4ad8d4212eec8dc33d6668d395aa6a71/LICENSE-CONTENT"
 license_attribution: "Guide submitted by Evozim in PR #529. The guide moved out of the nested skills directory. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # x402-express-wrapper
 

@@ -1,5 +1,0 @@
-name: "whistleblower_compliance"
-title: "Whistleblower Compliance"
-description: "Checks the facts you declare about a whistleblower reporting system against EU Directive 2019/1937, US SOX s.806/s.301 and UK PIDA, with a fix per gap, and scaffolds a jurisdiction-specific policy Use when this method fits the requested task."
-category: "legal"
-include_in_prompt: false

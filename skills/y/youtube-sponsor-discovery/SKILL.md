@@ -10,12 +10,9 @@ author: slurpsyrup
 tags: [youtube, sponsors, influencer-marketing, brand-deals, competitor-research, rest-api]
 tools: [claude, codex, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/1e2ac1f04d1c9a1b04d5e1b4ffa33ed82069636f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1e2ac1f04d1c9a1b04d5e1b4ffa33ed82069636f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3149. External tools and code have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # YouTube Sponsor Discovery
 
@@ -134,6 +131,6 @@ Read-only. The skill sends YouTube URLs, channel handles, or search phrases to `
 
 - API reference: https://docs.fetchproof.com/v1/youtube/video/sponsors
 - Free no-key web version (one video at a time): https://fetchproof.com/tools/sponsor-discovery
-- Script-based version of this workflow with credit caps and replay: fetchproof/skill (MIT)
+- Script-based version of this workflow with credit caps and replay: https://github.com/fetchproof/skill (MIT)
 - Related: `youtube-seo`, `competitor-analysis`
 - Disclosure: written by the developer of Fetchproof, a paid prepaid-credit API.

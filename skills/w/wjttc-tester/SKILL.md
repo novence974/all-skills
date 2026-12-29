@@ -2,16 +2,13 @@
 name: wjttc-tester
 description: "F1-inspired test EXECUTOR + reporter. Runs a test plan, finds and reproduces bugs, audits suite signal integrity, then files a WJTTC report (Brake/Engine/Aero/Tyre/Pit) with a tier verdict."
 risk: critical
-source: Wolfe-Jam/faf-skills/tree/main/skills/wjttc-tester
+source: https://github.com/Wolfe-Jam/faf-skills/tree/main/skills/wjttc-tester
 source_repo: Wolfe-Jam/faf-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: Wolfe-Jam/faf-skills/blob/main/LICENSE
+license_source: https://github.com/Wolfe-Jam/faf-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # WJTTC Championship Tester
 
@@ -178,7 +175,7 @@ The FAF score is **deterministic** — same input, same score. A test report sho
 ## Resources
 
 - Website: https://faf.one · Skills Site: https://skills.faf.one
-- faf-cli: Wolfe-Jam/faf-cli
+- faf-cli: https://github.com/Wolfe-Jam/faf-cli
 - Sibling skill: **wjttc-builder** (plan + generate the suite)
 
 ---

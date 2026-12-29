@@ -9,11 +9,8 @@ date_added: "2026-12-07"
 author: yogev-nimble
 tags: [browser, extraction, playwright, python]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2919"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2919"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # WebRouter Browser
 
@@ -263,7 +260,7 @@ The author maintains WebRouter and works at Nimble.
 
 ## Sources and related skills
 
-- WebRouter source and usage
+- [WebRouter source and usage](https://github.com/Nimbleway/webrouter)
 - [WebRouter browser sessions](https://docs.webrouter.net/browser)
 - [WebRouter package](https://pypi.org/project/webrouter/)
 - Related skills: `webrouter-research`, `playwright-skill`, `browser-automation`.

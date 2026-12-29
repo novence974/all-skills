@@ -12,9 +12,6 @@ license: MIT
 license_source: "LICENSE"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # WikiVectors
 
 ## Overview
@@ -190,5 +187,5 @@ Expected result (illustrative, not a captured transcript):
 - MCP setup and tool reference: https://wikivectors.com/docs/mcp
 - Agent reference (`llms.txt`): https://wikivectors.com/llms.txt
 - OpenAPI specification: https://wikivectors.com/openapi.json
-- Upstream skill repository (MIT): wikivectors/skills
+- Upstream skill repository (MIT): https://github.com/wikivectors/skills
 - Related skills: `exa-search`, `tavily-web`, `serply-search-mcp` (general web/news/scholar search), `wiki-researcher` (local codebase architecture tracing)

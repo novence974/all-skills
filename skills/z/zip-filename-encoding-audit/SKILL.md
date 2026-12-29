@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [zip, encoding, portability]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/879c4f2a7fa1fedccafe15409668235f516fc361/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/879c4f2a7fa1fedccafe15409668235f516fc361/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2707. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ZIP Filename Encoding Audit
 
@@ -62,5 +59,5 @@ Read a bounded local file in a stable directory. Interpret metadata only. Keep m
 ## Sources and related skills
 
 - [PKWARE ZIP APPNOTE, sections 4.4.4 and 4.6.9](https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT)
-- epub-accessibility-audit
-- dotlottie-bundle-validation
+- [epub-accessibility-audit](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/epub-accessibility-audit/SKILL.md)
+- [dotlottie-bundle-validation](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/dotlottie-bundle-validation/SKILL.md)

@@ -11,17 +11,14 @@ author: ZeroPointRepo
 tags: [youtube, transcripts, video-search, channels, playlists, api, transcriptapi]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: MIT
-license_source: "ZeroPointRepo/youtube-skills/blob/main/LICENSE"
-upstream: "ZeroPointRepo/youtube-skills"
+license_source: "https://github.com/ZeroPointRepo/youtube-skills/blob/main/LICENSE"
+upstream: "https://github.com/ZeroPointRepo/youtube-skills"
 plugin:
   setup:
     type: automatic
     summary: "TranscriptAPI OAuth provisions the API key on first skill invocation. No manual credential setup. 100 free credits included."
     docs: "https://transcriptapi.com/docs"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # youtube-full — YouTube transcript, search, channels & playlists via TranscriptAPI
 

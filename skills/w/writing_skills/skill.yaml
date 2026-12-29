@@ -1,5 +1,0 @@
-name: "writing_skills"
-title: "Agent Skill Authoring & Formatting"
-description: "Standardized authoring rules for writing declarative, self-documenting agent skills with crisp YAML frontmatter. Use when this method fits the requested task."
-category: "Learning and customization"
-include_in_prompt: false

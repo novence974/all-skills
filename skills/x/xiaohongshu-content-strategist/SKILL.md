@@ -11,12 +11,9 @@ author: yundu-ai
 tags: [xiaohongshu, chinese-market, content-strategy, social-media, marketing, 红书, 小红书]
 tools: [claude, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/66b7acb4dce0b3dfa532e8ebadd1a4917b527ddb/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/66b7acb4dce0b3dfa532e8ebadd1a4917b527ddb/LICENSE-CONTENT"
 license_attribution: "Guide submitted by demo112 in PR #589. Credited to yundu-ai. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Xiaohongshu Content Strategist
 

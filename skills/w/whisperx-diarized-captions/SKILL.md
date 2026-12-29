@@ -10,11 +10,8 @@ date_added: "2026-12-11"
 author: rhinorescuejason-cpu
 tags: [whisperx, ffmpeg, diarization, subtitles, captions, podcast, youtube-shorts, video]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/ea11fcbb9f043e5ff7712f0cfb04f597667815a4/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/ea11fcbb9f043e5ff7712f0cfb04f597667815a4/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # WhisperX Word-Level Alignment & Speaker-Diarized Captions
 
@@ -130,7 +127,7 @@ Speaker clusters are provisional labels. Do not infer identity or sensitive trai
 
 ## Sources and related skills
 
-- Upstream MIT repository (pinned revision `ea11fcbb9f043e5ff7712f0cfb04f597667815a4`): rhinorescuejason-cpu/ai-video-agent-skills
+- Upstream MIT repository (pinned revision `ea11fcbb9f043e5ff7712f0cfb04f597667815a4`): [rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/ea11fcbb9f043e5ff7712f0cfb04f597667815a4/skills/whisperx-diarized-captions/SKILL.md)
 - Companion documentation & free local 9:16 safe-zone overlay checker: [ShortsCutAI — WhisperX Diarized Captions](https://shortscutai.com/skills/whisperx-diarized-captions) · [9:16 Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker)
-- Upstream alignment engine (BSD-2-Clause): m-bain/whisperX
+- Upstream alignment engine (BSD-2-Clause): [m-bain/whisperX](https://github.com/m-bain/whisperX)
 - Related merged skills: `faster-whisper-karaoke-silence-cutter`, `ffmpeg-lufs-voiceover-mastering`

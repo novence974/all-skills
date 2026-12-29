@@ -13,7 +13,7 @@ Central bibliography. Operational guidance lives in the other references; read t
 - Common APIs Handbook — Sanitizing Data: https://developer.wordpress.org/apis/security/sanitizing/
 - Common APIs Handbook — Escaping Data: https://developer.wordpress.org/apis/security/escaping/
 - Nonces: https://developer.wordpress.org/apis/security/nonces/
-- WordPress Coding Standards (WPCS ruleset): WordPress/WordPress-Coding-Standards
+- WordPress Coding Standards (WPCS ruleset): https://github.com/WordPress/WordPress-Coding-Standards
 - Plugin Handbook — Internationalization: https://developer.wordpress.org/plugins/internationalization/
 - wpdb::prepare() reference: https://developer.wordpress.org/reference/classes/wpdb/prepare/
 - REST API Handbook — Adding Custom Endpoints: https://developer.wordpress.org/rest-api/extending-the-rest-api/adding-custom-endpoints/

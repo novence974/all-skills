@@ -9,11 +9,8 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [xarray, scientific-data, coordinates, weather, netcdf]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2629"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2629"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Xarray Coordinate Alignment
 
@@ -91,4 +88,4 @@ Use xarray in the existing Python environment with authorized inputs. The exampl
 
 - [Xarray alignment API](https://docs.xarray.dev/en/stable/generated/xarray.align.html)
 - [Xarray merge API](https://docs.xarray.dev/en/stable/generated/xarray.merge.html)
-- For vector CRS reprojection, geometry repair, and GeoTIFF raster-vector alignment, see Geospatial Python.
+- For vector CRS reprojection, geometry repair, and GeoTIFF raster-vector alignment, see [Geospatial Python](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/geospatial-python/SKILL.md).
