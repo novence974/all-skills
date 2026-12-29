@@ -1,0 +1,5 @@
+name: "better_auth_integration"
+title: "Better Auth Integration"
+description: "Integrate Better Auth authentication, including two-factor flows and error handling. Use when this specific workflow fits the requested task."
+category: "Security"
+include_in_prompt: false

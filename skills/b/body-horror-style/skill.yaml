@@ -1,0 +1,5 @@
+name: body-horror-style
+description: "Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

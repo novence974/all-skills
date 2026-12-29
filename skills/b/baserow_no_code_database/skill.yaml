@@ -1,0 +1,5 @@
+name: "baserow_no_code_database"
+title: "Baserow No-Code Database & Automations"
+description: "Build structured Baserow tables, views, automations and agent workflows without code, with privacy and access controls. Use when this specific workflow fits the requested task."
+category: "Data"
+include_in_prompt: false

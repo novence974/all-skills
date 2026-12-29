@@ -1,0 +1,5 @@
+name: "board_meeting"
+title: "Board Meeting"
+description: "Multi-agent board meeting protocol running a structured 6-phase deliberation with isolated C-suite contributions to prevent groupthink. Includes scripts to score decision complexity, validate a meeting's roster, phases and contributions,... Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

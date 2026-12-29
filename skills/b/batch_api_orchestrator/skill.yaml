@@ -1,0 +1,5 @@
+name: "batch_api_orchestrator"
+title: "Batch Api Orchestrator"
+description: "Decides batch vs realtime for bulk LLM work, prices both, and plans chunking, idempotency keys and partial-failure retries Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "backlog_refinement"
+title: "Backlog Refinement"
+description: "Grades the stories in a JSON backlog against INVEST (each failure quotes the story and gives a fix), splits them vertically or as tracer bullets, and enforces Definition of Ready and Done Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

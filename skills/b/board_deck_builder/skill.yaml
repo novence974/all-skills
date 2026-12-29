@@ -1,0 +1,5 @@
+name: "board_deck_builder"
+title: "Board Deck Builder"
+description: "Assembles board and investor update decks by pulling perspectives from all C-suite roles, and checks a deck's structure, metrics and prep timeline with three scripts Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

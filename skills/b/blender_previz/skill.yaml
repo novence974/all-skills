@@ -1,0 +1,5 @@
+name: "blender_previz"
+title: "Blender Previz to AI Video"
+description: "Block out a 3D scene in Blender from a topic and description, then use the previz frames to guide AI video generation: camera, composition, timing. Use for previsualisation before generating video."
+category: "Creation"
+include_in_prompt: false
