@@ -463,4 +463,4 @@ def mock_inventory_service():
 
 - Mocking Strategies: docs.temporal.io/develop/python/testing-suite
 - pytest Best Practices: docs.pytest.org/en/stable/goodpractices.html
-- Python SDK Samples: temporalio/samples-python
+- Python SDK Samples: github.com/temporalio/samples-python

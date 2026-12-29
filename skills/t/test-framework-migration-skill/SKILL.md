@@ -2,16 +2,13 @@
 name: test-framework-migration-skill
 description: "Migrates and converts test automation scripts between Selenium, Playwright, Puppeteer, and Cypress."
 risk: critical
-source: LambdaTest/agent-skills/tree/main/test-framework-migration-skill
+source: https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill
 source_repo: LambdaTest/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: LambdaTest/agent-skills/blob/main/LICENSE
+license_source: https://github.com/LambdaTest/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Test Framework Migration Skill
 ## When to Use
@@ -56,7 +53,7 @@ If the user only names the source (e.g. "convert my Selenium tests"), ask: "Whic
 | Playwright/Puppeteer/Cypress → Selenium | Target can be Java, Python, JS, C#. Prefer same as project or ask. |
 | Playwright ↔ Puppeteer ↔ Cypress | Typically stay in JS/TS. |
 
-For language matrix details (which frameworks support which languages), see reference/overview.md.
+For language matrix details (which frameworks support which languages), see [reference/overview.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/overview.md).
 
 ## Step 4 — Route to Reference
 
@@ -64,16 +61,16 @@ For language matrix details (which frameworks support which languages), see refe
 
 | Source → Target | Reference file |
 |----------------|----------------|
-| Selenium → Playwright | reference/selenium-to-playwright.md |
-| Playwright → Selenium | reference/playwright-to-selenium.md |
-| Selenium → Puppeteer | reference/selenium-to-puppeteer.md |
-| Puppeteer → Selenium | reference/puppeteer-to-selenium.md |
-| Puppeteer → Playwright | reference/puppeteer-to-playwright.md |
-| Playwright → Puppeteer | reference/playwright-to-puppeteer.md |
-| Cypress → Playwright | reference/cypress-to-playwright.md |
-| Playwright → Cypress | reference/playwright-to-cypress.md |
-| Selenium → Cypress | reference/selenium-to-cypress.md |
-| Cypress → Selenium | reference/cypress-to-selenium.md |
+| Selenium → Playwright | [reference/selenium-to-playwright.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/selenium-to-playwright.md) |
+| Playwright → Selenium | [reference/playwright-to-selenium.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/playwright-to-selenium.md) |
+| Selenium → Puppeteer | [reference/selenium-to-puppeteer.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/selenium-to-puppeteer.md) |
+| Puppeteer → Selenium | [reference/puppeteer-to-selenium.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/puppeteer-to-selenium.md) |
+| Puppeteer → Playwright | [reference/puppeteer-to-playwright.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/puppeteer-to-playwright.md) |
+| Playwright → Puppeteer | [reference/playwright-to-puppeteer.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/playwright-to-puppeteer.md) |
+| Cypress → Playwright | [reference/cypress-to-playwright.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/cypress-to-playwright.md) |
+| Playwright → Cypress | [reference/playwright-to-cypress.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/playwright-to-cypress.md) |
+| Selenium → Cypress | [reference/selenium-to-cypress.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/selenium-to-cypress.md) |
+| Cypress → Selenium | [reference/cypress-to-selenium.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/cypress-to-selenium.md) |
 
 If the pair is not in the table, say so and suggest the closest supported migration (e.g. add WebDriverIO later as a new reference file).
 
@@ -94,11 +91,11 @@ After generating migrated code, validate against the "Gotchas" section of the re
 
 | Need | Where to look |
 |------|----------------|
-| Full Playwright patterns, POM, cloud | `playwright-skill` and playwright-skill/reference/cloud-integration.md |
-| Full Selenium patterns, POM, cloud | `selenium-skill` and selenium-skill/reference/cloud-integration.md |
-| Full Puppeteer patterns, cloud | `puppeteer-skill` and puppeteer-skill/reference/cloud-integration.md |
-| Full Cypress patterns, cloud | `cypress-skill` and cypress-skill/reference/cloud-integration.md |
-| TestMu capabilities (all frameworks) | shared/testmu-cloud-reference.md |
+| Full Playwright patterns, POM, cloud | `playwright-skill` and [playwright-skill/reference/cloud-integration.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/../playwright-skill/reference/cloud-integration.md) |
+| Full Selenium patterns, POM, cloud | `selenium-skill` and [selenium-skill/reference/cloud-integration.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/../selenium-skill/reference/cloud-integration.md) |
+| Full Puppeteer patterns, cloud | `puppeteer-skill` and [puppeteer-skill/reference/cloud-integration.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/../puppeteer-skill/reference/cloud-integration.md) |
+| Full Cypress patterns, cloud | `cypress-skill` and [cypress-skill/reference/cloud-integration.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/../cypress-skill/reference/cloud-integration.md) |
+| TestMu capabilities (all frameworks) | [shared/testmu-cloud-reference.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/../shared/testmu-cloud-reference.md) |
 
 ## Migration evidence
 
@@ -118,8 +115,8 @@ After generating migrated code:
 
 | File | When to read |
 |------|--------------|
-| reference/overview.md | Framework comparison, language matrix, when to migrate |
-| reference/playbook.md | Full migration workflow, debugging table, CI/CD checklist, best practices |
+| [reference/overview.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/overview.md) | Framework comparison, language matrix, when to migrate |
+| [reference/playbook.md](https://github.com/LambdaTest/agent-skills/tree/main/test-framework-migration-skill/reference/playbook.md) | Full migration workflow, debugging table, CI/CD checklist, best practices |
 | `reference/<source>-to-<target>.md` | Before converting any script for that pair |
 
 ## Example

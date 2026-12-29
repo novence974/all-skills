@@ -3,7 +3,7 @@ name: texture-workflow
 description: Production texture workflow for atlases, baking AO/curvature/normal/roughness maps, decals, and texture memory optimization. Use for game-ready texture pipelines in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -138,7 +138,3 @@ See `../references/polycount-budgets.md` texture section.
 |-------|-----------|-----------|
 | Bake troubleshooting | `references/bake-troubleshooting.md` | Bake artifacts |
 | ORM packing | `references/orm-packing.md` | Unreal/Unity export |
-
-
----
-Source: arjun988/blender-skills (skill `texture-workflow`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

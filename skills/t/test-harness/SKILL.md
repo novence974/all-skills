@@ -2,19 +2,16 @@
 name: test-harness
 description: 'Writing or running tests, proving a fix, a red or flaky run, a fix that didn''t land, ''is it verified'', ''run the gate'': tests where green means something.'
 risk: safe
-source: phuryn/product-engineering
+source: https://github.com/phuryn/product-engineering
 source_repo: phuryn/product-engineering
 source_type: official
 license: MIT
-license_source: phuryn/product-engineering/blob/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md
+license_source: https://github.com/phuryn/product-engineering/blob/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/LICENSE.md
 author: Pawel Huryn
 upstream_commit: 8ebb50bb1b28dc9e8bc669199493e6020b808cc6
 date_added: '2026-11-21'
 category: development
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Test harness — so a green gate means something
 
@@ -151,7 +148,7 @@ Your own run covered the tests the piece touches, or the full gate at the phase'
 - `tests/unit/`, `tests/integration/`, `tests/e2e/` (`*.auth.spec.ts` for the authenticated suite), `tests/visual/`, `tests/live/`, `tests/smoke/`;
 - `typecheck`, `test`, `e2e`, `e2e:auth`, `gate`, `visual`, `agents:live`, `smoke` (`references/harnesses.md § The script contract`).
 
-The coverage map is the product's record of what was verified, by which run (`references/coverage-map.md`). The variables doc lists every environment variable the code reads. The kit is the product's design system and component primitives (`ui-design`). For invariant design, shrinking, and generator strategies with Hypothesis, `proptest`, or `fast-check`, see Property-Based Testing.
+The coverage map is the product's record of what was verified, by which run (`references/coverage-map.md`). The variables doc lists every environment variable the code reads. The kit is the product's design system and component primitives (`ui-design`). For invariant design, shrinking, and generator strategies with Hypothesis, `proptest`, or `fast-check`, see [Property-Based Testing](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/property-based-testing/SKILL.md).
 
 ## Example
 
@@ -161,4 +158,4 @@ Reproduce a duplicate webhook in a disposable fixture and assert that two delive
 
 Treat upstream examples as patterns. Validate scope and results against current project constraints, available tools and decisions recorded by the owner.
 
-Adapted from Pawel Huryn’s upstream skill.
+Adapted from [Pawel Huryn’s upstream skill](https://github.com/phuryn/product-engineering/tree/8ebb50bb1b28dc9e8bc669199493e6020b808cc6/ai-shipping/skills/test-harness).

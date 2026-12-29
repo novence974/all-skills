@@ -5,12 +5,9 @@ risk: safe
 source: self
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/d8f67c250eb5e1ffb966511f3e4c794154c2f858/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d8f67c250eb5e1ffb966511f3e4c794154c2f858/LICENSE"
 license_attribution: "Original guide by HuynhNhatKhanh in PR #148 under the MIT terms in effect on acceptance. Retain LICENSE. Later AAS prose and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Temporal Go SDK (temporal-golang-pro)
 
@@ -214,7 +211,7 @@ func ApprovalWorkflow(ctx workflow.Context) (string, error) {
 - [Implementation Playbook](resources/implementation-playbook.md) - Deep dive into Go SDK patterns.
 - [Testing Strategies](resources/testing-strategies.md) - Unit, Replay, and Integration testing for Go.
 - [Temporal Go SDK Reference](https://pkg.go.dev/go.temporal.io/sdk)
-- Temporal Go Samples
+- [Temporal Go Samples](https://github.com/temporalio/samples-go)
 
 ## Related Skills
 

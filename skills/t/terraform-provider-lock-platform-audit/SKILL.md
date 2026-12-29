@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [terraform, lockfile, providers, multi-platform, checksums, audit]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/aefc0d9786f72f4038f64e9e139b335a7f41d2b8/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/aefc0d9786f72f4038f64e9e139b335a7f41d2b8/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2694. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Terraform Provider Lock Platform Audit
 
@@ -83,4 +80,4 @@ Expected result: Clean 3-platform lockfile matches recomputed h1: hashes with PA
 
 - [Terraform Docs — `terraform providers lock`](https://developer.hashicorp.com/terraform/cli/commands/providers/lock)
 - [Terraform Docs — Dependency Lock File](https://developer.hashicorp.com/terraform/language/files/dependency-lock)
-- Related skills: terraform-skill, opentofu-migration.
+- Related skills: [terraform-skill](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/terraform-skill/SKILL.md), [opentofu-migration](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/opentofu-migration/SKILL.md).

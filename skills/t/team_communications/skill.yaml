@@ -1,5 +1,0 @@
-name: "team_communications"
-title: "Team Communications"
-description: "Audit a team's recurring meetings (cost, KEEP/TRIM/ASYNC/KILL verdicts), route pending messages to sync, async or a written decision, and check a status update for progress, risk, decision and ask Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

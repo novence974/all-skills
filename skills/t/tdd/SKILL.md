@@ -9,7 +9,7 @@ source_type: "community"
 date_added: "2026-06-19"
 author: "Matt Pocock"
 license: "MIT"
-license_source: "mattpocock/skills/blob/main/LICENSE"
+license_source: "https://github.com/mattpocock/skills/blob/main/LICENSE"
 tags:
   - engineering
   - workflow
@@ -20,9 +20,6 @@ tools:
   - cursor
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Test-Driven Development
 
 ## When to Use
@@ -30,7 +27,7 @@ tools:
 Use when this workflow matches the user request: Use this skill for its documented workflow.
 
 
-_Source: mattpocock/skills (MIT)._
+_Source: [mattpocock/skills](https://github.com/mattpocock/skills) (MIT)._
 
 ## Philosophy
 

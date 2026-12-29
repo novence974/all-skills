@@ -11,11 +11,8 @@ author: stas4000
 tags: [frontend, design, ui, browser-testing, quality-gate]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "stas4000/tastegate/blob/main/LICENSE"
+license_source: "https://github.com/stas4000/tastegate/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Tastegate
 
@@ -126,7 +123,7 @@ is a style warning to assess against the brief, not objective evidence of poor q
 
 ## Credits
 
-Adapted from stas4000/tastegate (MIT). The direction
+Adapted from [stas4000/tastegate](https://github.com/stas4000/tastegate) (MIT). The direction
 rules derive from taste-skill (MIT) and the craft floor from impeccable (Apache-2.0); both
 notices ship here in [references/THIRD_PARTY_NOTICES.md](references/THIRD_PARTY_NOTICES.md) with their
 full licenses under `references/`.

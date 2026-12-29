@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [tauri, rust, desktop, ipc, packaging]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/408734b36a263cc52589e97e6ae0a0187612cc4c/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/408734b36a263cc52589e97e6ae0a0187612cc4c/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2641. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Tauri Development
 
@@ -63,6 +60,6 @@ Use a test profile for native state changes and preserve real app data. Inspect 
 
 ## Related Skills and Documentation
 
-- For shared web, native mobile, and desktop architecture, see Multi-Platform Apps.
-- For Electron's main, preload, and renderer architecture, see Electron Development.
+- For shared web, native mobile, and desktop architecture, see [Multi-Platform Apps](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/multi-platform-apps-multi-platform/SKILL.md).
+- For Electron's main, preload, and renderer architecture, see [Electron Development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/electron-development/SKILL.md).
 - See Tauri's [commands](https://v2.tauri.app/develop/calling-rust/), [capabilities](https://v2.tauri.app/security/capabilities/), [distribution](https://v2.tauri.app/distribute/), and [updater](https://v2.tauri.app/plugin/updater/) guides.

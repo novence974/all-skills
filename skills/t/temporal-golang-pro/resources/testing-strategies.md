@@ -7,7 +7,7 @@ Testing workflows and activities in Go requires a deep understanding of the `tes
 Create a fresh test environment for each test to prevent state leakage; the embedded suite is an optional convenience.
 
 ```go
-// Requires: "stretchr/testify/suite", "go.temporal.io/sdk/testsuite"
+// Requires: "github.com/stretchr/testify/suite", "go.temporal.io/sdk/testsuite"
 type MyTestSuite struct {
     suite.Suite
     testsuite.WorkflowTestSuite
@@ -60,7 +60,7 @@ s.env.OnWorkflow(MyChildWorkflow, mock.Anything, "args").Return("result", nil)
 Use `TestActivityEnvironment` to test activities in isolation.
 
 ```go
-// Requires: "go.temporal.io/sdk/testsuite", "stretchr/testify/assert"
+// Requires: "go.temporal.io/sdk/testsuite", "github.com/stretchr/testify/assert"
 func Test_Activity(t *testing.T) {
     testSuite := &testsuite.WorkflowTestSuite{}
     env := testSuite.NewTestActivityEnvironment()

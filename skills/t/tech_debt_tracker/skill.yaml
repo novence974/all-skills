@@ -1,5 +1,0 @@
-name: "tech_debt_tracker"
-title: "Tech Debt Tracker"
-description: "Scan a codebase for technical debt (AST for Python, patterns for other languages), rank the inventory by cost of delay, WSJF or RICE, and compare snapshots over time Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

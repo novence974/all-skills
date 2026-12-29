@@ -6,7 +6,7 @@ merged for tastegate; the originals are much larger and worth reading in full.
 
 ## impeccable
 
-- Source: pbakaus/impeccable (commit 9d715cc4f5564a990ca8345abfdd5df6dc9b41c8)
+- Source: https://github.com/pbakaus/impeccable (commit 9d715cc4f5564a990ca8345abfdd5df6dc9b41c8)
 - Author: Paul Bakaus
 - License: Apache License 2.0, full text in impeccable-LICENSE-Apache-2.0.txt
 - Used in: references/craft-floor.md, adapted from the "Craft floor" reference (verify list and
@@ -15,7 +15,7 @@ merged for tastegate; the originals are much larger and worth reading in full.
 
 ## taste-skill
 
-- Source: Leonxlnx/taste-skill (commit ce26fc25c0e5e8cab638f883de62d9a86ee5e45b)
+- Source: https://github.com/Leonxlnx/taste-skill (commit ce26fc25c0e5e8cab638f883de62d9a86ee5e45b)
 - Author: Leonxlnx
 - License: MIT, full text in taste-skill-LICENSE-MIT.txt
 - Used in: references/direction.md (brief reading, the three dials, type and palette direction,

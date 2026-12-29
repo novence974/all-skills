@@ -2,15 +2,12 @@
 name: terraform-skill
 description: "Terraform infrastructure as code best practices"
 risk: safe
-source: "antonbabenko/terraform-skill"
+source: "https://github.com/antonbabenko/terraform-skill"
 date_added: "2026-02-27"
 license: Apache-2.0
-license_source: "sickn33/agentic-awesome-skills/blob/dde0467e420523ac7225ebe25a85f95ee5f88d8a/skills/terraform-skill/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/dde0467e420523ac7225ebe25a85f95ee5f88d8a/skills/terraform-skill/SKILL.md"
 license_attribution: "Adapted for AAS from antonbabenko/terraform-skill. See the original skill declaration."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Terraform Skill for Claude
 
 Comprehensive Terraform and OpenTofu guidance covering testing, modules, CI/CD, and production patterns. Based on terraform-best-practices.com and enterprise experience.

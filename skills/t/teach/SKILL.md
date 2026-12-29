@@ -11,7 +11,7 @@ source_type: "community"
 date_added: "2026-06-19"
 author: "Matt Pocock"
 license: "MIT"
-license_source: "mattpocock/skills/blob/main/LICENSE"
+license_source: "https://github.com/mattpocock/skills/blob/main/LICENSE"
 tags:
   - education
   - workflow
@@ -22,15 +22,12 @@ tools:
   - cursor
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 ## When to Use
 
 Use when this workflow matches the user request: Teach the user a new skill or concept, within this workspace.
 
 
-_Source: mattpocock/skills (MIT)._The user has asked you to teach them something. Ask whether the user wants a persistent teaching workspace or a one-off explanation; do not infer multi-session tracking from every teaching request.
+_Source: [mattpocock/skills](https://github.com/mattpocock/skills) (MIT)._The user has asked you to teach them something. Ask whether the user wants a persistent teaching workspace or a one-off explanation; do not infer multi-session tracking from every teaching request.
 
 ## Teaching Workspace
 
@@ -178,9 +175,3 @@ For a one-off request to learn Python list comprehensions, explain a three-item
 transformation and ask the learner to predict a filtered result. Only create a
 persistent mission/learning record if they chose a saved course workspace; record
 demonstrated understanding separately from self-reported prior knowledge.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/trackers` — executable script not bundled in this catalog entry.

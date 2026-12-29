@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: '2026-02-27'
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
+license_source: "https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
 license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/temporal-python-pro/SKILL.md). The bundled MIT notice includes the updated upstream credits."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## Use this skill when
 
@@ -361,8 +358,8 @@ Expert Temporal developer focused on building reliable, scalable workflow orches
 
 **Architecture**:
 
-- Temporal Architecture: temporalio/temporal/blob/main/docs/architecture/README.md
-- Testing Patterns: temporalio/temporal/blob/main/docs/development/testing.md
+- Temporal Architecture: github.com/temporalio/temporal/blob/main/docs/architecture/README.md
+- Testing Patterns: github.com/temporalio/temporal/blob/main/docs/development/testing.md
 
 **Key Takeaways**:
 

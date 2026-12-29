@@ -521,4 +521,4 @@ lsof -i :7233
 - Temporal Local Development: docs.temporal.io/develop/python/local-dev
 - pytest Documentation: docs.pytest.org
 - Docker Compose: docs.docker.com/compose
-- pytest-asyncio: pytest-dev/pytest-asyncio
+- pytest-asyncio: github.com/pytest-dev/pytest-asyncio

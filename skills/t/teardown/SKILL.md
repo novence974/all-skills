@@ -3,18 +3,15 @@ name: teardown
 description: Creates technical illustrations of physical objects and of how things work, such as display pixels or interface layers, with coherent views, fine linework and part fills.
 category: design
 risk: critical
-source: jakubkrehel/skills
+source: https://github.com/jakubkrehel/skills
 source_repo: jakubkrehel/skills
 source_type: community
 license: MIT
-license_source: jakubkrehel/skills/blob/60bf140e43c98b248e6594487384ec967e89d98a/LICENSE
+license_source: https://github.com/jakubkrehel/skills/blob/60bf140e43c98b248e6594487384ec967e89d98a/LICENSE
 author: jakubkrehel
 upstream_commit: 60bf140e43c98b248e6594487384ec967e89d98a
 date_added: "2026-11-06"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## When to Use
 
 Use for the teardown task described below, within the user-authorized interface or drawing scope. Related skills in this collection own the domains named in the workflow; existing general frontend-design and accessibility audits remain suitable for broader work.
@@ -160,6 +157,6 @@ Design recipes are scoped guidance, not universal correctness proofs. Browser, a
 
 ## Source provenance
 
-Adapted from jakubkrehel/skills at `60bf140e43c98b248e6594487384ec967e89d98a` under MIT; copyright retained in LICENSE. AAS adaptations add metadata, invocation scope, operational boundaries, examples and limitations. Support files retain upstream content except the AAS viewer-check hardening: drawing IDs travel as CDP data arguments, screenshot IDs are validated, file URLs are encoded, and mixed-case script delimiters are covered by regression tests.
+Adapted from [jakubkrehel/skills](https://github.com/jakubkrehel/skills) at `60bf140e43c98b248e6594487384ec967e89d98a` under MIT; copyright retained in LICENSE. AAS adaptations add metadata, invocation scope, operational boundaries, examples and limitations. Support files retain upstream content except the AAS viewer-check hardening: drawing IDs travel as CDP data arguments, screenshot IDs are validated, file URLs are encoded, and mixed-case script delimiters are covered by regression tests.
 
 The bundled model loader executes local model JavaScript; Node vm is not a security sandbox. Inspect and trust model scripts and configured paths before execution. Use a disposable directory for untrusted models; never execute downloaded models merely to inspect them. Building the viewer embeds locally installed third-party libraries/fonts: obtain them only when authorized and retain their licenses. Browser checks launch a separate temporary headless profile.

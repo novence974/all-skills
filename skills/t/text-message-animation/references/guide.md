@@ -162,7 +162,7 @@ npx remotion render TextThread out/thread.mp4 --props='{"threadSrc":"thread.json
 npx remotion render TextThread out/demo.gif --codec=gif                               # README proof clip
 ```
 
-Use `npx remotion compositions` to read `durationInFrames`/`fps` and pick the typing/mid/end frames. For a quick no-build preview, the same layout renders as a standalone HTML page with a `?t=N` seek harness — see `references/bubble-recipes.md`.
+Use `npx remotion compositions` to read `durationInFrames`/`fps` and pick the typing/mid/end frames. For a quick no-build preview, the same layout renders as a standalone HTML page with a `?t=N` seek harness — see [`references/bubble-recipes.md`](https://github.com/iart-ai/text-message-video-skills/blob/f19d6d8d0ed470e5e8a32764389f0784563fa319/skills/text-message-animation/references/bubble-recipes.md).
 
 **Before you finish:**
 1. Stills render cleanly at a typing frame, a mid pop, and the last bubble — no missing fonts/audio.
@@ -173,5 +173,5 @@ Use `npx remotion compositions` to read `durationInFrames`/`fps` and pick the ty
 
 ## Reference files
 
-- `references/bubble-recipes.md` — copy-ready build: iMessage/WhatsApp/SMS chrome and palettes, the message data model → frame timeline, spring bubble + tail, three-dot typing indicator, read receipts/timestamps/tapbacks, auto-scroll, per-message sound scheduling, the full Remotion composition with `calculateMetadata`, and a standalone-HTML preview with the `?t=N` seek harness.
-- `references/data-driven.md` — the script→messages data shape, authoring threads as JSON/CSV, mapping a CSV into the `Message[]` type, and batch-rendering many videos from one template with `@remotion/renderer`.
+- [`references/bubble-recipes.md`](https://github.com/iart-ai/text-message-video-skills/blob/f19d6d8d0ed470e5e8a32764389f0784563fa319/skills/text-message-animation/references/bubble-recipes.md) — copy-ready build: iMessage/WhatsApp/SMS chrome and palettes, the message data model → frame timeline, spring bubble + tail, three-dot typing indicator, read receipts/timestamps/tapbacks, auto-scroll, per-message sound scheduling, the full Remotion composition with `calculateMetadata`, and a standalone-HTML preview with the `?t=N` seek harness.
+- [`references/data-driven.md`](https://github.com/iart-ai/text-message-video-skills/blob/f19d6d8d0ed470e5e8a32764389f0784563fa319/skills/text-message-animation/references/data-driven.md) — the script→messages data shape, authoring threads as JSON/CSV, mapping a CSV into the `Message[]` type, and batch-rendering many videos from one template with `@remotion/renderer`.

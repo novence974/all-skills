@@ -7,12 +7,9 @@ source: self
 source_type: self
 date_added: "2026-12-21"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2edab04506b86e982a4f4d5ce1e3b49342d8a8eb/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2edab04506b86e982a4f4d5ce1e3b49342d8a8eb/LICENSE-CONTENT"
 license_attribution: "Original guidance by sickn33 only. Gradient references by Damir (@heydamir), https://x.com/heydamir/status/2127852614994075657. Third-party artwork excluded."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Textured Gradients
 
@@ -32,7 +29,7 @@ Use when creating a product identity, choosing a signature backdrop or extending
 
 > Choose a gradient for a quiet marine journal. Use a white wordmark and avoid a technical look.
 
-Choose 11 Low tide (asset not bundled: `assets/11.jpg`). The pale surface deepens into ink like descending water. Wave lines suggest hand-drawn depth contours. Sage horizon's hex grid feels too engineered. Credit Damir for the reference.
+Choose [11 Low tide](assets/11.jpg). The pale surface deepens into ink like descending water. Wave lines suggest hand-drawn depth contours. Sage horizon's hex grid feels too engineered. Credit Damir for the reference.
 
 ```css
 :root {
@@ -48,9 +45,3 @@ Draw repeated wave paths on the cover at the stated pitch. Use the flat ink-blue
 ## Limitations
 
 The cards are references for independent implementation. Their labels and swatches are part of the diagrams. Do not ship the JPEGs as backgrounds or assume redistribution rights. External links can expire. The bundled JPEGs and table support offline selection, but exact texture rendering depends on the renderer.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/11.jpg` — binary/example asset not bundled in this catalog entry.

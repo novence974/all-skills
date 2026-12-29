@@ -3,22 +3,19 @@ name: task-archive
 description: "Persist task plans, decisions, and verification evidence to .agent-archive/ at milestones so multi-session debugging, design, and review workflows resume cleanly."
 category: workflow-automation
 risk: critical
-source: "ichenpipi/task-archive/tree/6776bb7417e84ceef20819cf33f3c1a6d1977224/skills/task-archive"
+source: "https://github.com/ichenpipi/task-archive/tree/6776bb7417e84ceef20819cf33f3c1a6d1977224/skills/task-archive"
 source_repo: ichenpipi/task-archive
 source_type: community
 date_added: "2026-12-10"
 author: ichenpipi
 license: MIT
-license_source: "ichenpipi/task-archive/blob/6776bb7417e84ceef20819cf33f3c1a6d1977224/LICENSE"
+license_source: "https://github.com/ichenpipi/task-archive/blob/6776bb7417e84ceef20819cf33f3c1a6d1977224/LICENSE"
 compatibility: "Requires Python 3.8+ (standard library only)"
 tags: [task-archive, handoff, session-continuity, checkpoint, workflow, cli]
 metadata:
   author: ichenpipi
   version: "1.1.0"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Task Archive
 

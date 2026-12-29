@@ -1,5 +1,0 @@
-name: "terraform_patterns"
-title: "Terraform Patterns"
-description: "Terraform module review: documentation, typing and version-pinning analysis plus an AWS-focused misconfiguration scan that quotes the offending line and the corrected setting Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

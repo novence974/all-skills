@@ -9,12 +9,9 @@ date_added: "2026-12-08"
 author: johnxie
 tags: [taskade, mcp, project-management, ai-agents, automation]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ba1f53c01b92748068f2e2a2d2fd2efaef817392/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ba1f53c01b92748068f2e2a2d2fd2efaef817392/LICENSE-CONTENT"
 license_attribution: "Original guide by johnxie in PR #2971, integrated in PR #2972. Applies to AAS prose. External services and software have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Taskade Automation via the Taskade MCP Server
 
@@ -361,9 +358,9 @@ Expected result: the recent runs with status and times. For a failed run, the fa
 - Hosted Taskade MCP server: https://www.taskade.com/mcp
 - MCP docs: https://www.taskade.com/docs/mcp
 - Agent skill file for any client: https://www.taskade.com/SKILL.md
-- Official Taskade skills and plugins: taskade/skills
-- Taskade MCP server source and local package: taskade/mcp
-- Integrations (Zapier, n8n, Make, Dify and more): taskade/integrations
+- Official Taskade skills and plugins: https://github.com/taskade/skills
+- Taskade MCP server source and local package: https://github.com/taskade/mcp
+- Integrations (Zapier, n8n, Make, Dify and more): https://github.com/taskade/integrations
 - Taskade API reference: https://www.taskade.com/api/documentation/v2 (OpenAPI JSON: https://www.taskade.com/api/documentation/v2/json)
 - Webhooks guide: https://www.taskade.com/docs/guides/webhooks
 - Developer docs: https://www.taskade.com/docs

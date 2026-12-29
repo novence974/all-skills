@@ -369,7 +369,7 @@ class MigratingWorkflow:
         return await self._old_implementation()
 ```
 
-Both implementations are application prerequisites. Preserve the workflow type name across versions. New executions use the patched branch; replay histories from the pre-patch version test the old branch. Two new executions with different IDs do not simulate old/new histories. After the appropriate old workers/executions are drained, follow `workflow.deprecate_patch` and marker-removal stages in the official Python sample, retaining representative old, patched and deprecated histories for each deployment stage. Do not simply delete the old branch after an arbitrary delay.
+Both implementations are application prerequisites. Preserve the workflow type name across versions. New executions use the patched branch; replay histories from the pre-patch version test the old branch. Two new executions with different IDs do not simulate old/new histories. After the appropriate old workers/executions are drained, follow `workflow.deprecate_patch` and marker-removal stages in the [official Python sample](https://github.com/temporalio/samples-python/tree/main/patching), retaining representative old, patched and deprecated histories for each deployment stage. Do not simply delete the old branch after an arbitrary delay.
 
 ## Best Practices
 
@@ -400,4 +400,4 @@ Error names/messages depend on SDK version; inspect actual replay exceptions rat
 - Replay Testing: docs.temporal.io/develop/python/testing-suite#replay-testing
 - Workflow Versioning: docs.temporal.io/workflows#versioning
 - Determinism Guide: docs.temporal.io/workflows#deterministic-constraints
-- CI/CD Integration: temporalio/samples-python/tree/main/.github/workflows
+- CI/CD Integration: github.com/temporalio/samples-python/tree/main/.github/workflows
