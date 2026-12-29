@@ -1,0 +1,5 @@
+name: "supabase_postgres_best_practices"
+title: "Supabase Postgres Best Practices"
+description: "Apply PostgreSQL best practices for Supabase: schema, RLS, indexes and queries. Use when this specific workflow fits the requested task."
+category: "Data"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "tabular_document_review"
+title: "Tabular Document Review"
+description: "Inventories a folder of legal documents and merges per-document extraction JSONs into one cited comparison matrix, flagging conflicts, missing citations, LOW-confidence and NOT FOUND cells Use when this method fits the requested task."
+category: "legal"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "taint-trace"
+title: "Taint Tracing"
+description: "Trace untrusted data from sources to sensitive sinks."
+category: "Security"
+include_in_prompt: false

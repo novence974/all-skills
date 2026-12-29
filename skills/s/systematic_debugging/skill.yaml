@@ -1,0 +1,5 @@
+name: "systematic_debugging"
+title: "Systematic Debugging"
+description: "Rigorous root-cause isolation using scientific hypothesis testing and log traces rather than guesswork. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false
