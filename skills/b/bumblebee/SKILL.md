@@ -11,15 +11,12 @@ author: stefan-kp
 tags: [security, supply-chain, incident-response, npm, pypi, tooling]
 tools: [claude]
 license: "MIT"
-license_source: "mycelos-ai/bumblebee-skill/blob/main/LICENSE"
+license_source: "https://github.com/mycelos-ai/bumblebee-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Bumblebee Security Scan
 
-Bumblebee (perplexityai/bumblebee) is a read-only inventory collector that surfaces package, extension, and developer-tool metadata on developer endpoints. It answers a focused supply-chain question: when an advisory names a package or version, do any matches exist on this machine right now?
+Bumblebee (https://github.com/perplexityai/bumblebee) is a read-only inventory collector that surfaces package, extension, and developer-tool metadata on developer endpoints. It answers a focused supply-chain question: when an advisory names a package or version, do any matches exist on this machine right now?
 
 This skill drives a single Bumblebee scan from start to finish:
 
@@ -70,7 +67,7 @@ Run `command -v bumblebee && bumblebee version`. If missing:
 
 ```bash
 # After inspecting an approved pinned revision and authorizing installation:
-go install perplexityai/bumblebee/cmd/bumblebee@APPROVED_VERSION
+go install github.com/perplexityai/bumblebee/cmd/bumblebee@APPROVED_VERSION
 ```
 
 Then re-check `bumblebee version`. If the binary still cannot be located, the user's `GOBIN`/`PATH` is likely misconfigured — surface the resolved `go env GOPATH` and `go env GOBIN` so they can fix it. Do not fall back to running the binary by absolute path silently; explain what is happening.
@@ -187,11 +184,11 @@ Do not paste large chunks of NDJSON into the chat — it is noisy and not where 
 
 ## Reference
 
-See `scripts/render_report.py` for the report layout. Bumblebee's own documentation lives at perplexityai/bumblebee — consult `docs/inventory-sources.md`, `docs/transport.md`, and `docs/state-model.md` when a question goes beyond what this skill covers.
+See `scripts/render_report.py` for the report layout. Bumblebee's own documentation lives at https://github.com/perplexityai/bumblebee — consult `docs/inventory-sources.md`, `docs/transport.md`, and `docs/state-model.md` when a question goes beyond what this skill covers.
 
 ## Credit
 
-Bumblebee is developed by Perplexity (perplexityai/bumblebee, Apache-2.0). All scan logic, output formats, and exposure-catalog semantics belong to that project. This repository is just a thin Claude-skill wrapper around the official `bumblebee` CLI; the wrapper itself is MIT-licensed (see `LICENSE`).
+Bumblebee is developed by Perplexity (https://github.com/perplexityai/bumblebee, Apache-2.0). All scan logic, output formats, and exposure-catalog semantics belong to that project. This repository is just a thin Claude-skill wrapper around the official `bumblebee` CLI; the wrapper itself is MIT-licensed (see `LICENSE`).
 
 ## Inventory and helper limits
 

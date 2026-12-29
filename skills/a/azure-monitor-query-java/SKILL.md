@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: '2026-02-27'
 license: MIT
-license_source: "microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
+license_source: "https://github.com/microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
 license_attribution: "Adapted for AAS from microsoft/skills (.github/skills/azure-monitor-query-java/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Azure Monitor Query SDK for Java
 
@@ -18,7 +15,7 @@ license_attribution: "Adapted for AAS from microsoft/skills (.github/skills/azur
 > - `azure-monitor-query-logs` — For Log Analytics queries
 > - `azure-monitor-query-metrics` — For metrics queries
 >
-> See migration guides: Logs Migration | Metrics Migration
+> See migration guides: [Logs Migration](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/monitor/azure-monitor-query-logs/migration-guide.md) | [Metrics Migration](https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/monitor/azure-monitor-query-metrics/migration-guide.md)
 
 Client library for querying Azure Monitor Logs and Metrics.
 
@@ -415,11 +412,11 @@ try {
 | Resource | URL |
 |----------|-----|
 | Maven Package | https://central.sonatype.com/artifact/com.azure/azure-monitor-query |
-| GitHub | Azure/azure-sdk-for-java/tree/main/sdk/monitor/azure-monitor-query |
+| GitHub | https://github.com/Azure/azure-sdk-for-java/tree/main/sdk/monitor/azure-monitor-query |
 | API Reference | https://learn.microsoft.com/java/api/com.azure.monitor.query |
 | Kusto Query Language | https://learn.microsoft.com/azure/data-explorer/kusto/query/ |
 | Log Analytics Limits | https://learn.microsoft.com/azure/azure-monitor/service-limits#la-query-api |
-| Troubleshooting | Azure/azure-sdk-for-java/blob/main/sdk/monitor/azure-monitor-query/TROUBLESHOOTING.md |
+| Troubleshooting | https://github.com/Azure/azure-sdk-for-java/blob/main/sdk/monitor/azure-monitor-query/TROUBLESHOOTING.md |
 
 ## When to Use
 Use the Java guide to retrieve existing Azure Monitor logs or metrics for a scoped time range.

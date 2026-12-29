@@ -43,8 +43,8 @@ Horror benefits from lowpoly-style efficiency:
 
 | Topic | Reference | Load When |
 |-------|-----------|-----------|
-| Environment layouts | `references/horror-layouts.md` | Level blockout |
-| Analog props | `references/analog-props.md` | Prop list |
+| Environment layouts | [`references/horror-layouts.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/horror-style/references/horror-layouts.md) | Level blockout |
+| Analog props | [`references/analog-props.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/horror-style/references/analog-props.md) | Prop list |
 
 ## Related Horror Packs
 - `psx-horror-style`, `cosmic-eldritch-horror`, `body-horror-style`, `analog-found-footage-horror`

@@ -85,4 +85,4 @@ npx remotion render Audiogram out/audiogram.mp4 --props=./props.json
 
 ## Reference files
 
-- `references/waveform-render.md` — complete runnable components for both looks: a mirrored frequency-bar equalizer and a smooth oscilloscope wave (`visualizeAudio` / `visualizeAudioWaveform`), the full five-layer audiogram composition with cover art, title, progress bar and audio mux, a power-of-two/smoothing cheat sheet, and a dependency-free Web Audio + canvas variant that decodes to a per-frame sample array. Ends with build/attribution notes.
+- [`references/waveform-render.md`](https://github.com/iart-ai/youtube-video-skills/blob/56115b5b31972e8cd63d9682ec90d7e06d991b86/skills/audiogram/references/waveform-render.md) — complete runnable components for both looks: a mirrored frequency-bar equalizer and a smooth oscilloscope wave (`visualizeAudio` / `visualizeAudioWaveform`), the full five-layer audiogram composition with cover art, title, progress bar and audio mux, a power-of-two/smoothing cheat sheet, and a dependency-free Web Audio + canvas variant that decodes to a per-frame sample array. Ends with build/attribution notes.

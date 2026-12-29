@@ -17,12 +17,12 @@
 
 ## 已核实的来源
 
-- 维护者：Microsoft / playwright-mcp。核实日期：2026-09-11；源码提交 `8a13ef8e9f7385a0f89477922127f31cbfde9761`。
+- 维护者：[Microsoft / playwright-mcp](https://github.com/microsoft/playwright-mcp)。核实日期：2026-09-11；源码提交 `8a13ef8e9f7385a0f89477922127f31cbfde9761`。
 - 已发布包：`@playwright/mcp@0.0.80`，Apache-2.0，Node.js ≥18。优先复用现有兼容的 Node 20 或更高版本，不另行降级。
 - 该版本依赖 `playwright` 和 `playwright-core` 的 `1.63.0-alpha-2026-08-31`。浏览器二进制必须与实际安装的 Playwright 版本匹配；具体安装操作在用户选择准备环境后按该版本官方说明执行。
 - 0.0.80 是本次核实的固定参考，不代表对任何宿主都完成了兼容测试。保留已可用的版本；升级前核实差异并记录实际版本。
 
-依据：固定版本 package.json、许可证。
+依据：[固定版本 package.json](https://github.com/microsoft/playwright-mcp/blob/8a13ef8e9f7385a0f89477922127f31cbfde9761/package.json)、[许可证](https://github.com/microsoft/playwright-mcp/blob/8a13ef8e9f7385a0f89477922127f31cbfde9761/LICENSE)。
 
 ## 区分服务、库和桥接扩展
 
@@ -34,7 +34,7 @@
 
 官方扩展测试文档要求使用持久上下文；Chrome/Edge 已移除相关命令行侧载参数，采用此加载方式时应使用 Playwright 随附的 Chromium。Chromium 支持有头或受支持的无头扩展测试，不能写成“任何插件都不支持无头”。本编排优先有头独立环境，以便检查真实入口和收集证据；仍需核实 MCP 是否能够操作具体入口。
 
-依据：[官方扩展测试文档](https://playwright.dev/docs/chrome-extensions)、Playwright MCP 配置、官方桥接扩展说明。
+依据：[官方扩展测试文档](https://playwright.dev/docs/chrome-extensions)、[Playwright MCP 配置](https://github.com/microsoft/playwright-mcp/blob/8a13ef8e9f7385a0f89477922127f31cbfde9761/README.md)、[官方桥接扩展说明](https://github.com/microsoft/playwright/blob/main/packages/extension/README.md)。
 
 ## 实际加载方案
 

@@ -39,7 +39,7 @@ Use the `{Icon}` markup extension to easily include icons from libraries like Fo
 Define icons as resources for reuse across the application.
 
 ```xml
-<ResourceDictionary xmlns="avaloniaui">
+<ResourceDictionary xmlns="https://github.com/avaloniaui">
     <Icon x:Key="fa-wallet" Source="fa-wallet" />
 </ResourceDictionary>
 ```

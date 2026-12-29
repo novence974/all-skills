@@ -2,16 +2,13 @@
 name: aws-agentic-ai
 description: "AWS Bedrock AgentCore comprehensive expert for deploying and managing AI agents at scale. Use when working with any AgentCore service including Gateway, Runtime, Memory, Identity, Code Interpreter, Browser, Observability, Agent Registry, or Evaluations."
 risk: critical
-source: zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai
+source: https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai
 source_repo: zxkane/aws-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: zxkane/aws-skills/blob/main/LICENSE
+license_source: https://github.com/zxkane/aws-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AWS Bedrock AgentCore
 ## When to Use
@@ -35,15 +32,15 @@ Prefer the AgentCore docs MCP for AgentCore-specific questions. If these tools a
 
 | Service | Use For | Documentation |
 |---------|---------|---------------|
-| **Gateway** | Converting REST APIs to MCP tools | `services/gateway/README.md` |
-| **Runtime** | Deploying and scaling agents | `services/runtime/README.md` |
-| **Memory** | Managing conversation state | `services/memory/README.md` |
-| **Identity** | Credential and access management | `services/identity/README.md` |
-| **Code Interpreter** | Secure code execution in sandboxes | `services/code-interpreter/README.md` |
-| **Browser** | Web automation and scraping | `services/browser/README.md` |
-| **Observability** | Tracing and monitoring | `services/observability/README.md` |
-| **Agent Registry** | Catalog, discover, and govern agents/tools (Preview) | `services/registry/README.md` |
-| **Evaluations** | Automated agent quality assessment (LLM-as-a-Judge) | `services/evaluations/README.md` |
+| **Gateway** | Converting REST APIs to MCP tools | [`services/gateway/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/gateway/README.md) |
+| **Runtime** | Deploying and scaling agents | [`services/runtime/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/runtime/README.md) |
+| **Memory** | Managing conversation state | [`services/memory/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/memory/README.md) |
+| **Identity** | Credential and access management | [`services/identity/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/identity/README.md) |
+| **Code Interpreter** | Secure code execution in sandboxes | [`services/code-interpreter/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/code-interpreter/README.md) |
+| **Browser** | Web automation and scraping | [`services/browser/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/browser/README.md) |
+| **Observability** | Tracing and monitoring | [`services/observability/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/observability/README.md) |
+| **Agent Registry** | Catalog, discover, and govern agents/tools (Preview) | [`services/registry/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/registry/README.md) |
+| **Evaluations** | Automated agent quality assessment (LLM-as-a-Judge) | [`services/evaluations/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/evaluations/README.md) |
 
 This catalog contains no service README or executable templates locally. Read the selected upstream revision and inspect every dependency before implementation; do not claim those references were reviewed from their titles. Verify account/region/IAM, costs, data retention and publication scope before provisioning or sending conversation/trace data to cloud services.
 
@@ -51,7 +48,7 @@ This catalog contains no service README or executable templates locally. Read th
 
 ### Deploying a Gateway Target
 
-Read `services/gateway/README.md` before implementing — Gateway setup involves deployment strategies, IAM, and auth choices that vary significantly by use case.
+Read [`services/gateway/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/gateway/README.md) before implementing — Gateway setup involves deployment strategies, IAM, and auth choices that vary significantly by use case.
 
 1. Upload OpenAPI schema to S3
 2. *(API Key auth only)* Create credential provider and store API key
@@ -62,7 +59,7 @@ Read `services/gateway/README.md` before implementing — Gateway setup involves
 
 ### Managing Credentials
 
-Read `cross-service/credential-management.md` first — credential patterns differ across services and getting them wrong causes hard-to-debug auth failures.
+Read [`cross-service/credential-management.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/cross-service/credential-management.md) first — credential patterns differ across services and getting them wrong causes hard-to-debug auth failures.
 
 1. Use Identity service credential providers for all API keys
 2. Link providers to gateway targets via ARN references
@@ -71,7 +68,7 @@ Read `cross-service/credential-management.md` first — credential patterns diff
 
 ### Discovering Agents and Tools (Agent Registry)
 
-Read `services/registry/README.md` first — the registry has governance workflows, MCP endpoint options, and sync modes that affect how records become discoverable.
+Read [`services/registry/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/registry/README.md) first — the registry has governance workflows, MCP endpoint options, and sync modes that affect how records become discoverable.
 
 1. Create a registry to catalog your organization's AI resources
 2. Register resources (MCP servers, agents, skills, custom) with descriptive metadata
@@ -82,7 +79,7 @@ Read `services/registry/README.md` first — the registry has governance workflo
 
 ### Evaluating Agent Quality
 
-Read `services/evaluations/README.md` first — evaluators, scoring modes, and IAM setup vary between online monitoring and on-demand testing.
+Read [`services/evaluations/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/evaluations/README.md) first — evaluators, scoring modes, and IAM setup vary between online monitoring and on-demand testing.
 
 1. Instrument the agent with OpenTelemetry (ADOT) for trace collection
 2. Create evaluators (use built-in like `Builtin.Helpfulness` or create custom)
@@ -91,7 +88,7 @@ Read `services/evaluations/README.md` first — evaluators, scoring modes, and I
 
 ### Monitoring Agents
 
-Read `services/observability/README.md` for the full monitoring setup — observability configuration depends on your Runtime protocol and framework choice.
+Read [`services/observability/README.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/services/observability/README.md) for the full monitoring setup — observability configuration depends on your Runtime protocol and framework choice.
 
 1. Enable observability for agents
 2. Configure CloudWatch dashboards for metrics
@@ -106,32 +103,32 @@ Each service README (linked in the table above) contains sub-links to getting-st
 
 Deep-dive reference documentation for Runtime internals, deployment, OAuth integration, and communication protocols. Read these when building production Runtime deployments or configuring OAuth authentication:
 
-- **OAuth Integration**: `references/agentcore-oauth-integration.md` - Three-layer OAuth architecture (Inbound JWT, Outbound Credential Provider, Gateway OAuth), Cognito configuration, supported IdPs, end-to-end CDK examples
-- **Runtime Core Mechanisms**: `references/agentcore-runtime-core.md` - Container contract, MicroVM Session model, Agent lifecycle (per-request vs per-session), tool integration (MCP/HTTP), startup flow
-- **Runtime Deployment & Operations**: `references/agentcore-runtime-deploy.md` - CDK deployment (L1/L2 constructs), multi-Runtime architecture, security model, observability (OTel/CloudWatch), BedrockAgentCoreApp vs FastAPI comparison
-- **Runtime Protocol Reference**: `references/agentcore-runtime-protocols.md` - HTTP, MCP, A2A, AG-UI protocol specifications with container contracts, endpoint specs, and selection guide
+- **OAuth Integration**: [`references/agentcore-oauth-integration.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/references/agentcore-oauth-integration.md) - Three-layer OAuth architecture (Inbound JWT, Outbound Credential Provider, Gateway OAuth), Cognito configuration, supported IdPs, end-to-end CDK examples
+- **Runtime Core Mechanisms**: [`references/agentcore-runtime-core.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/references/agentcore-runtime-core.md) - Container contract, MicroVM Session model, Agent lifecycle (per-request vs per-session), tool integration (MCP/HTTP), startup flow
+- **Runtime Deployment & Operations**: [`references/agentcore-runtime-deploy.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/references/agentcore-runtime-deploy.md) - CDK deployment (L1/L2 constructs), multi-Runtime architecture, security model, observability (OTel/CloudWatch), BedrockAgentCoreApp vs FastAPI comparison
+- **Runtime Protocol Reference**: [`references/agentcore-runtime-protocols.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/references/agentcore-runtime-protocols.md) - HTTP, MCP, A2A, AG-UI protocol specifications with container contracts, endpoint specs, and selection guide
 
 ### Runnable Script Templates
 
-External upstream templates (not bundled or production-certified by this review) in `scripts/` for common deployment patterns:
+External upstream templates (not bundled or production-certified by this review) in [`scripts/`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/scripts/) for common deployment patterns:
 
 | Script | Protocol | Description |
 |--------|----------|-------------|
-| `Dockerfile.runtime-template` | — | ARM64 multi-stage Docker build for AgentCore Runtime |
-| `runtime-fastapi-template.py` | HTTP | FastAPI Runtime with SSE streaming and MCPClient |
-| `mcp-server-template.py` | MCP | MCP Server with Streamable HTTP transport |
-| `a2a-server-template.py` | A2A | A2A Server with Agent Card discovery |
-| `agui-server-template.py` | AG-UI | AG-UI Server with standard AG-UI event stream |
-| `gateway-custom-resource-lambda.py` | — | CDK Custom Resource Lambda for Gateway lifecycle |
+| [`Dockerfile.runtime-template`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/scripts/Dockerfile.runtime-template) | — | ARM64 multi-stage Docker build for AgentCore Runtime |
+| [`runtime-fastapi-template.py`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/scripts/runtime-fastapi-template.py) | HTTP | FastAPI Runtime with SSE streaming and MCPClient |
+| [`mcp-server-template.py`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/scripts/mcp-server-template.py) | MCP | MCP Server with Streamable HTTP transport |
+| [`a2a-server-template.py`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/scripts/a2a-server-template.py) | A2A | A2A Server with Agent Card discovery |
+| [`agui-server-template.py`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/scripts/agui-server-template.py) | AG-UI | AG-UI Server with standard AG-UI event stream |
+| [`gateway-custom-resource-lambda.py`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/scripts/gateway-custom-resource-lambda.py) | — | CDK Custom Resource Lambda for Gateway lifecycle |
 
 ## Cross-Service Resources
 
 For patterns and best practices that span multiple AgentCore services:
 
-- **Credential Management**: `cross-service/credential-management.md` - Unified credential patterns, security practices, rotation procedures
-- **Registry Integration**: `cross-service/registry-integration.md` - Cross-service patterns with Gateway, Identity, Runtime
-- **Security & Resource Policies**: `cross-service/security-resource-policies.md` - Resource-based policies, cross-account access, VPC/IP restrictions
-- **Agent Deployment with S3 Files**: `cross-service/agent-persistence-patterns.md` - Deploy Strands Agents, OpenClaw, Claude Agent SDK on AgentCore with S3 Files and Session Storage
+- **Credential Management**: [`cross-service/credential-management.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/cross-service/credential-management.md) - Unified credential patterns, security practices, rotation procedures
+- **Registry Integration**: [`cross-service/registry-integration.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/cross-service/registry-integration.md) - Cross-service patterns with Gateway, Identity, Runtime
+- **Security & Resource Policies**: [`cross-service/security-resource-policies.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/cross-service/security-resource-policies.md) - Resource-based policies, cross-account access, VPC/IP restrictions
+- **Agent Deployment with S3 Files**: [`cross-service/agent-persistence-patterns.md`](https://github.com/zxkane/aws-skills/tree/main/plugins/aws-agentic-ai/skills/aws-agentic-ai/cross-service/agent-persistence-patterns.md) - Deploy Strands Agents, OpenClaw, Claude Agent SDK on AgentCore with S3 Files and Session Storage
 
 ## Additional Resources
 

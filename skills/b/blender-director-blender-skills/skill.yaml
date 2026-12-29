@@ -1,5 +1,0 @@
-name: blender-director-blender-skills
-description: "Use when starting any Blender asset task, planning a production pipeline, coordinating multiple disciplines, or matching a reference photo/concept art. Invoke for game-ready assets, hard surface, envi"
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

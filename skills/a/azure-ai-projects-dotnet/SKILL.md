@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: '2026-02-27'
 license: MIT
-license_source: "microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
+license_source: "https://github.com/microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
 license_attribution: "Adapted for AAS from microsoft/skills (.github/skills/azure-ai-projects-dotnet/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Azure.AI.Projects (.NET)
 
@@ -353,8 +350,8 @@ catch (RequestFailedException ex)
 |----------|-----|
 | NuGet Package | https://www.nuget.org/packages/Azure.AI.Projects |
 | API Reference | https://learn.microsoft.com/dotnet/api/azure.ai.projects |
-| GitHub Source | Azure/azure-sdk-for-net/tree/main/sdk/ai/Azure.AI.Projects |
-| Samples | Azure/azure-sdk-for-net/tree/main/sdk/ai/Azure.AI.Projects/samples |
+| GitHub Source | https://github.com/Azure/azure-sdk-for-net/tree/main/sdk/ai/Azure.AI.Projects |
+| Samples | https://github.com/Azure/azure-sdk-for-net/tree/main/sdk/ai/Azure.AI.Projects/samples |
 
 ## When to Use
 Use the .NET guide to access agents, connections and other resources through an Azure AI project client.
@@ -363,9 +360,3 @@ Use the .NET guide to access agents, connections and other resources through an 
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/training` — runtime or user-project path, created during use.

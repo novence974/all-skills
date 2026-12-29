@@ -41,7 +41,7 @@ Then it rewrites your prompt to ask for exactly that, and stops so you can revie
 Point your agent at the folder:
 
 ```text
-Install the AI agent skill at DannyMac180/skills/tree/main/be-delusional
+Install the AI agent skill at https://github.com/DannyMac180/skills/tree/main/be-delusional
 ```
 
 Or copy `be-delusional/` into your agent's skills directory (for Claude Code, `~/.claude/skills/`).

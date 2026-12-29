@@ -12,7 +12,7 @@ Use this file only for browser-harness install, browser connection setup, and co
 Clone the repo once into a durable location, then install it as an editable tool so `browser-harness` works from any directory:
 
 ```bash
-git clone browser-use/browser-harness
+git clone https://github.com/browser-use/browser-harness
 cd browser-harness
 uv tool install -e .
 command -v browser-harness
@@ -131,4 +131,4 @@ If the user hasn't said which connection method to use, default to Way 1 if Chro
 
 If Way 1 fails repeatedly, propose the isolated local option; move to a cloud browser only after explicit authorization for cost and session-data transfer per the Browser connection reference (these have no popups).
 
-If you are testing browser connection for the first time, run this demo: open `browser-use/browser-harness` in a new tab and activate it (`switch_tab`) so the user sees the harness has attached. Then ask what they want to do next.
+If you are testing browser connection for the first time, run this demo: open `https://github.com/browser-use/browser-harness` in a new tab and activate it (`switch_tab`) so the user sees the harness has attached. Then ask what they want to do next.

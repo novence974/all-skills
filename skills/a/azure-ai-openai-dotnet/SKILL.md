@@ -1,16 +1,14 @@
 ---
 name: azure-ai-openai-dotnet
 description: Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat completions, embeddings, image generation, audio transcription, and assistants.
-risk: critical
-source: community
-date_added: '2026-02-27'
 license: MIT
-license_source: "microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
-license_attribution: "Adapted for AAS from microsoft/skills (.github/skills/azure-ai-openai-dotnet/SKILL.md)."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE
+  aas-license-attribution: Adapted for AAS from microsoft/skills (.github/skills/azure-ai-openai-dotnet/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Azure.AI.OpenAI (.NET)
 
@@ -459,7 +457,7 @@ catch (System.ClientModel.ClientResultException ex)
 | API Reference | https://learn.microsoft.com/dotnet/api/azure.ai.openai |
 | Migration Guide (1.0→2.0) | https://learn.microsoft.com/azure/ai-services/openai/how-to/dotnet-migration |
 | Quickstart | https://learn.microsoft.com/azure/ai-services/openai/quickstart |
-| GitHub Source | Azure/azure-sdk-for-net/tree/main/sdk/openai/Azure.AI.OpenAI |
+| GitHub Source | https://github.com/Azure/azure-sdk-for-net/tree/main/sdk/openai/Azure.AI.OpenAI |
 
 ## When to Use
 Use the .NET guide to call an Azure OpenAI model deployment from application code.

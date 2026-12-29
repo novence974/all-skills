@@ -49,8 +49,8 @@ See `../references/mcp-integration.md`
 
 | Topic | Reference | Load When |
 |-------|-----------|-----------|
-| Modifier deep dive | `references/modifier-stack.md` | Complex modifier chains |
-| Scene organization | `references/scene-organization.md` | Large scenes |
+| Modifier deep dive | [`references/modifier-stack.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-modeler/references/modifier-stack.md) | Complex modifier chains |
+| Scene organization | [`references/scene-organization.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-modeler/references/scene-organization.md) | Large scenes |
 | Pipeline | `../references/asset-pipeline.md` | Phase context |
 
 ## Handoff Points

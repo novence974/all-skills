@@ -146,7 +146,7 @@ bun add react@next
 
 # From git
 bun add github:user/repo
-bun add git+user/repo.git
+bun add git+https://github.com/user/repo.git
 ```
 
 ### 3.2 Removing & Updating
@@ -667,7 +667,7 @@ bun run ./dist/index.js
 ## Resources
 
 - [Bun Documentation](https://bun.sh/docs)
-- Bun GitHub
+- [Bun GitHub](https://github.com/oven-sh/bun)
 - [Elysia Framework](https://elysiajs.com/)
 - [Bun Discord](https://bun.sh/discord)
 

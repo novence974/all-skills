@@ -2,22 +2,19 @@
 name: "blender-unity-export"
 description: "Unity-specific Blender export for scale, axis, materials, humanoid/generic rigs, LODs, and collision import via MCP."
 risk: "safe"
-source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/unity-export/SKILL.md"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/unity-export/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Unity Export
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/unity-export/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/unity-export). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 Unity-ready transforms, materials, LODs, and collision. Prefer GLB/GLTF for modern; FBX for legacy/animation.
 
@@ -94,5 +91,5 @@ Scale Factor: 1.0 (fix if model tiny/huge)
 
 | Topic | Reference | Load When |
 |-------|-----------|----------|
-| Unity Checklist | `references/unity-checklist.md` | When needed |
-| Unity Materials | `references/unity-materials.md` | When needed |
+| Unity Checklist | [`references/unity-checklist.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/unity-export/references/unity-checklist.md) | When needed |
+| Unity Materials | [`references/unity-materials.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/unity-export/references/unity-materials.md) | When needed |

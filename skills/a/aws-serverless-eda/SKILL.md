@@ -2,16 +2,13 @@
 name: aws-serverless-eda
 description: "AWS serverless and event-driven architecture expert based on Well-Architected Framework. Use when building serverless APIs, Lambda functions, REST APIs, microservices, or async workflows."
 risk: critical
-source: zxkane/aws-skills/tree/main/plugins/serverless-eda/skills/aws-serverless-eda
+source: https://github.com/zxkane/aws-skills/tree/main/plugins/serverless-eda/skills/aws-serverless-eda
 source_repo: zxkane/aws-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: zxkane/aws-skills/blob/main/LICENSE
+license_source: https://github.com/zxkane/aws-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AWS Serverless & Event-Driven Architecture
 

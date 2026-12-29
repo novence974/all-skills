@@ -2,16 +2,13 @@
 name: aws-mcp-setup
 description: "Set up AWS MCP for documentation search or authorized account access. Use to choose a server, review configuration or diagnose a connection."
 risk: critical
-source: zxkane/aws-skills/tree/main/plugins/aws-common/skills/aws-mcp-setup
+source: https://github.com/zxkane/aws-skills/tree/main/plugins/aws-common/skills/aws-mcp-setup
 source_repo: zxkane/aws-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: zxkane/aws-skills/blob/main/LICENSE
+license_source: https://github.com/zxkane/aws-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AWS MCP Server Configuration Guide
 ## When to Use
@@ -140,7 +137,7 @@ aws sts get-caller-identity || echo "AWS credentials not configured"
 - `--read-only`: Restrict to read-only tools
 - `--log-level <level>`: Set logging level (debug, info, warning, error)
 
-**Reference**: aws/mcp-proxy-for-aws
+**Reference**: https://github.com/aws/mcp-proxy-for-aws
 
 ### Option B: AWS Documentation MCP Server (No Auth)
 

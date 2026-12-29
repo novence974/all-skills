@@ -11,11 +11,8 @@ author: thecsdoctor
 tags: [performance, troubleshooting, root-cause-analysis, linux, observability, sre, postmortem]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "thecsdoctor/brendangregg-use-tsa-skill/blob/main/LICENSE"
+license_source: "https://github.com/thecsdoctor/brendangregg-use-tsa-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Brendan Gregg USE+TSA Performance Analysis
 
@@ -24,7 +21,7 @@ license_source: "thecsdoctor/brendangregg-use-tsa-skill/blob/main/LICENSE"
 A fixed, evidence-first procedure for system performance debugging, root-cause analysis (RCA), and incident reporting, distilled from Brendan Gregg's published methodologies. Instead of running whichever commands happen to be familiar, the agent poses questions first and then finds metrics to answer them: the USE Method (Utilization, Saturation, Errors) sweeps every resource, the TSA Method (Thread State Analysis) decomposes thread time, and off-CPU analysis plus flame graphs drill into what the sweeps find. Every investigation ends in a structured triage note, RCA report, or postmortem where each claim traces to a command and its output.
 
 This skill adapts material from the community repository
-thecsdoctor/brendangregg-use-tsa-skill
+[thecsdoctor/brendangregg-use-tsa-skill](https://github.com/thecsdoctor/brendangregg-use-tsa-skill)
 (full checklists, reference library, and report templates live there).
 
 ## When to Use This Skill
@@ -159,7 +156,7 @@ causal chain, the ruled-out hypotheses, and the command→output table.
 
 ## Additional Resources
 
-- Full skill repository: checklists, references, and report templates
+- [Full skill repository: checklists, references, and report templates](https://github.com/thecsdoctor/brendangregg-use-tsa-skill)
 - [The USE Method — Brendan Gregg](https://www.brendangregg.com/usemethod.html)
 - [The TSA Method — Brendan Gregg](https://www.brendangregg.com/tsamethod.html)
 - [Linux Performance Analysis in 60,000 Milliseconds](https://www.brendangregg.com/Articles/Netflix_Linux_Perf_Analysis_60s.pdf)

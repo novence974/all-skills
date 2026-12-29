@@ -2,22 +2,19 @@
 name: "blender-godot-export"
 description: "Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP."
 risk: "safe"
-source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/godot-export/SKILL.md"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/godot-export/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Godot Export
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/godot-export/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/godot-export). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 GLTF/GLB first. Clean nodes. Godot-friendly materials and animation.
 
@@ -88,4 +85,4 @@ Animation: include when needed
 
 | Topic | Reference | Load When |
 |-------|-----------|----------|
-| Godot Checklist | `references/godot-checklist.md` | When needed |
+| Godot Checklist | [`references/godot-checklist.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/godot-export/references/godot-checklist.md) | When needed |

@@ -9,18 +9,15 @@ date_added: "2026-11-05"
 author: autorekt
 tags: [market-data, finance, trading, macro, crypto, cli]
 license: MIT
-license_source: "autorekt/autorekt/blob/38fc5a155cc8f6ab3ce2f49f719453d8434c9cf1/LICENSE"
+license_source: "https://github.com/autorekt/autorekt/blob/38fc5a155cc8f6ab3ce2f49f719453d8434c9cf1/LICENSE"
 license_attribution: "Adapted from autorekt/autorekt for AAS. See LICENSE for the upstream notice."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # autorekt market data
 
 ## Overview
 
-Asked why a market moved, an agent without data falls back on stale training data and a few headlines. This skill makes the agent read current numbers first with autorekt, an open-source (MIT) command-line tool. autorekt fetches data straight from free public sources: exchanges, the New York Fed, Treasury, FRED, CFTC, Cboe option chains, DTCC swap trades, the ECB, China's interbank market, Polymarket, Kalshi and news feeds. It prints them as compact text, each value with its age. The output is a data-backed answer that quotes values and timestamps and states which data is stale or delayed.
+Asked why a market moved, an agent without data falls back on stale training data and a few headlines. This skill makes the agent read current numbers first with [autorekt](https://github.com/autorekt/autorekt), an open-source (MIT) command-line tool. autorekt fetches data straight from free public sources: exchanges, the New York Fed, Treasury, FRED, CFTC, Cboe option chains, DTCC swap trades, the ECB, China's interbank market, Polymarket, Kalshi and news feeds. It prints them as compact text, each value with its age. The output is a data-backed answer that quotes values and timestamps and states which data is stale or delayed.
 
 It differs from market-data skills built on one broker or vendor API, such as `longbridge-market-data`. It needs no account or API key, it covers cross-asset macro and funding data (repo rates against IORB, swap spreads, the Treasury General Account, dealer gamma, CFTC positioning) as well as prices, and it never trades.
 
@@ -33,7 +30,7 @@ It differs from market-data skills built on one broker or vendor API, such as `l
 
 ## Prerequisites
 
-- The `autorekt` binary on PATH. If it is missing, ask the user before installing it; installation instructions and checksummed release binaries are at https://autorekt.com and autorekt/autorekt/releases.
+- The `autorekt` binary on PATH. If it is missing, ask the user before installing it; installation instructions and checksummed release binaries are at https://autorekt.com and https://github.com/autorekt/autorekt/releases.
 - Network access to the public data sources. Every request goes to a data source itself; nothing is sent to a server run by the autorekt authors, and no account or key is needed.
 - The first command starts a small local daemon that keeps fetched data fresh in `~/.autorekt`.
 
@@ -89,6 +86,6 @@ Reading data (`show`, `search`, `why`) is read-only apart from the local cache i
 
 ## Sources and related skills
 
-- Repository and documentation: autorekt/autorekt
-- Upstream skill maintained with the tool: autorekt/autorekt/blob/main/skills/autorekt/SKILL.md
+- Repository and documentation: https://github.com/autorekt/autorekt
+- Upstream skill maintained with the tool: https://github.com/autorekt/autorekt/blob/main/skills/autorekt/SKILL.md
 - Related: `longbridge-market-data` for Longbridge account-based quotes in HK, US, A-share and SG markets.

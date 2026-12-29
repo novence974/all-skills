@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [rust, axum, tower, http, backend, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/fb957e068dab184397500299960d24d604a0e108/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/fb957e068dab184397500299960d24d604a0e108/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2654. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Axum Development
 
@@ -63,7 +60,7 @@ Run tests in an isolated crate or checkout without opening public network listen
 
 ## Related Skills and Documentation
 
-- For Tokio tasks, channels, cancellation, and avoiding blocking async workers, see Rust Async Patterns.
-- For Cargo workspace layout, linting, and Rust project scaffolding, see Rust Project Scaffolding.
-- For general Rust idioms, ownership, and error design, see rust-pro.
+- For Tokio tasks, channels, cancellation, and avoiding blocking async workers, see [Rust Async Patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md).
+- For Cargo workspace layout, linting, and Rust project scaffolding, see [Rust Project Scaffolding](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/systems-programming-rust-project/SKILL.md).
+- For general Rust idioms, ownership, and error design, see [rust-pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md).
 - See Axum's official [docs.rs reference](https://docs.rs/axum/latest/axum/), [extractors guide](https://docs.rs/axum/latest/axum/extract/index.html), and [middleware ordering documentation](https://docs.rs/axum/latest/axum/middleware/index.html).

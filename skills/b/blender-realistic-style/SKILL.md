@@ -2,22 +2,19 @@
 name: "blender-realistic-style"
 description: "Photorealistic AAA art direction for Blender including photogrammetry cleanup, real-world scale, high-poly workflows, PBR accuracy, and scan optimization. Use for cinematic and AAA game realism."
 risk: "safe"
-source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/realistic-style/SKILL.md"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/realistic-style/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Realistic Style Specialist
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/realistic-style/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/realistic-style). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 Physically accurate materials. Real-world scale. High-poly to baked low-poly pipeline. AAA standards.
 
@@ -138,8 +135,8 @@ Use photographic reference for albedo; never guess saturated colors.
 
 | Topic | Reference | Load When |
 |-------|-----------|-----------|
-| PBR values | `references/pbr-values.md` | Material setup |
-| Scan cleanup | `references/scan-cleanup.md` | Photogrammetry |
+| PBR values | [`references/pbr-values.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/realistic-style/references/pbr-values.md) | Material setup |
+| Scan cleanup | [`references/scan-cleanup.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/realistic-style/references/scan-cleanup.md) | Photogrammetry |
 
 ## Related
 - Photoreal path stays here; for era crunch use `visual-console-eras` or `lowpoly-style`.

@@ -1,15 +1,7 @@
 ---
-name: "block-no-verify-hook"
-description: "Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. Use when setting up Claude Code projects that enforce commit quality gates."
+name: block-no-verify-hook
+description: Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. Use when setting up Claude Code projects that enforce commit quality gates.
 ---
-
-# Block No Verify Hook
-
-## Purpose
-
-Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. Use when setting up Claude Code projects that enforce commit quality gates.
-
-## Method
 
 # Block No-Verify Hook
 
@@ -202,14 +194,3 @@ The block-no-verify hook works alongside other PreToolUse hooks:
 2. **Document in onboarding** -- Mention the hook in your project's contributing guide so developers understand why bypass flags are blocked.
 3. **Pair with pre-commit hooks** -- The block-no-verify hook ensures pre-commit hooks run; make sure you have meaningful pre-commit hooks configured.
 4. **Test after setup** -- Verify the hook works by intentionally triggering it in a test commit.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-- This skill exists to prevent bypassing git hooks; never use --no-verify or equivalent flags to evade checks.
-
-## Source and attribution
-
-Adapted from the skill `block-no-verify-hook` in plugin `block-no-verify` of wshobson/agents (`plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

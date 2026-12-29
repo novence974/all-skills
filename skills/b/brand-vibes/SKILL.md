@@ -11,9 +11,6 @@ author: instax-dutta
 tags: [design-system, brand, tailwind, css-variables, shadcn, typography, tokens]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Brand Vibes
 
 ## Overview
@@ -166,6 +163,6 @@ when the brand argues otherwise.
 ## Sources and related skills
 
 - Upstream repository, including the 66 profiles and the index:
-  instax-dutta/brand-vibes
+  <https://github.com/instax-dutta/brand-vibes>
 - Pair with `scroll-3d-world` when the page is a 3D landing page, and with an
   accessibility audit skill before shipping.

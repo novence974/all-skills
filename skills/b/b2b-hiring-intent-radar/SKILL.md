@@ -3,19 +3,16 @@ name: b2b-hiring-intent-radar
 description: "Query public read-only ATS feeds across 9 platforms to extract company tech-stack signals, disclosed salary bands, and B2B hiring intent."
 category: marketing
 risk: safe
-source: yan0lovesha/hiring-intent-mcp
+source: https://github.com/yan0lovesha/hiring-intent-mcp
 source_repo: yan0lovesha/hiring-intent-mcp
 source_type: official
 license: MIT
-license_source: yan0lovesha/hiring-intent-mcp/blob/e81b043512714fe88d2c4570fbb9681931d51393/LICENSE
+license_source: https://github.com/yan0lovesha/hiring-intent-mcp/blob/e81b043512714fe88d2c4570fbb9681931d51393/LICENSE
 upstream_commit: e81b043512714fe88d2c4570fbb9681931d51393
 date_added: "2026-11-18"
 author: yan0lovesha
 tags: [b2b, hiring-intent, tech-stack, ats, greenhouse, ashby, lever, sales-research, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # B2B Hiring Intent Radar
 
@@ -146,6 +143,6 @@ Expected result (illustrative structure):
 
 ## Sources and related skills
 
-- Provider contracts: [Greenhouse Job Board API](https://docs.greenhouse.io/job-board.html) and Lever Postings API.
-- Upstream repository & stdio MCP server: yan0lovesha/hiring-intent-mcp (pinned commit `e81b043512714fe88d2c4570fbb9681931d51393`, MIT License, retained in `skills/b2b-hiring-intent-radar/LICENSE`).
+- Provider contracts: [Greenhouse Job Board API](https://docs.greenhouse.io/job-board.html) and [Lever Postings API](https://github.com/lever/postings-api#api-methods).
+- Upstream repository & stdio MCP server: [yan0lovesha/hiring-intent-mcp](https://github.com/yan0lovesha/hiring-intent-mcp) (pinned commit `e81b043512714fe88d2c4570fbb9681931d51393`, MIT License, retained in `skills/b2b-hiring-intent-radar/LICENSE`).
 - Related catalog skills: `lead-signals` (Treg API buying signals), `apify-lead-generation` (Apify Actor lead scraping), `ai-dev-jobs-mcp` (candidate-side AI/ML job search).

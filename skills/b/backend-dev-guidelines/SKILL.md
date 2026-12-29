@@ -1,16 +1,14 @@
 ---
 name: backend-dev-guidelines
-description: "You are a senior backend engineer operating production-grade services under strict architectural and reliability constraints. Use when routes, controllers, services, repositories, express middleware, or prisma database access."
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: You are a senior backend engineer operating production-grade services under strict architectural and reliability constraints. Use when routes, controllers, services, repositories, express middleware, or prisma database access.
 license: MIT
-license_source: "diet103/claude-code-infrastructure-showcase/blob/a5818cb99f54f360303feacdeebe2ded291fdf71/LICENSE"
-license_attribution: "Adapted for AAS from diet103/claude-code-infrastructure-showcase (.claude/skills/backend-dev-guidelines/SKILL.md)."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/diet103/claude-code-infrastructure-showcase/blob/a5818cb99f54f360303feacdeebe2ded291fdf71/LICENSE
+  aas-license-attribution: Adapted for AAS from diet103/claude-code-infrastructure-showcase (.claude/skills/backend-dev-guidelines/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Backend Development Guidelines
 

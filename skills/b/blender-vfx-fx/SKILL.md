@@ -2,22 +2,19 @@
 name: "blender-vfx-fx"
 description: "Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP."
 risk: "safe"
-source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vfx-fx/SKILL.md"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vfx-fx/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # VFX / FX
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vfx-fx/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vfx-fx). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 Readable effects. Controlled simulation domains. Game sprites vs cinematic volumes.
 
@@ -88,6 +85,6 @@ Brief (silhouette + timing) → Proxy emitter → Sim/GN prototype
 
 | Topic | Reference | Load When |
 |-------|-----------|----------|
-| Fx Timing Brief | `references/fx-timing-brief.md` | When needed |
-| Volume Domain Rules | `references/volume-domain-rules.md` | When needed |
-| Game Fx Export | `references/game-fx-export.md` | When needed |
+| Fx Timing Brief | [`references/fx-timing-brief.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vfx-fx/references/fx-timing-brief.md) | When needed |
+| Volume Domain Rules | [`references/volume-domain-rules.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vfx-fx/references/volume-domain-rules.md) | When needed |
+| Game Fx Export | [`references/game-fx-export.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/vfx-fx/references/game-fx-export.md) | When needed |

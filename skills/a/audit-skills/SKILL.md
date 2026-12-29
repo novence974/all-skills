@@ -9,12 +9,9 @@ author: MAIOStudio
 tags: [security, audit, skills, bundles, cross-platform]
 tools: [claude, gemini, gpt, llama, mistral, etc]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/40fbfdaebbcdbf1e51c2c9d01eb65f6c268d3fce/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/40fbfdaebbcdbf1e51c2c9d01eb65f6c268d3fce/LICENSE"
 license_attribution: "Guide submitted by MAIOStudio in PR #236. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Audit Skills (Premium Universal Security)
 

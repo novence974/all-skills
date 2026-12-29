@@ -942,7 +942,7 @@ for await (const chunk of stream) {
 
 ```bash
 # Find optimal memory setting
-# alexcasalboni/aws-lambda-power-tuning
+# https://github.com/alexcasalboni/aws-lambda-power-tuning
 ```
 
 ### VPC-Attached Lambda Cold Start Delay

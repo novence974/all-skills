@@ -10,18 +10,15 @@ author: Swpn0neel
 tags: [bifrost, ai-gateway, llm-gateway, openai-compatible, mcp-gateway, llm-routing]
 tools: [claude, cursor, gemini, codex]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d349618a916594ef489d8e9e1707fbf260dde9ea/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d349618a916594ef489d8e9e1707fbf260dde9ea/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2172. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Bifrost AI Gateway
 
 ## Overview
 
-Bifrost is an open-source (Apache-2.0), self-hosted AI gateway written in Go. It puts 20+ providers (OpenAI, Anthropic, AWS Bedrock, Google Vertex and Gemini, Azure OpenAI, Mistral, Groq, Ollama, vLLM and others) behind one OpenAI-compatible API, and adds fallbacks, weighted load balancing, virtual keys with budgets and rate limits, semantic caching, request logging, Prometheus and OpenTelemetry export, and an MCP gateway. Applications keep their existing SDKs and change only the base URL. Documentation: https://docs.getbifrost.ai
+[Bifrost](https://github.com/maximhq/bifrost) is an open-source (Apache-2.0), self-hosted AI gateway written in Go. It puts 20+ providers (OpenAI, Anthropic, AWS Bedrock, Google Vertex and Gemini, Azure OpenAI, Mistral, Groq, Ollama, vLLM and others) behind one OpenAI-compatible API, and adds fallbacks, weighted load balancing, virtual keys with budgets and rate limits, semantic caching, request logging, Prometheus and OpenTelemetry export, and an MCP gateway. Applications keep their existing SDKs and change only the base URL. Documentation: https://docs.getbifrost.ai
 
 ## When to Use This Skill
 
@@ -296,7 +293,7 @@ Score one point per item before calling a deployment production-ready (8/8 is th
 
 ## References
 
-- Repository: maximhq/bifrost
+- Repository: https://github.com/maximhq/bifrost
 - Gateway setup: https://docs.getbifrost.ai/quickstart/gateway/setting-up
 - Retries and fallbacks: https://docs.getbifrost.ai/features/retries-and-fallbacks
 - Virtual keys: https://docs.getbifrost.ai/features/governance/virtual-keys

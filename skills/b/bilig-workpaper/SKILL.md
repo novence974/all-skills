@@ -15,12 +15,9 @@ plugin:
     codex: blocked
     claude: blocked
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/c89b93213ff9030f4399be98590b956b38d4b41d/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c89b93213ff9030f4399be98590b956b38d4b41d/LICENSE-CONTENT"
 license_attribution: "Guide submitted by gregkonush in PR #605. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Bilig WorkPaper
 
@@ -152,7 +149,7 @@ If any proof step fails, report the blocker instead of saying the workbook was u
 
 ## References
 
-- Repository: proompteng/bilig
+- Repository: https://github.com/proompteng/bilig
 - Compact docs map: https://proompteng.github.io/bilig/llms.txt
 - Agent handbook: https://proompteng.github.io/bilig/headless-workpaper-agent-handbook.html
 - MCP server guide: https://proompteng.github.io/bilig/mcp-workpaper-tool-server.html

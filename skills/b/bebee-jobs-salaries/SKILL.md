@@ -3,7 +3,7 @@ name: bebee-jobs-salaries
 description: "Query read-only salary benchmarks, city purchasing power, skill premiums, take-home models, and job links across 99 countries via beBee remote MCP"
 category: mcp
 risk: critical
-source: "jcamara-oink/bebee-mcp-docs"
+source: "https://github.com/jcamara-oink/bebee-mcp-docs"
 source_repo: jcamara-oink/bebee-mcp-docs
 source_type: community
 date_added: "2026-12-21"
@@ -11,11 +11,8 @@ author: jcamara-oink
 tags: [mcp, jobs, salaries, cost-of-living, career, skills, labor-market]
 tools: [claude, cursor, codex, gemini]
 license: MIT
-license_source: "jcamara-oink/bebee-mcp-docs/blob/7282ee1/LICENSE"
+license_source: "https://github.com/jcamara-oink/bebee-mcp-docs/blob/7282ee1/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # beBee Jobs & Salaries MCP
 
@@ -111,7 +108,7 @@ Use only approved, non-identifying search parameters. Avoid sending personal com
 
 ## Sources and related skills
 
-- Source repo (MIT, pinned commit `7282ee1`): jcamara-oink/bebee-mcp-docs
+- Source repo (MIT, pinned commit `7282ee1`): https://github.com/jcamara-oink/bebee-mcp-docs
 - AI Apps Hub: https://bebee.com/ai-apps
 - OpenAPI 3.1 Spec: https://bebee.com/api/ai/openapi.json
 - Open Datasets Catalog (CC BY 4.0): https://bebee.com/api/ai/datasets/index.json

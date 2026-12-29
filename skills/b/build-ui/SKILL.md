@@ -1,21 +1,19 @@
 ---
 name: build-ui
-description: "Step-by-step workflow for UI work: read the project, follow the plan for the job (new screen, dashboard, polish, simplify, review), then render, fix and check again."
-category: frontend
-risk: safe
-source: uxkin/agent/tree/main/.agents/skills/build-ui
-source_repo: uxkin/agent
-source_type: official
-date_added: "2026-10-12"
-author: UXKIN
-tags: [ui, ux, frontend, design, workflow, review]
-tools: [claude, codex, cursor, copilot, gemini]
+description: 'Step-by-step workflow for UI work: read the project, follow the plan for the job (new screen, dashboard, polish, simplify, review), then render, fix and check again.'
 license: MIT
-license_source: uxkin/agent/blob/main/LICENSE
+metadata:
+  aas-category: frontend
+  aas-risk: safe
+  aas-source: https://github.com/uxkin/agent/tree/main/.agents/skills/build-ui
+  aas-source-repo: uxkin/agent
+  aas-source-type: official
+  aas-date-added: '2026-10-12'
+  aas-author: UXKIN
+  aas-tags: '["ui","ux","frontend","design","workflow","review"]'
+  aas-tools: '["claude","codex","cursor","copilot","gemini"]'
+  aas-license-source: https://github.com/uxkin/agent/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Build UI · by UXKIN
 

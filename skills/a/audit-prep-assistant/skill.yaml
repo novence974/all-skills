@@ -1,5 +1,0 @@
-name: "audit-prep-assistant"
-title: "Smart Contract Audit Preparation"
-description: "Prepare a codebase for a security audit: scope, documentation, tests and known-issue list."
-category: "Security"
-include_in_prompt: false

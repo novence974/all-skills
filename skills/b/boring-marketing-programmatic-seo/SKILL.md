@@ -12,17 +12,14 @@ metadata:
     optional-keys: [FIRECRAWL_API_KEY, DATAFORSEO_LOGIN, DATAFORSEO_PASSWORD]
 category: marketing
 risk: critical
-source: boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/programmatic-seo
+source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/programmatic-seo
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community
 license: MIT
-license_source: boringmarketer/boring-marketing-skills/blob/7c6678c857fe514f79396ea607aa2a56ea82e676/LICENSE
+license_source: https://github.com/boringmarketer/boring-marketing-skills/blob/7c6678c857fe514f79396ea607aa2a56ea82e676/LICENSE
 author: Boring Marketing, LLC
 date_added: "2026-11-17"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Programmatic SEO
 
@@ -325,10 +322,3 @@ Apply the edit, then make it stick: save a gold case to `./brand/gold/<this skil
 one to three yes/no checks to `./brand/checks.md`, and confirm in one line. Before handing
 over any work, answer the checks the context block loaded, silently, and fix every no.
 How: `${CLAUDE_SKILL_DIR}/../boring-marketing-start-here/references/taste-loop.md`.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/community` — runtime or user-project path, created during use.
-- `scripts/generate_pages.py` — executable script not bundled in this catalog entry.

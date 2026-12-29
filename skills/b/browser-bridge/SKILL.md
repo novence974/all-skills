@@ -11,11 +11,8 @@ author: AshenJyy
 tags: [browser, automation, cdp, edge, chrome, antigravity, gemini, i18n]
 tools: [gemini, cursor, claude]
 license: "Apache-2.0"
-license_source: "AshenJyy/antigravity-browser-bridge/blob/main/LICENSE"
+license_source: "https://github.com/AshenJyy/antigravity-browser-bridge/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Browser Bridge Automation
 
@@ -43,7 +40,7 @@ Browser Bridge connects to the user's daily browser sessions via a lightweight e
 
 ## Prerequisites and installed paths
 
-AAS distributes this guide only: `server/cli.py`, the daemon and extension are **not bundled**. The commands below run from a separately reviewed upstream checkout at v1.4.0 commit 0eb6a6fcc1cb36bcfa0fa0d5d41f9ae6bf229c69, with Python 3.10+ and its reviewed dependencies. Source inspection is not installation or a live client test.
+AAS distributes this guide only: `server/cli.py`, the daemon and extension are **not bundled**. The commands below run from a separately reviewed upstream checkout at [v1.4.0 commit 0eb6a6fcc1cb36bcfa0fa0d5d41f9ae6bf229c69](https://github.com/AshenJyy/antigravity-browser-bridge/tree/0eb6a6fcc1cb36bcfa0fa0d5d41f9ae6bf229c69), with Python 3.10+ and its reviewed dependencies. Source inspection is not installation or a live client test.
 
 Review that immutable source and dependencies before an authorized installation. Loading the unpacked extension, starting/reviving the daemon, enabling developer mode or registering silent startup changes the host and needs corresponding authorization. Do not silently install or persist a service to satisfy a page-inspection request. The upstream CLI may start the daemon when absent, including during inspection commands; confirm that startup is allowed first. Prefer the host's existing browser tools when available.
 
@@ -60,7 +57,7 @@ python3 server/cli.py tabs
 ### 2. Navigation & Page Interaction
 ```bash
 # Open URL
-python3 server/cli.py open ""
+python3 server/cli.py open "https://github.com"
 
 # Snapshot interactive elements
 tab_id=123  # Replace with the authorized tab ID from tabs
@@ -91,8 +88,8 @@ python3 server/cli.py cdp Page.captureScreenshot '{"format": "png"}' --tab "$tab
 
 ## Source & Repository
 
-- **Repository**: AshenJyy/antigravity-browser-bridge
-- **Pinned reference**: v1.4.0 (Releases)
+- **Repository**: [https://github.com/AshenJyy/antigravity-browser-bridge](https://github.com/AshenJyy/antigravity-browser-bridge)
+- **Pinned reference**: v1.4.0 ([Releases](https://github.com/AshenJyy/antigravity-browser-bridge/releases/tag/v1.4.0))
 - **License**: Apache-2.0
 
 ## Limitations
@@ -102,9 +99,3 @@ python3 server/cli.py cdp Page.captureScreenshot '{"format": "png"}' --tab "$tab
 - Binding to loopback does not establish authentication, consent, protection from other local processes or universal zero telemetry. Connected sites and the agent's own providers can exchange data; do not share sensitive snapshots without appropriate approval.
 - Raw JavaScript and CDP can exceed simple navigation scope. Inspect each method's effects before use; avoid credential/storage extraction unless explicitly authorized.
 - Screenshot output may overwrite an existing file in the upstream helper. Choose a confirmed new private destination and check output content before sharing; this guide supplies no sandbox or no-clobber enforcement.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/action` — runtime or user-project path, created during use.

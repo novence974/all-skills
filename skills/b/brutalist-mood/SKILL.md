@@ -3,7 +3,7 @@ name: brutalist-mood
 description: Brutalist and concrete-monument mood direction for Blender architecture and scenes with raw concrete, monumental scale, and austere composition.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -14,7 +14,3 @@ metadata:
 # Brutalist Mood
 
 Monumental concrete. Austere. Human small. Few materials.
-
-
----
-Source: arjun988/blender-skills (skill `brutalist-mood`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -9,12 +9,9 @@ date_added: "2026-11-16"
 author: josselinlbe
 tags: [mcp, serp, web-search, google, bing, brave, seo]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d6c95b6d50000828ce2ec3b814b94a8413c6265e/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d6c95b6d50000828ce2ec3b814b94a8413c6265e/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by josselinlbe in PR #2357. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Autom MCP
 
@@ -55,7 +52,7 @@ with Streamable HTTP, and the user's API key in an `x-api-key` header. Keys are
 issued in the [Autom dashboard](https://app.autom.dev). The same server is also
 published as the `@automdev/mcp` npm package for stdio; it reads the key from the
 `AUTOM_API_KEY` environment variable. See the
-server README for client examples.
+[server README](https://github.com/automdev/autom-mcp) for client examples.
 
 Client configuration formats differ. Get the user's approval before you change
 their agent configuration. Reference the key through the host's environment or
@@ -200,5 +197,5 @@ content or change local files.
 ## Additional Resources
 
 - [Autom](https://www.autom.dev)
-- Autom MCP server source
+- [Autom MCP server source](https://github.com/automdev/autom-mcp)
 - [`@automdev/mcp` on npm](https://www.npmjs.com/package/@automdev/mcp)

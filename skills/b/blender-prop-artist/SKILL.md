@@ -2,22 +2,19 @@
 name: "blender-prop-artist"
 description: "Everyday and hero prop modeling for furniture, tools, household objects, kitbash parts, and readable game props. Use when hard-surface is too sci-fi/mechanical and the asset is a grounded prop."
 risk: "safe"
-source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/prop-artist/SKILL.md"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/prop-artist/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Prop Artist
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/prop-artist/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/prop-artist). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 Grounded, readable props. Silhouette first. Real-world scale. Kitbash-friendly parts.
 
@@ -87,6 +84,6 @@ Reference → Scale blockout → Primary volumes → Secondary forms
 
 | Topic | Reference | Load When |
 |-------|-----------|----------|
-| Prop Tiers | `references/prop-tiers.md` | When needed |
-| Kitbash Library | `references/kitbash-library.md` | When needed |
-| Everyday Prop Checklist | `references/everyday-prop-checklist.md` | When needed |
+| Prop Tiers | [`references/prop-tiers.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/prop-artist/references/prop-tiers.md) | When needed |
+| Kitbash Library | [`references/kitbash-library.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/prop-artist/references/kitbash-library.md) | When needed |
+| Everyday Prop Checklist | [`references/everyday-prop-checklist.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/prop-artist/references/everyday-prop-checklist.md) | When needed |

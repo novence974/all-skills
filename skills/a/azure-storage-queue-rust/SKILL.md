@@ -2,16 +2,13 @@
 name: azure-storage-queue-rust
 description: 'Azure Queue Storage library for Rust. Send, receive, and manage queue messages. Triggers: "queue storage rust", "QueueClient rust", "send message rust", "receive messages rust", "QueueServiceClient rust", "queue rust".'
 risk: critical
-source: microsoft/skills/tree/main/.github/plugins/azure-sdk-rust/skills/azure-storage-queue-rust
+source: https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-rust/skills/azure-storage-queue-rust
 source_repo: microsoft/skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: microsoft/skills/blob/main/LICENSE
+license_source: https://github.com/microsoft/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Azure Queue Storage library for Rust
 ## When to Use
@@ -172,7 +169,7 @@ For Entra ID auth, assign one of these roles to the identity:
 | ------------- | ------------------------------------------------------------------------------------- |
 | API Reference | https://docs.rs/crate/azure_storage_queue/latest                                      |
 | crates.io     | https://crates.io/crates/azure_storage_queue                                          |
-| Source Code   | Azure/azure-sdk-for-rust/tree/main/sdk/storage/azure_storage_queue |
+| Source Code   | https://github.com/Azure/azure-sdk-for-rust/tree/main/sdk/storage/azure_storage_queue |
 
 ## Limitations
 

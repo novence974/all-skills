@@ -19,7 +19,7 @@
 # - Go (detects via go.mod)
 #
 # For comprehensive CDK best practice validation (IAM policies, security,
-# naming conventions, etc.), use cdk-nag: cdklabs/cdk-nag
+# naming conventions, etc.), use cdk-nag: https://github.com/cdklabs/cdk-nag
 # cdk-nag provides suppression mechanisms and supports all CDK languages.
 
 set -euo pipefail
@@ -150,7 +150,7 @@ case "$CDK_LANGUAGE" in
         else
             warning "cdk-nag not found - recommended for comprehensive CDK validation"
             warning "Install with: npm install --save-dev cdk-nag"
-            warning "See: cdklabs/cdk-nag"
+            warning "See: https://github.com/cdklabs/cdk-nag"
         fi
         ;;
     python)
@@ -161,7 +161,7 @@ case "$CDK_LANGUAGE" in
         else
             warning "cdk-nag not found - recommended for comprehensive CDK validation"
             warning "Install with: pip install cdk-nag"
-            warning "See: cdklabs/cdk-nag"
+            warning "See: https://github.com/cdklabs/cdk-nag"
         fi
         ;;
     java)
@@ -169,7 +169,7 @@ case "$CDK_LANGUAGE" in
             success "cdk-nag found in pom.xml"
         else
             warning "cdk-nag not found - recommended for comprehensive CDK validation"
-            warning "See: cdklabs/cdk-nag"
+            warning "See: https://github.com/cdklabs/cdk-nag"
         fi
         ;;
     csharp)
@@ -177,7 +177,7 @@ case "$CDK_LANGUAGE" in
             success "cdk-nag found in .csproj"
         else
             warning "cdk-nag not found - recommended for comprehensive CDK validation"
-            warning "See: cdklabs/cdk-nag"
+            warning "See: https://github.com/cdklabs/cdk-nag"
         fi
         ;;
     go)
@@ -185,7 +185,7 @@ case "$CDK_LANGUAGE" in
             success "cdk-nag-go found in go.mod"
         else
             warning "cdk-nag-go not found - recommended for comprehensive CDK validation"
-            warning "See: cdklabs/cdk-nag-go"
+            warning "See: https://github.com/cdklabs/cdk-nag-go"
         fi
         ;;
 esac
@@ -195,7 +195,7 @@ success "Integration checks completed"
 echo ""
 info "💡 Note: This script focuses on template and meta-level validation."
 info "For comprehensive CDK best practice checks (IAM, security, naming, etc.),"
-info "use cdk-nag: cdklabs/cdk-nag"
+info "use cdk-nag: https://github.com/cdklabs/cdk-nag"
 
 echo ""
 info "Checking synthesized templates..."

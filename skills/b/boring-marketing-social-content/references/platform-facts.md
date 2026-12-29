@@ -17,7 +17,7 @@ anything below.
 
 ## X (verified 2026-09-02)
 
-- Ranker: Jan 2026 Grok-transformer model ("Phoenix"), open-sourced at xai-org/
+- Ranker: Jan 2026 Grok-transformer model ("Phoenix"), open-sourced at github.com/xai-org/
   x-algorithm; the Aug 13, 2026 release added the live weights (`home-mixer/params/param.rs`).
 - **Score = Σ weight × P(action):** like 0.5 · repost 1.0 · reply 5.0 (+15 when viewer
   and author follow each other) · quote 5.0 · share about 2 · DM-share 5.0 · copy-link share

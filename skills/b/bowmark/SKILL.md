@@ -3,18 +3,15 @@ name: bowmark
 description: "Use Bowmark when a task depends on what a live website shows right now: current prices, availability or stock, fares and quotes, a site search, or data behind a form or a login. The agent writes a short JavaScript script against typed site functions and gets typed results back."
 category: mcp
 risk: critical
-source: bowmark-ai/skill/tree/a872ed29015c7fec61a24c6d21d0d47cbaf2b73b/bowmark
+source: https://github.com/bowmark-ai/skill/tree/a872ed29015c7fec61a24c6d21d0d47cbaf2b73b/bowmark
 source_repo: bowmark-ai/skill
 source_type: community
 license: MIT
-license_source: bowmark-ai/skill/blob/a872ed29015c7fec61a24c6d21d0d47cbaf2b73b/LICENSE
+license_source: https://github.com/bowmark-ai/skill/blob/a872ed29015c7fec61a24c6d21d0d47cbaf2b73b/LICENSE
 date_added: "2026-11-03"
 author: bowmark-ai
 tags: [mcp, web-data, live-websites, prices, availability, typed-functions]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Bowmark
 
@@ -103,4 +100,4 @@ If a function is missing, wrong or thin, explain the issue. Only send a report w
 
 ## Source
 
-Adapted from the Bowmark skill; its MIT license is retained in `LICENSE`.
+Adapted from the [Bowmark skill](https://github.com/bowmark-ai/skill/tree/a872ed29015c7fec61a24c6d21d0d47cbaf2b73b/bowmark); its MIT license is retained in `LICENSE`.

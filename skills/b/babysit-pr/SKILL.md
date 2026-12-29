@@ -4,20 +4,17 @@ description: 'Babysit a pull request through its bot review rounds: verify, fix,
   resolve. Use for any babysit or watch-the-PR ask.'
 risk: critical
 category: code-quality
-source: amElnagdy/review-skills
+source: https://github.com/amElnagdy/review-skills
 source_repo: amElnagdy/review-skills
 source_type: community
 date_added: '2026-08-26'
 license: MIT
-license_source: amElnagdy/review-skills/blob/master/LICENSE
+license_source: https://github.com/amElnagdy/review-skills/blob/master/LICENSE
 compatibility: Requires `gh` (GitHub) or `glab` (GitLab) authenticated, plus `jq`
   and bash for the thread harvester.
 metadata:
   version: 0.1.0
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Babysit a PR
 
 ## When to Use
@@ -351,10 +348,4 @@ Some situations are not yours to grind through:
 - Requires authenticated `gh`/`glab`, `jq` and bash; harvests threads and reviews.
 - Docs-only import — executable helper (`scripts/threads.sh`) not included; see upstream for full runtime. Fixes are to PR branch only, never merges.
 
-> Adapted from amElnagdy/review-skills (MIT) — docs-only, runtime not bundled.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/threads.sh` — executable script not bundled in this catalog entry.
+> Adapted from [amElnagdy/review-skills](https://github.com/amElnagdy/review-skills) (MIT) — docs-only, runtime not bundled.

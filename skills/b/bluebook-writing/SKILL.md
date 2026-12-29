@@ -11,11 +11,8 @@ author: TobeMagic
 tags: [writing, plain-language, design-reading, documentation, technical-communication]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "TobeMagic/deepseek-harness-bluebook/blob/main/LICENSE"
+license_source: "https://github.com/TobeMagic/deepseek-harness-bluebook/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Bluebook Writing
 

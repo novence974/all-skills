@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-04-13"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/5d148d560e1432ec6438f9fba1f146e65431511e/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5d148d560e1432ec6438f9fba1f146e65431511e/LICENSE-CONTENT"
 license_attribution: "Guide submitted by zhangyanxs in PR #508. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Axiom — First-Principles Assumption Auditor / 第一性原理拆解器
 

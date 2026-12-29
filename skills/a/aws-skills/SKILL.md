@@ -2,15 +2,12 @@
 name: aws-skills
 description: "Plan and review AWS architecture and infrastructure changes using the upstream AWS skill collection."
 risk: safe
-source: "zxkane/aws-skills"
+source: "https://github.com/zxkane/aws-skills"
 date_added: "2026-02-27"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/177869f0f476325c7e4da7b6a0ed60fbe0ec4782/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/177869f0f476325c7e4da7b6a0ed60fbe0ec4782/LICENSE-CONTENT"
 license_attribution: "Original AAS prose in the revised guide, PR #1912. Earlier material, software and supporting files are outside this declaration."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AWS Skill Collection Workflow
 
@@ -20,7 +17,7 @@ license_attribution: "Original AAS prose in the revised guide, PR #1912. Earlier
 
 ## Workflow
 1. Establish the application requirements, existing AWS services, target account/region, constraints, and required outcome. Read the project's infrastructure definitions before proposing changes.
-2. Open the upstream AWS skill collection and select the workflow matching the actual services and infrastructure framework. This catalog entry is a routing workflow; it does not bundle every upstream skill.
+2. Open the [upstream AWS skill collection](https://github.com/zxkane/aws-skills) and select the workflow matching the actual services and infrastructure framework. This catalog entry is a routing workflow; it does not bundle every upstream skill.
 3. Read that workflow's prerequisites and referenced documentation. For an existing deployment, request authorized read-only inventory or use user-provided configuration; do not infer account identity from names.
 4. Produce an architecture or infrastructure plan with resource boundaries, IAM access, networking, cost assumptions, and a validation/rollback plan. Distinguish observed configuration from proposed changes.
 5. Review the plan with the user before any operation that creates, modifies, or deletes cloud resources. Follow the selected tool's current documentation and the project's normal review/deployment process.

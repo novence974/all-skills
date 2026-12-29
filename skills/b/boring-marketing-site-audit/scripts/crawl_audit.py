@@ -55,7 +55,7 @@ VERSION = "1.0.0"
 TOOL_TOKEN = "BoringSiteAudit"
 TOOL_UA = (
     f"Mozilla/5.0 (compatible; {TOOL_TOKEN}/{VERSION}; technical SEO audit; "
-    "+boringmarketer/boring-marketing-skills)"
+    "+https://github.com/boringmarketer/boring-marketing-skills)"
 )
 BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "

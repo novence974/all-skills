@@ -7,15 +7,12 @@ source: community
 source_repo: hyhmrright/brooks-lint
 source_type: community
 license: "MIT"
-license_source: "hyhmrright/brooks-lint/blob/main/LICENSE"
+license_source: "https://github.com/hyhmrright/brooks-lint/blob/main/LICENSE"
 date_added: "2026-04-29"
 author: hyhmrright
 tags: [code-review, architecture, software-design, refactoring, claude-code]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Brooks Lint
 
@@ -131,9 +128,9 @@ gh skill install sickn33/agentic-awesome-skills skills/brooks-lint/SKILL.md --ag
 
 ## Additional Resources
 
-- GitHub Repository
+- [GitHub Repository](https://github.com/hyhmrright/brooks-lint)
 - [Dev.to Article: I Synthesized 12 Classic Engineering Books into an AI Code Reviewer](https://dev.to/hyhmrright/i-synthesized-12-classic-engineering-books-into-an-ai-code-reviewer-heres-what-it-caught-3ed1)
-- Related skill: logic-lens
+- [Related skill: logic-lens](https://github.com/hyhmrright/logic-lens)
 
 ## Limitations
 

@@ -6,12 +6,9 @@ risk: critical
 source: community
 date_added: "2026-03-10"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/445f71d134fc8a764a97c3b88fb0b1e02d9f1a82/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/445f71d134fc8a764a97c3b88fb0b1e02d9f1a82/LICENSE"
 license_attribution: "Guide submitted by antbotlab in PR #259. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Blueprint — Construction Plan Generator
 
@@ -68,7 +65,7 @@ Do not clone a moving branch directly into an active skills directory. Inspect t
 
 ```bash
 review_dir="$(mktemp -d)"
-git clone --filter=blob:none antbotlab/blueprint.git "$review_dir/blueprint"
+git clone --filter=blob:none https://github.com/antbotlab/blueprint.git "$review_dir/blueprint"
 git -C "$review_dir/blueprint" checkout --detach 07c5b305cf2d95d584a0d0398c390e839fec5954
 git -C "$review_dir/blueprint" ls-files
 git -C "$review_dir/blueprint" status --short
@@ -82,9 +79,9 @@ revision instead of silently updating this pin.
 
 ## Additional Resources
 
-- GitHub Repository
-- Examples: small plan
-- Examples: large plan
+- [GitHub Repository](https://github.com/antbotlab/blueprint)
+- [Examples: small plan](https://github.com/antbotlab/blueprint/blob/main/examples/small-plan.md)
+- [Examples: large plan](https://github.com/antbotlab/blueprint/blob/main/examples/large-plan.md)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

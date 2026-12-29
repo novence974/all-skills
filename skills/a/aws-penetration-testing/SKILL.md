@@ -6,12 +6,9 @@ source: community
 author: zebbern
 date_added: "2026-02-27"
 license: MIT
-license_source: "zebbern/claude-code-guide/blob/6973429eb503a412a54314c11722671659facdb4/LICENSE"
+license_source: "https://github.com/zebbern/claude-code-guide/blob/6973429eb503a412a54314c11722671659facdb4/LICENSE"
 license_attribution: "Adapted for AAS from zebbern/claude-code-guide (skills/aws-penetration-testing/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
@@ -57,11 +54,11 @@ Provide comprehensive techniques for penetration testing AWS cloud environments.
 
 | Tool | Purpose | Installation |
 |------|---------|--------------|
-| Pacu | AWS exploitation framework | `git clone RhinoSecurityLabs/pacu` |
+| Pacu | AWS exploitation framework | `git clone https://github.com/RhinoSecurityLabs/pacu` |
 | SkyArk | Shadow Admin discovery | `Import-Module .\SkyArk.ps1` |
 | Prowler | Security auditing | `pip install prowler` |
 | ScoutSuite | Multi-cloud auditing | `pip install scoutsuite` |
-| enumerate-iam | Permission enumeration | `git clone andresriancho/enumerate-iam` |
+| enumerate-iam | Permission enumeration | `git clone https://github.com/andresriancho/enumerate-iam` |
 | Principal Mapper | IAM analysis | `pip install principalmapper` |
 
 ---
@@ -327,7 +324,7 @@ secretsdump.py -system ./SYSTEM -ntds ./ntds.dit local
 Convert CLI credentials to console access:
 
 ```bash
-git clone NetSPI/aws_consoler
+git clone https://github.com/NetSPI/aws_consoler
 aws_consoler -v -a AKIAXXXXXXXX -s SECRETKEY
 
 # Generates signin URL for console access

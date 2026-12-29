@@ -151,7 +151,7 @@ A good plan is renderer-agnostic and hands off to an NLE or a code timeline (`re
 - **Beat markers**: the on-beat/eighth-grid frame array for verification.
 - **Cross-refs**: the Motion Personality that set the rhythm.
 
-> For Remotion/AE this plan IS the frame timing: cuts → `from`/`durationInFrames` (or layer in/out), ramps → eased `interpolate`/time-remap, J/L → offset `<Audio from>` / audio layer. See `references/editing-techniques.md` for the NLE↔code mapping table.
+> For Remotion/AE this plan IS the frame timing: cuts → `from`/`durationInFrames` (or layer in/out), ramps → eased `interpolate`/time-remap, J/L → offset `<Audio from>` / audio layer. See [`references/editing-techniques.md`](https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/beat-sync-editing/references/editing-techniques.md) for the NLE↔code mapping table.
 
 ### Before you finish — checklist
 
@@ -175,4 +175,4 @@ A good plan is renderer-agnostic and hands off to an NLE or a code timeline (`re
 
 ## Reference files
 
-- `references/editing-techniques.md` — BPM→frame math with phrase tables, cut-on-action breakdowns, building a match cut step by step, J-cut/L-cut audio-lead/trail diagrams with frame offsets, full speed-ramp recipe with motion-blur/optical-flow settings, sequence-arc templates with shot-length curves, and mapping an edit plan between an NLE timeline and a code timeline (Remotion `<Sequence>` / AE time-remap).
+- [`references/editing-techniques.md`](https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/beat-sync-editing/references/editing-techniques.md) — BPM→frame math with phrase tables, cut-on-action breakdowns, building a match cut step by step, J-cut/L-cut audio-lead/trail diagrams with frame offsets, full speed-ramp recipe with motion-blur/optical-flow settings, sequence-arc templates with shot-length curves, and mapping an edit plan between an NLE timeline and a code timeline (Remotion `<Sequence>` / AE time-remap).

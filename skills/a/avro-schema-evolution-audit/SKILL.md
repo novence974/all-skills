@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [avro, schema-evolution, serialization, compatibility, fastavro, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2f6fdf826903c61c5a7187191326afff3abde60f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2f6fdf826903c61c5a7187191326afff3abde60f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2674. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Avro Schema Evolution Audit
 
@@ -102,4 +99,4 @@ Expected result: Backward checks decode defaults and aliased fields cleanly; mis
 
 - [Apache Avro 1.12.0 Specification — Schema Resolution](https://avro.apache.org/docs/1.12.0/specification/#schema-resolution)
 - [fastavro documentation](https://fastavro.readthedocs.io/)
-- Related skills: snowflake-development, data-engineer, data-engineering-data-pipeline, event-sourcing-architect, event-store-design.
+- Related skills: [snowflake-development](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/snowflake-development/SKILL.md), [data-engineer](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/data-engineer/SKILL.md), [data-engineering-data-pipeline](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/data-engineering-data-pipeline/SKILL.md), [event-sourcing-architect](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/event-sourcing-architect/SKILL.md), [event-store-design](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/event-store-design/SKILL.md).

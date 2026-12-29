@@ -243,7 +243,7 @@ blender-director → asset-optimization → lod-pipeline → collision-proxy →
 | Naming | `../references/naming-conventions.md` | Scene setup |
 | Validation | `../references/validation-checklist.md` | Before delivery |
 | Polycount Budgets | `../references/polycount-budgets.md` | Planning phase |
-| Skill Routing | `references/skill-routing.md` | Complex multi-skill tasks |
+| Skill Routing | [`references/skill-routing.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-director/references/skill-routing.md) | Complex multi-skill tasks |
 | MCP Tools | `../references/mcp-tools.md` | Before MCP execution |
 | Reference Image Match | `../references/reference-image-match.md` | Photo/concept attached |
 | Reference Analysis | `../references/reference-analysis-template.md` | Before first MCP call |

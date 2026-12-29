@@ -20,7 +20,7 @@ Bats (Bash Automated Testing System) is a TAP (Test Anything Protocol) compliant
 brew install bats-core
 
 # Ubuntu/Debian
-git clone bats-core/bats-core.git
+git clone https://github.com/bats-core/bats-core.git
 cd bats-core
 ./install.sh /usr/local
 
@@ -610,7 +610,7 @@ coverage: test
 
 ## Resources
 
-- **Bats GitHub**: bats-core/bats-core
+- **Bats GitHub**: https://github.com/bats-core/bats-core
 - **Bats Documentation**: https://bats-core.readthedocs.io/
 - **TAP Protocol**: https://testanything.org/
 - **Test-Driven Development**: https://en.wikipedia.org/wiki/Test-driven_development

@@ -2,16 +2,13 @@
 name: aws-cdk-development
 description: "AWS Cloud Development Kit (CDK) expert for building cloud infrastructure with TypeScript/Python."
 risk: critical
-source: zxkane/aws-skills/tree/main/plugins/aws-iac/skills/aws-cdk-development
+source: https://github.com/zxkane/aws-skills/tree/main/plugins/aws-iac/skills/aws-cdk-development
 source_repo: zxkane/aws-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: zxkane/aws-skills/blob/main/LICENSE
+license_source: https://github.com/zxkane/aws-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Bundled upstream support
 
 Supporting files are included at skill-relative paths. See [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md) for their pinned sources, licenses, hashes, and import changes.
@@ -121,7 +118,7 @@ Use a **multi-layer validation strategy** for comprehensive CDK quality checks:
 
 **For TypeScript/JavaScript projects**:
 
-Install cdk-nag for synthesis-time validation:
+Install [cdk-nag](https://github.com/cdklabs/cdk-nag) for synthesis-time validation:
 ```bash
 npm install --save-dev cdk-nag
 ```

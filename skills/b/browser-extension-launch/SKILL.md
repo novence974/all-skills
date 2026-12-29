@@ -11,11 +11,8 @@ author: xiehuan123
 tags: [browser-extension, chrome-extension, manifest-v3, testing, publishing]
 tools: [claude, cursor, gemini, codex, copilot, opencode]
 license: "MIT"
-license_source: "xiehuan123/browser-extension-launch/blob/main/LICENSE"
+license_source: "https://github.com/xiehuan123/browser-extension-launch/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # 浏览器插件一站式上线
 

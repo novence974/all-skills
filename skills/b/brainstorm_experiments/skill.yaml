@@ -1,5 +1,0 @@
-name: "brainstorm_experiments"
-title: "Brainstorm Experiments"
-description: "Checks a hypothesis for a pre-set pass bar (at least X% of Y will do Z within T), flags what is missing with a rewrite, and picks the method Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

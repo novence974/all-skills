@@ -2,22 +2,19 @@
 name: "blender-character-artist"
 description: "AAA character modeling for human anatomy, stylization, facial topology, clothing, hair, and animation-ready meshes. Use for game characters, facial expressions, and production character assets in Blender via MCP."
 risk: "safe"
-source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/character-artist/SKILL.md"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/character-artist/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Character Artist
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/character-artist/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/character-artist). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 Production character modeling with animation-ready topology. Anatomy-accurate or intentionally stylized.
 
@@ -57,7 +54,7 @@ Critical loop locations:
 - Elbows/knees: 3-loop pinching pattern
 - Hips: loop for leg spread
 
-See `references/facial-topology.md` for face-specific loops.
+See [`references/facial-topology.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/character-artist/references/facial-topology.md) for face-specific loops.
 
 ## Facial Structure
 
@@ -120,8 +117,8 @@ See `references/facial-topology.md` for face-specific loops.
 
 | Topic | Reference | Load When |
 |-------|-----------|-----------|
-| Facial topology | `references/facial-topology.md` | Face modeling |
-| Body proportions | `references/body-proportions.md` | Blockout |
+| Facial topology | [`references/facial-topology.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/character-artist/references/facial-topology.md) | Face modeling |
+| Body proportions | [`references/body-proportions.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/character-artist/references/body-proportions.md) | Blockout |
 | Pipeline | `../references/asset-pipeline.md` | Phase context |
 
 ## Style Integration

@@ -756,7 +756,7 @@ class MCPAgent:
 
 ## Resources
 
-- Cline
-- OpenAI Codex
+- [Cline](https://github.com/cline/cline)
+- [OpenAI Codex](https://github.com/openai/codex)
 - [Model Context Protocol](https://modelcontextprotocol.io/)
 - [Anthropic Tool Use](https://docs.anthropic.com/claude/docs/tool-use)

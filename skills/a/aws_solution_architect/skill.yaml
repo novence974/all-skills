@@ -1,5 +1,0 @@
-name: "aws_solution_architect"
-title: "Aws Solution Architect"
-description: "Recommends an AWS architecture pattern from requirements, checks it against budget and team, generates SAM/CDK/Terraform serverless templates, and finds cost savings in a resource inventory Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

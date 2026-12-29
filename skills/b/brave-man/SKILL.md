@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-06-16"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/c89961fe8f64bd1e7701f83afcb9fd236f3d4c11/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c89961fe8f64bd1e7701f83afcb9fd236f3d4c11/LICENSE-CONTENT"
 license_attribution: "Guide submitted by Prince-1652 in PR #696. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Brave Man
 

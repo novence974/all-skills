@@ -4,21 +4,18 @@ description: Deploy and manage Azure Kubernetes Service clusters. Configure node
   networking, and integrations. Use when running Kubernetes workloads on Azure.
 category: devops
 risk: critical
-source: BagelHole/DevOps-Security-Agent-Skills
+source: https://github.com/BagelHole/DevOps-Security-Agent-Skills
 source_repo: BagelHole/DevOps-Security-Agent-Skills
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: BagelHole/DevOps-Security-Agent-Skills/blob/main/LICENSE
+license_source: https://github.com/BagelHole/DevOps-Security-Agent-Skills/blob/main/LICENSE
 compatibility: Requires the relevant OS/platform tooling and privileged access where
   noted. Docs-only; helper scripts and templates not bundled.
 metadata:
   author: devops-skills
   version: '1.0'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Azure Kubernetes Service
 

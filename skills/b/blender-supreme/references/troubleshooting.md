@@ -1,6 +1,6 @@
 # Connection and troubleshooting
 
-When asked to set up interactive mode, consult the Blender MCP project. Check version compatibility. Install addon.py through Blender's add-on preferences and enable it. Configure the MCP client with command uvx and argument blender-mcp if they match the chosen version. Press N in the viewport, select BlenderMCP and connect. Verify by reading actual scene names. Background execution works without the bridge.
+When asked to set up interactive mode, consult the [Blender MCP project](https://github.com/ahujasid/blender-mcp). Check version compatibility. Install addon.py through Blender's add-on preferences and enable it. Configure the MCP client with command uvx and argument blender-mcp if they match the chosen version. Press N in the viewport, select BlenderMCP and connect. Verify by reading actual scene names. Background execution works without the bridge.
 
 | Symptom | Targeted check |
 |---|---|

@@ -1,5 +1,0 @@
-name: "audit-augmentation"
-title: "Audit Augmentation"
-description: "Augment a manual audit with code-graph queries to find missed paths."
-category: "Security"
-include_in_prompt: false

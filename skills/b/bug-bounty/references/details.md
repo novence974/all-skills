@@ -100,8 +100,8 @@ sensitive evidence. This source review does not execute probes or certify tools.
 ## Primary references
 
 - [FIRST CVSS 3.1 specification](https://www.first.org/cvss/v3.1/specification-document)
-- GitHub cache-access rules
-- GitHub Actions security
+- [GitHub cache-access rules](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching)
+- [GitHub Actions security](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions)
 
 Upstream attribution and licensing declarations remain in the root frontmatter;
 this reference replaces unsafe and technically incorrect executable recipes with

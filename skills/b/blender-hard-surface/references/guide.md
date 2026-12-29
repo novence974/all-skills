@@ -57,8 +57,8 @@ Execute via MCP:
 
 | Topic | Reference | Load When |
 |-------|-----------|-----------|
-| Boolean deep dive | `references/boolean-workflow.md` | Complex cuts |
-| Greeble library | `references/greeble-patterns.md` | Detail pass |
+| Boolean deep dive | [`references/boolean-workflow.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hard-surface/references/boolean-workflow.md) | Complex cuts |
+| Greeble library | [`references/greeble-patterns.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hard-surface/references/greeble-patterns.md) | Detail pass |
 | Pipeline | `../references/asset-pipeline.md` | Phase context |
 
 ## Style Integration

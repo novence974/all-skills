@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: '2026-02-27'
 license: MIT
-license_source: "microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
+license_source: "https://github.com/microsoft/skills/blob/a1b318068e7066d459ab041d95402851a0d1dd4a/LICENSE"
 license_attribution: "Adapted for AAS from microsoft/skills (.github/skills/azure-ai-voicelive-ts/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # @azure/ai-voicelive (JavaScript/TypeScript)
 
@@ -467,8 +464,8 @@ const audioContext = new AudioContext({ sampleRate: 24000 });
 | Resource | URL |
 |----------|-----|
 | npm Package | https://www.npmjs.com/package/@azure/ai-voicelive |
-| GitHub Source | Azure/azure-sdk-for-js/tree/main/sdk/ai/ai-voicelive |
-| Samples | Azure/azure-sdk-for-js/tree/main/sdk/ai/ai-voicelive/samples |
+| GitHub Source | https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/ai/ai-voicelive |
+| Samples | https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/ai/ai-voicelive/samples |
 | API Reference | https://learn.microsoft.com/javascript/api/@azure/ai-voicelive |
 
 ## When to Use

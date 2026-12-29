@@ -11,11 +11,8 @@ author: alexprivalov
 tags: [cpp, boost, asio, async, networking, coroutines]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "alexprivalov/boost-asio-skill/blob/main/LICENSE"
+license_source: "https://github.com/alexprivalov/boost-asio-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Boost.Asio / standalone Asio
 
@@ -149,7 +146,7 @@ Check the code you just wrote against this list:
 
 ## Worked examples
 
-Three CI-verified implementations of the same full-duplex framed-protocol server, one per style — copy from the one matching Step 1. Paths are relative to this skill directory; if only the skill was installed, they are at alexprivalov/boost-asio-skill/tree/main/examples.
+Three CI-verified implementations of the same full-duplex framed-protocol server, one per style — copy from the one matching Step 1. Paths are relative to this skill directory; if only the skill was installed, they are at https://github.com/alexprivalov/boost-asio-skill/tree/main/examples.
 
 - Upstream `examples/market-data-feed/` (not bundled) — C++20 coroutines (Boost 1.77+; verified 1.83–1.90)
 - Upstream `examples/market-data-feed-precpp20/` (not bundled) — callbacks, C++11-clean (verified Boost 1.74+, incl. Windows/MSVC)
@@ -175,11 +172,3 @@ Three CI-verified implementations of the same full-duplex framed-protocol server
 ## Related Skills
 
 - `@cpp-pro` — general modern C++ idioms; this skill assumes them and adds the Asio-specific rules.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/market-data-feed` — runtime or user-project path, created during use.
-- `examples/market-data-feed-classic` — runtime or user-project path, created during use.
-- `examples/market-data-feed-precpp20` — runtime or user-project path, created during use.

@@ -165,6 +165,6 @@ This doc is the *system-of-record* for a brand's motion; two sibling skills supp
 
 ## Reference files
 
-- `references/full-template.md` — the complete fill-in motion guidelines document with every section expanded and example copy.
-- `references/token-reference.md` — full duration and easing token tables with values, cubic-bezier curves, and usage notes.
-- `references/dos-and-donts.md` — a library of concrete do/don't pairs and worked principle examples (Slack/IBM/Material-style).
+- [`references/full-template.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/brand-motion-guidelines/references/full-template.md) — the complete fill-in motion guidelines document with every section expanded and example copy.
+- [`references/token-reference.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/brand-motion-guidelines/references/token-reference.md) — full duration and easing token tables with values, cubic-bezier curves, and usage notes.
+- [`references/dos-and-donts.md`](https://github.com/iart-ai/freelance-motion-skills/blob/fbee875e94fd2c8cbc499b7d259a1d228220516a/skills/brand-motion-guidelines/references/dos-and-donts.md) — a library of concrete do/don't pairs and worked principle examples (Slack/IBM/Material-style).

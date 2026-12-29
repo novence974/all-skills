@@ -2,19 +2,16 @@
 name: awesome-tools
 description: Submit a software tool to Awesome Tools using the JSON API or browser WebMCP tools, and complete the free backlink path or review the paid listing options.
 risk: critical
-source: Illyism/seo-skills
+source: https://github.com/Illyism/seo-skills
 source_repo: Illyism/seo-skills
 source_type: community
 license: MIT
-license_source: Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license
+license_source: https://github.com/Illyism/seo-skills/blob/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/README.md#license
 author: Ilias Ism
 upstream_commit: a158c36a1c2c84a44ee7a1ae69c009caf73e1a35
 date_added: '2026-11-21'
 category: marketing
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Submit a tool to Awesome Tools
 
@@ -177,4 +174,4 @@ For requesters who want to explore additional link-building options, read [LinkD
 
 Directory API features, eligibility and fees may change. Verify the current rules with the requester before sharing product or contact details.
 
-Adapted from Ilias Ism’s upstream skill.
+Adapted from [Ilias Ism’s upstream skill](https://github.com/Illyism/seo-skills/tree/a158c36a1c2c84a44ee7a1ae69c009caf73e1a35/seo/awesome-tools).

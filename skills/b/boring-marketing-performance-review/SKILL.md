@@ -12,17 +12,14 @@ metadata:
     optional-keys: [GOOGLE_APPLICATION_CREDENTIALS, GSC_SITE_URL, GA4_PROPERTY_ID, POSTHOG_API_KEY, POSTHOG_PROJECT_ID, BEEHIIV_API_KEY, BEEHIIV_PUBLICATION_ID, KIT_API_KEY]
 category: marketing
 risk: critical
-source: boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/performance-review
+source: https://github.com/boringmarketer/boring-marketing-skills/tree/7c6678c857fe514f79396ea607aa2a56ea82e676/skills/performance-review
 source_repo: boringmarketer/boring-marketing-skills
 source_type: community
 license: MIT
-license_source: boringmarketer/boring-marketing-skills/blob/7c6678c857fe514f79396ea607aa2a56ea82e676/LICENSE
+license_source: https://github.com/boringmarketer/boring-marketing-skills/blob/7c6678c857fe514f79396ea607aa2a56ea82e676/LICENSE
 author: Boring Marketing, LLC
 date_added: "2026-11-17"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Performance Review
 

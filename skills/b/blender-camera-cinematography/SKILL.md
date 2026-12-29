@@ -2,22 +2,19 @@
 name: "blender-camera-cinematography"
 description: "Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP."
 risk: "safe"
-source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography/SKILL.md"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Camera Cinematography
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 Intentional framing. Lens language. Motivated camera moves. Shot-ready cameras.
 
@@ -94,6 +91,6 @@ Animate camera + target empties; prefer slow ease-in/out.
 
 | Topic | Reference | Load When |
 |-------|-----------|----------|
-| Lens And Composition | `references/lens-and-composition.md` | When needed |
-| Camera Move Library | `references/camera-move-library.md` | When needed |
-| Dof Guide | `references/dof-guide.md` | When needed |
+| Lens And Composition | [`references/lens-and-composition.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography/references/lens-and-composition.md) | When needed |
+| Camera Move Library | [`references/camera-move-library.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography/references/camera-move-library.md) | When needed |
+| Dof Guide | [`references/dof-guide.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/camera-cinematography/references/dof-guide.md) | When needed |

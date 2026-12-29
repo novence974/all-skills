@@ -11,12 +11,9 @@ tags: [sme, brand, design-system, logo, print, website, gbp, local-seo, backlink
 tools: []
 source_repo: WHOISABHISHEKADHIKARI/sme-ops-system-builder
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/0c9287929b7570f2abf21a6aa4da5b3ba8652920/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0c9287929b7570f2abf21a6aa4da5b3ba8652920/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1689. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
@@ -25,7 +22,7 @@ This catalog copy contains the inline guidance below, but does not include the f
 - `../../references/print-brand-kit-specs.md`
 - `../../references/backlink-directory-master-list.md`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/WHOISABHISHEKADHIKARI/sme-ops-system-builder), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 
 # Brand & Growth System Builder
@@ -355,7 +352,7 @@ needs it is the module being run.
 
 ## Related Skills
 
-- Module Catalog - find other operational modules.
+- [Module Catalog](https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md) - find other operational modules.
 - @accounting-audit-system-builder - the 16-module accounting cycle this pack feeds.
 - `@company-email-accounts` (operational pack) - the account register behind the email
   templates in `business-email-template`.

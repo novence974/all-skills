@@ -5,12 +5,9 @@ risk: none
 source: community
 date_added: "2026-01-30"
 license: NOASSERTION
-license_source: "shadowpr0/beautiful_prose/blob/bf44efb7f9706f8f563af3b6913a3784c7c52a12/SKILL.md"
+license_source: "https://github.com/shadowpr0/beautiful_prose/blob/bf44efb7f9706f8f563af3b6913a3784c7c52a12/SKILL.md"
 license_attribution: "The replacement retains material from shadowpr0/beautiful_prose. Obtain terms covering this text before reuse."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Beautiful Prose (Claude Skill)
 
 A hard-edged writing skill for producing timeless, forceful English prose without modern AI tics.

@@ -2,15 +2,12 @@
 name: avoid-ai-writing
 description: "Audit and rewrite prose for repetitive, vague, or formulaic wording while preserving meaning, evidence, and the writer's voice."
 risk: none
-source: conorbronsdon/avoid-ai-writing
+source: https://github.com/conorbronsdon/avoid-ai-writing
 date_added: "2026-03-06"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/9f704fe7240c7f21037b3155493d3e0f21f50bc4/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/9f704fe7240c7f21037b3155493d3e0f21f50bc4/LICENSE"
 license_attribution: "Guide submitted by conorbronsdon in PR #212. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Avoid AI Writing — Audit & Rewrite
 

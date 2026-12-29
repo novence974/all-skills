@@ -3,20 +3,17 @@ name: bug-bounty
 description: Complete bug bounty workflow
 category: security
 risk: offensive
-source: elementalsouls/Claude-BugHunter
+source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: elementalsouls/Claude-BugHunter/blob/main/LICENSE
+license_source: https://github.com/elementalsouls/Claude-BugHunter/blob/main/LICENSE
 compatibility: Requires explicit written authorization for a target scope plus the
   relevant testing tools for this technique. Docs-only; helper scripts and commands
   not bundled.
 sources: community, public_research
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -96,16 +93,10 @@ Return a draft unless submission/public disclosure is explicitly authorized.
 ## Limitations and provenance
 
 This is a docs-only adaptation of
-elementalsouls/Claude-BugHunter,
+[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter),
 with declared upstream MIT attribution retained. No external tools, helper engine,
 slash command or engagement scaffold is bundled. Verify separately installed
 skills and prerequisites before routing to them. Do not fetch moving branches or
 install tools from historical snippets; a separately authorized installation must
 pin and inspect artifacts before activation. No historical payout, “top 1%”,
 zero-misfire or live-test certification is established by this local tree.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/accounts` — runtime or user-project path, created during use.

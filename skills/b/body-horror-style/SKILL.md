@@ -3,7 +3,7 @@ name: body-horror-style
 description: Body horror art direction for Blender focusing on flesh wrongness, mutation, fusion, and visceral material storytelling.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -21,7 +21,3 @@ Flesh as wrong material. Fusion. Mutation. Uncomfortable sympathy.
 3. Moist specular sparingly (not gore porn by default)
 4. Human recognition remains (uncanny)
 5. Coordinate with creature-artist / sculpting
-
-
----
-Source: arjun988/blender-skills (skill `body-horror-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

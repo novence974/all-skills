@@ -132,7 +132,7 @@ for sample-accurate starts.
 
 ## References
 
-- `references/adaptive-music.md`: read when building layered or segmented music (stem sync,
+- [`references/adaptive-music.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/audio-design/references/adaptive-music.md): read when building layered or segmented music (stem sync,
   bar-quantized switches, `AudioStreamSynchronized`, `AudioStreamInteractive`, stingers, an
   intensity value with hysteresis).
 

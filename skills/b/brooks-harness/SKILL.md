@@ -2,16 +2,13 @@
 name: brooks-harness
 description: "Maintenance orchestrator for the brooks-lint plugin itself."
 risk: critical
-source: hyhmrright/brooks-lint/tree/main/.claude/skills/brooks-harness
+source: https://github.com/hyhmrright/brooks-lint/tree/main/.claude/skills/brooks-harness
 source_repo: hyhmrright/brooks-lint
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: hyhmrright/brooks-lint/blob/main/LICENSE
+license_source: https://github.com/hyhmrright/brooks-lint/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # brooks-lint — Maintenance Harness (Orchestrator)
 ## When to Use

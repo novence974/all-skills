@@ -9,12 +9,9 @@ date_added: "2026-12-16"
 author: yushui2022
 tags: [browser-testing, datetime, localization]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/1e95a8d9abf30b4b3e0756e706e0b14a66bb2de0/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1e95a8d9abf30b4b3e0756e706e0b14a66bb2de0/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3272. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Check the repeated hour in a browser agenda
 
@@ -55,7 +52,7 @@ This example expects one ready agenda with exactly two direct `time` children in
 </main>
 ```
 
-Run this expression in the fixture's browser console. In an existing Moltskin Browser test session, the same expression can be supplied as a string to `js(expression)["result"]` inside `moltskin-browser run`. Verify the selected test tab first. Stop if the session is absent or the destination differs.
+Run this expression in the fixture's browser console. In an existing [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) test session, the same expression can be supplied as a string to `js(expression)["result"]` inside `moltskin-browser run`. Verify the selected test tab first. Stop if the session is absent or the destination differs.
 
 ```javascript
 (() => {

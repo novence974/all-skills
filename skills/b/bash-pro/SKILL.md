@@ -11,12 +11,9 @@ risk: critical
 source: community
 date_added: '2026-02-27'
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
+license_source: "https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
 license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/bash-pro/SKILL.md). The bundled MIT notice includes the updated upstream credits."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Use this skill when
 
 - Writing or reviewing Bash scripts for automation, CI/CD, or ops
@@ -309,17 +306,17 @@ license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills
 - [Defensive BASH Programming](https://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/) - Modern defensive programming patterns
 
 ### Tools & Frameworks
-- ShellCheck - Static analysis tool and extensive wiki documentation
-- shfmt - Shell script formatter with detailed flag documentation
-- bats-core - Maintained Bash testing framework
-- shellspec - BDD-style testing framework for shell scripts
+- [ShellCheck](https://github.com/koalaman/shellcheck) - Static analysis tool and extensive wiki documentation
+- [shfmt](https://github.com/mvdan/sh) - Shell script formatter with detailed flag documentation
+- [bats-core](https://github.com/bats-core/bats-core) - Maintained Bash testing framework
+- [shellspec](https://github.com/shellspec/shellspec) - BDD-style testing framework for shell scripts
 - [bashly](https://bashly.dannyb.co/) - Modern Bash CLI framework generator
-- shdoc - Documentation generator for shell scripts
+- [shdoc](https://github.com/reconquest/shdoc) - Documentation generator for shell scripts
 
 ### Security & Advanced Topics
-- Bash Security Best Practices - Security-focused shell script patterns
-- Awesome Bash - Curated list of Bash resources and tools
-- Pure Bash Bible - Collection of pure bash alternatives to external commands
+- [Bash Security Best Practices](https://github.com/carlospolop/PEASS-ng) - Security-focused shell script patterns
+- [Awesome Bash](https://github.com/awesome-lists/awesome-bash) - Curated list of Bash resources and tools
+- [Pure Bash Bible](https://github.com/dylanaraps/pure-bash-bible) - Collection of pure bash alternatives to external commands
 
 ## Example
 
@@ -343,4 +340,4 @@ absolute path. Strict mode and an ERR trap do not catch every failure context.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
-Primary language support: CodeQL supported languages.
+Primary language support: [CodeQL supported languages](https://codeql.github.com/docs/codeql-overview/supported-languages-and-frameworks/).

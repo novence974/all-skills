@@ -351,5 +351,5 @@ python scripts/run_batch_evaluation.py --allow-paid --data test_data.jsonl --age
 
 ## Related Documentation
 
-- Azure AI Projects Evaluation Samples
+- [Azure AI Projects Evaluation Samples](https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/ai/azure-ai-projects/samples/evaluations)
 - [Cloud Evaluation Documentation](https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/cloud-evaluation)

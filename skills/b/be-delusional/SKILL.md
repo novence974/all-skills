@@ -3,18 +3,15 @@ name: be-delusional
 description: "Rewrite a prompt around a measurable stretch goal, a hard constraint and a verification plan when the user asks to push a target 10x or 100x."
 category: productivity
 risk: safe
-source: DannyMac180/skills/tree/d31bdc9679ff2e51677981c2d6781cf53669a4f0/be-delusional
+source: https://github.com/DannyMac180/skills/tree/d31bdc9679ff2e51677981c2d6781cf53669a4f0/be-delusional
 source_repo: DannyMac180/skills
 source_type: community
 author: Dan McAteer
 date_added: "2026-12-13"
 license: MIT
-license_source: DannyMac180/skills/blob/d31bdc9679ff2e51677981c2d6781cf53669a4f0/LICENSE
+license_source: https://github.com/DannyMac180/skills/blob/d31bdc9679ff2e51677981c2d6781cf53669a4f0/LICENSE
 tags: [prompt-engineering, benchmarking]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Be delusional
 

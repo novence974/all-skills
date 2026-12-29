@@ -2,16 +2,13 @@
 name: azure-servicebus-rust
 description: 'Azure Service Bus library for Rust. Send and receive messages using queues, topics, and subscriptions. Triggers: "service bus rust", "ServiceBusClient rust", "send message servicebus rust", "receive message servicebus rust", "queue rust messaging", "topic subscription rust".'
 risk: critical
-source: microsoft/skills/tree/main/.github/plugins/azure-sdk-rust/skills/azure-servicebus-rust
+source: https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-rust/skills/azure-servicebus-rust
 source_repo: microsoft/skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: microsoft/skills/blob/main/LICENSE
+license_source: https://github.com/microsoft/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Azure Service Bus library for Rust
 ## When to Use
@@ -176,7 +173,7 @@ For Entra ID auth, assign one of these roles:
 | ------------- | ----------------------------------------------------------------------------------------------- |
 | API Reference | https://docs.rs/azure_messaging_servicebus/latest/azure_messaging_servicebus                    |
 | crates.io     | https://crates.io/crates/azure_messaging_servicebus                                             |
-| Source Code   | Azure/azure-sdk-for-rust/tree/main/sdk/servicebus/azure_messaging_servicebus |
+| Source Code   | https://github.com/Azure/azure-sdk-for-rust/tree/main/sdk/servicebus/azure_messaging_servicebus |
 
 ## Limitations
 

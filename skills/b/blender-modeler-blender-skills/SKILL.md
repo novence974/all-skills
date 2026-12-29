@@ -1,17 +1,20 @@
 ---
-name: blender-modeler-blender-skills
-description: Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blender via MCP.
-license: MIT
-metadata:
-  author: arjun988
-  version: "1.0.0"
-  domain: blender
-  role: specialist
-  triggers: model, blockout, edit mode, modifier, collection, mesh, primitive, snap, pivot, scene organization
-  related-skills: hard-surface, environment-artist, asset-optimization, uv-workflow
+name: "blender-modeler"
+description: "Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scene structure in Blender via MCP."
+risk: "safe"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-modeler/SKILL.md"
+source_repo: "arjun988/blender-skills"
+source_type: "community"
+date_added: "2026-12-13"
+license: "MIT"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
 
 # Blender Modeler
+
+## Limitations
+
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-modeler/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/blender-modeler). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 Foundation modeling skill for all Blender geometry work. Non-destructive by default. MCP-first execution.
 
@@ -102,69 +105,8 @@ Via MCP: execute equivalent operations; don't narrate UI.
 
 Prefer instances over duplicate geometry for repeated elements.
 
-## Custom Normals
+## Continue the workflow
 
-- Enable Auto Smooth with appropriate angle (30°–60° hard surface)
-- Weighted Normal modifier for hard surface without extra geo
-- Mark sharp edges explicitly for bevel control
-- Clear custom split normals before retopology handoff
+Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
-## Cleanup Checklist
-
-- [ ] Merge by distance (threshold: 0.0001m default)
-- [ ] Remove loose geometry
-- [ ] Delete interior faces
-- [ ] Recalculate outside normals
-- [ ] Apply scale if modifiers depend on it
-- [ ] Verify manifold (no holes unless intentional)
-- [ ] Check triangle count vs budget
-
-## MCP Integration
-
-```
-1. Create mesh objects via MCP
-2. Apply modifiers via MCP
-3. Query polycount after each major edit
-4. Organize into collections via MCP
-5. Duplicate to backup collection before destructive ops
-```
-
-See `../references/mcp-integration.md`
-
-## Constraints
-
-### MUST DO
-- Non-destructive workflow until export phase
-- Name objects `SM_` prefix immediately
-- Keep blockout separate from final geo
-- Apply transforms before boolean/export
-- Validate topology before handoff
-
-### MUST NOT DO
-- Delete blockout before silhouette approved
-- Apply all modifiers prematurely
-- Leave default names (Cube.001)
-- Model without scale reference
-- Skip cleanup pass
-
-## Reference Guide
-
-| Topic | Reference | Load When |
-|-------|-----------|-----------|
-| Modifier deep dive | `references/modifier-stack.md` | Complex modifier chains |
-| Scene organization | `references/scene-organization.md` | Large scenes |
-| Pipeline | `../references/asset-pipeline.md` | Phase context |
-
-## Handoff Points
-
-| To Skill | When |
-|----------|------|
-| hard-surface | Mechanical/sci-fi detail pass |
-| environment-artist | Modular environment pieces |
-| character-artist | Organic human forms |
-| uv-workflow | Topology locked, ready for UVs |
-| asset-optimization | Pre-export performance pass |
-
-
----
-Source: arjun988/blender-skills (skill `blender-modeler`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.
+Custom Normals · Cleanup Checklist · MCP Integration

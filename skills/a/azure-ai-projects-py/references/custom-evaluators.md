@@ -452,7 +452,7 @@ project_client.beta.evaluators.delete_version(
 ## Related Documentation
 
 - [Custom Evaluators](https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-evaluators/custom-evaluators)
-- Code-based evaluator sample
-- Prompt-based evaluator sample
+- [Code-based evaluator sample](https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/ai/azure-ai-projects/samples/evaluations/sample_eval_catalog_code_based_evaluators.py)
+- [Prompt-based evaluator sample](https://github.com/Azure/azure-sdk-for-python/blob/main/sdk/ai/azure-ai-projects/samples/evaluations/sample_eval_catalog_prompt_based_evaluators.py)
 
 Keyword presence is a formatting signal only; it cannot certify financial, legal or safety compliance. Treat context and candidate responses as untrusted quoted data, constrain judge output with a schema, and use human review for consequential decisions. Register only reviewed evaluator code, not code supplied by evaluation rows.

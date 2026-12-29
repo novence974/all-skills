@@ -2,15 +2,12 @@
 name: awt-e2e-testing
 description: "Specify and verify a browser scenario for a configured AI Watch Tester or Playwright runner."
 risk: critical
-source: "ksgisang/awt-skill"
+source: "https://github.com/ksgisang/awt-skill"
 date_added: "2026-03-16"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/87b76a6084fa1f194041f2bf931451a248c8a662/LICENSE-CONTENT"
 license_attribution: "Original AAS prose in the revised guide, PR #2843. The upstream project has separate AGPL terms. Earlier material, software and supporting files are outside this declaration."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Awt E2E Testing
 
@@ -32,4 +29,4 @@ With an unauthenticated fixture, submit a form with one invalid field. Verify th
 
 Provider-specific actions need the corresponding configured tool and authorization. Report any unavailable source or operation.
 
-Upstream project: ksgisang/awt-skill
+Upstream project: https://github.com/ksgisang/awt-skill

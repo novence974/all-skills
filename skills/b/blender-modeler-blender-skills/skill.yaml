@@ -1,5 +1,0 @@
-name: blender-modeler-blender-skills
-description: "Core Blender modeling specialist for Edit Mode, modifiers, collections, precision modeling, and scene organization. Use for general 3D modeling, blockouts, cleanup, non-destructive workflows, and scen"
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

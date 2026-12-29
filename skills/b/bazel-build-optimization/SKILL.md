@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
+license_source: "https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
 license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/bazel-build-optimization/SKILL.md). The bundled MIT notice includes the updated upstream credits."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Bazel Build Optimization
 
@@ -86,7 +83,7 @@ http_archive(
     name = "aspect_rules_js",
     sha256 = "...",
     strip_prefix = "rules_js-1.34.0",
-    url = "aspect-build/rules_js/releases/download/v1.34.0/rules_js-v1.34.0.tar.gz",
+    url = "https://github.com/aspect-build/rules_js/releases/download/v1.34.0/rules_js-v1.34.0.tar.gz",
 )
 
 load("@aspect_rules_js//js:repositories.bzl", "rules_js_dependencies")
@@ -113,7 +110,7 @@ http_archive(
     name = "rules_python",
     sha256 = "...",
     strip_prefix = "rules_python-0.27.0",
-    url = "bazelbuild/rules_python/releases/download/0.27.0/rules_python-0.27.0.tar.gz",
+    url = "https://github.com/bazelbuild/rules_python/releases/download/0.27.0/rules_python-0.27.0.tar.gz",
 )
 
 load("@rules_python//python:repositories.bzl", "py_repositories")
@@ -406,7 +403,7 @@ bazel build //... --notrack_incremental_state
 
 - [Bazel Documentation](https://bazel.build/docs)
 - [Bazel Remote Execution](https://bazel.build/docs/remote-execution)
-- rules_js
+- [rules_js](https://github.com/aspect-build/rules_js)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

@@ -497,5 +497,5 @@ catch (RequestFailedException ex)
 | Azure Maps Documentation | https://learn.microsoft.com/azure/azure-maps/ |
 | Search API Reference | https://learn.microsoft.com/dotnet/api/azure.maps.search |
 | Routing API Reference | https://learn.microsoft.com/dotnet/api/azure.maps.routing |
-| GitHub Source | Azure/azure-sdk-for-net/tree/main/sdk/maps |
+| GitHub Source | https://github.com/Azure/azure-sdk-for-net/tree/main/sdk/maps |
 | Pricing | https://azure.microsoft.com/pricing/details/azure-maps/ |

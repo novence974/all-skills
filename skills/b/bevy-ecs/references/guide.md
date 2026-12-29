@@ -95,7 +95,7 @@ and `.single(world)`. States need `bevy::state::app::StatesPlugin` next to `Mini
 
 ## References
 
-- Read `references/queries-and-scheduling.md` when the task needs more than the patterns
+- Read [`references/queries-and-scheduling.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/other-engines/bevy-ecs/references/queries-and-scheduling.md) when the task needs more than the patterns
   above: query filters and `single()`, `iter_many` results, `ParamSet`, schedules and
   `SystemSet`s, 0.20 weak ordering and schedule shuffling, `States` with `DespawnOnExit`,
   change detection and summary ticks, the `Commands` lifecycle and `despawn_all`, exclusive
@@ -121,7 +121,7 @@ Last verified: 2026-11-30.
   0.20.1 ships none: `NextState` has only `set`, `set_if_different` and `reset`
   ([docs.rs](https://docs.rs/bevy_state/0.20.1/bevy_state/state/enum.NextState.html)).
 - Sources: [crates.io bevy](https://crates.io/crates/bevy),
-  v0.20.1 release,
-  v0.20.1 `Cargo.toml` (`rust-version`),
+  [v0.20.1 release](https://github.com/bevyengine/bevy/releases/tag/v0.20.1),
+  [v0.20.1 `Cargo.toml`](https://github.com/bevyengine/bevy/blob/v0.20.1/Cargo.toml) (`rust-version`),
   [Bevy 0.20 release notes](https://bevy.org/news/bevy-0-20/),
   [0.19 to 0.20 migration guide](https://bevy.org/learn/migration-guides/0-19-to-0-20/).

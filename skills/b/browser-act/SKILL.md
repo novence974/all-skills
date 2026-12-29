@@ -3,7 +3,7 @@ name: browser-act
 description: "Use BrowserAct for authenticated browser automation, JS-rendered extraction, screenshots, parallel sessions, verification handling, and human handoff."
 category: browser-automation
 risk: critical
-source: browser-act/skills/tree/main/browser-act
+source: https://github.com/browser-act/skills/tree/main/browser-act
 source_repo: browser-act/skills
 source_type: official
 date_added: "2026-07-28"
@@ -11,21 +11,18 @@ author: BrowserAct
 tags: [browser-automation, web-extraction, ai-agents, cli, multi-session]
 tools: [claude, codex, cursor, gemini, windsurf]
 license: MIT
-license_source: browser-act/skills/blob/main/LICENSE
+license_source: https://github.com/browser-act/skills/blob/main/LICENSE
 metadata:
   version: "2.0.2"
   install: "uv tool install browser-act-cli==1.1.0 --python 3.12"
   homepage: "https://www.browseract.com"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # BrowserAct Browser Automation
 
 ## Overview
 
-BrowserAct is a browser automation CLI for AI agents. It supports real browser interaction, JavaScript-rendered extraction, screenshots, network capture, parallel account isolation, verification handling, and human handoff. The canonical Skill is maintained at browser-act/skills.
+BrowserAct is a browser automation CLI for AI agents. It supports real browser interaction, JavaScript-rendered extraction, screenshots, network capture, parallel account isolation, verification handling, and human handoff. The canonical Skill is maintained at [browser-act/skills](https://github.com/browser-act/skills/tree/main/browser-act).
 
 ## When to Use This Skill
 
@@ -98,6 +95,6 @@ Run the same browser workflow across two isolated accounts and return separate r
 
 ## Additional Resources
 
-- Official BrowserAct Skill
+- [Official BrowserAct Skill](https://github.com/browser-act/skills/tree/main/browser-act)
 - [BrowserAct website](https://www.browseract.com)
-- MIT license
+- [MIT license](https://github.com/browser-act/skills/blob/main/LICENSE)

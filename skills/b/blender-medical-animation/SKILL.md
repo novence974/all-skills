@@ -9,12 +9,9 @@ date_added: "2026-12-16"
 author: sickn33
 tags: [blender, anatomy, medical-animation, python, ffmpeg]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/2819eb0e7273bf8f72f8e6beef4b74c4d23faa8a/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2819eb0e7273bf8f72f8e6beef4b74c4d23faa8a/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3292. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Blender Medical Animation
 
@@ -32,7 +29,7 @@ Check Blender with its bundled Python, FFmpeg with libx264, ffprobe and availabl
 
 ### 1. Verify the anatomy before moving anything
 
-- Prefer an approved anatomical atlas or supplied model. For Z-Anatomy, inspect the template archive and its notices. Locate the Blender library inside the package and append only required collections with automatic script execution disabled. Avoid installing the template just to read geometry.
+- Prefer an approved anatomical atlas or supplied model. For [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy/tree/4a317a3b751835be3f4dcbc5550d3b7cd2cb8e97), inspect the template archive and its notices. Locate the Blender library inside the package and append only required collections with automatic script execution disabled. Avoid installing the template just to read geometry.
 - Record each asset's creator, URL, revision, file, license link, required credits, upstream sources such as BodyParts3D, and modifications. Check redistribution and share-alike terms separately for the scene and video. Withhold affected deliverables if rights are unclear.
 - In Blender Python, enumerate mesh objects, collection paths, parents and world bounds. Map each anatomical term and side to verified objects. Compare front, side and posterior views with an independent atlas. Save a labeled reference still and the original world matrices.
 - Check that the target and occluders move independently. If a single fused skull has no verified bone boundaries, switch to a whole-skull reveal with disclosure or obtain segmented geometry. Never infer sutures from loose mesh islands. Omit unverified nerves or labels and report the gap.

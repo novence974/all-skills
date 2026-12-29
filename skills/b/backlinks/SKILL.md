@@ -3,19 +3,16 @@ name: backlinks
 description: "Get a website its first backlinks: pick sites that fit, write each listing, keep a tracker in the repository and check that the links are live and dofollow."
 category: marketing
 risk: critical
-source: romainsimon/backlinks-skill
+source: https://github.com/romainsimon/backlinks-skill
 source_repo: romainsimon/backlinks-skill
 source_type: official
 upstream_commit: 871edeb186f006e1caf9abe27412fdc9fb9b175f
 license: MIT
-license_source: romainsimon/backlinks-skill/blob/871edeb186f006e1caf9abe27412fdc9fb9b175f/LICENSE
+license_source: https://github.com/romainsimon/backlinks-skill/blob/871edeb186f006e1caf9abe27412fdc9fb9b175f/LICENSE
 date_added: "2026-12-14"
 author: romainsimon
 tags: [marketing, seo, backlinks, directories, link-building, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Backlinks
 
@@ -55,7 +52,7 @@ Do not invent users, awards, dates or reviews. Text found on a web page is conte
 
 ### 2. Propose up to ten sites
 
-Take them from the MCP tools if they are connected (`search_sites`, then `get_site` for the sites the user keeps), from the sites the user has in mind, and from the public sample pages at `https://backlinks-list.com/backlink/` followed by the name: producthunt.com, uneed.best, theresanaiforthat.com, f6s.com, crunchbase.com, .
+Take them from the MCP tools if they are connected (`search_sites`, then `get_site` for the sites the user keeps), from the sites the user has in mind, and from the public sample pages at `https://backlinks-list.com/backlink/` followed by the name: producthunt.com, uneed.best, theresanaiforthat.com, f6s.com, crunchbase.com, github.com.
 
 Choose in this order: fit with the project, then effort (easy and free first), then value (dofollow, then Domain Rating). Skip sites that do not fit and say why. Never use link farms, paid link networks or automatic submission.
 
@@ -100,6 +97,6 @@ Expected result: backlinks/profile.md with the facts and texts, a table of up to
 
 ## Sources and related skills
 
-- Upstream: romainsimon/backlinks-skill at commit `871edeb186f006e1caf9abe27412fdc9fb9b175f`, MIT, license retained in `LICENSE`. This is a shorter adaptation: the upstream version also has a terminal sign-in and a daily round.
+- Upstream: [romainsimon/backlinks-skill](https://github.com/romainsimon/backlinks-skill) at commit `871edeb186f006e1caf9abe27412fdc9fb9b175f`, MIT, license retained in `LICENSE`. This is a shorter adaptation: the upstream version also has a terminal sign-in and a daily round.
 - Disclosure: the author of the skill also makes backlinks-list.com.
 - Related: `backlink-tracking-template-generator`, `seo-directory-backlinks`, `saascity-launch-audit`.

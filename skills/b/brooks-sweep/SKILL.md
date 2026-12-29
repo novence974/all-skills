@@ -2,16 +2,13 @@
 name: brooks-sweep
 description: "Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, tech debt, and test quality — then applies fixes directly to the codebase. Safe changes are auto-applied; risky changes are confirmed before execution."
 risk: critical
-source: hyhmrright/brooks-lint/tree/main/skills/brooks-sweep
+source: https://github.com/hyhmrright/brooks-lint/tree/main/skills/brooks-sweep
 source_repo: hyhmrright/brooks-lint
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: hyhmrright/brooks-lint/blob/main/LICENSE
+license_source: https://github.com/hyhmrright/brooks-lint/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Brooks-Lint — Full Sweep & Auto-Fix
 ## When to Use

@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [ai-media, image-generation, video-generation, music-generation, tts, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/ai-media-generator-skill/blob/26a5f7963aca434c2cbced911a2914e3224c2107/LICENSE"
+license_source: "https://github.com/beatra-ai/ai-media-generator-skill/blob/26a5f7963aca434c2cbced911a2914e3224c2107/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI Media Generator Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `beatra` `2.9.7` |
-| Source commit | `beatra-ai/ai-media-generator-skill@26a5f79` (full SHA `26a5f7963aca434c2cbced911a2914e3224c2107`) |
+| Source commit | [`beatra-ai/ai-media-generator-skill@26a5f79`](https://github.com/beatra-ai/ai-media-generator-skill/tree/26a5f7963aca434c2cbced911a2914e3224c2107/skills/beatra) (full SHA `26a5f7963aca434c2cbced911a2914e3224c2107`) |
 | Package tree | `f35935ef2d28c325c60471f6f0934ae1800fd1b0` (Git tree ID of `skills/beatra` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -52,7 +49,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -60,7 +57,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/ai-media-generator-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/ai-media-generator-skill.git src
 git -C src checkout --quiet 26a5f7963aca434c2cbced911a2914e3224c2107 -- skills/beatra
 test "$(git -C src rev-parse '26a5f7963aca434c2cbced911a2914e3224c2107:skills/beatra')" = 'f35935ef2d28c325c60471f6f0934ae1800fd1b0' && echo TREE-OK
 ```
@@ -290,14 +287,6 @@ Beatra Console under Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/ai-media-generator-skill/tree/26a5f7963aca434c2cbced911a2914e3224c2107/skills/beatra)
 - [Product page](https://beatra.ai/skills)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

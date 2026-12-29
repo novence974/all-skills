@@ -2,22 +2,19 @@
 name: "blender-hair-groom"
 description: "Hair and fur grooming in Blender using curves, particle hair, geometry nodes, and game hair-card workflows. Use for characters, creatures, and real-time hair cards via MCP."
 risk: "safe"
-source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hair-groom/SKILL.md"
+source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hair-groom/SKILL.md"
 source_repo: "arjun988/blender-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
+license_source: "https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Hair Groom
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hair-groom/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/arjun988/blender-skills/tree/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hair-groom). Work on a copy of the scene. Check the Blender version and available MCP operations before making edits.
 
 Believable hair flow. Scalp coverage. Cards for games. Curves/particles for cinematic.
 
@@ -92,6 +89,6 @@ Scalp → Particle/curve groom → Clump/frizz/noise
 
 | Topic | Reference | Load When |
 |-------|-----------|----------|
-| Hair Card Atlas | `references/hair-card-atlas.md` | When needed |
-| Groom Flow Regions | `references/groom-flow-regions.md` | When needed |
-| Cinematic Vs Game | `references/cinematic-vs-game.md` | When needed |
+| Hair Card Atlas | [`references/hair-card-atlas.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hair-groom/references/hair-card-atlas.md) | When needed |
+| Groom Flow Regions | [`references/groom-flow-regions.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hair-groom/references/groom-flow-regions.md) | When needed |
+| Cinematic Vs Game | [`references/cinematic-vs-game.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/hair-groom/references/cinematic-vs-game.md) | When needed |

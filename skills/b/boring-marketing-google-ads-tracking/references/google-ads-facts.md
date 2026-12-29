@@ -1,6 +1,6 @@
 # Google Ads facts for tracking work (perishable)
 
-last-verified: 2026-11-13 · ttl-days: 90 · refresh: fetch support.google.com/google-ads/answer/6095882 ("Measure calls from ads") for the call tracking labels and steps; support.google.com/google-ads/answer/10995103 and /11461796 for goals and primary/secondary; support.google.com/google-ads/answer/9013908 and /3246303 for local actions; support.google.com/google-ads/answer/10993988 for tracking status meanings; developers.google.com/google-ads/api/reference/rpc/latest (the page header names the current API version); for enum numbers read the proto files at googleapis/googleapis under google/ads/googleads/<version>/enums/. Update every label and number below and bump last-verified.
+last-verified: 2026-11-13 · ttl-days: 90 · refresh: fetch support.google.com/google-ads/answer/6095882 ("Measure calls from ads") for the call tracking labels and steps; support.google.com/google-ads/answer/10995103 and /11461796 for goals and primary/secondary; support.google.com/google-ads/answer/9013908 and /3246303 for local actions; support.google.com/google-ads/answer/10993988 for tracking status meanings; developers.google.com/google-ads/api/reference/rpc/latest (the page header names the current API version); for enum numbers read the proto files at github.com/googleapis/googleapis under google/ads/googleads/<version>/enums/. Update every label and number below and bump last-verified.
 
 Load at the start of every run. SKILL.md holds the method; this file holds the names and
 numbers that change.

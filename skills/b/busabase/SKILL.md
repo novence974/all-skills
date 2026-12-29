@@ -3,7 +3,7 @@ name: busabase
 description: "Use when managing Busabase workspace records, knowledge, apps, or skills through permission-aware ChangeRequests with auditable history."
 category: productivity
 risk: critical
-source: busabase/skills/tree/main/skills/busabase
+source: https://github.com/busabase/skills/tree/main/skills/busabase
 source_repo: busabase/skills
 source_type: official
 date_added: "2026-09-29"
@@ -11,11 +11,8 @@ author: Busabase
 tags: [busabase, workspace, database, change-requests, mcp]
 tools: [claude, cursor, codex]
 license: MIT
-license_source: busabase/skills/blob/f44e1124e7b6a5ab9c50931173bc52eed82bd429/skills/busabase/LICENSE
+license_source: https://github.com/busabase/skills/blob/f44e1124e7b6a5ab9c50931173bc52eed82bd429/skills/busabase/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Busabase workspace operations
 
@@ -23,7 +20,7 @@ license_source: busabase/skills/blob/f44e1124e7b6a5ab9c50931173bc52eed82bd429/sk
 
 Busabase is a database and workspace for AI agents: structured records, durable knowledge, apps, and reusable skills. Writes use ChangeRequests with a message, diff, author, and history. Server permissions determine whether a change applies immediately or waits for review; approval-first behavior is not universal.
 
-Adapted from the official Busabase skill under MIT. This catalog version narrows the workflow to an already authorized MCP connection, adds examples and explicit authorization boundaries, and omits upstream CLI installation, device login, SDK, and bearer-link recipes. It is not a verbatim upstream mirror or a guarantee of endorsement. The upstream reference files are not required by this self-contained MCP workflow.
+Adapted from the official [Busabase skill](https://github.com/busabase/skills/blob/f44e1124e7b6a5ab9c50931173bc52eed82bd429/skills/busabase/SKILL.md) under MIT. This catalog version narrows the workflow to an already authorized MCP connection, adds examples and explicit authorization boundaries, and omits upstream CLI installation, device login, SDK, and bearer-link recipes. It is not a verbatim upstream mirror or a guarantee of endorsement. The upstream reference files are not required by this self-contained MCP workflow.
 
 ## When to Use This Skill
 
@@ -116,6 +113,6 @@ Resolve Acme, inspect its current stage and pending changes, and verify the writ
 
 ## Additional Resources
 
-- Official upstream skill and references
-- Busabase product repository
-- Scoped MIT license
+- [Official upstream skill and references](https://github.com/busabase/skills/tree/f44e1124e7b6a5ab9c50931173bc52eed82bd429/skills/busabase)
+- [Busabase product repository](https://github.com/busabase/busabase)
+- [Scoped MIT license](https://github.com/busabase/skills/blob/f44e1124e7b6a5ab9c50931173bc52eed82bd429/skills/busabase/LICENSE)
