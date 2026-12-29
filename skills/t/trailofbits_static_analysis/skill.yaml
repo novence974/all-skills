@@ -1,0 +1,5 @@
+name: "trailofbits_static_analysis"
+title: "Trail of Bits Static Analysis"
+description: "Run static analysis with CodeQL and Semgrep for security and correctness. Use when this specific workflow fits the requested task."
+category: "Security"
+include_in_prompt: false

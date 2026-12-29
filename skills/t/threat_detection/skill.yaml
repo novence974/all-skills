@@ -1,0 +1,5 @@
+name: "threat_detection"
+title: "Threat Detection"
+description: "Scan auth and access logs for brute force, injection, path traversal, admin probing and request floods, with triage guidance Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

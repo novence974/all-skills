@@ -1,0 +1,5 @@
+name: "top100_xlsx"
+title: "Excel Spreadsheet (XLSX) Pro"
+description: "Create, compute, analyze, and format Excel spreadsheets with complex formulas and financial models. Use when this method fits the requested task."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "top100_pdf"
+title: "PDF Document Master"
+description: "Read, extract, merge, parse tables, and programmatically generate complex PDF documents. Use when this method fits the requested task."
+category: "Work and knowledge"
+include_in_prompt: false

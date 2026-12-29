@@ -1,0 +1,5 @@
+name: "top100_triage"
+title: "Issue Triage & Prioritization"
+description: "Rapidly triage bug reports and feature requests: verify reproducibility, assign severities, and tag. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

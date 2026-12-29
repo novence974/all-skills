@@ -1,0 +1,5 @@
+name: "transloadit_media_processing"
+title: "Transloadit Media Processing"
+description: "Process media with Transloadit: video encoding, image manipulation and OCR. Use when this specific workflow fits the requested task."
+category: "Media"
+include_in_prompt: false

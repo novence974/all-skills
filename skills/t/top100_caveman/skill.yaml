@@ -1,0 +1,5 @@
+name: "top100_caveman"
+title: "Token-Saving Terse Coding Mode (Caveman)"
+description: "Cuts coding-agent output tokens by up to 65% by removing conversational fluff while keeping every technical fact, command, and diff intact. Use when this method fits the requested task."
+category: "Communication"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "top100_docx"
+title: "Word Document (DOCX) Handler"
+description: "Create, format, and modify Microsoft Word documents with structured headings, tables, and styles. Use when this method fits the requested task."
+category: "Work and knowledge"
+include_in_prompt: false

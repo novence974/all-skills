@@ -1,0 +1,5 @@
+name: "to_tickets"
+title: "Spec-to-Tickets Breakdown"
+description: "Transform broad engineering specifications into concise, ready-to-execute Jira/Linear tickets. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

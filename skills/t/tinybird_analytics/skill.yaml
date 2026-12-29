@@ -1,0 +1,5 @@
+name: "tinybird_analytics"
+title: "Tinybird Analytics Engineering"
+description: "Build Tinybird datasources, pipes, endpoints and SQL analytics APIs. Use when this specific workflow fits the requested task."
+category: "Data"
+include_in_prompt: false

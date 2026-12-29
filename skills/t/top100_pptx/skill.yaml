@@ -1,0 +1,5 @@
+name: "top100_pptx"
+title: "PowerPoint Presentation (PPTX)"
+description: "Design, layout, and generate presentation slide decks with consistent visual hierarchy and theme palettes. Use when this method fits the requested task."
+category: "Work and knowledge"
+include_in_prompt: false
