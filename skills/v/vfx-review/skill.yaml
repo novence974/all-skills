@@ -1,0 +1,7 @@
+name: "vfx-review"
+title: "Independent VFX Review"
+description: "Independently score one rendered game VFX filmstrip against a fixed rubric and return a JSON verdict, as a reviewer who did not author it."
+category: "Game Development"
+include_in_prompt: false
+source: "kanaworksai-hue/effekseer-vfx-skill/tree/b0eea1085f2e3e0fa0b5cc77c58c9a845f0bec96/skills/vfx-review"
+license: "MIT"

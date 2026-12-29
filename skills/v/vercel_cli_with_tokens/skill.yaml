@@ -1,0 +1,5 @@
+name: "vercel_cli_with_tokens"
+title: "Vercel CLI & CI/CD Automation"
+description: "Automate build, deployment, domain linking, and environment variable synchronization via Vercel CLI. Use when this method fits the requested task."
+category: "Privacy"
+include_in_prompt: false

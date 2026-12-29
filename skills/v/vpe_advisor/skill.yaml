@@ -1,0 +1,5 @@
+name: "vpe_advisor"
+title: "Vpe Advisor"
+description: "VP of Engineering advisor with three offline tools: score engineering org health from your own state file, classify teams by DORA band, and project engineering capacity against demand Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

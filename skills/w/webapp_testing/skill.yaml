@@ -1,0 +1,5 @@
+name: "webapp_testing"
+title: "End-to-End Web App Testing"
+description: "Automated browser testing with Playwright and Puppeteer across user journeys, forms, and viewports. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

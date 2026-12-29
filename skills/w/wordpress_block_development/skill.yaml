@@ -1,0 +1,5 @@
+name: "wordpress_block_development"
+title: "WordPress Block Development"
+description: "Develop Gutenberg blocks with block.json, attributes and rendering. Use when this specific workflow fits the requested task."
+category: "Web"
+include_in_prompt: false

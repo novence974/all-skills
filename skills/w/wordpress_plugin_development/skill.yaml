@@ -1,0 +1,5 @@
+name: "wordpress_plugin_development"
+title: "WordPress Plugin Development"
+description: "Build WordPress plugins with hooks, settings API and security best practices. Use when this specific workflow fits the requested task."
+category: "Web"
+include_in_prompt: false

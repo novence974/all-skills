@@ -1,0 +1,5 @@
+name: "wayfinder"
+title: "Wayfinder"
+description: "Validate a decision map (cycles, ownerless or unrecorded decisions, premature builds, frontier) and check that implementation tickets are vertical tracer-bullet slices, each finding with a fix Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

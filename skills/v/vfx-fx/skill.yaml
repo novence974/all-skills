@@ -1,0 +1,5 @@
+name: vfx-fx
+description: "Cinematic and game VFX in Blender including smoke, fire, particles, trails, and Geometry Nodes FX setups via MCP."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

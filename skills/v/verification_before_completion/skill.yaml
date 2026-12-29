@@ -1,0 +1,5 @@
+name: "verification_before_completion"
+title: "Verification Before Completion"
+description: "Ironclad pre-flight verification checklist ensuring all tests, linters, and type-checks pass before merge. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false
