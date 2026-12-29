@@ -1,0 +1,5 @@
+name: "backblaze_b2_storage"
+title: "Backblaze B2 Storage"
+description: "Manage Backblaze B2 storage: list, audit, cleanup, security and lifecycle. Use when this specific workflow fits the requested task."
+category: "Cloud"
+include_in_prompt: false

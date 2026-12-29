@@ -1,0 +1,5 @@
+name: "aws_bedrock_agentcore_harness"
+title: "AWS Bedrock AgentCore Harness"
+description: "Build or wrap an AI agent for deployment on Amazon Bedrock AgentCore: harness contract, tools, memory, identity, observability and rollout checks. Use when deploying an agent on AWS AgentCore."
+category: "Cloud"
+include_in_prompt: false

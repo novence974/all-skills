@@ -1,0 +1,5 @@
+name: "azure_cloud_architect"
+title: "Azure Cloud Architect"
+description: "Design, review, and validate Azure cloud architectures: Well-Architected scoring of a YAML workload spec, anti-pattern checks on the spec and Bicep, and a list-price monthly estimate Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

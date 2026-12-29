@@ -1,0 +1,5 @@
+name: "atlassian_admin"
+title: "Atlassian Admin"
+description: "Plans and audits Atlassian Cloud or Data Center administration: users, SSO, permissions, licences and instance health Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

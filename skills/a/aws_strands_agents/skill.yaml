@@ -1,0 +1,5 @@
+name: "aws_strands_agents"
+title: "AWS Strands Agents SDK"
+description: "Build AI agents with the Strands Agents SDK: model providers, tools, multi-agent patterns, hooks and deployment. Use for Strands-based agent logic."
+category: "Cloud"
+include_in_prompt: false

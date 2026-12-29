@@ -1,0 +1,5 @@
+name: "atlassian_templates"
+title: "Atlassian Templates"
+description: "Builds, validates and retires reusable Jira issue and Confluence page templates Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false
