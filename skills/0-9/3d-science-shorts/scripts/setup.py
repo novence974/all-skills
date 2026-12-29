@@ -9,7 +9,7 @@ from common import CACHE, find_browser
 NEED = {'numpy': 'numpy', 'PIL': 'Pillow', 'websockets': 'websockets',
         'imageio_ffmpeg': 'imageio-ffmpeg', 'kokoro_onnx': 'kokoro-onnx',
         'soundfile': 'soundfile', 'faster_whisper': 'faster-whisper'}
-BASE = 'thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
+BASE = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
 FILES = ['kokoro-v1.0.onnx', 'voices-v1.0.bin']
 
 

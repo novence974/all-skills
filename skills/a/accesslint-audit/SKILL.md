@@ -1,16 +1,14 @@
 ---
 name: accesslint-audit
-description: "Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a target). Prefers direct-CDP live-DOM auditing; falls back to a browser-MCP composition or HTML-string audits."
-risk: safe
-source: "AccessLint/skills"
-date_added: "2026-06-02"
+description: Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a target). Prefers direct-CDP live-DOM auditing; falls back to a browser-MCP composition or HTML-string audits.
 license: MIT
-license_source: "accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/README.md"
-license_attribution: "MIT applies to the upstream guide adapted for AAS from accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/plugins/accesslint/skills/audit/SKILL.md. The README declares MIT. No separate license file was present in that revision. Verify notice requirements before redistribution. Later AAS prose has separate terms."
+metadata:
+  aas-risk: safe
+  aas-source: https://github.com/AccessLint/skills
+  aas-date-added: '2026-06-02'
+  aas-license-source: https://github.com/accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/README.md
+  aas-license-attribution: MIT applies to the upstream guide adapted for AAS from https://github.com/accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/plugins/accesslint/skills/audit/SKILL.md. The README declares MIT. No separate license file was present in that revision. Verify notice requirements before redistribution. Later AAS prose has separate terms.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 You audit accessibility and optionally fix what's broken.
 

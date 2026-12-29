@@ -41,7 +41,7 @@ class Pass {
 
 const _camera = new OrthographicCamera( - 1, 1, 1, - 1, 0, 1 );
 
-// mrdoob/three.js/pull/21358
+// https://github.com/mrdoob/three.js/pull/21358
 
 class FullscreenTriangleGeometry extends BufferGeometry {
 

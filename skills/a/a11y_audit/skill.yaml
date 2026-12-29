@@ -1,5 +1,0 @@
-name: "a11y_audit"
-title: "A11Y Audit"
-description: "Static WCAG scan of HTML files (alt text, headings, labels, ARIA, lang, landmarks) and colour contrast checks for colour pairs or CSS Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

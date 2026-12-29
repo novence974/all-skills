@@ -1,16 +1,14 @@
 ---
 name: accesslint-scan
-description: "Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing."
-risk: critical
-source: "AccessLint/skills"
-date_added: "2026-06-02"
+description: Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing.
 license: MIT
-license_source: "accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/README.md"
-license_attribution: "MIT applies to the upstream guide adapted for AAS from accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/plugins/accesslint/skills/scan/SKILL.md. The README declares MIT. No separate license file was present in that revision. Verify notice requirements before redistribution. Later AAS prose has separate terms."
+metadata:
+  aas-risk: critical
+  aas-source: https://github.com/AccessLint/skills
+  aas-date-added: '2026-06-02'
+  aas-license-source: https://github.com/accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/README.md
+  aas-license-attribution: MIT applies to the upstream guide adapted for AAS from https://github.com/accesslint/skills/blob/284bcaf6c22b5493d57946aabe26ddfd414c5e70/plugins/accesslint/skills/scan/SKILL.md. The README declares MIT. No separate license file was present in that revision. Verify notice requirements before redistribution. Later AAS prose has separate terms.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 Audit a live page and report what's broken and where. Locate; don't fix. If no URL in `$ARGUMENTS`, ask for one.
 
@@ -63,7 +61,7 @@ Stop only the managed browser session created for this audit, using the installe
 
 ## Limitations
 - Automated rules cannot certify full WCAG conformance; retain human-required findings and record scan failures separately from zero violations.
-- Upstream CLI shape checked against AccessLint scan source; this AAS skill does not bundle the CLI or install it.
+- Upstream CLI shape checked against [AccessLint scan source](https://github.com/AccessLint/skills/blob/main/plugins/accesslint/skills/accessibility-scan/SKILL.md); this AAS skill does not bundle the CLI or install it.
 - Use this skill only when the task clearly matches the scope described above.
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.

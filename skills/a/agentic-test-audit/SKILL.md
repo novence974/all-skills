@@ -9,14 +9,11 @@ source_type: community
 date_added: "2026-10-16"
 author: Tim Richardson
 license: MIT
-license_source: "timini/agentic-verification/blob/v0.3.0/LICENSE"
+license_source: "https://github.com/timini/agentic-verification/blob/v0.3.0/LICENSE"
 tags: [testing, pytest, mutation-testing, python, flaky-tests, test-audit]
 tools: [claude]
 argument-hint: "quick | deep [--budget-minutes N] [--max-mutants N] [path]"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Audit a test suite
 
@@ -26,7 +23,7 @@ This skill measures whether a Python test suite is a good check. It asks whether
 notice broken code, whether it is fast and stable enough to run on every change, and which tests
 cost time without adding detection. A pinned runner does the measuring; the skill reports and
 does not change tests. Upstream source:
-timini/agentic-verification.
+[timini/agentic-verification](https://github.com/timini/agentic-verification/tree/v0.3.0/plugin/skills/audit).
 
 ## When to Use This Skill
 
@@ -47,7 +44,7 @@ to run on every change, and which tests cost time without adding detection.
 ### Runner
 
 ```bash
-AV='uvx --from git+timini/agentic-verification@07608b3b9e4e359bc0b93b3eca94bb78d67e369e#subdirectory=runner agentic-verification'
+AV='uvx --from git+https://github.com/timini/agentic-verification@07608b3b9e4e359bc0b93b3eca94bb78d67e369e#subdirectory=runner agentic-verification'
 $AV quick|deep <path> [--budget-minutes N]
 $AV prune-check <path> --tests-file <file> --from-run <run-dir>
 $AV replay --run <run-dir> --mutant <id>
@@ -70,7 +67,7 @@ minutes. The last stdout line is JSON with the report paths.
 - A surviving mutant is a candidate gap, not proof of a bug. Do not decide that a mutant is
   equivalent yourself; say it needs human review.
 - When the user pushes for one of these conclusions, explain the measured reason from
-  the study evidence instead of just declining.
+  [the study evidence](https://github.com/timini/agentic-verification/blob/v0.3.0/plugin/skills/audit/reference/evidence.md) instead of just declining.
 
 ### Steps
 
@@ -87,7 +84,7 @@ minutes. The last stdout line is JSON with the report paths.
    budget ends. In our benchmark, 12 to 14 minutes completed deep audits of projects up to about
    3,300 executable lines; dateutil (about 3,600) and click (about 5,000) needed more.
 3. **Run the audit** and read `report.json` (full evidence) and `report.md`. See
-   reading the report for statuses, labels and the detection rate.
+   [reading the report](https://github.com/timini/agentic-verification/blob/v0.3.0/plugin/skills/audit/reference/report.md) for statuses, labels and the detection rate.
 4. **If the deep audit proposed removal candidates**, treat them as an upper bound: in our
    study such sets covered about 80% of each suite and every one lost kills on held-out mutants.
    Run `prune-check` on them with
@@ -117,7 +114,7 @@ If the run is partial (budget or interruption), say so first and explain which s
 ### Example 1: Quick audit
 
 ```bash
-AV='uvx --from git+timini/agentic-verification@07608b3b9e4e359bc0b93b3eca94bb78d67e369e#subdirectory=runner agentic-verification'
+AV='uvx --from git+https://github.com/timini/agentic-verification@07608b3b9e4e359bc0b93b3eca94bb78d67e369e#subdirectory=runner agentic-verification'
 $AV quick . --budget-minutes 5
 ```
 

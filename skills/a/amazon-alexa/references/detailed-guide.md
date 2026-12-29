@@ -621,7 +621,7 @@ def get_secret(secret_name):
 - Interaction model PT-BR: `assets/interaction-models/pt-BR.json`
 - APL chat template: `assets/apl-templates/chat-interface.json`
 - Smart Home examples: `references/smart-home-api.md`
-- ASK SDK Python docs: alexa/alexa-skills-kit-sdk-for-python
+- ASK SDK Python docs: https://github.com/alexa/alexa-skills-kit-sdk-for-python
 - Claude + Alexa guide: https://www.anthropic.com/news/claude-and-alexa-plus
 
 ## Best Practices

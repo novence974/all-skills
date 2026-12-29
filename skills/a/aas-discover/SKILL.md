@@ -9,11 +9,8 @@ author: Agentic Awesome Skills (AAS)
 date_added: "2026-10-02"
 tags: [aas, skills, mcp, stack-review]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/1757"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/1757"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Aas Discover
 

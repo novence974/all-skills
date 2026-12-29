@@ -1,16 +1,14 @@
 ---
 name: advanced-evaluation
-description: "Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels."
-risk: safe
-source: community
-date_added: 2026-03-18
+description: Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels.
 license: MIT
-license_source: "muratcankoylan/agent-skills-for-context-engineering/blob/be637bc39f1b1ffeaf91e9981bc884084a01aa6b/LICENSE"
-license_attribution: "Adapted for AAS from muratcankoylan/agent-skills-for-context-engineering (skills/advanced-evaluation/SKILL.md)."
+metadata:
+  aas-risk: safe
+  aas-source: community
+  aas-date-added: '2026-03-18'
+  aas-license-source: https://github.com/muratcankoylan/agent-skills-for-context-engineering/blob/be637bc39f1b1ffeaf91e9981bc884084a01aa6b/LICENSE
+  aas-license-attribution: Adapted for AAS from muratcankoylan/agent-skills-for-context-engineering (skills/advanced-evaluation/SKILL.md).
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Advanced Evaluation
 

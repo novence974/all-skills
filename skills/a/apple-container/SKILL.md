@@ -3,7 +3,7 @@ name: apple-container
 description: "Build, run, and manage OCI/Linux containers as lightweight per-container VMs on Apple-silicon macOS using Apple's open-source container CLI, no Docker daemon required."
 category: devops
 risk: critical
-source: sanjay3290/ai-skills/tree/main/skills/apple-container
+source: https://github.com/sanjay3290/ai-skills/tree/main/skills/apple-container
 source_repo: sanjay3290/ai-skills
 source_type: community
 date_added: "2026-07-09"
@@ -11,11 +11,8 @@ author: sanjay3290
 tags: [macos, containers, oci, apple-silicon]
 tools: [claude, cursor, gemini]
 license: "Apache-2.0"
-license_source: "sanjay3290/ai-skills/blob/main/LICENSE"
+license_source: "https://github.com/sanjay3290/ai-skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Apple `container`
 
@@ -64,7 +61,7 @@ and resource cleanup change local or remote state. Keep the exact registry, moun
 Install the signed package, then start the background services once:
 
 1. **Download** the latest signed installer `.pkg` from the
-   GitHub releases page.
+   [GitHub releases page](https://github.com/apple/container/releases).
 2. **Double-click** the downloaded package and follow the prompts, entering your admin
    password so it can place files under `/usr/local`. For automated package installation, verify macOS installer syntax and package signature rather than inventing a container subcommand.
 3. **Start the services** and confirm they are healthy:

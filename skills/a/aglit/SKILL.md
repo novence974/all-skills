@@ -3,22 +3,19 @@ name: aglit
 description: "Set up remote control of Mac and Windows computers with the Aglit CLI, then control one or many of them from a web Console or phone app."
 category: devops
 risk: critical
-source: Aglit-AI/aglit-skill/tree/285ca6ae91195b11159e99caea34cab6f73b5ee7/skills/aglit
+source: https://github.com/Aglit-AI/aglit-skill/tree/285ca6ae91195b11159e99caea34cab6f73b5ee7/skills/aglit
 source_repo: Aglit-AI/aglit-skill
 source_type: official
 license: MIT
-license_source: Aglit-AI/aglit-skill/blob/285ca6ae91195b11159e99caea34cab6f73b5ee7/LICENSE
+license_source: https://github.com/Aglit-AI/aglit-skill/blob/285ca6ae91195b11159e99caea34cab6f73b5ee7/LICENSE
 date_added: "2026-12-17"
 author: Aglit-AI
 tags: [remote-control, remote-desktop, multi-computer, cli, mac, windows]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Aglit
 
-Adapted from the official Aglit skill under the [MIT License](LICENSE).
+Adapted from the [official Aglit skill](https://github.com/Aglit-AI/aglit-skill/tree/285ca6ae91195b11159e99caea34cab6f73b5ee7/skills/aglit) under the [MIT License](LICENSE).
 
 ## Overview
 
@@ -82,5 +79,5 @@ Remote sessions can expose sensitive screen and browser content. Limit team acce
 ## Sources and related skills
 
 - Docs: https://aglit.ai/docs/
-- Skill repository: Aglit-AI/aglit-skill
+- Skill repository: https://github.com/Aglit-AI/aglit-skill
 - Related: `computer-use-mini` drives a local browser and desktop directly; Aglit instead sets up remote control for a person.

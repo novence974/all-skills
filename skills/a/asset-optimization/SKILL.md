@@ -3,7 +3,7 @@ name: asset-optimization
 description: Validates and optimizes Blender assets for polycount, topology, UV efficiency, material count, naming, collections, and game-ready performance. Use before export on all production assets via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -137,7 +137,3 @@ Before export:
 | Full validation | `../references/validation-checklist.md` | Final gate |
 | Polycount budgets | `../references/polycount-budgets.md` | Budget setting |
 | LOD strategies | `references/lod-strategies.md` | LOD creation |
-
-
----
-Source: arjun988/blender-skills (skill `asset-optimization`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

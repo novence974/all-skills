@@ -27,7 +27,7 @@ function videoToAscii(video, cols = 120) {
 }
 ```
 
-For Node image→ASCII, see `scripts/img-to-ascii.mjs`.
+For Node image→ASCII, see [`scripts/img-to-ascii.mjs`](https://github.com/iart-ai/web-animation-skills/blob/4aeef54b92e68befcc13c78474921daffb879e81/skills/ascii-animation/scripts/img-to-ascii.mjs).
 
 ## 3D-to-ASCII with Three.js
 
@@ -48,7 +48,7 @@ document.body.appendChild(effect.domElement);
 Loop with ANSI escape codes: hide the cursor, move to home, print the frame, throttle to 12–24 fps. Show the cursor again on exit.
 
 ```js
-const ESC = '\x1b';
+const ESC = '\x1b[';
 process.stdout.write(ESC + '?25l');               // hide cursor
 function frame(t) {
   process.stdout.write(ESC + 'H');                // cursor to top-left
@@ -112,5 +112,5 @@ npx playwright screenshot --wait-for-timeout=500 "file://$PWD/ascii.html?t=1000"
 
 ## Reference files
 
-- [`references/rendering.md` — Full brightness ramp tables (10/70/extended), pixel sampling math and cell aspect correction, `<pre>` vs canvas tradeoffs with code, ANSI terminal frame loop with truecolor, and complete `AsciiEffect` wiring.
-- `scripts/img-to-ascii.mjs` — Runnable Node script that converts a PNG/JPG file to ASCII text, with `--cols`, `--invert`, and `--ramp` flags.
+- [`references/rendering.md`](https://github.com/iart-ai/web-animation-skills/blob/4aeef54b92e68befcc13c78474921daffb879e81/skills/ascii-animation/references/rendering.md) — Full brightness ramp tables (10/70/extended), pixel sampling math and cell aspect correction, `<pre>` vs canvas tradeoffs with code, ANSI terminal frame loop with truecolor, and complete `AsciiEffect` wiring.
+- [`scripts/img-to-ascii.mjs`](https://github.com/iart-ai/web-animation-skills/blob/4aeef54b92e68befcc13c78474921daffb879e81/skills/ascii-animation/scripts/img-to-ascii.mjs) — Runnable Node script that converts a PNG/JPG file to ASCII text, with `--cols`, `--invert`, and `--ramp` flags.

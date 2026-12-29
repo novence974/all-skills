@@ -1,6 +1,6 @@
 # Frida Bypass Kit — Android 通用安全绕过框架
 
-> 来源：FridaBypassKit（2025）
+> 来源：[FridaBypassKit](https://github.com/okankurtuluss/FridaBypassKit)（2025）
 > 适用场景：APK 动态分析时需要绕过 root 检测、SSL pinning、模拟器检测、反调试
 
 ## 概述
@@ -53,10 +53,10 @@ frida -U -f com.example.app -l FridaBypassKit.js
 
 | 项目 | 特点 | 链接 |
 |------|------|------|
-| httptoolkit/frida-interception-and-unpinning | 直接 MitM 所有 HTTPS 流量 | GitHub |
-| 0xCD4/SSL-bypass | 通用非定制 SSL 绕过 | GitHub |
-| incogbyte/ssl-bypass gist | 绕过常见 SSL pinning 方法 | Gist |
-| Zero3141/Frida-OkHttp-Bypass | 专门针对 OkHttp CertificatePinner | GitHub |
+| httptoolkit/frida-interception-and-unpinning | 直接 MitM 所有 HTTPS 流量 | [GitHub](https://github.com/httptoolkit/frida-interception-and-unpinning) |
+| 0xCD4/SSL-bypass | 通用非定制 SSL 绕过 | [GitHub](https://github.com/0xCD4/SSL-bypass) |
+| incogbyte/ssl-bypass gist | 绕过常见 SSL pinning 方法 | [Gist](https://gist.github.com/incogbyte/1e0e2f38b5602e72b1380f21ba04b15e) |
+| Zero3141/Frida-OkHttp-Bypass | 专门针对 OkHttp CertificatePinner | [GitHub](https://github.com/Zero3141/Frida-OkHttp-Bypass) |
 
 ## 与本包的集成
 

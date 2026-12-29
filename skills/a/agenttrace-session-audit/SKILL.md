@@ -11,18 +11,15 @@ author: luoyuctl
 tags: [ai-coding, observability, cost-tracking, session-analysis]
 tools: [claude, cursor, gemini, codex-cli]
 license: "MIT"
-license_source: "luoyuctl/agenttrace/blob/master/LICENSE"
+license_source: "https://github.com/luoyuctl/agenttrace/blob/master/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # agenttrace Session Audit
 
 ## Overview
 
 Use this skill to inspect local AI coding-agent sessions with
-agenttrace. It focuses on the process
+[agenttrace](https://github.com/luoyuctl/agenttrace). It focuses on the process
 behind a run: token and cost spikes, tool failures, retry loops, latency gaps,
 anomalies, health scores, and session-to-session diffs.
 

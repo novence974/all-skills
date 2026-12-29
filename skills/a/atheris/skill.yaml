@@ -1,5 +1,0 @@
-name: "atheris"
-title: "Atheris Python Fuzzing"
-description: "Fuzz Python code with Atheris (libFuzzer-based) for parser/input-handling bugs."
-category: "Development"
-include_in_prompt: false

@@ -7,12 +7,9 @@ date_added: "2026-03-14"
 version: "1.0"
 tags: [analysis, diagnostics, meta, root-cause, project-health, session-review]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/80abf0f4d66a3b2d9017111cfa0b225068529993/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/80abf0f4d66a3b2d9017111cfa0b225068529993/LICENSE"
 license_attribution: "Guide submitted by Gizzant in PR #297. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms. Includes revisions in PR #305."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # /analyze-project — Root Cause Analyst Workflow
 

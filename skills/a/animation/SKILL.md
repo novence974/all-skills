@@ -3,7 +3,7 @@ name: animation
 description: Game-ready animation in Blender including walk/run/idle cycles, combat, mechanical animation, camera animation, constraints, Graph Editor, and NLA workflows via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -122,7 +122,3 @@ Naming: `AN_[Char]_[Action]_[Variant]`
 |-------|-----------|-----------|
 | Walk cycle breakdown | `references/walk-cycle.md` | Locomotion |
 | Combat timing | `references/combat-animation.md` | Action games |
-
-
----
-Source: arjun988/blender-skills (skill `animation`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

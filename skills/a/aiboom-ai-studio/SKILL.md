@@ -3,23 +3,20 @@ name: aiboom-ai-studio
 description: "Generate AI videos, 2K/4K images, 4K upscales, and stereo music via the aiboom.ai remote MCP server with live catalog discovery and upfront credit quotes."
 category: media
 risk: critical
-source: tenlyra-ai/aiboom-agent-skills/tree/066ebe23e00c8361b8af626940e37ebb19112c0c/skills/aiboom-ai-studio
+source: https://github.com/tenlyra-ai/aiboom-agent-skills/tree/066ebe23e00c8361b8af626940e37ebb19112c0c/skills/aiboom-ai-studio
 source_repo: tenlyra-ai/aiboom-agent-skills
 source_type: official
 license: Apache-2.0
-license_source: tenlyra-ai/aiboom-agent-skills/blob/066ebe23e00c8361b8af626940e37ebb19112c0c/LICENSE
+license_source: https://github.com/tenlyra-ai/aiboom-agent-skills/blob/066ebe23e00c8361b8af626940e37ebb19112c0c/LICENSE
 date_added: "2026-12-18"
 author: tenlyra-ai
 tags: [aiboom, ai-video, image-generation, music-generation, mcp, media]
 tools: [claude, codex, cursor, gemini]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # aiboom AI Studio
 
-Adapted from the official aiboom Agent Skills repository by **tenlyra-ai** under the [Apache-2.0 License](LICENSE). Use this skill to discover live AI media models, calculate exact server-side credit quotes, and run human-confirmed AI video, 2K/4K image, 4K upscale, and stereo music generation jobs through one unified remote MCP server (`https://aiboom.ai/mcp`).
+Adapted from the official [aiboom Agent Skills](https://github.com/tenlyra-ai/aiboom-agent-skills/tree/066ebe23e00c8361b8af626940e37ebb19112c0c/skills/aiboom-ai-studio) repository by **tenlyra-ai** under the [Apache-2.0 License](LICENSE). Use this skill to discover live AI media models, calculate exact server-side credit quotes, and run human-confirmed AI video, 2K/4K image, 4K upscale, and stereo music generation jobs through one unified remote MCP server (`https://aiboom.ai/mcp`).
 
 This catalog entry is a source-only workflow guide. It bundles no executable scripts, SDKs, or local renderers and performs no generation on its own.
 
@@ -31,7 +28,7 @@ This catalog entry is a source-only workflow guide. It bundles no executable scr
 
 ## Prerequisites
 
-- **Remote MCP Endpoint:** Streamable HTTP MCP server at `https://aiboom.ai/mcp` (setup guide at references/mcp-setup.md).
+- **Remote MCP Endpoint:** Streamable HTTP MCP server at `https://aiboom.ai/mcp` (setup guide at [references/mcp-setup.md](https://github.com/tenlyra-ai/aiboom-agent-skills/blob/066ebe23e00c8361b8af626940e37ebb19112c0c/skills/aiboom-ai-studio/references/mcp-setup.md)).
 - **Account & Authentication:** Sign in at [https://aiboom.ai](https://aiboom.ai) (eligible sign-ins receive starter credits; further usage requires paid credits or a Wholesale Club subscription). Authenticate strictly via OAuth 2.1 PKCE in your MCP client or an externally configured `AIBOOM_MCP_TOKEN` environment variable. Never paste tokens, passwords, or payment details into chat or committed files.
 - **Network & Billing Boundary:** Calling `start` sends the prompt and any approved public HTTPS `imageUrls`/`audioUrls` to `aiboom.ai` and its upstream model providers, and deducts credits from the user's wallet. Always check live availability via `catalog` and confirm the exact cost via `quote` before invoking `start`.
 

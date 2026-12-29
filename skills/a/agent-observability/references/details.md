@@ -555,7 +555,7 @@ groups:
 
 ### Sloth SLO Spec (Alternative)
 
-If you use Sloth to manage SLOs declaratively:
+If you use [Sloth](https://github.com/slok/sloth) to manage SLOs declaratively:
 
 ```yaml
 # agent-slo-sloth.yaml

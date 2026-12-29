@@ -375,7 +375,7 @@ If platform-specific issues exist (Windows, NTFS, Docker, sandbox):
 ```
 
 ### `{{SSH_TROUBLESHOOTING}}`
-Only if git remote uses SSH (`git@`):
+Only if git remote uses SSH (`git@github.com`):
 ```
 ## Git SSH troubleshooting
 If Git fails with `sign_and_send_pubkey` or `Permission denied`:

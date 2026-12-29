@@ -10,12 +10,9 @@ date_added: "2026-09-11"
 author: onkarbadve
 tags: [antigravity, agy, security, permissions, sandboxing, guardrails, cli]
 license: "MIT"
-license_source: "onkarbadve/agy-auto/blob/main/LICENSE"
+license_source: "https://github.com/onkarbadve/agy-auto/blob/main/LICENSE"
 tools: [antigravity]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # agy-auto — Antigravity Auto-Permission & Security Gate
 
@@ -120,5 +117,5 @@ agy --add-dir . -p "Run test suite and fix failing cases"
 
 ## Additional Resources
 
-- agy-auto GitHub Repository
-- Antigravity CLI Documentation
+- [agy-auto GitHub Repository](https://github.com/onkarbadve/agy-auto)
+- [Antigravity CLI Documentation](https://github.com/google-gemini/antigravity-cli)

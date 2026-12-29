@@ -3,18 +3,15 @@ name: a7s-analytics
 description: "Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI crawlers, GSC SEO radars, Cloudflare 4xx/5xx, and revenue via A7s MCP."
 category: development
 risk: critical
-source: A7s-AI/a7s
+source: https://github.com/A7s-AI/a7s
 source_repo: A7s-AI/a7s
 source_type: official
 license: MIT
-license_source: A7s-AI/a7s/blob/9512d980cfc1a16146acbd288883c93ab61e348d/skills/a7s-analytics/LICENSE
+license_source: https://github.com/A7s-AI/a7s/blob/9512d980cfc1a16146acbd288883c93ab61e348d/skills/a7s-analytics/LICENSE
 date_added: "2026-12-10"
 author: liuxiaopai-ai
 tags: [analytics, mcp, seo, geo, cloudflare, google-search-console]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # A7s Analytics
 
@@ -102,4 +99,4 @@ Expected result (illustrative):
 - `a7s.js` intentionally ignores `localhost` unless `data-debug` is enabled on a dedicated `localhost` site.
 - Non-JS AI crawlers (`GPTBot`, `ClaudeBot`, `PerplexityBot`) cannot execute browser JavaScript; tracking them requires the Cloudflare integration or server-side middleware reporting.
 - Monthly MCP/HTTP query quotas (excluding `list_sites` and static Ask AI packet exports) depend on workspace tier (`100/mo` Free, `1,000/mo` Indie, `10,000–500,000/mo` Pro); credit-billed research tools require explicit `intelligence:spend` opt-in and user confirmation.
-- The skill, plugin manifests, and public docs live in `A7s-AI/a7s`; the hosted A7s platform backend is proprietary.
+- The skill, plugin manifests, and public docs live in `https://github.com/A7s-AI/a7s`; the hosted A7s platform backend is proprietary.

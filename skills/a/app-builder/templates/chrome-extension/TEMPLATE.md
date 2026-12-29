@@ -1,31 +1,92 @@
-# Template
+---
+name: chrome-extension
+description: Chrome Extension template principles. Manifest V3, React, TypeScript.
+---
 
-Bundled template for the **app-builder** skill. `SKILL.md` in the skill root is the source of truth; this file completes the reference it points to.
+# Chrome Extension Template
 
-## Skill purpose
+## Tech Stack
 
-Main application building orchestrator. Creates full-stack applications from natural language requests. Determines project type, selects tech stack, coordinates agents.
+| Component | Technology |
+|-----------|------------|
+| Manifest | V3 |
+| UI | React 18 |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Bundler | Vite |
+| Storage | Chrome Storage API |
 
-## Where this file is used
+---
 
-- [chrome-extension](templates/chrome-extension/TEMPLATE.md) | Chrome MV3 | Browser extension
+## Directory Structure
 
-## Template
-
-Replace every `{{placeholder}}` with the project's real values before use. Delete sections that do not apply instead of leaving them empty.
-
-```text
-Title: {{title}}
-Owner: {{owner}}
-Goal: {{goal}}
-Inputs: {{inputs}}
-Steps: {{steps}}
-Output: {{output}}
-Verification: {{how the result is checked}}
+```
+project-name/
+├── src/
+│   ├── popup/           # Extension popup
+│   ├── options/         # Options page
+│   ├── background/      # Service worker
+│   ├── content/         # Content scripts
+│   ├── components/
+│   ├── hooks/
+│   └── lib/
+│       ├── storage.ts   # Chrome storage helpers
+│       └── messaging.ts # Message passing
+├── public/
+│   ├── icons/
+│   └── manifest.json
+└── package.json
 ```
 
-## Verification
+---
 
-- The referenced path exists inside the installed skill folder.
-- The work follows `SKILL.md`; this file adds no conflicting instruction.
-- Any placeholder, missing input, or unverified claim is reported explicitly.
+## Manifest V3 Concepts
+
+| Component | Purpose |
+|-----------|---------|
+| Service Worker | Background processing |
+| Content Scripts | Page injection |
+| Popup | User interface |
+| Options Page | Settings |
+
+---
+
+## Permissions
+
+| Permission | Use |
+|------------|-----|
+| storage | Save user data |
+| activeTab | Current tab access |
+| scripting | Inject scripts |
+| host_permissions | Site access |
+
+---
+
+## Setup Steps
+
+1. `npm create vite {{name}} -- --template react-ts`
+2. Add Chrome types: `npm install -D @types/chrome`
+3. Configure Vite for multi-entry
+4. Create manifest.json
+5. `npm run dev` (watch mode)
+6. Load in Chrome: `chrome://extensions` → Load unpacked
+
+---
+
+## Development Tips
+
+| Task | Method |
+|------|--------|
+| Debug Popup | Right-click icon → Inspect |
+| Debug Background | Extensions page → Service worker |
+| Debug Content | DevTools console on page |
+| Hot Reload | `npm run dev` with watch |
+
+---
+
+## Best Practices
+
+- Use type-safe messaging
+- Wrap Chrome APIs in promises
+- Minimize permissions
+- Handle offline gracefully

@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-03"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/1a0fbfe54929db67f7750b5560bd2e9432691ec0/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1a0fbfe54929db67f7750b5560bd2e9432691ec0/LICENSE"
 license_attribution: "Guide submitted by uriva in PR #183. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AgentMail — Email for AI Agents
 

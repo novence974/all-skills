@@ -7,14 +7,11 @@ source: community
 source_repo: yuzhang-zhong/AnyAPP-to-PersonalAgents
 source_type: community
 license: MIT
-license_source: yuzhang-zhong/AnyAPP-to-PersonalAgents/blob/085ce93687c448114d6574edcaaf545a177f1bb5/LICENSE
+license_source: https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents/blob/085ce93687c448114d6574edcaaf545a177f1bb5/LICENSE
 date_added: "2026-12-21"
 author: yuzhang-zhong
 tags: [personal-agent, workflow, planning, spaced-repetition, learning]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AnyApp to Personal Agents
 
@@ -88,5 +85,5 @@ Writes `state.md` to the person's disk, by default at `~/.anyapp/<slug>/state.md
 
 ## Sources and related skills
 
-- Upstream project, MIT: yuzhang-zhong/AnyAPP-to-PersonalAgents (pinned at 085ce93687c448114d6574edcaaf545a177f1bb5), with 30 blueprints, a fit gate and a generator for a standalone skill with a learning runtime.
+- Upstream project, MIT: https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents (pinned at 085ce93687c448114d6574edcaaf545a177f1bb5), with 30 blueprints, a fit gate and a generator for a standalone skill with a learning runtime.
 - App names and icons are trademarks of their owners; this skill is not affiliated with or endorsed by the apps it references.

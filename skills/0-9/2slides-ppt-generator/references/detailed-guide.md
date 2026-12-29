@@ -8,7 +8,7 @@ Review update 2026-10-23: API/pricing examples below are a historical snapshot; 
 
 Generate professional presentations using the 2slides AI API. The skill supports content-based generation (theme-driven Fast PPT), style matching from a reference image, custom PDF design, document summarization, AI voice narration, and exporting pages/audio. It returns both an interactive slide URL and a downloadable PDF.
 
-This skill is adapted from the official 2slides skill repository (`2slides/slides-generation-2slides-skills`). It calls the hosted 2slides API and requires the user's own API key and credits.
+This skill is adapted from the official 2slides skill repository ([`2slides/slides-generation-2slides-skills`](https://github.com/2slides/slides-generation-2slides-skills)). It calls the hosted 2slides API and requires the user's own API key and credits.
 
 
 ## Setup Requirements

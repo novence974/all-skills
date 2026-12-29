@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [image-editing, retouching, ai-artifacts, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/ai-image-realism-skill/blob/0b29222a61c52917887efa40d39e100683b03625/LICENSE"
+license_source: "https://github.com/beatra-ai/ai-image-realism-skill/blob/0b29222a61c52917887efa40d39e100683b03625/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI Image Realism Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `ai-image-realism` `0.3.6` |
-| Source commit | `beatra-ai/ai-image-realism-skill@0b29222` (full SHA `0b29222a61c52917887efa40d39e100683b03625`) |
+| Source commit | [`beatra-ai/ai-image-realism-skill@0b29222`](https://github.com/beatra-ai/ai-image-realism-skill/tree/0b29222a61c52917887efa40d39e100683b03625/skills/ai-image-realism) (full SHA `0b29222a61c52917887efa40d39e100683b03625`) |
 | Package tree | `d7b1f2866555aae60d53de35293437b2ecbdb6d6` (Git tree ID of `skills/ai-image-realism` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -52,7 +49,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -60,7 +57,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/ai-image-realism-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/ai-image-realism-skill.git src
 git -C src checkout --quiet 0b29222a61c52917887efa40d39e100683b03625 -- skills/ai-image-realism
 test "$(git -C src rev-parse '0b29222a61c52917887efa40d39e100683b03625:skills/ai-image-realism')" = 'd7b1f2866555aae60d53de35293437b2ecbdb6d6' && echo TREE-OK
 ```
@@ -292,16 +289,8 @@ Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/ai-image-realism-skill/tree/0b29222a61c52917887efa40d39e100683b03625/skills/ai-image-realism)
 - [Product page](https://beatra.ai/skills/ai-image-realism)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Compare the result with the source at full size for identity, text, logo geometry, product shape and any new artifact before claiming the defect is fixed, and report visible drift instead of hiding it.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

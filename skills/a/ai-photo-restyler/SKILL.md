@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [photo-to-anime, image-stylization, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/photo-to-anime-skill/blob/c2d3fbfffd9c0a04de5672ff8764f88fb13904ea/LICENSE"
+license_source: "https://github.com/beatra-ai/photo-to-anime-skill/blob/c2d3fbfffd9c0a04de5672ff8764f88fb13904ea/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Photo to Anime Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `ai-photo-restyler` `0.2.2` |
-| Source commit | `beatra-ai/photo-to-anime-skill@c2d3fbf` (full SHA `c2d3fbfffd9c0a04de5672ff8764f88fb13904ea`) |
+| Source commit | [`beatra-ai/photo-to-anime-skill@c2d3fbf`](https://github.com/beatra-ai/photo-to-anime-skill/tree/c2d3fbfffd9c0a04de5672ff8764f88fb13904ea/skills/ai-photo-restyler) (full SHA `c2d3fbfffd9c0a04de5672ff8764f88fb13904ea`) |
 | Package tree | `32cb74bf0ecd7caed1983d514940bdefd96b2a2c` (Git tree ID of `skills/ai-photo-restyler` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -52,7 +49,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -60,7 +57,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/photo-to-anime-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/photo-to-anime-skill.git src
 git -C src checkout --quiet c2d3fbfffd9c0a04de5672ff8764f88fb13904ea -- skills/ai-photo-restyler
 test "$(git -C src rev-parse 'c2d3fbfffd9c0a04de5672ff8764f88fb13904ea:skills/ai-photo-restyler')" = '32cb74bf0ecd7caed1983d514940bdefd96b2a2c' && echo TREE-OK
 ```
@@ -289,14 +286,6 @@ Beatra Console under Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/photo-to-anime-skill/tree/c2d3fbfffd9c0a04de5672ff8764f88fb13904ea/skills/ai-photo-restyler)
 - [Product page](https://beatra.ai/skills/ai-photo-restyler)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

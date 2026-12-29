@@ -9,12 +9,9 @@ date_added: "2026-11-16"
 author: josselinlbe
 tags: [mcp, amazon, price-tracking, price-history, ecommerce, alerts]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d8953a1aa9b5cbfdaef510d697395db80fd56e9a/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d8953a1aa9b5cbfdaef510d697395db80fd56e9a/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed by josselinlbe in PR #2362. Code, cited works and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Asin MCP
 
@@ -54,7 +51,7 @@ Bearer token in the `Authorization` header. Keys are issued in the
 [Asin dashboard](https://www.asin.dev/app). The same server is also published
 as the `@asindev/mcp` npm package for stdio; it reads the key from the
 `ASIN_API_KEY` environment variable. See the
-server README for client examples.
+[server README](https://github.com/asindotdev/asin-mcp) for client examples.
 
 Client configuration formats differ. Get the user's approval before you change
 their agent configuration. Reference the key through the host's environment or
@@ -199,5 +196,5 @@ task. This workflow does not run downloaded content or change local files.
 ## Additional Resources
 
 - [Asin](https://www.asin.dev)
-- Asin MCP server source
+- [Asin MCP server source](https://github.com/asindotdev/asin-mcp)
 - [`@asindev/mcp` on npm](https://www.npmjs.com/package/@asindev/mcp)

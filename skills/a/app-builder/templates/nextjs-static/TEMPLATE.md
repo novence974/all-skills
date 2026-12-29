@@ -1,31 +1,107 @@
-# Template
+---
+name: nextjs-static
+description: Next.js static site template principles. Landing pages, portfolios, marketing.
+---
 
-Bundled template for the **app-builder** skill. `SKILL.md` in the skill root is the source of truth; this file completes the reference it points to.
+# Next.js Static Site Template
 
-## Skill purpose
+## Tech Stack
 
-Main application building orchestrator. Creates full-stack applications from natural language requests. Determines project type, selects tech stack, coordinates agents.
+| Component | Technology |
+|-----------|------------|
+| Framework | Next.js 14 (Static Export) |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Animations | Framer Motion |
+| Icons | Lucide React |
+| SEO | Next SEO |
 
-## Where this file is used
+---
 
-- [nextjs-static](templates/nextjs-static/TEMPLATE.md) | Next.js + Framer | Landing page
+## Directory Structure
 
-## Template
-
-Replace every `{{placeholder}}` with the project's real values before use. Delete sections that do not apply instead of leaving them empty.
-
-```text
-Title: {{title}}
-Owner: {{owner}}
-Goal: {{goal}}
-Inputs: {{inputs}}
-Steps: {{steps}}
-Output: {{output}}
-Verification: {{how the result is checked}}
+```
+project-name/
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx      # Landing
+│   │   ├── about/
+│   │   ├── contact/
+│   │   └── blog/
+│   ├── components/
+│   │   ├── layout/       # Header, Footer
+│   │   ├── sections/     # Hero, Features, CTA
+│   │   └── ui/
+│   └── lib/
+├── content/              # Markdown content
+├── public/
+└── next.config.js
 ```
 
-## Verification
+---
 
-- The referenced path exists inside the installed skill folder.
-- The work follows `SKILL.md`; this file adds no conflicting instruction.
-- Any placeholder, missing input, or unverified claim is reported explicitly.
+## Static Export Config
+
+```javascript
+// next.config.js
+const nextConfig = {
+  output: 'export',
+  images: { unoptimized: true },
+  trailingSlash: true,
+};
+module.exports = nextConfig;
+```
+
+---
+
+## Landing Page Sections
+
+| Section | Purpose |
+|---------|---------|
+| Hero | Main headline, CTA |
+| Features | Product benefits |
+| Testimonials | Social proof |
+| Pricing | Plans |
+| CTA | Final conversion |
+
+---
+
+## Animation Patterns
+
+| Pattern | Use |
+|---------|-----|
+| Fade up | Content entry |
+| Stagger | List items |
+| Scroll reveal | On viewport |
+| Hover | Interactive feedback |
+
+---
+
+## Setup Steps
+
+1. `npx create-next-app {{name}} --typescript --tailwind --app`
+2. Install: `npm install framer-motion lucide-react next-seo`
+3. Configure static export
+4. Create sections
+5. `npm run dev`
+
+---
+
+## Deployment
+
+| Platform | Method |
+|----------|--------|
+| Vercel | Auto |
+| Netlify | Auto |
+| GitHub Pages | gh-pages branch |
+| Any host | Upload `out` folder |
+
+---
+
+## Best Practices
+
+- Static export for maximum performance
+- Framer Motion for premium animations
+- Responsive mobile-first design
+- SEO metadata on every page

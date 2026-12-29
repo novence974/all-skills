@@ -4,19 +4,16 @@ description: "Use when a TypeScript app needs a human-approved Vercel AI SDK too
 category: backend
 technologies: [sqlite, typescript, vercel-ai-sdk]
 risk: critical
-source: primitivesystemsdev/examples/tree/88a358863c51de473dd27d9909e90fe5edd42bec/skills/approved-job-receipt
+source: https://github.com/primitivesystemsdev/examples/tree/88a358863c51de473dd27d9909e90fe5edd42bec/skills/approved-job-receipt
 source_repo: primitivesystemsdev/examples
 upstream_commit: 88a358863c51de473dd27d9909e90fe5edd42bec
 source_type: community
 date_added: "2026-12-23"
 author: Primitive Systems
 license: MIT
-license_source: primitivesystemsdev/examples/blob/88a358863c51de473dd27d9909e90fe5edd42bec/LICENSE
+license_source: https://github.com/primitivesystemsdev/examples/blob/88a358863c51de473dd27d9909e90fe5edd42bec/LICENSE
 tags: [typescript, ai-sdk, approval, background-jobs]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Recover an approved tool job after chat closes
 
@@ -85,4 +82,4 @@ Use synthetic data by default. Confirm scope before migrations, installs or depl
 
 ## Sources and related skills
 
-Adapted from Primitive Systems' approved-job-receipt under the [MIT license](LICENSE). The AI SDK 7 example demonstrates the remote claim and read path. Use `bullmq-specialist` for BullMQ-specific queue handling.
+Adapted from [Primitive Systems' approved-job-receipt](https://github.com/primitivesystemsdev/examples/tree/88a358863c51de473dd27d9909e90fe5edd42bec/skills/approved-job-receipt) under the [MIT license](LICENSE). The [AI SDK 7 example](https://github.com/primitivesystemsdev/examples/tree/88a358863c51de473dd27d9909e90fe5edd42bec/ai-sdk-worker) demonstrates the remote claim and read path. Use `bullmq-specialist` for BullMQ-specific queue handling.

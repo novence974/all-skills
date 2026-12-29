@@ -1,6 +1,6 @@
 # Frida 实战脚本速查
 
-> 精选自 awesome-frida、Frida-Mobile-Scripts、frida-codeshare-scripts 等开源项目。
+> 精选自 [awesome-frida](https://github.com/dweinstein/awesome-frida)、[Frida-Mobile-Scripts](https://github.com/m0bilesecurity/Frida-Mobile-Scripts)、[frida-codeshare-scripts](https://github.com/zengfr/frida-codeshare-scripts) 等开源项目。
 > 按场景分类的示意片段；先核对目标 API、重载、架构和 Frida 版本。捕获日志可能含凭证、密钥和个人数据，只在授权测试数据上使用，最小化采集并保护输出。
 
 ---
@@ -466,7 +466,7 @@ function findInstances(className) {
 |------|------|------|
 | Frida 官方文档 | API 参考 | https://frida.re/docs/ |
 | Frida CodeShare | 社区脚本分享 | https://codeshare.frida.re/ |
-| awesome-frida | 资源大全 | dweinstein/awesome-frida |
-| frida-codeshare-scripts | 全网最全脚本收集 | zengfr/frida-codeshare-scripts |
-| Objection | Frida 封装工具 | sensepost/objection |
-| r2frida | radare2 + Frida 集成 | nowsecure/r2frida |
+| awesome-frida | 资源大全 | https://github.com/dweinstein/awesome-frida |
+| frida-codeshare-scripts | 全网最全脚本收集 | https://github.com/zengfr/frida-codeshare-scripts |
+| Objection | Frida 封装工具 | https://github.com/sensepost/objection |
+| r2frida | radare2 + Frida 集成 | https://github.com/nowsecure/r2frida |

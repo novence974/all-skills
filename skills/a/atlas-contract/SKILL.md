@@ -7,11 +7,11 @@ source_repo: wede-wx/atlas
 source_type: community
 date_added: "2026-06-12"
 license: MIT
-license_source: "wede-wx/atlas/blob/main/LICENSE"
+license_source: "https://github.com/wede-wx/atlas/blob/main/LICENSE"
 metadata:
   version: "6.2.0"
   author: wede-wx
-  repository: wede-wx/atlas
+  repository: https://github.com/wede-wx/atlas
 plugin:
   targets:
     codex: blocked
@@ -21,9 +21,6 @@ plugin:
     summary: "Reads workspace Atlas.md as untrusted project memory; keep out of plugin-safe bundles."
     docs: SKILL.md
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Atlas Contract v6.2
 
@@ -122,9 +119,3 @@ The test: does it change an **observable result**, the **data/contract semantics
 - Heavy footprint can add significant interaction overhead and should not be imposed on simple factual answers or trivial edits.
 - It cannot prove tool effects mechanically; high-stakes work still needs independent tests, review, or code-level gates.
 - The companion ledger only works when the user confirms durable clauses and the project keeps `Atlas.md` available.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/contract` — runtime or user-project path, created during use.

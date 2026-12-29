@@ -2,15 +2,12 @@
 name: ai-native-cli
 description: "Design spec with 98 rules for building CLI tools that AI agents can safely use. Covers structured JSON output, error handling, input contracts, safety guardrails, exit codes, and agent self-description."
 risk: safe
-source: ChaosRealmsAI/agent-cli-spec
+source: https://github.com/ChaosRealmsAI/agent-cli-spec
 date_added: "2026-03-15"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/f66c3e9e13135272f7a0a8def53f0ac712131576/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/f66c3e9e13135272f7a0a8def53f0ac712131576/LICENSE"
 license_attribution: "Guide submitted by ChaosRealmsAI in PR #317. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Agent-Friendly CLI Spec v0.1
 
@@ -316,7 +313,7 @@ Implement by layer -- each phase gets you the next certification level.
 
 ## Additional Resources
 
-- Agent CLI Spec Repository
+- [Agent CLI Spec Repository](https://github.com/ChaosRealmsAI/agent-cli-spec)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

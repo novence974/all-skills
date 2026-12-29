@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-01"
 license: Apache-2.0
-license_source: "apify/agent-skills/blob/64aa987a6c6d1609a09aa6ed717c5ba8687e1392/README.md"
+license_source: "https://github.com/apify/agent-skills/blob/64aa987a6c6d1609a09aa6ed717c5ba8687e1392/README.md"
 license_attribution: "Adapted from apify/agent-skills (skills/apify-lead-generation/SKILL.md). See LICENSE for terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Lead Generation
 

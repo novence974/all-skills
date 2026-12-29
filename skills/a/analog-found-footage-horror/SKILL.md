@@ -3,7 +3,7 @@ name: analog-found-footage-horror
 description: Analog, VHS, CRT, and found-footage horror aesthetics for Blender shots including camera imperfections and documentary framing.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -21,7 +21,3 @@ Documentary camera. Tape damage. Dead channels. Corporate/educational uncanny.
 3. VHS blur, chroma bad, tracking lines
 4. Mundane spaces made wrong
 5. Less monster, more implication
-
-
----
-Source: arjun988/blender-skills (skill `analog-found-footage-horror`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

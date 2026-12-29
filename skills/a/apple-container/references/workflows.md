@@ -44,7 +44,7 @@ the services and run a container.
 
 ```bash
 # 1. Download the signed installer .pkg from the GitHub releases page:
-#    apple/container/releases
+#    https://github.com/apple/container/releases
 #    Double-click the .pkg and follow the prompts (admin password installs under /usr/local).
 
 # 2. Start the background services. On first run this prompts to install the default Linux kernel.

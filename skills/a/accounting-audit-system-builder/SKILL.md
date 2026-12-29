@@ -20,12 +20,9 @@ tags:
 tools: []
 source_repo: WHOISABHISHEKADHIKARI/sme-ops-system-builder
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8045e613dd0eb4fcad17f430cb348ce93e27fae9/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8045e613dd0eb4fcad17f430cb348ce93e27fae9/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1688. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Accounting & Audit System Builder
 
@@ -294,7 +291,7 @@ monthly-closing-statements   -> skills/monthly-closing-statements/SKILL.md    th
 
 ## Related Skills
 
-- Module Catalog - find the relevant module, then read its skill.
+- [Module Catalog](https://github.com/sickn33/agentic-awesome-skills/blob/main/CATALOG.md) - find the relevant module, then read its skill.
 - @expense-management - operational expense claims, upstream of `expense-accounting`.
 - @tax-register - the tax filing calendar, upstream of `tds-booking-payment`.
 - @notification-reminder-hub - turns due dates across these modules into reminders.

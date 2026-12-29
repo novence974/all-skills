@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-03-11"
 license: MIT
-license_source: "sstklen/ai-md/blob/4a53d7274d31e6ff62e9ef85ca17de3f63f97113/LICENSE"
-license_attribution: "MIT applies to the upstream guide adapted for AAS from sstklen/ai-md/blob/4a53d7274d31e6ff62e9ef85ca17de3f63f97113/SKILL.md. The original material is in references/detailed-guide.md. See the explicit grant from sstklen in PR #268. Retain LICENSE. Later AAS prose has separate terms."
+license_source: "https://github.com/sstklen/ai-md/blob/4a53d7274d31e6ff62e9ef85ca17de3f63f97113/LICENSE"
+license_attribution: "MIT applies to the upstream guide adapted for AAS from https://github.com/sstklen/ai-md/blob/4a53d7274d31e6ff62e9ef85ca17de3f63f97113/SKILL.md. The original material is in references/detailed-guide.md. See the explicit grant from sstklen in PR #268. Retain LICENSE. Later AAS prose has separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI.MD v4 — The Complete AI-Native Conversion System
 

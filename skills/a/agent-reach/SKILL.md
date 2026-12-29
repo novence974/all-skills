@@ -3,24 +3,21 @@ name: agent-reach
 description: "Read-only CLI and MCP skill for searching and reading YouTube transcripts, Reddit threads, GitHub issues, X/Twitter posts, podcasts, and web pages."
 category: research
 risk: critical
-source: Panniantong/Agent-Reach
+source: https://github.com/Panniantong/Agent-Reach
 source_type: community
 source_repo: Panniantong/Agent-Reach
-license_source: Panniantong/Agent-Reach/blob/1571cbd75eab08709e5ae3781d9e14a2b0ffd893/LICENSE
+license_source: https://github.com/Panniantong/Agent-Reach/blob/1571cbd75eab08709e5ae3781d9e14a2b0ffd893/LICENSE
 license: MIT
 date_added: "2026-12-22"
 author: Panniantong
 tags: [research, youtube, reddit, github, podcasts, social, mcp, read-only, cli]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Agent Reach
 
 ## Overview
 
-Agent Reach (MIT) provides strictly read-only, structured JSON access to platforms that standard web search often misses — including YouTube transcripts, Reddit threads and comments, GitHub issues and PRs, X/Twitter posts, podcasts, and structured web pages (as well as regional communities such as Bilibili, V2EX, and Xiaohongshu).
+[Agent Reach](https://github.com/Panniantong/Agent-Reach) (MIT) provides strictly read-only, structured JSON access to platforms that standard web search often misses — including YouTube transcripts, Reddit threads and comments, GitHub issues and PRs, X/Twitter posts, podcasts, and structured web pages (as well as regional communities such as Bilibili, V2EX, and Xiaohongshu).
 
 It never posts, comments, likes, messages, or handles user passwords. Existing research skills in this catalog (such as `market-validator` and `flash-compare`) route platform reads through `agent-reach`.
 

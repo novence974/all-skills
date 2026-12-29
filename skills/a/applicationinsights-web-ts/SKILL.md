@@ -2,16 +2,13 @@
 name: applicationinsights-web-ts
 description: "Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web)."
 risk: critical
-source: microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts
+source: https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts
 source_repo: microsoft/skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: microsoft/skills/blob/main/LICENSE
+license_source: https://github.com/microsoft/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Application Insights JavaScript SDK (Web) for TypeScript
 ## When to Use
@@ -192,7 +189,7 @@ Mark elements with `data-ai-*` attributes; clicks are emitted as Custom Events w
 ## SPA Route Tracking
 
 - **Built-in:** set `enableAutoRouteTracking: true`. Hooks `history.pushState/replaceState` and `popstate`.
-- **React Router:** use `@microsoft/applicationinsights-react-js` `withAITracking` HOC (see references/framework-extensions.md).
+- **React Router:** use `@microsoft/applicationinsights-react-js` `withAITracking` HOC (see [references/framework-extensions.md](https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts/references/framework-extensions.md)).
 - **Manual:** call `appInsights.trackPageView({ name, uri })` in your router's `useEffect` on route change. Disable `enableAutoRouteTracking` to avoid double counting.
 
 ## Distributed Tracing (correlate to backend)
@@ -305,7 +302,7 @@ try {
 
 When correctly configured for an approved origin, the browser SDK can attach `traceparent` to outbound `fetch` (when `distributedTracingMode: DistributedTracingModes.W3C`), but these synthetic Dependency records do not themselves create a correctly nested W3C span context; verify trace and parent IDs end-to-end.
 
-For the full attribute reference, well-known values, and content-capture guidance, see references/agent-traces.md.
+For the full attribute reference, well-known values, and content-capture guidance, see [references/agent-traces.md](https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts/references/agent-traces.md).
 
 ### KQL: query GenAI traces in App Insights
 
@@ -323,7 +320,7 @@ dependencies
 
 ## React (TypeScript)
 
-See references/framework-extensions.md for full React, React Native, Angular, Next.js, and Vite recipes.
+See [references/framework-extensions.md](https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts/references/framework-extensions.md) for full React, React Native, Angular, Next.js, and Vite recipes.
 
 ```typescript
 import { ApplicationInsights, DistributedTracingModes } from "@microsoft/applicationinsights-web";
@@ -457,11 +454,11 @@ import {
 
 ## References
 
-- references/agent-traces.md — Full OTel GenAI semconv distilled (agent / model / tool spans, attributes, content capture).
-- references/framework-extensions.md — React, React Native, Angular, Next.js, Vite recipes.
-- references/configuration.md — Full `IConfiguration` reference and tuning guide.
+- [references/agent-traces.md](https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts/references/agent-traces.md) — Full OTel GenAI semconv distilled (agent / model / tool spans, attributes, content capture).
+- [references/framework-extensions.md](https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts/references/framework-extensions.md) — React, React Native, Angular, Next.js, Vite recipes.
+- [references/configuration.md](https://github.com/microsoft/skills/tree/main/.github/plugins/azure-sdk-typescript/skills/applicationinsights-web-ts/references/configuration.md) — Full `IConfiguration` reference and tuning guide.
 - Microsoft Learn: <https://learn.microsoft.com/azure/azure-monitor/app/javascript-sdk>
-- ApplicationInsights-JS source: microsoft/ApplicationInsights-JS
+- ApplicationInsights-JS source: <https://github.com/microsoft/ApplicationInsights-JS>
 - OTel GenAI semantic conventions: <https://opentelemetry.io/docs/specs/semconv/gen-ai/>
 
 ## Limitations

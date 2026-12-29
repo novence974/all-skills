@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [android, app-links, release]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Android App Link Association Audit
 
@@ -64,5 +61,5 @@ The audit does not fetch a host, publish association files, connect to ADB or ac
 - [Digital Asset Links v1 statement syntax](https://developers.google.com/digital-asset-links/v1/statements)
 - [Android Developers App Links and Play signing](https://developer.android.com/training/app-links/configure-assetlinks)
 - [Android 12 host verification behavior](https://developer.android.com/training/app-links/verify-applinks)
-- mobile-developer
-- mobile-security-coder
+- [mobile-developer](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mobile-developer/SKILL.md)
+- [mobile-security-coder](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mobile-security-coder/SKILL.md)

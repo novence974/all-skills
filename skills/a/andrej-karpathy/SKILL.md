@@ -6,7 +6,7 @@ source: community
 source_repo: multica-ai/andrej-karpathy-skills
 source_type: community
 license: MIT
-license_source: "multica-ai/andrej-karpathy-skills/blob/main/skills/karpathy-guidelines/SKILL.md"
+license_source: "https://github.com/multica-ai/andrej-karpathy-skills/blob/main/skills/karpathy-guidelines/SKILL.md"
 date_added: '2026-03-06'
 author: renat
 tags:
@@ -21,9 +21,6 @@ tools:
 - gemini-cli
 - codex-cli
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Karpathy Guidelines
 

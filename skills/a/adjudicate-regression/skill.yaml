@@ -1,5 +1,0 @@
-name: "adjudicate-regression"
-title: "Adjudicate a Regression"
-description: "Decide whether a behavior change is a true regression or an intended change."
-category: "Development"
-include_in_prompt: false

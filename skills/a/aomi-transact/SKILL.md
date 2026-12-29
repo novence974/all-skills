@@ -5,7 +5,7 @@ risk: critical
 source: "aomi-labs/skills (MIT)"
 source_repo: "aomi-labs/skills"
 license: MIT
-license_source: "aomi-labs/skills/blob/main/LICENSE"
+license_source: "https://github.com/aomi-labs/skills/blob/main/LICENSE"
 date_added: "2026-05-06"
 tags:
   - defi
@@ -17,9 +17,6 @@ tags:
   - agent
   - intent
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Aomi Transact
 
@@ -121,9 +118,9 @@ bridge receipt is not destination completion. Check live balances, chain IDs,
 RPC endpoints, current quotes and the exact prepared bytes. Stop a missing
 capability branch rather than guessing commands or reconstructing calldata.
 
-Use the maintained command reference,
-workflow,
-and credential rules
+Use the maintained [command reference](https://github.com/aomi-labs/skills/blob/c3f7ed922fc2762b1a23a49552e2ab7c86caf7de/aomi-transact/references/commands.md),
+[workflow](https://github.com/aomi-labs/skills/blob/c3f7ed922fc2762b1a23a49552e2ab7c86caf7de/aomi-transact/references/workflows.md),
+and [credential rules](https://github.com/aomi-labs/skills/blob/c3f7ed922fc2762b1a23a49552e2ab7c86caf7de/aomi-transact/references/gotchas.md)
 when that branch is needed. This update follows Aomi's MIT-licensed canonical
 source at `c3f7ed922fc2762b1a23a49552e2ab7c86caf7de` and retains this catalog's
 separate signing-approval gate.
@@ -146,18 +143,18 @@ This skill can sign and broadcast on-chain transactions worth real value. Use on
 
 ## Source
 
-- **Upstream**: aomi-labs/skills — MIT licensed
+- **Upstream**: [aomi-labs/skills](https://github.com/aomi-labs/skills) — MIT licensed
 - **Author**: [Aomi Labs](https://aomi.dev)
 - **CLI**: [`@aomi-labs/cli`](https://www.npmjs.com/package/@aomi-labs/cli) on npm; `@aomi-labs/client` is the SDK
-- **Security review**: aomi-transact/SECURITY.md — OWASP AST01–AST10 walkthrough plus captured scanner reports
+- **Security review**: [aomi-transact/SECURITY.md](https://github.com/aomi-labs/skills/blob/main/aomi-transact/SECURITY.md) — OWASP AST01–AST10 walkthrough plus captured scanner reports
 
 ## Additional Resources
 
 For the full skill including per-flow examples (CCTP bridge, Aave supply, Lido stake, Uniswap swap), AA mode reference, drain-vector table, troubleshooting guide, and the bash workflow template, see the upstream repo:
 
-- Account Abstraction reference
-- App catalog (25+ apps)
-- Flow examples
-- Drain-vector reference
-- Troubleshooting
-- aomi-workflow.sh template
+- [Account Abstraction reference](https://github.com/aomi-labs/skills/blob/main/aomi-transact/references/account-abstraction.md)
+- [App catalog (25+ apps)](https://github.com/aomi-labs/skills/blob/main/aomi-transact/references/apps.md)
+- [Flow examples](https://github.com/aomi-labs/skills/blob/main/aomi-transact/references/examples.md)
+- [Drain-vector reference](https://github.com/aomi-labs/skills/blob/main/aomi-transact/references/drain-vectors.md)
+- [Troubleshooting](https://github.com/aomi-labs/skills/blob/main/aomi-transact/references/troubleshooting.md)
+- [aomi-workflow.sh template](https://github.com/aomi-labs/skills/blob/main/aomi-transact/templates/aomi-workflow.sh)

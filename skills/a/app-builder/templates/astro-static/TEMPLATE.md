@@ -1,31 +1,76 @@
-# Template
+---
+name: astro-static
+description: Astro static site template principles. Content-focused websites, blogs, documentation.
+---
 
-Bundled template for the **app-builder** skill. `SKILL.md` in the skill root is the source of truth; this file completes the reference it points to.
+# Astro Static Site Template
 
-## Skill purpose
+## Tech Stack
 
-Main application building orchestrator. Creates full-stack applications from natural language requests. Determines project type, selects tech stack, coordinates agents.
+| Component | Technology |
+|-----------|------------|
+| Framework | Astro 4.x |
+| Content | MDX + Content Collections |
+| Styling | Tailwind CSS |
+| Integrations | Sitemap, RSS, SEO |
+| Output | Static/SSG |
 
-## Where this file is used
+---
 
-- [astro-static](templates/astro-static/TEMPLATE.md) | Astro + MDX | Blog / Docs
+## Directory Structure
 
-## Template
-
-Replace every `{{placeholder}}` with the project's real values before use. Delete sections that do not apply instead of leaving them empty.
-
-```text
-Title: {{title}}
-Owner: {{owner}}
-Goal: {{goal}}
-Inputs: {{inputs}}
-Steps: {{steps}}
-Output: {{output}}
-Verification: {{how the result is checked}}
+```
+project-name/
+├── src/
+│   ├── components/      # .astro components
+│   ├── content/         # MDX content
+│   │   ├── blog/
+│   │   └── config.ts    # Collection schemas
+│   ├── layouts/         # Page layouts
+│   ├── pages/           # File-based routing
+│   └── styles/
+├── public/              # Static assets
+├── astro.config.mjs
+└── package.json
 ```
 
-## Verification
+---
 
-- The referenced path exists inside the installed skill folder.
-- The work follows `SKILL.md`; this file adds no conflicting instruction.
-- Any placeholder, missing input, or unverified claim is reported explicitly.
+## Key Concepts
+
+| Concept | Description |
+|---------|-------------|
+| Content Collections | Type-safe content with Zod schemas |
+| Islands Architecture | Partial hydration for interactivity |
+| Zero JS by default | Static HTML unless needed |
+| MDX Support | Markdown with components |
+
+---
+
+## Setup Steps
+
+1. `npm create astro@latest {{name}}`
+2. Add integrations: `npx astro add mdx tailwind sitemap`
+3. Configure `astro.config.mjs`
+4. Create content collections
+5. `npm run dev`
+
+---
+
+## Deployment
+
+| Platform | Method |
+|----------|--------|
+| Vercel | Auto-detected |
+| Netlify | Auto-detected |
+| Cloudflare Pages | Auto-detected |
+| GitHub Pages | Build + deploy action |
+
+---
+
+## Best Practices
+
+- Use Content Collections for type safety
+- Leverage static generation
+- Add islands only where needed
+- Optimize images with Astro Image

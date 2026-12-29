@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-04-02"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/9001fd90a73d291a67bb2242dbb30234413d2b37/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/9001fd90a73d291a67bb2242dbb30234413d2b37/LICENSE-CONTENT"
 license_attribution: "Guide submitted by UrRhb in PR #438. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AgentFlow
 
@@ -161,7 +158,7 @@ Automatic guardrails: warning at $3/$8, hard stop at $10/$20 (Sonnet/Opus) with 
 
 ```bash
 # Clone the repo
-git clone UrRhb/agentflow.git
+git clone https://github.com/UrRhb/agentflow.git
 
 # Copy skills and prompts to your Claude Code config
 # Inspect the fixed checkout, license and host-supported setup.
@@ -208,10 +205,10 @@ Or install as a Claude Code plugin:
 
 ## Additional Resources
 
-- AgentFlow Repository
-- Architecture Documentation
-- Gap Registry (45 failure modes)
-- Getting Started Guide
+- [AgentFlow Repository](https://github.com/UrRhb/agentflow)
+- [Architecture Documentation](https://github.com/UrRhb/agentflow/blob/main/docs/architecture.md)
+- [Gap Registry (45 failure modes)](https://github.com/UrRhb/agentflow/blob/main/docs/gap-registry.md)
+- [Getting Started Guide](https://github.com/UrRhb/agentflow/blob/main/docs/getting-started.md)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

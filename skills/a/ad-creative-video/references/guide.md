@@ -24,7 +24,7 @@ export const AdTemplate: React.FC<{v: Variant}> = ({v}) => {
 };
 ```
 
-See `references/batch-ad-pipeline.md` for the complete template, the CSV→props parser with validation, and the brand-lock theme object.
+See [`references/batch-ad-pipeline.md`](https://github.com/iart-ai/ad-video-skills/blob/b4375b43d573c0a93257bcfbcdd907ce7d83be1d/skills/ad-creative-video/references/batch-ad-pipeline.md) for the complete template, the CSV→props parser with validation, and the brand-lock theme object.
 
 ## 1 template × CSV = N variants
 
@@ -39,7 +39,7 @@ for f in props/*.json; do
 done
 ```
 
-To build a clean test matrix, hold every column constant and vary one: 5 hooks × 1 body = 5 ads (hook test); then take the winning hook × 3 CTAs (CTA test). `references/batch-ad-pipeline.md` has a matrix generator that expands variable lists into the CSV so combinatorial tests stay one-variable-at-a-time.
+To build a clean test matrix, hold every column constant and vary one: 5 hooks × 1 body = 5 ads (hook test); then take the winning hook × 3 CTAs (CTA test). [`references/batch-ad-pipeline.md`](https://github.com/iart-ai/ad-video-skills/blob/b4375b43d573c0a93257bcfbcdd907ce7d83be1d/skills/ad-creative-video/references/batch-ad-pipeline.md) has a matrix generator that expands variable lists into the CSV so combinatorial tests stay one-variable-at-a-time.
 
 ## Multi-aspect export
 
@@ -61,7 +61,7 @@ for ar in 9x16 4x5 1x1; do
 done
 ```
 
-Keep critical content out of the 9:16 bottom third — that is where the platform stacks captions, the CTA button, and the username. `references/platform-specs.md` has exact pixel safe zones and per-platform duration/format limits.
+Keep critical content out of the 9:16 bottom third — that is where the platform stacks captions, the CTA button, and the username. [`references/platform-specs.md`](https://github.com/iart-ai/ad-video-skills/blob/b4375b43d573c0a93257bcfbcdd907ce7d83be1d/skills/ad-creative-video/references/platform-specs.md) has exact pixel safe zones and per-platform duration/format limits.
 
 ## Output checklist
 
@@ -114,5 +114,5 @@ npx remotion render AdTemplate out/demo.gif --codec=gif --props=props/v1.json   
 
 ## Reference files
 
-- `references/batch-ad-pipeline.md` — the full runnable Remotion ad template, the CSV→typed-props parser with validation, a one-variable test-matrix generator, the brand-lock theme object, and the complete batch + multi-aspect render script.
-- `references/platform-specs.md` — exact 2025/2026 pixel safe zones, durations, aspect ratios, and format limits for Meta Feed/Reels/Stories, TikTok In-Feed, and YouTube, plus a hook→CTA message-match worksheet.
+- [`references/batch-ad-pipeline.md`](https://github.com/iart-ai/ad-video-skills/blob/b4375b43d573c0a93257bcfbcdd907ce7d83be1d/skills/ad-creative-video/references/batch-ad-pipeline.md) — the full runnable Remotion ad template, the CSV→typed-props parser with validation, a one-variable test-matrix generator, the brand-lock theme object, and the complete batch + multi-aspect render script.
+- [`references/platform-specs.md`](https://github.com/iart-ai/ad-video-skills/blob/b4375b43d573c0a93257bcfbcdd907ce7d83be1d/skills/ad-creative-video/references/platform-specs.md) — exact 2025/2026 pixel safe zones, durations, aspect ratios, and format limits for Meta Feed/Reels/Stories, TikTok In-Feed, and YouTube, plus a hook→CTA message-match worksheet.

@@ -3,7 +3,7 @@ name: apocalypse-worlds
 description: Apocalyptic and dystopian world art direction for Blender including post-apocalyptic, zombie, alien invasion, post-human, dystopian, and utopian contrast sets.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -17,7 +17,3 @@ Collapse language: scavenged materials, faded brands, improvised repairs.
 
 ## Lanes
 Post-apoc wasteland · Zombie cities · Alien invasion damage · Dystopian control · Utopian veneer · Post-human ruins
-
-
----
-Source: arjun988/blender-skills (skill `apocalypse-worlds`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

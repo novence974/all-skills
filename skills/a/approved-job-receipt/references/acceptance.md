@@ -15,7 +15,7 @@ Add these to the app's tests with synthetic data and a fake queue or provider.
 
 ## Optional example check
 
-In the pinned example, inspect `inventory-tools.ts`. The server calls `prepare` once per user action. Use `request.settings()` for the proposal and `request.settings(id)` only on the verified approval continuation. Reconstruct the request and call `request.status()` directly after restart. The app still owns action deduplication, one-time decisions, result storage and notification.
+In the [pinned example](https://github.com/primitivesystemsdev/examples/tree/88a358863c51de473dd27d9909e90fe5edd42bec/ai-sdk-worker), inspect `inventory-tools.ts`. The server calls `prepare` once per user action. Use `request.settings()` for the proposal and `request.settings(id)` only on the verified approval continuation. Reconstruct the request and call `request.status()` directly after restart. The app still owns action deduplication, one-time decisions, result storage and notification.
 
 For an optional local check, get permission before downloading that revision to a disposable review directory. Review all files, scripts, hooks, links, binaries, network access, credential use and privileged or destructive operations. Ask again before installing or executing anything. In a clean copy of `ai-sdk-worker` with Node 24.20+ on the 24.x line, the install writes dependencies and may contact npm. Use no credentials. Skip any live deployment or provider checks.
 

@@ -3,7 +3,7 @@ name: anime-style
 description: Anime and cel-shaded art direction for Blender with hard color breaks, toon shaders, clean silhouettes, and anime proportion language.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -72,7 +72,3 @@ Hard color breaks. Clean silhouettes. Cel shading. Anime proportion language.
 |-------|-----------|----------|
 | Cel Shader Setup | `references/cel-shader-setup.md` | When needed |
 | Anime Proportion | `references/anime-proportion.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `anime-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

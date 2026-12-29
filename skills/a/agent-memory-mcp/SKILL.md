@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/2db2ca8220f4b029950b119ee258dca1bd9da822/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2db2ca8220f4b029950b119ee258dca1bd9da822/LICENSE"
 license_attribution: "Guide submitted by arathiesh in PR #12. Credited to Amit Rathiesh. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Agent Memory Skill
 
@@ -28,7 +25,7 @@ This skill provides a persistent, searchable memory bank that automatically sync
 
    ```bash
    review_dir="$(mktemp -d)"
-   git clone --filter=blob:none webzler/agentMemory.git "$review_dir/agent-memory"
+   git clone --filter=blob:none https://github.com/webzler/agentMemory.git "$review_dir/agent-memory"
    git -C "$review_dir/agent-memory" checkout --detach 0409b7b7bb6fe443d0d4b6a6b1ee0d4df214f3cd
    git -C "$review_dir/agent-memory" ls-files
    ```

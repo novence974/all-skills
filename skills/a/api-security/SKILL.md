@@ -2,16 +2,13 @@
 name: api-security
 description: "Authorized security assessment of REST, GraphQL, WebSocket, and SOAP APIs: discovery, authentication and authorization flaws (BOLA/IDOR, JWT/OAuth), rate-limit testing, and a structured multi-phase methodology."
 risk: offensive
-source: "zhaoxuya520/reverse-skill"
+source: "https://github.com/zhaoxuya520/reverse-skill"
 source_repo: "zhaoxuya520/reverse-skill"
 source_type: community
 date_added: "2026-08-25"
 license: "MIT"
-license_source: "zhaoxuya520/reverse-skill/blob/main/LICENSE"
+license_source: "https://github.com/zhaoxuya520/reverse-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.
@@ -205,6 +202,6 @@ GET 突变 → CSRF 风险
 - Only run against APIs you are explicitly authorized to test.
 - Some checks are intrusive; prefer non-production mirrors when available.
 
-> Adapted from zhaoxuya520/reverse-skill (MIT).
+> Adapted from [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (MIT).
 
 Do not expand this checklist into every attack automatically. Agree request-rate/concurrency budgets and stop conditions; load/DoS, metadata access, credential cracking and persistent CI scanning require specific scope. Use controlled canary objects rather than deleting real users. Introspection or an exposed IDE alone is not proof of a vulnerability. Named tool capabilities and command flags are historical references, not verified installations; `tool-index` and `RULES` are not bundled. UUIDs are not feasibly brute-force enumerable; use known authorized object IDs.

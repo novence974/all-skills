@@ -202,7 +202,7 @@ You are working in a production codebase. Follow these rules strictly:
 # Note: Copilot content exclusion is configured at the org/repo level
 # via GitHub settings. This file documents intended exclusions and
 # can be referenced by org admins when configuring the settings at
-#  > Org Settings > Copilot > Content Exclusions.
+# github.com > Org Settings > Copilot > Content Exclusions.
 
 content_exclusions:
   paths:
@@ -269,8 +269,8 @@ iptables -A AGENT_CHAIN -d files.pythonhosted.org -p tcp --dport 443 -j ACCEPT
 iptables -A AGENT_CHAIN -d proxy.golang.org -p tcp --dport 443 -j ACCEPT
 
 # Allow GitHub for git operations
-iptables -A AGENT_CHAIN -d  -p tcp --dport 443 -j ACCEPT
-iptables -A AGENT_CHAIN -d  -p tcp --dport 22 -j ACCEPT
+iptables -A AGENT_CHAIN -d github.com -p tcp --dport 443 -j ACCEPT
+iptables -A AGENT_CHAIN -d github.com -p tcp --dport 22 -j ACCEPT
 
 # Block everything else
 iptables -A AGENT_CHAIN -j DROP
@@ -288,7 +288,7 @@ Explicit proxy sketch, not transparent interception. Configure authentication he
 # Transparent proxy for AI agent network requests
 
 acl agent_user proxy_auth ai-agent
-acl allowed_domains dstdomain .npmjs.org .pypi.org . .golang.org
+acl allowed_domains dstdomain .npmjs.org .pypi.org .github.com .golang.org
 
 # Allow only specific domains
 http_access allow agent_user allowed_domains
@@ -437,7 +437,7 @@ def log_pr_created(agent: str, pr_url: str, files_changed: list[str]) -> None:
 # Usage example:
 # log_file_write("claude-code", "src/api/handler.py", 42)
 # log_command("claude-code", "npm test", 0)
-# log_pr_created("claude-code", "org/repo/pull/99", ["src/main.py"])
+# log_pr_created("claude-code", "https://github.com/org/repo/pull/99", ["src/main.py"])
 ```
 
 ### Querying the Audit Log

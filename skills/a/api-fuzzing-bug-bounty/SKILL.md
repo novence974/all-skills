@@ -6,12 +6,9 @@ source: community
 author: zebbern
 date_added: "2026-02-27"
 license: MIT
-license_source: "zebbern/claude-code-guide/blob/2e18e72e9c159c8df2ae3846e271618d5e7db9c8/LICENSE"
+license_source: "https://github.com/zebbern/claude-code-guide/blob/2e18e72e9c159c8df2ae3846e271618d5e7db9c8/LICENSE"
 license_attribution: "Adapted for AAS from zebbern/claude-code-guide (skills/api-fuzzing-bug-bounty/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
@@ -371,26 +368,26 @@ When receiving 403/401, try these bypasses:
 
 | Category | Tool | URL |
 |----------|------|-----|
-| API Fuzzing | Fuzzapi | Fuzzapi/fuzzapi |
-| API Fuzzing | API-fuzzer | Fuzzapi/API-fuzzer |
-| API Fuzzing | Astra | flipkart-incubator/Astra |
-| API Security | apicheck | BBVA/apicheck |
-| API Discovery | Kiterunner | assetnote/kiterunner |
-| API Discovery | openapi_security_scanner | ngalongc/openapi_security_scanner |
-| API Toolkit | APIKit | API-Security/APIKit |
+| API Fuzzing | Fuzzapi | github.com/Fuzzapi/fuzzapi |
+| API Fuzzing | API-fuzzer | github.com/Fuzzapi/API-fuzzer |
+| API Fuzzing | Astra | github.com/flipkart-incubator/Astra |
+| API Security | apicheck | github.com/BBVA/apicheck |
+| API Discovery | Kiterunner | github.com/assetnote/kiterunner |
+| API Discovery | openapi_security_scanner | github.com/ngalongc/openapi_security_scanner |
+| API Toolkit | APIKit | github.com/API-Security/APIKit |
 | API Keys | API Guesser | api-guesser.netlify.app |
-| GUID | GUID Guesser | DanaEpp/8c6803e542f094da5c4079622f9b4d18 |
-| GraphQL | InQL | doyensec/inql |
-| GraphQL | GraphCrawler | gsmith257-cyber/GraphCrawler |
-| GraphQL | graphw00f | dolevf/graphw00f |
-| GraphQL | clairvoyance | nikitastupin/clairvoyance |
-| GraphQL | batchql | assetnote/batchql |
-| GraphQL | graphql-cop | dolevf/graphql-cop |
-| Wordlists | SecLists | danielmiessler/SecLists |
+| GUID | GUID Guesser | gist.github.com/DanaEpp/8c6803e542f094da5c4079622f9b4d18 |
+| GraphQL | InQL | github.com/doyensec/inql |
+| GraphQL | GraphCrawler | github.com/gsmith257-cyber/GraphCrawler |
+| GraphQL | graphw00f | github.com/dolevf/graphw00f |
+| GraphQL | clairvoyance | github.com/nikitastupin/clairvoyance |
+| GraphQL | batchql | github.com/assetnote/batchql |
+| GraphQL | graphql-cop | github.com/dolevf/graphql-cop |
+| Wordlists | SecLists | github.com/danielmiessler/SecLists |
 | Swagger Parser | Swagger-EZ | rhinosecuritylabs.github.io/Swagger-EZ |
-| Swagger Routes | swagroutes | amalmurali47/swagroutes |
+| Swagger Routes | swagroutes | github.com/amalmurali47/swagroutes |
 | API Mindmap | MindAPI | dsopas.github.io/MindAPI/play |
-| JSON Paths | json2paths | s0md3v/dump/tree/master/json2paths |
+| JSON Paths | json2paths | github.com/s0md3v/dump/tree/master/json2paths |
 
 ---
 

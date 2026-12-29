@@ -1,19 +1,17 @@
 ---
 name: api-rate-limit-handler
-description: "Implement bounded, idempotency-aware API throttling, backoff, and retry handling for 429 and transient 5xx responses."
-category: development
-risk: safe
-source: self
-source_type: self
-date_added: "2026-08-26"
-author: Prajeeth-12
-tags: [rate-limiting, retry, backoff, api, resilience, throttle, 429]
-tools: [claude, cursor, codex, gemini]
-license: "MIT"
+description: Implement bounded, idempotency-aware API throttling, backoff, and retry handling for 429 and transient 5xx responses.
+license: MIT
+metadata:
+  aas-category: development
+  aas-risk: safe
+  aas-source: self
+  aas-source-type: self
+  aas-date-added: '2026-08-26'
+  aas-author: Prajeeth-12
+  aas-tags: '["rate-limiting","retry","backoff","api","resilience","throttle",429]'
+  aas-tools: '["claude","cursor","codex","gemini"]'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # API Rate Limit Handler
 
@@ -196,7 +194,7 @@ async function rateLimitedFetch(url: string, options: RequestInit) {
 
 ```typescript
 const response = await fetchWithRetry(
-  "repos/OWNER/REPO",
+  "https://api.github.com/repos/OWNER/REPO",
   {
     method: "GET",
     headers: {

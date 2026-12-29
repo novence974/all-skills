@@ -10,11 +10,8 @@ date_added: "2026-12-15"
 author: rhinorescuejason-cpu
 tags: [ffmpeg, ffprobe, video, gpt-6-3-astra, codex, editing, proxy, youtube-shorts, podcast]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/d182c02dd52649fb65e296b079d21f61c2ed7b82/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/d182c02dd52649fb65e296b079d21f61c2ed7b82/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # GPT-6.3 Astra Video Rough-Cut & 272K Token Budget Guard
 
@@ -123,7 +120,7 @@ Illustrative expected result:
 
 ## Sources and related skills
 
-- Upstream MIT skill repository (pinned revision `d182c02dd52649fb65e296b079d21f61c2ed7b82`): rhinorescuejason-cpu/ai-video-agent-skills
-- Companion zero-dependency MIT CLI (pinned revision `21c93061059cab1f89269647c9080700922ddf4a`): rhinorescuejason-cpu/astra-video-guard
+- Upstream MIT skill repository (pinned revision `d182c02dd52649fb65e296b079d21f61c2ed7b82`): [rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/d182c02dd52649fb65e296b079d21f61c2ed7b82/skills/astra-video-rough-cut-budget-guard/SKILL.md)
+- Companion zero-dependency MIT CLI (pinned revision `21c93061059cab1f89269647c9080700922ddf4a`): [rhinorescuejason-cpu/astra-video-guard](https://github.com/rhinorescuejason-cpu/astra-video-guard/tree/21c93061059cab1f89269647c9080700922ddf4a)
 - Companion guide & free local calculators: [ShortsCutAI — Astra Rough-Cut Budget Guard](https://shortscutai.com/skills/astra-video-rough-cut-budget-guard) · [GPT-6.3 Astra Video Cost Calculator](https://shortscutai.com/calculators/gpt-6-3-astra-video-cost-calculator) · [9:16 Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker)
 - Related merged skills: `ffmpeg-lufs-voiceover-mastering`, `openshorts-local-clip-pipeline`, `faster-whisper-karaoke-silence-cutter`, `whisperx-diarized-captions`, `voxcpm-local-voice-design-clone`

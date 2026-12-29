@@ -7,12 +7,9 @@ risk: safe
 source: personal
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/2247db8930e296d7e86c52819922f847ded61e2a/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2247db8930e296d7e86c52819922f847ded61e2a/LICENSE"
 license_attribution: "Original guide submitted by Andruia in PR #130. Retain the MIT notice in LICENSE. Later AAS additions and referenced material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use
 Use this skill at the very beginning of a project to diagnose the workspace, determine whether it's a "Pure Engine" (new) or "Evolution" (existing) project, and to set the initial technical roadmap and expert squad.
@@ -77,8 +74,8 @@ Para ambos escenarios, tras recibir las respuestas:
 
 ## Proveniencia
 
-Se conserva la atribución heredada `source: personal`. La primera copia registrada
-en AAS
+Se conserva la atribución heredada `source: personal`. La [primera copia registrada
+en AAS](https://github.com/sickn33/agentic-awesome-skills/blob/f88fde08b2fe1279f6a99b12e2001861d907d137/skills/00-andruia-consultant/SKILL.md)
 permite rastrear este texto, pero no identifica por sí sola el repositorio original
 de Andru.ia ni prueba una licencia independiente. No presentar esta copia como
 una integración oficial o una autoría nueva del mantenedor de AAS.

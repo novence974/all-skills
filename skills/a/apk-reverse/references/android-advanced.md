@@ -163,7 +163,7 @@ Memory.patchCode(addr, 4, function(code) {
 
 ```javascript
 // Frida 通用 SSL Pinning 绕过
-// 来源: 0xCD4/SSL-bypass
+// 来源: https://github.com/0xCD4/SSL-bypass
 Java.perform(function() {
     // 1. TrustManager 绕过
     var TrustManager = Java.registerClass({
@@ -361,7 +361,7 @@ Java.perform(function() {
 | 资源 | 说明 | 链接 |
 |------|------|------|
 | OWASP MASTG | 移动安全测试指南 | https://mas.owasp.org/ |
-| FridaBypassKit | 通用绕过框架 | okankurtuluss/FridaBypassKit |
-| SSL-bypass | 通用 SSL Pinning 绕过 | 0xCD4/SSL-bypass |
-| awesome-frida | Frida 资源合集 | dweinstein/awesome-frida |
-| Android Security Awesome | Android 安全资源 | ashishb/android-security-awesome |
+| FridaBypassKit | 通用绕过框架 | https://github.com/okankurtuluss/FridaBypassKit |
+| SSL-bypass | 通用 SSL Pinning 绕过 | https://github.com/0xCD4/SSL-bypass |
+| awesome-frida | Frida 资源合集 | https://github.com/dweinstein/awesome-frida |
+| Android Security Awesome | Android 安全资源 | https://github.com/ashishb/android-security-awesome |

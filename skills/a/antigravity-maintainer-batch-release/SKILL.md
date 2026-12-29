@@ -5,12 +5,9 @@ risk: critical
 source: self
 date_added: "2026-07-18"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/e48ae9651bdec11463113b02f4167844e2612f19/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/e48ae9651bdec11463113b02f4167844e2612f19/LICENSE-CONTENT"
 license_attribution: "Original guide submitted by sickn33 in PR #914. Applies to original AAS prose. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Antigravity Maintainer Batch Release
 

@@ -3,7 +3,7 @@ name: agentapigate-web-data-mcp
 description: "Query live Google SERP, news, B2B company firmographics, ATS jobs, and e-commerce prices in normalized JSON via AgentAPIGate's read-only MCP server."
 category: development
 risk: critical
-source: agentapigate-dev/web-search-mcp-skill
+source: https://github.com/agentapigate-dev/web-search-mcp-skill
 source_repo: agentapigate-dev/web-search-mcp-skill
 source_type: community
 license: MIT
@@ -12,9 +12,6 @@ date_added: "2026-12-09"
 author: agentapigate-dev
 tags: [mcp, web-search, serp, b2b-enrichment, ecommerce, x402]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AgentAPIGate Real-Time Web Data MCP
 

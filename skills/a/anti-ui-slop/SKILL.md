@@ -3,7 +3,7 @@ name: anti-ui-slop
 description: "Stop coding agents from shipping generic UI. Extend the product's design system, use UIZZE evidence only when useful, cover required states, and inspect the rendered result."
 category: frontend
 risk: safe
-source: uizze/uizze/tree/main/skills/anti-ui-slop
+source: https://github.com/uizze/uizze/tree/main/skills/anti-ui-slop
 source_repo: uizze/uizze
 source_type: official
 date_added: "2026-08-16"
@@ -11,11 +11,8 @@ author: UIZZE
 tags: [ui, ux, frontend, design, anti-ui-slop]
 tools: [claude, codex, cursor, copilot]
 license: MIT
-license_source: uizze/uizze/blob/main/LICENSE
+license_source: https://github.com/uizze/uizze/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Stop Making UI Slop
 

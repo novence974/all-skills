@@ -5,12 +5,9 @@ risk: safe
 source: "Dimillian/Skills (MIT)"
 date_added: "2026-03-25"
 license: MIT
-license_source: "dimillian/skills/blob/2bf48d74260dedf1ea24cbef9c779d70e22184c8/LICENSE"
+license_source: "https://github.com/dimillian/skills/blob/2bf48d74260dedf1ea24cbef9c779d70e22184c8/LICENSE"
 license_attribution: "Adapted for AAS from dimillian/skills (app-store-changelog/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # App Store Changelog
 

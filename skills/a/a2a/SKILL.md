@@ -7,15 +7,12 @@ source: community
 source_repo: stlin256/article-to-art
 source_type: community
 license: MIT
-license_source: stlin256/article-to-art/blob/c18f172d385f5e38bc2b8c60ad8a432a3439fac9/LICENSE
+license_source: https://github.com/stlin256/article-to-art/blob/c18f172d385f5e38bc2b8c60ad8a432a3439fac9/LICENSE
 date_added: "2026-12-04"
 author: stlin256
 tags: [editorial-illustration, visual-metaphors, mixed-media, image-generation]
 tools: [image-generation]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Article to Art
 ## Overview
@@ -471,6 +468,6 @@ Use the configured image tool on the art brief, generated prompt, and references
 
 ## Sources and related skills
 
-- Article to Art source at the imported revision
+- [Article to Art source at the imported revision](https://github.com/stlin256/article-to-art/blob/c18f172d385f5e38bc2b8c60ad8a432a3439fac9/skills/a2a/SKILL.md)
 - [MIT license](LICENSE)
 - [A–J style library](references/visual-styles.md)

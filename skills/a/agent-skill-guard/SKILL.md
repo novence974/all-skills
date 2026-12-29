@@ -11,11 +11,8 @@ author: bgdnkor
 tags: [security, skill-audit, prompt-injection, mcp, sarif, unicode]
 tools: [claude, cursor, codex, gemini, copilot]
 license: "MIT"
-license_source: "bgdnkor/agent-skill-guard/blob/463012ccd177040d06039c3f7d684e16fda11b29/LICENSE"
+license_source: "https://github.com/bgdnkor/agent-skill-guard/blob/463012ccd177040d06039c3f7d684e16fda11b29/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Agent Skill Guard
 
@@ -87,7 +84,7 @@ Expected result (illustrative):
 
 ## Sources and related skills
 
-- Upstream repository (MIT, zero-dependency CLI + SARIF 2.1.0 + tests): bgdnkor/agent-skill-guard
+- Upstream repository (MIT, zero-dependency CLI + SARIF 2.1.0 + tests): https://github.com/bgdnkor/agent-skill-guard
 - Client-side browser scanner: https://bgdnkor.github.io/agent-skill-guard/
 - Related manual framework in this catalog: `skills/skill-audit/SKILL.md`
 - Related static analysts in this catalog: `skills/audit-skills`, `skills/mcp-dependency-drift-audit`, `skills/mcp-server-security`

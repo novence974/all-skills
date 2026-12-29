@@ -2,16 +2,13 @@
 name: add-app-clip
 description: Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.
 risk: critical
-source: expo/skills/tree/main/plugins/expo/skills/add-app-clip
+source: https://github.com/expo/skills/tree/main/plugins/expo/skills/add-app-clip
 source_repo: expo/skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: expo/skills/blob/main/LICENSE
+license_source: https://github.com/expo/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Add an App Clip to an Expo App
 ## When to Use
@@ -46,7 +43,7 @@ Third-party package commands (`bun create target`, setup-safari, testflight) can
 bun create target clip
 ```
 
-This installs `@bacons/apple-targets`, adds it to the `plugins` array in `app.json`, and writes:
+This installs [`@bacons/apple-targets`](https://github.com/EvanBacon/expo-apple-targets), adds it to the `plugins` array in `app.json`, and writes:
 
 - `targets/clip/expo-target.config.js` — the target's config plugin
 - `targets/clip/Info.plist` — Clip Info.plist
@@ -79,7 +76,7 @@ In `targets/clip/expo-target.config.js`, declare the Clip's entitlement:
 /** @type {import('@bacons/apple-targets/app.plugin').ConfigFunction} */
 module.exports = (config) => ({
   type: "clip",
-  icon: "expo.png",
+  icon: "https://github.com/expo.png",
   entitlements: {
     "com.apple.developer.associated-domains": ["appclips:may20.expo.app"],
   },

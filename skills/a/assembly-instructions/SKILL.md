@@ -9,12 +9,9 @@ date_added: "2026-12-20"
 author: sickn33
 tags: [assembly, furniture, illustration, instructions]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/e2fbe01935b4db7534ec7e51ff0cdd2b0578d9ca/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/e2fbe01935b4db7534ec7e51ff0cdd2b0578d9ca/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3429. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Assembly instructions
 
@@ -47,4 +44,4 @@ The ledger checks counts and order only. It cannot certify stability, strength o
 
 ## Related project
 
-prashaantr’s PDF generator is a separate implementation. This independently written workflow includes no files from it and requires no external image service.
+[prashaantr’s PDF generator](https://github.com/prashaantr/ikea-assembly-instructions/tree/27a4f96719135c7944800f31c916a26d536ea1ef) is a separate implementation. This independently written workflow includes no files from it and requires no external image service.

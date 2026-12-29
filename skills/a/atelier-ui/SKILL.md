@@ -3,19 +3,16 @@ name: "atelier-ui"
 description: "Route frontend builds across brand sites, app dashboards, and 3D scenes using 1-turn intake, WCAG AA palettes, anti-slop rules, and visual QA."
 category: "frontend"
 risk: "safe"
-source: "yashh1323/atelier-ui"
+source: "https://github.com/yashh1323/atelier-ui"
 source_repo: "yashh1323/atelier-ui"
 source_type: "community"
 license: "MIT"
-license_source: "yashh1323/atelier-ui/blob/a58151b66421769e1d59f0df3ed04b8c596481f7/LICENSE"
+license_source: "https://github.com/yashh1323/atelier-ui/blob/a58151b66421769e1d59f0df3ed04b8c596481f7/LICENSE"
 author: "Yash Kashyap"
 upstream_commit: "a58151b66421769e1d59f0df3ed04b8c596481f7"
 date_added: "2026-11-24"
 tags: [frontend, ui-ux, design-systems, anti-slop, tailwind, webgl]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Atelier UI — Design Orchestrator
 
@@ -146,15 +143,7 @@ export function ApiGatewayCard({ rps, p99, status }: ApiGatewayCardProps) {
 
 ## Sources and related skills
 
-- Upstream repository (pinned `v1.1.0`): yashh1323/atelier-ui/tree/a58151b66421769e1d59f0df3ed04b8c596481f7
+- Upstream repository (pinned `v1.1.0`): https://github.com/yashh1323/atelier-ui/tree/a58151b66421769e1d59f0df3ed04b8c596481f7
 - Retained MIT License: [LICENSE](LICENSE)
-- Proposal context: sickn33/agentic-awesome-skills/discussions/2436
+- Proposal context: https://github.com/sickn33/agentic-awesome-skills/discussions/2436
 - Related catalog skills: `anti-slop-design`, `design-taste-frontend`, `baseline-ui`, `design-orchestration`
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/check-ui.mjs` — executable script not bundled in this catalog entry.
-- `scripts/detect-env.mjs` — executable script not bundled in this catalog entry.
-- `scripts/lint-ui.mjs` — executable script not bundled in this catalog entry.

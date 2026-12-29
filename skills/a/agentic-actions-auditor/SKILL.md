@@ -12,12 +12,9 @@ risk: safe
 source: community
 date_added: 2026-03-18
 license: CC-BY-SA-4.0
-license_source: "trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
-license_attribution: "Adapted for AAS from Trail of Bits. Original: trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md. See LICENSE for the ShareAlike terms."
+license_source: "https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
+license_attribution: "Adapted for AAS from Trail of Bits. Original: https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md. See LICENSE for the ShareAlike terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This AAS tree bundles the inline methodology only. The contributed guide named a foundations file, action profiles, cross-file resolution and nine vector reference files, but those files and an independently verified upstream source are absent. Do not claim they were read. Apply the inline checks below and report unsupported action-version details as unverified; recover external materials only from a verified source with a confirmed license.
@@ -74,9 +71,9 @@ Extract `owner/repo` and optional `ref` from the user's input:
 |-------------|---------|
 | `owner/repo` | owner, repo; ref = default branch |
 | `owner/repo@ref` | owner, repo, ref (branch, tag, or SHA) |
-| `owner/repo` | owner, repo; ref = default branch |
-| `owner/repo/tree/main/...` | owner, repo; strip extra path segments |
-| `owner/repo/pull/123` | Suggest: "Did you mean to analyze owner/repo?" |
+| `https://github.com/owner/repo` | owner, repo; ref = default branch |
+| `https://github.com/owner/repo/tree/main/...` | owner, repo; strip extra path segments |
+| `github.com/owner/repo/pull/123` | Suggest: "Did you mean to analyze owner/repo?" |
 
 Strip trailing slashes, `.git` suffix, and `www.` prefix. Handle both `http://` and `https://`.
 
@@ -327,7 +324,7 @@ When multiple findings affect the same workflow, briefly note interactions. In p
 When analyzing a remote repository, add these elements to the report:
 
 - **Header:** Begin with `## Remote Analysis: owner/repo (@ref)` (omit `(@ref)` if using default branch)
-- **File links:** Each finding's File field includes a clickable GitHub link: `owner/repo/blob/{ref}/.github/workflows/{filename}`
+- **File links:** Each finding's File field includes a clickable GitHub link: `https://github.com/owner/repo/blob/{ref}/.github/workflows/{filename}`
 - **Source attribution:** Each finding includes `Source: owner/repo/.github/workflows/{filename}`
 - **Summary:** Uses the same format as local analysis with repo context: "Analyzed N workflows, M AI action instances, P findings in owner/repo"
 

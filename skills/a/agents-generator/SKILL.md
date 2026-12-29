@@ -3,7 +3,7 @@ name: agents-generator
 description: "Generate project-specific AGENTS.md and companion rules by analyzing a codebase. Supports full, minimal, update, and dry-run modes with package-manager detection, monorepos, backups, managed blocks, confidence scoring, and command validation."
 category: developer-tools
 risk: critical
-source: OJPalenzuela/agents-generator/tree/7a3201208a01bd25e69ad11e665efc1392f5356a
+source: https://github.com/OJPalenzuela/agents-generator/tree/7a3201208a01bd25e69ad11e665efc1392f5356a
 source_repo: OJPalenzuela/agents-generator
 source_type: community
 date_added: "2026-08-02"
@@ -11,15 +11,12 @@ author: OJPalenzuela
 tags: [agents-md, project-conventions, developer-tools, codebase-analysis, ai-agents]
 tools: [claude, cursor, copilot, opencode, codex, gemini]
 license: MIT
-license_source: OJPalenzuela/agents-generator/blob/7a3201208a01bd25e69ad11e665efc1392f5356a/LICENSE
+license_source: https://github.com/OJPalenzuela/agents-generator/blob/7a3201208a01bd25e69ad11e665efc1392f5356a/LICENSE
 allowed-tools: Read, Grep, Glob
 metadata:
   author: OJPalenzuela
   version: "1.2.3"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Skill: agents-generator
 

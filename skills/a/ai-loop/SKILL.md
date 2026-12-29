@@ -8,12 +8,9 @@ date_added: "2026-06-27"
 tags: [agent-workflow, specification, implementation, review, verification, feedback-loop]
 tools: [claude, cursor, codex, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/85ba7c420a0c437e3dbc701ed2e2a4f941a5b782/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/85ba7c420a0c437e3dbc701ed2e2a4f941a5b782/LICENSE-CONTENT"
 license_attribution: "Guide submitted by PzocikErwin in PR #759. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI-Loop Skill
 

@@ -1,5 +1,0 @@
-name: "ab_test_setup"
-title: "Ab Test Setup"
-description: "Calculates A/B test sample size and duration, writes a reviewable test plan, and analyzes conversion results (z-test, confidence interval, sample ratio check, ship/revert/inconclusive verdict) Use when this method fits the requested task."
-category: "marketing"
-include_in_prompt: false

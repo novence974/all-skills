@@ -2,16 +2,13 @@
 name: analytics
 description: "When the user wants to set up, improve, or audit analytics tracking and measurement."
 risk: critical
-source: coreyhaines31/marketingskills/tree/main/skills/analytics
+source: https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics
 source_repo: coreyhaines31/marketingskills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: coreyhaines31/marketingskills/blob/main/LICENSE
+license_source: https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Analytics Tracking
 ## When to Use
@@ -303,15 +300,15 @@ dataLayer.push({
 
 ## Tool Integrations
 
-For implementation, see the tools registry. Key analytics tools:
+For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics/../../tools/REGISTRY.md). Key analytics tools:
 
 | Tool | Best For | MCP | Guide |
 |------|----------|:---:|-------|
-| **GA4** | Web analytics, Google ecosystem | ✓ | ga4.md |
-| **Mixpanel** | Product analytics, event tracking | - | mixpanel.md |
-| **Amplitude** | Product analytics, cohort analysis | - | amplitude.md |
-| **PostHog** | Open-source analytics, session replay | - | posthog.md |
-| **Segment** | Customer data platform, routing | - | segment.md |
+| **GA4** | Web analytics, Google ecosystem | ✓ | [ga4.md](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics/../../tools/integrations/ga4.md) |
+| **Mixpanel** | Product analytics, event tracking | - | [mixpanel.md](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics/../../tools/integrations/mixpanel.md) |
+| **Amplitude** | Product analytics, cohort analysis | - | [amplitude.md](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics/../../tools/integrations/amplitude.md) |
+| **PostHog** | Open-source analytics, session replay | - | [posthog.md](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics/../../tools/integrations/posthog.md) |
+| **Segment** | Customer data platform, routing | - | [segment.md](https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics/../../tools/integrations/segment.md) |
 
 ---
 

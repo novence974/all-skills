@@ -11,11 +11,8 @@ author: harshmaur
 tags: [facebook, meta-ad-library, apify, ad-transparency, research]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "harshmaur/apify-facebook-ads-library-scraper/blob/main/LICENSE.txt"
+license_source: "https://github.com/harshmaur/apify-facebook-ads-library-scraper/blob/main/LICENSE.txt"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Facebook Ads Library Scraper
 
@@ -181,7 +178,7 @@ Point any MCP client at `https://mcp.apify.com/?tools=harshmaur/facebook-ads-lib
 
 ### Option C: MCP client of your choice (for example `mcpc`)
 
-See apify/mcpc.
+See <https://github.com/apify/mcpc>.
 
 ## Troubleshooting
 

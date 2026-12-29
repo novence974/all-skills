@@ -29,7 +29,7 @@ public sealed class Selector : Composite
 
 This is the memory variant: it cannot be preempted. `Sequence`, `ReactiveSelector`,
 `ReactiveSequence`, `Parallel`, the decorators and `BehaviorTree` follow the same contract in
-`references/behavior-tree-core.md`.
+[`references/behavior-tree-core.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/ai-behavior-trees-utility-ai/references/behavior-tree-core.md).
 
 ## Utility scoring in one snippet
 
@@ -104,14 +104,14 @@ aborts its action; a cooldown still blocks after its branch is aborted; utility 
 
 ## References
 
-- `references/behavior-tree-core.md`: read when writing or reviewing the runtime itself
+- [`references/behavior-tree-core.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/ai-behavior-trees-utility-ai/references/behavior-tree-core.md): read when writing or reviewing the runtime itself
   (Blackboard, base classes, every composite including the reactive ones, `Parallel`,
   decorators, `BehaviorTree`).
-- `references/utility-ai-system.md`: read when building the scorer (curve library,
+- [`references/utility-ai-system.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/ai-behavior-trees-utility-ai/references/utility-ai-system.md): read when building the scorer (curve library,
   compensation, `Consideration`, `UtilityAction`, argmax and softmax selection).
-- `references/practical-examples.md`: read when you need a full agent to adapt (guard
+- [`references/practical-examples.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/ai-behavior-trees-utility-ai/references/practical-examples.md): read when you need a full agent to adapt (guard
   Patrol/Combat BT, needs-driven villager, hybrid `UtilitySelectorNode`).
-- `references/best-practices-and-pitfalls.md`: read when scaling to many agents or debugging
+- [`references/best-practices-and-pitfalls.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/ai-behavior-trees-utility-ai/references/best-practices-and-pitfalls.md): read when scaling to many agents or debugging
   (time-slicing, AI LOD, event-driven aborts, debug overlays, reproducible randomness).
 
 ## Related skills

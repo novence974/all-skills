@@ -5,12 +5,9 @@ risk: safe
 source: agentfolio.io
 date_added: "2026-02-27"
 license: NOASSERTION
-license_source: "sickn33/agentic-awesome-skills/blob/9d741b6b2fcf0b00de79f682b93559978b84d0ae/skills/agentfolio/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/9d741b6b2fcf0b00de79f682b93559978b84d0ae/skills/agentfolio/SKILL.md"
 license_attribution: "Source lead: agentfolio.io. Recover the original files and a matching license or author grant before reuse."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AgentFolio
 

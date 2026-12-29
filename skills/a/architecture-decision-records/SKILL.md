@@ -1,16 +1,14 @@
 ---
 name: architecture-decision-records
-description: "Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant technical decisions."
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: Comprehensive patterns for creating, maintaining, and managing Architecture Decision Records (ADRs) that capture the context and rationale behind significant technical decisions.
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
-license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/architecture-decision-records/SKILL.md). The bundled MIT notice includes the updated upstream credits."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE
+  aas-license-attribution: Adapted for AAS from rmyndharis/antigravity-skills (skills/architecture-decision-records/SKILL.md). The bundled MIT notice includes the updated upstream credits.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Architecture Decision Records
 
@@ -446,7 +444,7 @@ adr link 2 "Complements" 1 "Is complemented by"
 - [Documenting Architecture Decisions (Michael Nygard)](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
 - [MADR Template](https://adr.github.io/madr/)
 - [ADR GitHub Organization](https://adr.github.io/)
-- adr-tools
+- [adr-tools](https://github.com/npryce/adr-tools)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.
@@ -454,9 +452,3 @@ adr link 2 "Complements" 1 "Is complemented by"
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
 All decisions, benchmarks, dates and staffing/timelines in these templates are fictional examples, not evidence about the user's project. Mark new proposals Proposed until authorized deciders accept them. Review deployment-specific vendor capabilities before comparing options, record uncertainty, and require a rollback/reconciliation design for dual writes. Review ADR index output before replacing a hand-maintained README.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/adr` — runtime or user-project path, created during use.

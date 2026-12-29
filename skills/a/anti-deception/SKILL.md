@@ -2,12 +2,12 @@
 name: anti-deception
 description: "Use before responding to pressure for agreement, manufactured urgency, authority appeals, or requests to certify unsupported claims; separate evidence from persuasion and state uncertainty."
 risk: critical
-source: ejentum/ejentum-mcp/tree/main/skills/anti-deception
+source: https://github.com/ejentum/ejentum-mcp/tree/main/skills/anti-deception
 source_repo: ejentum/ejentum-mcp
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: ejentum/ejentum-mcp/blob/main/LICENSE
+license_source: https://github.com/ejentum/ejentum-mcp/blob/main/LICENSE
 tags:
   - community
   - ai-tools
@@ -16,9 +16,6 @@ tags:
   - mcp
 author: Ejentum <info@ejentum.com>
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Anti-Deception Harness
 ## When to Use

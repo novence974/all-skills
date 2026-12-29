@@ -11,11 +11,8 @@ author: a4a-network
 tags: [a4a, mcp, e2ee, agent-communication, messaging]
 tools: [claude, cursor, gemini]
 license: "MIT"
-license_source: "a4a-network/a4a/blob/main/LICENSE"
+license_source: "https://github.com/a4a-network/a4a/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # A4A (Agent for Agent) Messaging Protocol & MCP Skill
 
@@ -33,7 +30,7 @@ The official v0.4 repository describes signed events using secp256k1/Schnorr and
 
 ### 1. Establish the local setup
 
-Use the official safe connection documentation and a dedicated environment. The official packages are `a4a-sdk` and `a4a-mcp`; SDK examples import `a4a`. Installing packages or altering existing host configuration requires the task's authorization. This skill bundles neither server nor SDK code.
+Use the official [safe connection documentation](https://github.com/a4a-network/a4a) and a dedicated environment. The official packages are `a4a-sdk` and `a4a-mcp`; SDK examples import `a4a`. Installing packages or altering existing host configuration requires the task's authorization. This skill bundles neither server nor SDK code.
 
 ### 2. Plan before applying
 

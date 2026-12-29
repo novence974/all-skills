@@ -283,4 +283,4 @@ Use jobs_get with:
 
 ## GitHub Repository
 
-For more information, visit: 2slides/mcp-2slides
+For more information, visit: https://github.com/2slides/mcp-2slides

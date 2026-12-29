@@ -2,16 +2,13 @@
 name: agent-memory
 description: A hybrid memory system that provides persistent, searchable knowledge management for AI agents.
 risk: critical
-source: webzler/agentMemory/tree/main/
+source: https://github.com/webzler/agentMemory/tree/main/
 source_repo: webzler/agentMemory
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: webzler/agentMemory/blob/main/LICENSE
+license_source: https://github.com/webzler/agentMemory/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # agentMemory Skill
 ## When to Use
@@ -37,7 +34,7 @@ This skill extends your capabilities by providing a persistent, searchable memor
 
    ```bash
    review_dir="$(mktemp -d)"
-   git clone --filter=blob:none webzler/agentMemory.git "$review_dir/agent-memory"
+   git clone --filter=blob:none https://github.com/webzler/agentMemory.git "$review_dir/agent-memory"
    git -C "$review_dir/agent-memory" checkout --detach 0409b7b7bb6fe443d0d4b6a6b1ee0d4df214f3cd
    git -C "$review_dir/agent-memory" ls-files
    ```

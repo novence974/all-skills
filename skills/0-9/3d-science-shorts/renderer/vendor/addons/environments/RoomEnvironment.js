@@ -1,5 +1,5 @@
 /**
- * google/model-viewer/blob/master/packages/model-viewer/src/three-components/EnvironmentScene.ts
+ * https://github.com/google/model-viewer/blob/master/packages/model-viewer/src/three-components/EnvironmentScene.ts
  */
 
 import {

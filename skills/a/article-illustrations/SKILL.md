@@ -7,15 +7,12 @@ source: community
 source_repo: vipin-si/article-illustrations
 source_type: community
 license: MIT
-license_source: vipin-si/article-illustrations/blob/main/LICENSE
+license_source: https://github.com/vipin-si/article-illustrations/blob/main/LICENSE
 date_added: "2026-06-06"
 author: vipin-si
 tags: [illustration, article-graphics, visual-metaphors, image-generation, whiteboard-sketch]
 tools: [image-generation]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Article Illustrations — Grav Hand-Drawn Style
 
@@ -25,7 +22,7 @@ Generate 16:9 landscape hand-drawn illustrations for articles, blog posts, and t
 
 The skill uses a recurring character IP called **Grav**: a small, round, always-floating figure with dot eyes and a thin antenna. Grav participates in the core action of every illustration — never just decoration.
 
-**Repository:** vipin-si/article-illustrations
+**Repository:** [vipin-si/article-illustrations](https://github.com/vipin-si/article-illustrations)
 
 ## When to Use This Skill
 
@@ -158,5 +155,5 @@ driving the structure.
 
 ## Additional Resources
 
-- Full skill with prompt templates and QA checklist
-- Example illustrations
+- [Full skill with prompt templates and QA checklist](https://github.com/vipin-si/article-illustrations)
+- [Example illustrations](https://github.com/vipin-si/article-illustrations#examples)

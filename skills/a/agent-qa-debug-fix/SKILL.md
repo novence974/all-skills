@@ -3,7 +3,7 @@ name: agent-qa-debug-fix
 description: "Debug, patch, and verify failed Agent QA runs from MCP evidence, artifacts, logs, and local code without hiding product or infrastructure defects."
 category: testing
 risk: critical
-source: vostride/agent-qa/tree/main/skills/agent-qa-debug-fix
+source: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-debug-fix
 source_repo: vostride/agent-qa
 source_type: official
 date_added: "2026-08-16"
@@ -11,11 +11,8 @@ author: Vostride
 tags: [testing, qa, debugging, mcp, self-healing]
 tools: [claude, cursor, gemini, codex]
 license: FSL-1.1-ALv2
-license_source: vostride/agent-qa/blob/main/LICENSE.md
+license_source: https://github.com/vostride/agent-qa/blob/main/LICENSE.md
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Agent QA Debug Fix
 

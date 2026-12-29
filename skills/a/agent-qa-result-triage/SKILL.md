@@ -3,7 +3,7 @@ name: agent-qa-result-triage
 description: "Triage failed Agent QA runs with MCP evidence, artifacts, logs, fixed failure categories, confidence, and actionable next steps."
 category: testing
 risk: safe
-source: vostride/agent-qa/tree/main/skills/agent-qa-result-triage
+source: https://github.com/vostride/agent-qa/tree/main/skills/agent-qa-result-triage
 source_repo: vostride/agent-qa
 source_type: official
 date_added: "2026-08-16"
@@ -11,11 +11,8 @@ author: Vostride
 tags: [testing, qa, triage, mcp, debugging]
 tools: [claude, cursor, gemini, codex]
 license: FSL-1.1-ALv2
-license_source: vostride/agent-qa/blob/main/LICENSE.md
+license_source: https://github.com/vostride/agent-qa/blob/main/LICENSE.md
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Agent QA Result Triage
 

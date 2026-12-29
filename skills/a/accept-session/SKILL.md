@@ -3,17 +3,14 @@ name: accept-session
 description: "Independently verify one increment against its agreed scope and Definition of Done."
 category: development
 risk: critical
-source: Shomiko/3sessions_VibeCoding_workflow/tree/1f2041dc130bfbd8b7df0396ab5c7e032396bcf0
+source: https://github.com/Shomiko/3sessions_VibeCoding_workflow/tree/1f2041dc130bfbd8b7df0396ab5c7e032396bcf0
 source_type: community
 source_repo: Shomiko/3sessions_VibeCoding_workflow
 license: MIT
-license_source: Shomiko/3sessions_VibeCoding_workflow/blob/1f2041dc130bfbd8b7df0396ab5c7e032396bcf0/LICENSE
+license_source: https://github.com/Shomiko/3sessions_VibeCoding_workflow/blob/1f2041dc130bfbd8b7df0396ab5c7e032396bcf0/LICENSE
 author: Shomiko
 date_added: "2026-12-12"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Acceptance session (验收会话)
 

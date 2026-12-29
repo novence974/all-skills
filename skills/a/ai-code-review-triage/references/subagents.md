@@ -11,7 +11,7 @@ Find bugs in this diff. For each one, give the file and line, a concrete failure
 | Claude Code | The Agent tool (a sub-agent). Asking "use a sub-agent to review this diff" is enough. | [Sub-agents](https://code.claude.com/docs/en/sub-agents) |
 | Codex | Ask in the prompt ("spawn an agent to review this diff"), or define a custom agent as TOML in `.codex/agents/`. Sub-agents inherit the parent's sandbox and approval settings. | [Subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) |
 | GitHub Copilot (VS Code) | Ask it to delegate the review to a subagent, or define a custom agent in `.github/agents/*.agent.md`. The subagent works in its own context. | [Subagents](https://code.visualstudio.com/docs/copilot/agents/subagents) |
-| GitHub Copilot CLI | `/agent` or `--agent=<name>` with a custom agent in `.github/agents/` or `~/.copilot/agents/`. It also ships a code-review agent. | Use Copilot CLI |
+| GitHub Copilot CLI | `/agent` or `--agent=<name>` with a custom agent in `.github/agents/` or `~/.copilot/agents/`. It also ships a code-review agent. | [Use Copilot CLI](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-copilot-cli) |
 | Cursor | A subagent in `.cursor/agents/` (set `readonly: true` for a reviewer). Subagents start with a clean context. | [Subagents](https://cursor.com/docs/context/subagents) |
 | Gemini CLI | A subagent in `.gemini/agents/*.md`. Name it in your prompt to force the delegation. | [Subagents](https://geminicli.com/docs/core/subagents/) |
 | Antigravity | A subagent in `.agents/agents/<name>.md`, started by the parent agent. | [Subagents](https://antigravity.google/docs/subagents) |

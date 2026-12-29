@@ -7,12 +7,9 @@ risk: safe
 source: personal
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/2247db8930e296d7e86c52819922f847ded61e2a/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2247db8930e296d7e86c52819922f847ded61e2a/LICENSE"
 license_attribution: "Original guide submitted by Andruia in PR #130. Retain the MIT notice in LICENSE. Later AAS additions and referenced material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use
 Use this skill once the project's niche or industry has been identified. It is essential for injecting domain-specific intelligence, regulatory requirements, and industry-standard UX patterns into the project.

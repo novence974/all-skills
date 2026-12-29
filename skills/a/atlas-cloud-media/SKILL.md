@@ -10,12 +10,9 @@ author: binyangzhu000-sudo
 tags: [atlas-cloud, image-generation, video-generation, media-api]
 tools: [claude, codex, cursor, gemini]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/docs/sources/sources.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0073bb0b8bba49157c2a20bf6461aea3c4ca16b9/docs/sources/sources.md"
 license_attribution: "The official Atlas Cloud guide is listed under MIT in the AAS source credits."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Atlas Cloud Media
 

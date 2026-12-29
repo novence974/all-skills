@@ -4,21 +4,18 @@ description: Capture and retrieve durable YYLO Ledger artifact Records with inte
   profiles, payload modes, provenance, retention, and secret-safe immutable evidence.
 category: project-management
 risk: safe
-source: yylo-dev/yylo-skills
+source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community
 date_added: '2026-09-19'
 license: MIT
-license_source: yylo-dev/yylo-skills/blob/main/LICENSE
+license_source: https://github.com/yylo-dev/yylo-skills/blob/main/LICENSE
 compatibility: Requires the `yy` CLI with the `artifact` record group installed. Captures
   immutable, secret-safe evidence with provenance and retention; never publishes or
   deploys.
 argument-hint: '[artifact or evidence to capture/find/inspect]'
 enable-shell-directives: true
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Use YYLO artifact Records
 
@@ -124,4 +121,4 @@ yy ledger artifact search --profile report --projection summary --limit 20 -f js
 yy ledger artifact get RECORD_ID -f json
 ```
 
-> Adapted from yylo-dev/yylo-skills (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.
+> Adapted from [yylo-dev/yylo-skills](https://github.com/yylo-dev/yylo-skills) (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.

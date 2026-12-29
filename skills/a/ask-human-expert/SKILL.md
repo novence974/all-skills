@@ -3,7 +3,7 @@ name: ask-human-expert
 description: "Ask real executives and domain experts a question through Instant Expert for a written answer or short call: practitioner knowledge, customer discovery. Free test mode; live sends need approval."
 category: research
 risk: critical
-source: "Instant-Expert/skills"
+source: "https://github.com/Instant-Expert/skills"
 source_repo: Instant-Expert/skills
 source_type: official
 date_added: "2026-10-08"
@@ -11,11 +11,8 @@ author: Instant-Expert
 tags: [experts, expert-network, human-in-the-loop, customer-discovery, user-research, interviews, mcp, paid-api]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "Instant-Expert/skills/blob/main/LICENSE"
+license_source: "https://github.com/Instant-Expert/skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Ask a Human Expert
 
@@ -23,7 +20,7 @@ license_source: "Instant-Expert/skills/blob/main/LICENSE"
 
 Instant Expert sends a paid ask from the user's account to real professionals: executives, operators and domain experts it finds from a description, or one specific person the user names. Each ask is a question for a written or voice answer, or a 15 to 60 minute call. The person is paid only if they answer or book, and the user is charged only then. Use it for knowledge work (judgment and first-hand experience from specific people), not errands or physical tasks.
 
-The agent drives Instant Expert's MCP tools. When they aren't connected, it calls the free test server with `curl`, so the whole flow can be tried with no account or card. Adapted from the official skill, which also bundles a small test-mode helper script: Instant-Expert/skills
+The agent drives Instant Expert's MCP tools. When they aren't connected, it calls the free test server with `curl`, so the whole flow can be tried with no account or card. Adapted from the official skill, which also bundles a small test-mode helper script: https://github.com/Instant-Expert/skills
 
 ## When to Use This Skill
 
@@ -142,5 +139,5 @@ The user says: "Get me a 15 minute call with Jane Doe, VP of Sales at Acme, abou
 
 ## Additional Resources
 
-- Official skill and Claude Code plugin: Instant-Expert/skills
+- Official skill and Claude Code plugin: https://github.com/Instant-Expert/skills
 - Docs and full tool reference: https://instant.expert/docs/mcp (Markdown: https://instant.expert/docs/mcp.md)

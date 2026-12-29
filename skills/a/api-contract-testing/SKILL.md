@@ -1,18 +1,16 @@
 ---
 name: api-contract-testing
-description: "Design and review API contract tests across providers and consumers. Use for schema changes, compatibility regressions and client integration failures."
-category: development
-risk: safe
-source: self
-source_type: self
-date_added: "2026-10-13"
-tags: [api, contracts, testing, compatibility]
-tools: [claude, codex, cursor]
+description: Design and review API contract tests across providers and consumers. Use for schema changes, compatibility regressions and client integration failures.
 license: MIT
+metadata:
+  aas-category: development
+  aas-risk: safe
+  aas-source: self
+  aas-source-type: self
+  aas-date-added: '2026-10-13'
+  aas-tags: '["api","contracts","testing","compatibility"]'
+  aas-tools: '["claude","codex","cursor"]'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # API Contract Testing
 

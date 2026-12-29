@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: agentsvc
 tags: [x402, web-scraping, pdf, ocr, mcp, api, pay-per-call]
 license: MIT
-license_source: "agentsvc/agentsvc/blob/c8f8b4cb2ac3d74894658ce27ac2fcda856f28b7/LICENSE"
+license_source: "https://github.com/agentsvc/agentsvc/blob/c8f8b4cb2ac3d74894658ce27ac2fcda856f28b7/LICENSE"
 license_attribution: "Adapted from agentsvc/agentsvc for AAS. See LICENSE for the upstream notice."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # agentsvc.io pay-per-call tools
 
@@ -125,7 +122,7 @@ Expected result (illustrative): validity status from VIES, or success false with
 
 ## Sources and related skills
 
-- Upstream skill by the same author: agentsvc/agentsvc/blob/53e9def656b8a2081931a366a21286accad92d72/skills/agentsvc/SKILL.md (MIT)
-- More agentsvc skills: agentsvc/skills
+- Upstream skill by the same author: https://github.com/agentsvc/agentsvc/blob/53e9def656b8a2081931a366a21286accad92d72/skills/agentsvc/SKILL.md (MIT)
+- More agentsvc skills: https://github.com/agentsvc/skills
 - OpenAPI: https://agentsvc.io/openapi.json, llms.txt: https://agentsvc.io/llms.txt
 - Related skills: `firecrawl-scraper`, `web-scraper`, `x402-bazaar-check`

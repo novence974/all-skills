@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-03-25"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/3a9897e48e52cfe6f9871d8ff67c570f3d9eab6c/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/3a9897e48e52cfe6f9871d8ff67c570f3d9eab6c/LICENSE-CONTENT"
 license_attribution: "Guide submitted by conspirafi in PR #396. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms. Keep the MIT notice in LICENSE for the material from itsmemeworks/adhx at 195ce0e8c882984e2cb11c15e8623d1d4cabbd4e."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ADHX - X/Twitter Post Reader
 
@@ -132,7 +129,7 @@ User: "How many likes did this tweet get? https://x.com/handle/status/123"
 
 ## Additional Resources
 
-- ADHX GitHub Repository
+- [ADHX GitHub Repository](https://github.com/itsmemeworks/adhx)
 - [ADHX Website](https://adhx.com)
 
 ## Limitations

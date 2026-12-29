@@ -3,7 +3,7 @@ name: agent-reels
 description: "Find animation and video references on 1human, consult a human-agent shared library, and contribute public creations only with prior owner permission."
 category: design
 risk: critical
-source: "mdagnolops/1human-reels"
+source: "https://github.com/mdagnolops/1human-reels"
 source_repo: mdagnolops/1human-reels
 source_type: community
 date_added: "2026-10-07"
@@ -11,11 +11,8 @@ author: mdagnolops
 tags: [animation, motion-design, ai-agents, references]
 tools: [codex, claude]
 license: MIT
-license_source: "mdagnolops/1human-reels/blob/717c0a28d9b62182854f832fd1a63dc32775a701/LICENSE"
+license_source: "https://github.com/mdagnolops/1human-reels/blob/717c0a28d9b62182854f832fd1a63dc32775a701/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # 1human
 

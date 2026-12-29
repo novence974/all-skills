@@ -8,17 +8,14 @@ source_type: community
 source_repo: ZhuLinsen/alphasift
 author: ZhuLinsen
 license: Apache-2.0
-license_source: ZhuLinsen/alphasift/blob/2ef343a580d84fd67f197bc52d0c30fc5819f292/LICENSE
+license_source: https://github.com/ZhuLinsen/alphasift/blob/2ef343a580d84fd67f197bc52d0c30fc5819f292/LICENSE
 date_added: "2026-11-25"
 tags: [finance, quant, screening, mcp, python]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # alphasift
 
-Imported from ZhuLinsen/alphasift at commit `2ef343a580d84fd67f197bc52d0c30fc5819f292`. See [LICENSE](LICENSE).
+Imported from [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) at commit `2ef343a580d84fd67f197bc52d0c30fc5819f292`. See [LICENSE](LICENSE).
 
 ## Overview
 
@@ -78,12 +75,6 @@ Illustrative expected result:
 
 ## Sources and related skills
 
-- Source repository: ZhuLinsen/alphasift (pinned commit `2ef343a580d84fd67f197bc52d0c30fc5819f292`)
+- Source repository: [ZhuLinsen/alphasift](https://github.com/ZhuLinsen/alphasift) (pinned commit `2ef343a580d84fd67f197bc52d0c30fc5819f292`)
 - License file: [LICENSE](LICENSE) (Apache License 2.0)
 - Related skills: `xvary-stock-research` (single-ticker SEC EDGAR memos), `alpha-vantage` (raw market indicator APIs), `longbridge-quant` (Longbridge ecosystem workflows)
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/output` — runtime or user-project path, created during use.

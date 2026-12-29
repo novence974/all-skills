@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [ux-design, accessibility, drag-and-drop, keyboards, playwright]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/5175c1194cfff5745b577b301748e15baefb4a49/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5175c1194cfff5745b577b301748e15baefb4a49/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2816. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Accessible list reordering
 
@@ -66,6 +63,6 @@ The example reorders only synthetic items in a browser page. For an existing pro
 
 ## Related Skills and Documentation
 
-- Better accessibility for general keyboard, focus and alternative input guidance.
+- [Better accessibility](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/better-accessibility/SKILL.md) for general keyboard, focus and alternative input guidance.
 - [WCAG dragging movements](https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html) for alternatives to dragging.
 - [WCAG status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) for updates that can be announced without moving focus.

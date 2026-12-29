@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [tts, multilingual, voiceover, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/multilingual-voiceover-skill/blob/bcd5d938b872bb50b421f752e1acba29d07965e5/LICENSE"
+license_source: "https://github.com/beatra-ai/multilingual-voiceover-skill/blob/bcd5d938b872bb50b421f752e1acba29d07965e5/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Multilingual Voiceover Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `ai-multilingual-dubbing` `0.2.7` |
-| Source commit | `beatra-ai/multilingual-voiceover-skill@bcd5d93` (full SHA `bcd5d938b872bb50b421f752e1acba29d07965e5`) |
+| Source commit | [`beatra-ai/multilingual-voiceover-skill@bcd5d93`](https://github.com/beatra-ai/multilingual-voiceover-skill/tree/bcd5d938b872bb50b421f752e1acba29d07965e5/skills/ai-multilingual-dubbing) (full SHA `bcd5d938b872bb50b421f752e1acba29d07965e5`) |
 | Package tree | `527128d0691b8552b3e446609ce2d016353f5882` (Git tree ID of `skills/ai-multilingual-dubbing` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -52,7 +49,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -60,7 +57,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/multilingual-voiceover-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/multilingual-voiceover-skill.git src
 git -C src checkout --quiet bcd5d938b872bb50b421f752e1acba29d07965e5 -- skills/ai-multilingual-dubbing
 test "$(git -C src rev-parse 'bcd5d938b872bb50b421f752e1acba29d07965e5:skills/ai-multilingual-dubbing')" = '527128d0691b8552b3e446609ce2d016353f5882' && echo TREE-OK
 ```
@@ -289,16 +286,8 @@ Beatra Console under Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/multilingual-voiceover-skill/tree/bcd5d938b872bb50b421f752e1acba29d07965e5/skills/ai-multilingual-dubbing)
 - [Product page](https://beatra.ai/skills/ai-multilingual-dubbing)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Review every delivered language with a competent speaker for meaning, names, pronunciation and timing; a pilot in one language does not validate the others. Voice cloning requires the speaker's applicable consent and input rights; publication is a separate authorized action.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

@@ -9,14 +9,11 @@ source_type: community
 date_added: "2026-10-16"
 author: Tim Richardson
 license: MIT
-license_source: "timini/agentic-verification/blob/v0.3.0/LICENSE"
+license_source: "https://github.com/timini/agentic-verification/blob/v0.3.0/LICENSE"
 tags: [testing, pytest, mutation-testing, python, verification]
 tools: [claude]
 argument-hint: "[--base REV] [--budget-minutes N] [path]"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Verify a change
 
@@ -26,7 +23,7 @@ This skill checks that code Claude wrote or changed is actually tested. It defin
 before coding, runs every mutant of the changed lines with a pinned runner, and writes tests until
 the tests catch them. It reports which mutants were killed and which new tests fail on the old
 code, so the user can trust the change from evidence. Upstream source:
-timini/agentic-verification.
+[timini/agentic-verification](https://github.com/timini/agentic-verification/tree/v0.3.0/plugin/skills/verify).
 
 ## When to Use This Skill
 
@@ -47,7 +44,7 @@ that looked well tested.
 ### Runner
 
 ```bash
-AV='uvx --from git+timini/agentic-verification@07608b3b9e4e359bc0b93b3eca94bb78d67e369e#subdirectory=runner agentic-verification'
+AV='uvx --from git+https://github.com/timini/agentic-verification@07608b3b9e4e359bc0b93b3eca94bb78d67e369e#subdirectory=runner agentic-verification'
 $AV verify <project-root> --base <rev> [--budget-minutes N]
 $AV replay --run <run-dir> --mutant <id> --all
 $AV base-check <project-root> --base <rev> [tests...]
@@ -121,14 +118,14 @@ with the verdict and report paths.
    - the fast check command from the report, and the path to `report.md`.
    Do not say the change is correct. Say what the tests now catch.
 
-For the meaning of statuses and labels, see reading the report.
+For the meaning of statuses and labels, see [reading the report](https://github.com/timini/agentic-verification/blob/v0.3.0/plugin/skills/audit/reference/report.md).
 
 ## Examples
 
 ### Example 1: Check uncommitted work
 
 ```bash
-AV='uvx --from git+timini/agentic-verification@07608b3b9e4e359bc0b93b3eca94bb78d67e369e#subdirectory=runner agentic-verification'
+AV='uvx --from git+https://github.com/timini/agentic-verification@07608b3b9e4e359bc0b93b3eca94bb78d67e369e#subdirectory=runner agentic-verification'
 $AV verify . --base HEAD --budget-minutes 10
 ```
 

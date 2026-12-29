@@ -2,16 +2,13 @@
 name: "after-effects"
 description: "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”."
 risk: "safe"
-source: "iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/SKILL.md"
+source: "https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/SKILL.md"
 source_repo: "iart-ai/motion-design-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/LICENSE"
+license_source: "https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # After Effects
 
@@ -21,7 +18,7 @@ This skill should be used when the user asks anything about Adobe After Effects 
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/iart-ai/motion-design-skills/tree/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects).
 
 After Effects is GUI software, so this skill delivers knowledge and ready-to-paste assets — expressions, rig setups, export checklists, diagnostic flows, naming schemes, and ExtendScript — rather than a rendered file. It is a hub covering four domains; route to the matching reference for depth and complete recipes.
 
@@ -29,10 +26,10 @@ After Effects is GUI software, so this skill delivers knowledge and ready-to-pas
 
 | If the user wants to… | Go to |
 |---|---|
-| Write/debug an expression, rig sliders & nulls, build a MOGRT, export to Lottie | `references/expressions.md` (deep cookbook in `references/expression-library.md`) |
-| Choose a codec/container, export with alpha, fix a black background, set bitrate, recover H.264 | `references/export-recipes.md` |
-| Fix slow/laggy previews, slow renders, crashes, freezes, out-of-memory | `references/performance-triage.md` |
-| Organize the project, relink missing footage, set naming/folders, batch-automate with .jsx | `references/project-hygiene.md` |
+| Write/debug an expression, rig sliders & nulls, build a MOGRT, export to Lottie | [`references/expressions.md`](https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/references/expressions.md) (deep cookbook in [`references/expression-library.md`](https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/references/expression-library.md)) |
+| Choose a codec/container, export with alpha, fix a black background, set bitrate, recover H.264 | [`references/export-recipes.md`](https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/references/export-recipes.md) |
+| Fix slow/laggy previews, slow renders, crashes, freezes, out-of-memory | [`references/performance-triage.md`](https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/references/performance-triage.md) |
+| Organize the project, relink missing footage, set naming/folders, batch-automate with .jsx | [`references/project-hygiene.md`](https://github.com/iart-ai/motion-design-skills/blob/1af52293e16d104cf95e2f56f8b13b73a1e5d476/skills/after-effects/references/project-hygiene.md) |
 
 The `.jsx` automation scripts live in `scripts/`.
 

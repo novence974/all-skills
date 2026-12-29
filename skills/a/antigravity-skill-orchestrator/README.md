@@ -28,5 +28,5 @@ The agent will then follow the directives in the `SKILL.md` to break down the ta
 
 ---
 
-**Author:** Wahid  
-**Source:** antigravity-skill-orchestrator
+**Author:** [Wahid](https://github.com/wahidzzz)  
+**Source:** [antigravity-skill-orchestrator](https://github.com/wahidzzz/antigravity-skill-orchestrator)

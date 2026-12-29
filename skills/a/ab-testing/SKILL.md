@@ -2,16 +2,13 @@
 name: ab-testing
 description: "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program."
 risk: critical
-source: coreyhaines31/marketingskills/tree/main/skills/ab-testing
+source: https://github.com/coreyhaines31/marketingskills/tree/main/skills/ab-testing
 source_repo: coreyhaines31/marketingskills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: coreyhaines31/marketingskills/blob/main/LICENSE
+license_source: https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # A/B Test Setup
 ## When to Use

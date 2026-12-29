@@ -11,7 +11,7 @@ author: Antheurus
 tags: [anytype, cli, pkm, notes, api-integration, productivity, knowledge-management]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "Antheurus/anywrite/blob/main/LICENSE"
+license_source: "https://github.com/Antheurus/anywrite/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
@@ -21,9 +21,6 @@ plugin:
     summary: "Requires a separately installed, user-approved anywrite executable at an explicit absolute path."
     docs: SKILL.md
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # anywrite
 

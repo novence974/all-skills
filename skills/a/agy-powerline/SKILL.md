@@ -3,19 +3,16 @@ name: agy-powerline
 description: "Install, check and restyle the agy-powerline statusline for Antigravity CLI (agy): quotas, model, context window and git on agy's status bar."
 category: developer-tools
 risk: critical
-source: "wassim-azi/agy-powerline"
+source: "https://github.com/wassim-azi/agy-powerline"
 source_repo: "wassim-azi/agy-powerline"
 source_type: official
 date_added: "2026-10-20"
 license: "MIT"
-license_source: "wassim-azi/agy-powerline/blob/main/LICENSE"
+license_source: "https://github.com/wassim-azi/agy-powerline/blob/main/LICENSE"
 author: wassim-azi
 tags: [antigravity, agy, statusline, terminal, quota, cli]
 tools: [antigravity]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # agy-powerline
 
@@ -26,7 +23,7 @@ Use only an already installed tool whose exact version, complete dependency tree
 
 ## Overview
 
-agy-powerline is a statusline for Antigravity CLI (`agy`). agy runs it on every refresh and pipes the session to it as JSON; it prints a bar with the model, the Gemini 5h and 7d quotas, the Claude/GPT and Gemini 4 Argon quotas with their reset times, the context window, git branch and changes, tokens, subagents and more. This skill installs it, checks it, and changes its look with the package's own commands. Adapted from the setup and customize skills of the official agy plugin: wassim-azi/agy-powerline
+agy-powerline is a statusline for Antigravity CLI (`agy`). agy runs it on every refresh and pipes the session to it as JSON; it prints a bar with the model, the Gemini 5h and 7d quotas, the Claude/GPT and Gemini 4 Argon quotas with their reset times, the context window, git branch and changes, tokens, subagents and more. This skill installs it, checks it, and changes its look with the package's own commands. Adapted from the setup and customize skills of the official agy plugin: https://github.com/wassim-azi/agy-powerline
 
 ## When to Use This Skill
 
@@ -82,7 +79,7 @@ List first, then apply, then show the user the preview the command printed:
 
 Presets: `default`, `compact`, `agent`, `git`, `tokens`, `quotas`, `full`. Layouts: `pills`, `lines`, `classic`. `theme` also takes `dark`, `light` and `colorblind`; `gradient off` removes a gradient. A preset replaces the widget list and keeps the theme and layout.
 
-For anything these commands don't cover (one widget's color, thresholds), point the user to `agy-powerline configure` in their own terminal, or to wassim-azi/agy-powerline/blob/main/docs/configuration.md.
+For anything these commands don't cover (one widget's color, thresholds), point the user to `agy-powerline configure` in their own terminal, or to https://github.com/wassim-azi/agy-powerline/blob/main/docs/configuration.md.
 
 ## Examples
 
@@ -139,7 +136,7 @@ This removes the `statusLine` key from agy's settings, after a backup; the bar g
 
 ## Security & Safety Notes
 
-- `agy-powerline init --yes` downloads and runs a package from npm and changes agy's settings file. Say so before running it, and run it only when the user asked for the install or update. The package has no runtime dependencies and is published from CI with npm provenance (wassim-azi/agy-powerline/blob/main/SECURITY.md).
+- `agy-powerline init --yes` downloads and runs a package from npm and changes agy's settings file. Say so before running it, and run it only when the user asked for the install or update. The package has no runtime dependencies and is published from CI with npm provenance (https://github.com/wassim-azi/agy-powerline/blob/main/SECURITY.md).
 - Once installed, the statusline runs a local copy in `~/.agy-powerline` on every refresh and makes no network calls.
 - `init` and `uninstall` change only the `statusLine` key in agy's settings, back the file up first, and refuse a settings file that isn't valid JSON.
 - Never pass `--allow-exec` to `agy-powerline import`: an imported config with shell-command widgets runs those commands on every refresh. Only the user can approve the exact commands `import` shows.

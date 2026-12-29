@@ -1,5 +1,0 @@
-name: "agenthub"
-title: "Agenthub"
-description: "Runs a multi-agent job as a dependency graph: validates the DAG, tracks each agent's state on a board, then ranks and merges their outputs Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

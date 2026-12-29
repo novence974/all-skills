@@ -5,12 +5,9 @@ license: BSD-3-Clause license
 metadata:
     skill-author: K-Dense Inc.
 risk: critical
-source: "astropy/astropy"
+source: "https://github.com/astropy/astropy"
 date_added: "2026-03-06"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Astropy
 
@@ -322,7 +319,7 @@ print(f"Found {len(cat1_matched)} matches")
 
 - Official Astropy Documentation: https://docs.astropy.org/en/stable/
 - Tutorials: https://learn.astropy.org/
-- GitHub: astropy/astropy
+- GitHub: https://github.com/astropy/astropy
 
 ## Reference Files
 

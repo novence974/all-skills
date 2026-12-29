@@ -11,11 +11,8 @@ author: beatra-ai
 tags: [audiobook, tts, narration, voice-cloning, mcp, paid-api, beatra]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "beatra-ai/ai-audiobook-generator-skill/blob/4f5f6b5ec10ee989be010c4990a7a087cc3c721c/LICENSE"
+license_source: "https://github.com/beatra-ai/ai-audiobook-generator-skill/blob/4f5f6b5ec10ee989be010c4990a7a087cc3c721c/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI Audiobook Generator Skill
 
@@ -35,7 +32,7 @@ code and never changes its own files. Read
 | Pinned identity | Value |
 | --- | --- |
 | Package | `ai-audiobook-narration` `0.3.1` |
-| Source commit | `beatra-ai/ai-audiobook-generator-skill@4f5f6b5` (full SHA `4f5f6b5ec10ee989be010c4990a7a087cc3c721c`) |
+| Source commit | [`beatra-ai/ai-audiobook-generator-skill@4f5f6b5`](https://github.com/beatra-ai/ai-audiobook-generator-skill/tree/4f5f6b5ec10ee989be010c4990a7a087cc3c721c/skills/ai-audiobook-narration) (full SHA `4f5f6b5ec10ee989be010c4990a7a087cc3c721c`) |
 | Package tree | `7efde6f4e854ac4da9fde2590f070a561de2856b` (Git tree ID of `skills/ai-audiobook-narration` at that commit) |
 | License | MIT No Attribution (MIT-0) |
 
@@ -53,7 +50,7 @@ binaries). Confirm that with the inspect commands below.
 
 ### Step 1: Fetch the pinned tree into a review directory
 
-Explain that this fetches an external package from ``, then ask
+Explain that this fetches an external package from `github.com`, then ask
 for approval. Only after approval:
 
 ```bash
@@ -61,7 +58,7 @@ set -e
 umask 077
 review_dir="$(mktemp -d)"
 cd "$review_dir" || exit 1
-git clone --quiet --filter=blob:none --no-checkout beatra-ai/ai-audiobook-generator-skill.git src
+git clone --quiet --filter=blob:none --no-checkout https://github.com/beatra-ai/ai-audiobook-generator-skill.git src
 git -C src checkout --quiet 4f5f6b5ec10ee989be010c4990a7a087cc3c721c -- skills/ai-audiobook-narration
 test "$(git -C src rev-parse '4f5f6b5ec10ee989be010c4990a7a087cc3c721c:skills/ai-audiobook-narration')" = '7efde6f4e854ac4da9fde2590f070a561de2856b' && echo TREE-OK
 ```
@@ -293,16 +290,8 @@ Agents.
 
 ## Additional Resources
 
-- Source tree at the pinned commit
+- [Source tree at the pinned commit](https://github.com/beatra-ai/ai-audiobook-generator-skill/tree/4f5f6b5ec10ee989be010c4990a7a087cc3c721c/skills/ai-audiobook-narration)
 - [Product page](https://beatra.ai/skills/ai-audiobook-narration)
 - [Terms](https://beatra.ai/en/terms) and [privacy policy](https://beatra.ai/en/privacy)
 
 Listen to the sample chapter and every delivered chapter against the approved manuscript for omissions, order, names, pronunciation and pacing before claiming a finished audiobook. A narrator cloned from a sample requires the speaker's consent and input rights; publication is a separate authorized action.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/authorize.py` — executable script not bundled in this catalog entry.
-- `scripts/mcp_client.py` — executable script not bundled in this catalog entry.
-- `scripts/uninstall.py` — executable script not bundled in this catalog entry.

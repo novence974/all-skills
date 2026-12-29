@@ -6,12 +6,9 @@ source: community
 author: Champbreed
 date_added: "2026-03-24"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/19271cdcc5b1b82db91cb891f4daae2926cf7729/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/19271cdcc5b1b82db91cb891f4daae2926cf7729/LICENSE-CONTENT"
 license_attribution: "Guide submitted by Champbreed in PR #390. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # /aegisops-ai — Autonomous Governance Orchestrator
 
@@ -82,7 +79,7 @@ Obtain authorization for paid model calls and transmission of private patches, p
 ### 1. Clone the Repository
 
 ```bash
-git clone Champbreed/AegisOps-AI.git
+git clone https://github.com/Champbreed/AegisOps-AI.git
 cd AegisOps-AI
 ```
 ## 2. Setup
@@ -125,8 +122,8 @@ python3 main.py
 
 ## Links
 
-- **Repository**: Champbreed/AegisOps-AI
-- **Documentation**: Champbreed/AegisOps-AI#readme
+- **Repository**: https://github.com/Champbreed/AegisOps-AI
+- **Documentation**: https://github.com/Champbreed/AegisOps-AI#readme
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

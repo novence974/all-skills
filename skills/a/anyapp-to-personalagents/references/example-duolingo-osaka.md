@@ -1,6 +1,6 @@
 # Example: a Duolingo for an Osaka trip, run by hand
 
-This is what a person gets when the agent follows the Duolingo blueprint in AnyApp to Personal Agents by hand and runs no script. The steps are the blueprint's own stages in order. The learner's answers in the session are made up to show how grading works; every Japanese line that is marked confirmed was checked against the source named next to it.
+This is what a person gets when the agent follows the [Duolingo blueprint](https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents/blob/085ce93687c448114d6574edcaaf545a177f1bb5/skills/anyapp-to-personalagents/catalog/duolingo.json) in AnyApp to Personal Agents by hand and runs no script. The steps are the blueprint's own stages in order. The learner's answers in the session are made up to show how grading works; every Japanese line that is marked confirmed was checked against the source named next to it.
 
 ## The request
 

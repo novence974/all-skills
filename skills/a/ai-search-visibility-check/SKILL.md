@@ -4,19 +4,16 @@ description: "Free MIT GEO audit & AI search visibility checker for ChatGPT & Go
 category: seo
 risk: safe
 version: 0.6.0
-source: cooleryu/opengeo/tree/4510302178747b471e314a4ce6d61908f248f16b/plugin/skills/ai-search-visibility-check
+source: https://github.com/cooleryu/opengeo/tree/4510302178747b471e314a4ce6d61908f248f16b/plugin/skills/ai-search-visibility-check
 source_repo: cooleryu/opengeo
 source_type: community
 license: MIT
-license_source: cooleryu/opengeo/blob/4510302178747b471e314a4ce6d61908f248f16b/LICENSE
+license_source: https://github.com/cooleryu/opengeo/blob/4510302178747b471e314a4ce6d61908f248f16b/LICENSE
 author: cooleryu
 upstream_commit: 4510302178747b471e314a4ce6d61908f248f16b
 date_added: '2026-12-19'
 compatibility: "Docs-only; works in Claude Code, Codex, Cursor, and Antigravity. Upstream helper scripts (opengeo-audit.mjs, quick-check.mjs) are not bundled. Public page and robots.txt checks need network access; live ChatGPT and Google AI checks use a local browser."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI Search Visibility Check (OpenGEO · Free GEO & AI SEO Audit)
 
@@ -53,7 +50,7 @@ Built as a repo-native, `$0` open-source alternative to commercial AI visibility
 
 ### 1. Fast Static AI Readiness & Hero Check (Website or GitHub Repo)
 
-Read the target repository's `README.md`, `package.json`, or landing page to identify the brand name, official URL, and `<owner>/<repo>` slug (ask only if missing).
+Read the target repository's `README.md`, `package.json`, or landing page to identify the brand name, official URL, and `github.com/<owner>/<repo>` slug (ask only if missing).
 
 Fetch the target page's static HTML and `<origin>/robots.txt` (read-only) — or inspect the GitHub repository's description, topics, and `README.md` top section for open-source repos — and report a crisp 10-second scorecard:
 
@@ -71,7 +68,7 @@ Run one prompt at a time at a slow pace in the user's local browser on `https://
 Score **Brand Mentions**, **Named first (`#1 pick`)**, and **Official Citations** separately:
 - **Brand Mention:** The brand name (including common spacing/hyphen/domain-stem variants) appears in the AI answer text.
 - **Named first (`#1 pick`):** The brand is the first product recommended in the AI answer (excluding AI platform self-mentions such as ChatGPT naming ChatGPT).
-- **Official Citation:** A cited link inside the AI answer points to the user's own domain (or exact `<owner>/<repo>` slug for open-source projects). On Google, count links inside the AI Overview, not organic blue links below it.
+- **Official Citation:** A cited link inside the AI answer points to the user's own domain (or exact `github.com/<owner>/<repo>` slug for open-source projects). On Google, count links inside the AI Overview, not organic blue links below it.
 - Keep `no AI Overview`, uncited ChatGPT answers, and direct brand prompts separate instead of folding them into `0`.
 
 ### 3. Cited Competitor Page Diff, 4-Move Attribution & 6-Check Critic
@@ -89,7 +86,7 @@ Draft up to 5 concrete findings, assigning each finding an honest lever:
 - `off-site`: third-party reviews, community discussions, directories, or independent comparisons.
 - `placebo`: minor meta tweaks unlikely to move AI answers on their own.
 
-Before showing recommendations, run an independent **6-check critic pass** (using a fresh zero-context subagent when available; otherwise disclose that the review was a separate pass in the same session, referencing the upstream rubric at `cooleryu/opengeo/blob/4510302178747b471e314a4ce6d61908f248f16b/plugin/skills/ai-search-visibility-check/references/critic.md`):
+Before showing recommendations, run an independent **6-check critic pass** (using a fresh zero-context subagent when available; otherwise disclose that the review was a separate pass in the same session, referencing the upstream rubric at `https://github.com/cooleryu/opengeo/blob/4510302178747b471e314a4ce6d61908f248f16b/plugin/skills/ai-search-visibility-check/references/critic.md`):
 1. `false_negative`: Did we check linked subpages before claiming a fact is missing?
 2. `double_standard`: Are we holding the user's site to a rule the cited competitor also breaks?
 3. `self_defeating`: Would the proposed edit hurt human clarity, hurt conversion, or add outbound links to direct competitors?
@@ -130,4 +127,4 @@ Illustrative output structure (expected format, not a measured run):
 
 ## Attribution
 
-Adapted from the MIT-licensed `ai-search-visibility-check` skill in cooleryu/opengeo ([getopengeo.com](https://getopengeo.com)). Full upstream MIT license retained at [LICENSE](LICENSE).
+Adapted from the MIT-licensed `ai-search-visibility-check` skill in [cooleryu/opengeo](https://github.com/cooleryu/opengeo/tree/4510302178747b471e314a4ce6d61908f248f16b/plugin/skills/ai-search-visibility-check) ([getopengeo.com](https://getopengeo.com)). Full upstream MIT license retained at [LICENSE](LICENSE).

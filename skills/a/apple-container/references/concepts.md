@@ -12,7 +12,7 @@ recipes see `references/workflows.md`.
 Sources: Apple's `docs/technical-overview.md`, `README.md`, `docs/container-machine.md`,
 `SECURITY.md`, and `BUILDING.md`, as of the **1.0.0** release. For behavior on a specific
 version, open the matching tag on the
-release page.
+[release page](https://github.com/apple/container/releases).
 
 > **Not Docker.** The CLI is deliberately Docker-like (`container run`, `container build`, image
 > ops under `container image`), but `container` is a distinct tool with a different runtime model.
@@ -25,7 +25,7 @@ release page.
 
 `container` builds and runs standard **OCI/Linux containers** on **Apple-silicon** Macs. It's
 written in Swift and built on Apple's open-source
-Containerization package for low-level container,
+[Containerization](https://github.com/apple/containerization) package for low-level container,
 image, and process management.
 
 The defining design choice: **each container you create runs inside its own dedicated
@@ -186,7 +186,7 @@ set + `vminitd`) keeps each VM's attack surface and footprint small, and per-con
 mounts limit data exposure to exactly what each container needs.
 
 **Security reporting.** Report vulnerabilities via the project's
-GitHub private vulnerability reporting,
+[GitHub private vulnerability reporting](https://github.com/apple/container/security/advisories/new),
 not public issues. Known/published CVEs may be filed as normal issues. These reports are
 **not** eligible for Apple Security Bounties.
 

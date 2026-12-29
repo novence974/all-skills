@@ -10,11 +10,8 @@ author: laulauraluo
 tags: [code-review, pull-requests, ai-agents, approval]
 tools: [claude]
 license: MIT
-license_source: "laulauraluo/looks-good-to-ai/blob/dcaceb55b1a7984d2e0f9a0f816b5e3521882b3a/LICENSE"
+license_source: "https://github.com/laulauraluo/looks-good-to-ai/blob/dcaceb55b1a7984d2e0f9a0f816b5e3521882b3a/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Looks Good to AI
 
@@ -119,7 +116,7 @@ The designated human approver owns sign-off and any merge. Before signing, the a
 - Recommendation: approve | request changes | ask author first
 - Verification scope for the approval comment: <verified … / not verified …>
 
-<sub>Reviewed with Looks Good to AI</sub>
+<sub>Reviewed with [Looks Good to AI](https://github.com/laulauraluo/looks-good-to-ai)</sub>
 ```
 
 Keep the last line unless the user asks to leave it out.
@@ -144,4 +141,4 @@ Read relevant sources locally. Inspect test commands before running them. Keep p
 
 ## Sources
 
-- Looks Good to AI v2.0.0 by laulauraluo. The original MIT notice is retained in [LICENSE](LICENSE).
+- [Looks Good to AI v2.0.0](https://github.com/laulauraluo/looks-good-to-ai/tree/dcaceb55b1a7984d2e0f9a0f816b5e3521882b3a/skills/looks-good-to-ai) by laulauraluo. The original MIT notice is retained in [LICENSE](LICENSE).

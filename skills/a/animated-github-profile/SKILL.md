@@ -23,9 +23,6 @@ metadata:
   version: 1.0.0
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Animated GitHub Profile Skill
 
 A comprehensive guide and agent instruction set for designing, generating, and deploying animated GitHub profile READMEs that work within GitHub's JavaScript restrictions using pure SVG and CSS/SMIL animations.
@@ -226,7 +223,7 @@ jobs:
       - name: Commit & Push
         run: |
           git config user.name github-actions
-          git config user.email github-actions@
+          git config user.email github-actions@github.com
           git add -- profile-3d-contrib
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Generated 3D Profile Calendar"
@@ -275,8 +272,8 @@ Use HTML `<picture>` elements for native dark/light mode switching and add cache
 
 | Repository | Focus & Capabilities | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **Project 1** | Brief high-impact description of the problem solved. | `Python` `AI` `Docker` | **Explore Repo →** |
-| **Project 2** | Educational tutorial or platform tool. | `TypeScript` `Playwright` | **Explore Repo →** |
+| [**Project 1**](https://github.com/user/project1) | Brief high-impact description of the problem solved. | `Python` `AI` `Docker` | [**Explore Repo →**](https://github.com/user/project1) |
+| [**Project 2**](https://github.com/user/project2) | Educational tutorial or platform tool. | `TypeScript` `Playwright` | [**Explore Repo →**](https://github.com/user/project2) |
 
 ---
 
@@ -299,7 +296,7 @@ Use HTML `<picture>` elements for native dark/light mode switching and add cache
   &nbsp;&nbsp;
   <a href="mailto:<email>"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/<username>"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 ```
 

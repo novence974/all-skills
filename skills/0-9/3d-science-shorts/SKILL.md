@@ -9,9 +9,6 @@ date_added: "2026-12-13"
 description: "Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions."
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # 3D Science Shorts
 
 ## When to Use

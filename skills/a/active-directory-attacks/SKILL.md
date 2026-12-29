@@ -6,12 +6,9 @@ source: community
 author: zebbern
 date_added: "2026-02-27"
 license: NOASSERTION
-license_source: "sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/docs/sources/sources.md#L8-L9"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/b73b14ee447e54fc4f8d65cd9319157aa8fa3a28/docs/sources/sources.md#L8-L9"
 license_attribution: "HackTricks (MIT / CC-BY-SA), exact version and scope unresolved"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.

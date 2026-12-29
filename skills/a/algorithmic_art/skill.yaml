@@ -1,5 +1,0 @@
-name: "algorithmic_art"
-title: "Algorithmic Art & Generative Patterns"
-description: "Mathematical pattern generation using shaders, SVG geometry, noise functions, and fractal algorithms. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

@@ -1,5 +1,0 @@
-name: "api_and_interface_design"
-title: "API & Interface Design"
-description: "Design ergonomic, consistent RESTful and GraphQL interfaces following industry API style guides. Use when this method fits the requested task."
-category: "Creation"
-include_in_prompt: false

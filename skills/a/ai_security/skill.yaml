@@ -1,5 +1,0 @@
-name: "ai_security"
-title: "Ai Security"
-description: "Static scan of AI/ML code for prompt injection, unsafe model loading, data poisoning, model extraction and insecure serving, plus an agent and tool-use threat checklist Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

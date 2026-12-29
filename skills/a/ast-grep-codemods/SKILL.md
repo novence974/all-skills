@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [ast-grep, tree-sitter, codemod, refactoring, static-analysis]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d43405ddf8659e59705f99228b2e05371eff276d/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d43405ddf8659e59705f99228b2e05371eff276d/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2657. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ast-grep Codemods
 
@@ -58,6 +55,6 @@ Always start with a clean git working tree and run `ast-grep scan` without `--up
 
 ## Related Skills and Documentation
 
-- For deciding refactor scope, risk tiers, and domain boundaries before editing, see Repo-Native Refactor.
-- For behavior-preservation checklists during cleanup, see Codebase Cleanup Refactor.
+- For deciding refactor scope, risk tiers, and domain boundaries before editing, see [Repo-Native Refactor](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/repo-native-refactor/SKILL.md).
+- For behavior-preservation checklists during cleanup, see [Codebase Cleanup Refactor](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/codebase-cleanup-refactor-clean/SKILL.md).
 - See the official [ast-grep documentation](https://ast-grep.github.io/), [rule configuration guide](https://ast-grep.github.io/guide/rule-config.html), and [metavariable reference](https://ast-grep.github.io/guide/pattern-syntax.html).

@@ -9,13 +9,10 @@ source_type: community
 date_added: "2026-06-25"
 author: Genefold AI
 license: Apache-2.0
-license_source: "Genefold/arrowspace-skills/blob/main/LICENSE"
+license_source: "https://github.com/Genefold/arrowspace-skills/blob/main/LICENSE"
 tags: [vector-search, spectral-analysis, graph-laplacian, embeddings, lambda-tau]
 tools: [claude, cursor, codex, gemini, opencode]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ArrowSpace
 
@@ -101,7 +98,7 @@ spectral_order = [index for index, score in aspace.search(items[0], graph, tau=0
 
 ## Limitations
 
-- API examples target the reviewed 0.28 interface; immutable upstream skill documents the builder, graph return value and query-aware search. These examples were checked against source documentation, not executed here.
+- API examples target the reviewed 0.28 interface; [immutable upstream skill](https://github.com/Genefold/arrowspace-skills/blob/8d9e8e30be314292e2ee60b84f0c163963660d41/SKILL.md) documents the builder, graph return value and query-aware search. These examples were checked against source documentation, not executed here.
 - Fit graph parameters and tau on held-out retrieval evidence; λτ signatures alone do not prove better recall or structural importance.
 - ArrowSpace is batch-oriented and not designed for real-time indexing of streaming data.
 

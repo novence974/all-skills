@@ -3,7 +3,7 @@ name: arcmira-find-quotes
 description: "Search indexed YouTube and podcast transcripts for quotes, speakers and clip boundaries with timestamped source links using Arcmira."
 category: research
 risk: safe
-source: arcmira/mcp/tree/v0.10.6/plugins/arcmira/skills/find-quotes
+source: https://github.com/arcmira/mcp/tree/v0.10.6/plugins/arcmira/skills/find-quotes
 source_repo: arcmira/mcp
 source_type: official
 date_added: "2026-10-12"
@@ -11,16 +11,13 @@ author: Arcmira
 tags: [youtube, transcripts, quotes, research, timestamps]
 tools: [claude, codex, cursor, gemini]
 license: Apache-2.0
-license_source: arcmira/mcp/blob/v0.10.6/plugins/arcmira/LICENSE
+license_source: https://github.com/arcmira/mcp/blob/v0.10.6/plugins/arcmira/LICENSE
 plugin:
   setup:
     type: manual
     summary: "Requires an existing authorized Arcmira MCP connection; the skill never installs or reconfigures it."
     docs: https://arcmira.com/docs/mcp-server
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Arcmira: YouTube Transcript Search
 

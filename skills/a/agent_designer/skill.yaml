@@ -1,5 +1,0 @@
-name: "agent_designer"
-title: "Agent Designer"
-description: "Designs multi-agent system architectures with orchestration patterns, tool schemas, and performance evaluation Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

@@ -10,7 +10,7 @@ author: connerkward
 tags: [apple-notes, search, mcp, macos, semantic-search, knowledge]
 tools: [claude-code]
 license: "MIT"
-license_source: "connerkward/mcp-apple-notes/blob/main/LICENSE"
+license_source: "https://github.com/connerkward/mcp-apple-notes/blob/main/LICENSE"
 plugin:
   targets:
     codex: blocked
@@ -20,9 +20,6 @@ plugin:
     summary: "Requires third-party MCP setup and macOS Full Disk Access; keep out of plugin-safe bundles."
     docs: SKILL.md
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Apple Notes search & connection-discovery
 
@@ -60,7 +57,7 @@ Disk Access. Steps, in order:
 1. **Install bun** (if absent): `brew install oven-sh/bun/bun`
 2. **Clone + install deps:**
    ```bash
-   git clone connerkward/mcp-apple-notes
+   git clone https://github.com/connerkward/mcp-apple-notes
    cd mcp-apple-notes
    git checkout <reviewed-tag-or-commit>
    bun install --ignore-scripts
@@ -136,8 +133,8 @@ which writes a grounded answer with inline `[n]` citations back to source notes.
 
 ## Credits
 
-Fork of RafalWilinski/mcp-apple-notes;
+Fork of [RafalWilinski/mcp-apple-notes](https://github.com/RafalWilinski/mcp-apple-notes);
 this fork reads SQLite + protobuf directly and adds bridges, entities, feed, and synthesis.
-Authored by Conner K Ward. License MIT.
+Authored by [Conner K Ward](https://github.com/connerkward). License MIT.
 
 Pin and stage the complete external server/dependency tree, inspect executable and lifecycle entry points before activation, and explain the exact process receiving Full Disk Access. Granting broad filesystem permission requires the user’s informed action. Indexes persist note contents/embeddings: choose access, retention and deletion scope. Cloud-assisted synthesis sends selected notes to the configured provider and requires explicit private-data transfer scope; “on-device” indexing does not make cloud queries local.

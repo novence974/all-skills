@@ -49,7 +49,7 @@
 
 | Output | Plays in | Use for |
 | --- | --- | --- |
-| `--stacked` MP4 + `assets/alpha-video.js` | Every browser, Safari and iOS included | Looping heroes, characters, anything that plays |
+| `--stacked` MP4 + [`assets/alpha-video.js`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/alpha-cutout/assets/alpha-video.js) | Every browser, Safari and iOS included | Looping heroes, characters, anything that plays |
 | `--webm` VP9 alpha | Chrome, Edge, Firefox. Not Safari | A plain `<video>` tag where Safari support is not needed |
 | `--frames` WebP sequence | Everywhere | Scroll-scrubbed motion (see `scroll-film`): exact frame per scroll position, no seeking lag |
 

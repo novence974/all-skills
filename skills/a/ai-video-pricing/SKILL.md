@@ -3,18 +3,15 @@ name: ai-video-pricing
 description: "Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch MCP or REST API."
 category: mcp
 risk: safe
-source: watchingyourback1/ai-video-pricing-index/tree/e61d16c5911bb8ab35c2b6ff837aa56f5b34e8e5/skills/ai-video-pricing
+source: https://github.com/watchingyourback1/ai-video-pricing-index/tree/e61d16c5911bb8ab35c2b6ff837aa56f5b34e8e5/skills/ai-video-pricing
 source_repo: watchingyourback1/ai-video-pricing-index
 source_type: community
 license: CC-BY-4.0
-license_source: watchingyourback1/ai-video-pricing-index/blob/e61d16c5911bb8ab35c2b6ff837aa56f5b34e8e5/LICENSE
+license_source: https://github.com/watchingyourback1/ai-video-pricing-index/blob/e61d16c5911bb8ab35c2b6ff837aa56f5b34e8e5/LICENSE
 date_added: "2026-12-01"
 author: watchingyourback1
 tags: [mcp, video-generation, pricing, finops, cost-estimation]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # AI Video Pricing & Cost-Per-Clip Benchmark
 
@@ -96,7 +93,7 @@ This workflow performs strictly read-only HTTPS queries against public AIVideoWa
 - [AIVideoWatch Pricing Index](https://aivideowatch.com)
 - [Cost-Per-Clip Calculator](https://aivideowatch.com/cost-per-clip-calculator)
 - [OpenAPI & REST Documentation](https://aivideowatch.com/api-docs)
-- Upstream Skill & Open Data Repository (pinned revision)
+- [Upstream Skill & Open Data Repository (pinned revision)](https://github.com/watchingyourback1/ai-video-pricing-index/tree/e61d16c5911bb8ab35c2b6ff837aa56f5b34e8e5/skills/ai-video-pricing)
 - Related catalog skills: `seek-and-analyze-video`, `lanshu-create-ai-presenter-video`.
 
 Adapted from the pinned AIVideoWatch skill under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The catalog adaptation updates attribution, freshness fields and platform-count handling. See [LICENSE](LICENSE).

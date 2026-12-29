@@ -143,4 +143,4 @@ npx playwright screenshot --wait-for-timeout=500 "file://$PWD/anim.html?t=0.3" f
 
 ## Reference files
 
-- `references/patterns-and-profiling.md` — full runnable examples (accordion, reorder list, parallax), DevTools profiling walkthrough to confirm compositor-only frames, reduced-motion patterns, and a property-cost cheat sheet.
+- [`references/patterns-and-profiling.md`](https://github.com/iart-ai/web-animation-skills/blob/4aeef54b92e68befcc13c78474921daffb879e81/skills/60fps-animation/references/patterns-and-profiling.md) — full runnable examples (accordion, reorder list, parallax), DevTools profiling walkthrough to confirm compositor-only frames, reduced-motion patterns, and a property-cost cheat sheet.

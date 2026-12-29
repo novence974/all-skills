@@ -11,11 +11,8 @@ author: mnemoverse
 tags: [agent-memory, long-term-memory, context-engineering, mcp, agent-skills]
 tools: [claude, cursor, gemini]
 license: "CC0-1.0"
-license_source: "mnemoverse/agent-memory-discipline/blob/main/LICENSE"
+license_source: "https://github.com/mnemoverse/agent-memory-discipline/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Agent Memory Discipline
 
@@ -199,7 +196,7 @@ State management uses Zustand. Migrated in June after the bundle size review. Ap
 
 ## Additional Resources
 
-- Upstream repository (CC0-1.0)
+- [Upstream repository](https://github.com/mnemoverse/agent-memory-discipline) (CC0-1.0)
 - [Agent Skills overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
 - [Claude Code skills](https://code.claude.com/docs/en/skills)
 - [Model Context Protocol](https://modelcontextprotocol.io), for connecting memory servers

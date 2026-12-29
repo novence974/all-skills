@@ -1,5 +1,5 @@
 ---
-name: agent-squad-mason
+name: mason
 description: "Produces clean, functional code that matches the architecture and checklists."
 risk: safe
 source: community
@@ -10,12 +10,9 @@ squad: agent-squad
 reports-to: agent-squad
 depends-on: rex, alex, aria
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/f453efb7b6e8a72710767ba847b1788f0c01f79e/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/f453efb7b6e8a72710767ba847b1788f0c01f79e/LICENSE-CONTENT"
 license_attribution: "Guide submitted by Prince-1652 in PR #669. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Mason — The Builder
 

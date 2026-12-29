@@ -2,16 +2,13 @@
 name: accint-commitments
 description: Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome").
 risk: critical
-source: maxbaluev/accreted-intelligence/tree/main/plugins/claude/skills/commitments
+source: https://github.com/maxbaluev/accreted-intelligence/tree/main/plugins/claude/skills/commitments
 source_repo: maxbaluev/accreted-intelligence
 source_type: community
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: maxbaluev/accreted-intelligence/blob/main/LICENSE
+license_source: https://github.com/maxbaluev/accreted-intelligence/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # commitments
 ## When to Use

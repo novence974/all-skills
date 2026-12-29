@@ -3,7 +3,7 @@ name: archviz
 description: Architectural visualization in Blender for interiors/exteriors with real-world scale, camera composition, PBR materials, and still/animation delivery via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -69,7 +69,3 @@ CAD/scale check → Greybox → Final modeling → Materials
 |-------|-----------|----------|
 | Archviz Camera | `references/archviz-camera.md` | When needed |
 | Archviz Lighting | `references/archviz-lighting.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `archviz`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

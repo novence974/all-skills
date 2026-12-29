@@ -8,6 +8,6 @@
     "https://ngrx.io",
     "https://ngrx.io/guide/signals",
     "https://www.rx-angular.io",
-    "ngrx/platform"
+    "https://github.com/ngrx/platform"
   ]
 }

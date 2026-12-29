@@ -9,12 +9,9 @@ author: viliawang-pm
 tags: [prompt-engineering, rag, security, evaluation, ai-engineering, llm]
 tools: [claude, cursor, gemini, copilot]
 license: MIT
-license_source: "viliawang-pm/ai-engineering-toolkit/blob/b9f3ecd98e13134abef0cc6a28c131add6a538b0/LICENSE"
+license_source: "https://github.com/viliawang-pm/ai-engineering-toolkit/blob/b9f3ecd98e13134abef0cc6a28c131add6a538b0/LICENSE"
 license_attribution: "Adapted from viliawang-pm/ai-engineering-toolkit for AAS. See LICENSE for the upstream notice."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
@@ -118,11 +115,11 @@ Illustrative report format only: 65 tests executed. 3 critical failures found: B
 /skill install -g viliawang-pm/ai-engineering-toolkit
 
 # Manual
-git clone viliawang-pm/ai-engineering-toolkit.git
+git clone https://github.com/viliawang-pm/ai-engineering-toolkit.git
 # Review a fixed upstream revision/license and install selected files only into the authorized workspace, preserving existing files.
 ```
 
-**Repository**: viliawang-pm/ai-engineering-toolkit
+**Repository**: [github.com/viliawang-pm/ai-engineering-toolkit](https://github.com/viliawang-pm/ai-engineering-toolkit)
 **License**: MIT
 
 ## Limitations
