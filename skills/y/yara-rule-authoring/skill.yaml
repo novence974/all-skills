@@ -1,0 +1,5 @@
+name: "yara-rule-authoring"
+title: "YARA Rule Authoring"
+description: "Author YARA detection rules with linting, atom analysis and best practices for defensive detection."
+category: "Security"
+include_in_prompt: false

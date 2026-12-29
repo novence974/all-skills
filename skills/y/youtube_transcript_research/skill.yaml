@@ -1,0 +1,5 @@
+name: "youtube_transcript_research"
+title: "YouTube Transcript Research"
+description: "Fetch YouTube transcripts and search videos, channels and playlists for research. Use when this specific workflow fits the requested task."
+category: "Research"
+include_in_prompt: false

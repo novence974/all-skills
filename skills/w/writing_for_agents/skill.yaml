@@ -1,0 +1,5 @@
+name: "writing_for_agents"
+title: "Writing Instructions for AI Agents"
+description: "Author unambiguous, machine-parseable system prompts and markdown instructions for AI coding agents. Use when this method fits the requested task."
+category: "Communication"
+include_in_prompt: false
