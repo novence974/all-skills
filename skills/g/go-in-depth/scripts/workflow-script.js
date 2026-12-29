@@ -1,3 +1,6 @@
+// Workflow-harness script: runs inside the Workflow tool runtime, which provides
+// globals (args, agent, phase) and allows top-level return/await. It is not a
+// standalone Node module, so `node --check` reports the top-level return by design.
 export const meta = {
   name: 'go-in-depth',
   description: 'Go in depth harness — fan-out web searches, fetch sources, adversarially verify claims, synthesize a cited report.',
