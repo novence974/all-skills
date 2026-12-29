@@ -3,7 +3,7 @@ name: camera-cinematography
 description: Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -91,7 +91,3 @@ Animate camera + target empties; prefer slow ease-in/out.
 | Lens And Composition | `references/lens-and-composition.md` | When needed |
 | Camera Move Library | `references/camera-move-library.md` | When needed |
 | Dof Guide | `references/dof-guide.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `camera-cinematography`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

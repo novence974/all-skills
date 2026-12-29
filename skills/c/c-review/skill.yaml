@@ -1,5 +1,0 @@
-name: "c-review"
-title: "C/C++ Security Code Review"
-description: "Comprehensive C/C++ security review with coverage checked against a parse of the source."
-category: "Development"
-include_in_prompt: false

@@ -3,7 +3,7 @@ name: calibrate-first
 description: "Measure a dataset's detection floor before reading any trading-signal result, pre-register every test, and report too-small-to-see as UNDECIDABLE, not 'no effect'."
 category: finance
 risk: critical
-source: "assaylabdesk-sudo/assay-lite"
+source: "https://github.com/assaylabdesk-sudo/assay-lite"
 source_repo: assaylabdesk-sudo/assay-lite
 source_type: community
 date_added: "2026-10-21"
@@ -11,11 +11,8 @@ author: assaylabdesk-sudo
 tags: [quant, backtesting, statistics, multiple-testing, factor-research]
 tools: [claude]
 license: MIT
-license_source: "assaylabdesk-sudo/assay-lite/blob/main/LICENSE"
+license_source: "https://github.com/assaylabdesk-sudo/assay-lite/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Calibrate First
 
@@ -23,7 +20,7 @@ license_source: "assaylabdesk-sudo/assay-lite/blob/main/LICENSE"
 
 A backtest result is only as good as the instrument that produced it. This skill
 makes Claude measure the instrument before it measures the signal. It drives
-assay-lite, a single-file,
+[assay-lite](https://github.com/assaylabdesk-sudo/assay-lite), a single-file,
 offline Python tool. `floor` injects synthetic signals of known strength into the
 user's own returns to find the smallest effect the data can detect. `test` charges
 every run to an append-only registry *before* computing, and a result below the

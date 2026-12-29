@@ -7,15 +7,12 @@ source: official
 source_repo: BuyWhere/buywhere-mcp
 source_type: official
 license: MIT
-license_source: "BuyWhere/buywhere-mcp/blob/eeb06674c9a22dcd103adecbed5a66c9473f55d7/LICENSE"
+license_source: "https://github.com/BuyWhere/buywhere-mcp/blob/eeb06674c9a22dcd103adecbed5a66c9473f55d7/LICENSE"
 date_added: "2026-04-29"
 author: BuyWhere
 tags: [buywhere, ecommerce, shopping, mcp, api, product-catalog]
 tools: [claude, cursor, codex, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # BuyWhere Product Catalog
 
@@ -40,7 +37,7 @@ Start from the public BuyWhere entry point that matches the user's setup:
 - Developer portal: `https://buywhere.ai/developers/`
 - API key signup: `https://buywhere.ai/api-keys/`
 - MCP integration guide: `https://api.buywhere.ai/docs/guides/mcp`
-- Cursor plugin repo: `BuyWhere/buywhere-cursor-plugin`
+- Cursor plugin repo: `https://github.com/BuyWhere/buywhere-cursor-plugin`
 
 ### Step 2: Confirm the user's runtime
 

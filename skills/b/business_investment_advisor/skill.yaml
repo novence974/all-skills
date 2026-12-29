@@ -1,5 +1,0 @@
-name: "business_investment_advisor"
-title: "Business Investment Advisor"
-description: "Screens and ranks investment opportunities, analyzes portfolio concentration and liquidity, and generates or scores due diligence checklists Use when this method fits the requested task."
-category: "finance"
-include_in_prompt: false

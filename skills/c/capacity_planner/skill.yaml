@@ -1,5 +1,0 @@
-name: "capacity_planner"
-title: "Capacity Planner"
-description: "Turns a team roster JSON into effective delivery hours, finds the cut line where a prioritised roadmap stops fitting, and compares hire/contract/defer scenarios over several quarters Use when this method fits the requested task."
-category: "business-operations"
-include_in_prompt: false

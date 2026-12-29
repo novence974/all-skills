@@ -1,5 +1,0 @@
-name: "calendar_prep"
-title: "Calendar Prep"
-description: "Render a one-page meeting briefing from structured JSON (attendees, prior context, decisions needed) and check it for gaps: vague goal, attendees with no stated position, objections with no response, missing fallback Use when this method fits the requested task."
-category: "personal-productivity"
-include_in_prompt: false

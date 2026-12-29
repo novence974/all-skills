@@ -104,7 +104,7 @@ func _apply(final_focus: Vector2) -> void:
 
 ## References
 
-- `references/follow-and-framing.md`: read for the smoothing derivation, a full deadzone plus
+- [`references/follow-and-framing.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/camera-systems/references/follow-and-framing.md): read for the smoothing derivation, a full deadzone plus
   look-ahead plus bounds 2D rig, orbit and first-person details, group framing and
   split-screen, cutscene blends, and the Godot/Cinemachine 3 component mapping table.
 
@@ -129,4 +129,4 @@ Last verified: 2026-11-30.
   (https://packages.unity.com/com.unity.cinemachine).
 - PhantomCamera (Godot addon) latest release v0.12, 17 November 2026 (needs Godot 4.4+;
   `dead_zone_width`/`dead_zone_height` became `Vector2`)
-  (ramokz/phantom-camera/releases/tag/v0.12).
+  (https://github.com/ramokz/phantom-camera/releases/tag/v0.12).

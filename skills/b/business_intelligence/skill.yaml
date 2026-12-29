@@ -1,5 +1,0 @@
-name: "business_intelligence"
-title: "Business Intelligence"
-description: "Score KPIs against targets, validate metric definitions, lay out dashboards and review a finished dashboard spec for overload, chart misuse and conflicting definitions Use when this method fits the requested task."
-category: "data-analytics"
-include_in_prompt: false

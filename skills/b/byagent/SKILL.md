@@ -3,19 +3,16 @@ name: byagent
 description: "Publish agent-written Markdown or HTML as a shareable link with the byagent CLI, then read readers' line comments back, edit, republish to the same link and resolve them."
 category: productivity
 risk: critical
-source: "anup-a/agent-artifacts"
+source: "https://github.com/anup-a/agent-artifacts"
 source_repo: "anup-a/agent-artifacts"
 source_type: official
 date_added: "2026-10-04"
 license: "MIT"
-license_source: "anup-a/agent-artifacts/blob/main/LICENSE"
+license_source: "https://github.com/anup-a/agent-artifacts/blob/main/LICENSE"
 author: anup-a
 tags: [publish, markdown, html, share, comments, review]
 tools: [claude, codex, cursor]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # byagent
 
@@ -25,7 +22,7 @@ byagent (https://byagent.dev) turns what a coding agent writes, a Markdown file 
 folder, into a shareable link. Readers comment on a specific line without an account. The agent
 reads open comments back with the CLI, edits the file, republishes to the same link, replies and
 resolves. This skill covers the `byagent` CLI (npm package `byagent`). Adapted from the official
-skill: anup-a/agent-artifacts/blob/main/skills/byagent/SKILL.md
+skill: https://github.com/anup-a/agent-artifacts/blob/main/skills/byagent/SKILL.md
 
 ## When to Use This Skill
 
@@ -127,4 +124,4 @@ Apply it as written if it is right (escape it for HTML), otherwise decline it.
 - [byagent](https://byagent.dev)
 - [Guides](https://byagent.dev/guides)
 - [Agent docs](https://byagent.dev/agents)
-- Source skill
+- [Source skill](https://github.com/anup-a/agent-artifacts)

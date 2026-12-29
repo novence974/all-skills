@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/2f01e2b2678727b7e71b978a3287f8e4d88b245c/skills/busybox-on-windows/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/2f01e2b2678727b7e71b978a3287f8e4d88b245c/skills/busybox-on-windows/SKILL.md"
 license_attribution: "Applies to the guide. External software has its own terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 BusyBox is a single binary that implements many common Unix tools.
 
