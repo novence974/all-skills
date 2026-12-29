@@ -1,0 +1,5 @@
+name: "compliance_readiness"
+title: "Compliance Readiness"
+description: "Cross-framework compliance readiness: scores readiness from a controls YAML you fill in, finds shared evidence across frameworks, and builds a sequenced roadmap from your current scores Use when this method fits the requested task."
+category: "ra-qm-team"
+include_in_prompt: false

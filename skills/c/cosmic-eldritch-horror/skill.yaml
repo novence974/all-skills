@@ -1,0 +1,5 @@
+name: cosmic-eldritch-horror
+description: "Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

@@ -1,0 +1,5 @@
+name: "composition_patterns"
+title: "Component Composition Patterns"
+description: "Master clean component architecture: compound components, slot inversion, and polymorphic primitives. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "cro_advisor"
+title: "Cro Advisor"
+description: "Revenue leadership for B2B SaaS: forecasting, sales model design, pricing, and net revenue retention, plus three scripts that check an ARR waterfall, a pipeline export and sales-efficiency numbers Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

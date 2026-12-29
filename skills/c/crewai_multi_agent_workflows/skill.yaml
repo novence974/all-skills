@@ -1,0 +1,5 @@
+name: "crewai_multi_agent_workflows"
+title: "CrewAI Multi-Agent Workflows"
+description: "Design CrewAI role-based multi-agent workflows such as researcher, writer and editor pipelines. Use when this specific workflow fits the requested task."
+category: "Agents"
+include_in_prompt: false

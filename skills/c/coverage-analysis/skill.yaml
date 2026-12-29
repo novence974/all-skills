@@ -1,0 +1,5 @@
+name: "coverage-analysis"
+title: "Fuzzing Coverage Analysis"
+description: "Analyze code coverage from fuzzing/tests to find unreached, risky code."
+category: "Development"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "coo_advisor"
+title: "Coo Advisor"
+description: "Operations leadership advisor with three checkers: KPIs against your targets, process bottlenecks and automation candidates, and quarterly headcount capacity Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "computer_use_automation"
+title: "Computer Use Automation"
+description: "Decides when a GUI-driving (computer-use) agent beats an API and lints planned screen actions for missing confirmation, verification and grounding Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false
