@@ -13,7 +13,7 @@
 | `attach` | aligning authored module anchors | `"attach": {"to": "lower", "anchor": "seat", "using": "base"}` |
 | `snap` | searching actual connector evidence on a part/submodel | `"snap": {"to": "base", "near": [0, -8, 0]}` |
 
-Sideways seats: snot-construction. Technic ports and `join`: technic.
+Sideways seats: [snot-construction](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/snot-construction/SKILL.md). Technic ports and `join`: [technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md).
 
 ### Orientation
 
@@ -58,7 +58,7 @@ The builder computes the origin `stud - R * socket` from connector data. It fail
 ### `attach` and `snap`
 
 - `attach` aligns two named anchor frames; optional `offset` is in the supporting anchor's axes. It sets position and orientation: do not combine with `at`, `on`, `yaw`, `matrix` or `repeat`. The target ID must already exist in this section.
-- `snap` searches up to 100 connector candidates and moves the whole reference rigidly. `near` guides ranking (default: the support's position); `moving_leaf`/`fixed_leaf` (default 0) pick physical leaves; `moving_feature`, `fixed_feature`, `candidate` make selection explicit. It fails on absent interfaces, bad leaf indices or a body collision, and cannot coexist with `at`, `on`, `attach`, `offset_studs` or `repeat`. Details: connectors-and-snapping.
+- `snap` searches up to 100 connector candidates and moves the whole reference rigidly. `near` guides ranking (default: the support's position); `moving_leaf`/`fixed_leaf` (default 0) pick physical leaves; `moving_feature`, `fixed_feature`, `candidate` make selection explicit. It fails on absent interfaces, bad leaf indices or a body collision, and cannot coexist with `at`, `on`, `attach`, `offset_studs` or `repeat`. Details: [connectors-and-snapping](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/connectors-and-snapping/SKILL.md).
 
 ```json
 {"id":"cap", "ref":"cap.ldr", "colour":1,
@@ -137,14 +137,14 @@ Write a `generate.py` that emits the plan when the model has loops, mirrored hal
 | `common.get_parts()` | load the configured library and shadow metadata |
 | `geometry.analyze_geometry(model, parts, ...)` | inspect geometry and connection evidence |
 
-`build_plan` does not run full assembly geometry or structural contracts: use `load_plan` then `build_checked` for the complete path. Do not add a second parser/serializer. Larger examples: `examples/plan-basics/bridge.plan.json` (colour-inheriting pillars), `examples/copper-lane/generate.py` (see buildings).
+`build_plan` does not run full assembly geometry or structural contracts: use `load_plan` then `build_checked` for the complete path. Do not add a second parser/serializer. Larger examples: `examples/plan-basics/bridge.plan.json` (colour-inheriting pillars), `examples/copper-lane/generate.py` (see [buildings](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/buildings/SKILL.md)).
 
 ## Inspect before placing
 
 - `./ldraw-agent part CODE` gives the origin, the body box without studs, the full bounds, and studs and sockets per face in the order seats count them. `--full` adds every connector record and provenance. **Bounding-box height is not stacking height.**
 - Example: `3001.dat` (2×4 brick) has bounds X=-40..40, Y=-4..24, Z=-20..20; body 24 high, full bounds 28; stud centres X=-30,-10,10,30 and Z=-10,10 at Y=0.
 - `dimensions PART...` gives cached extents; category `ldu_y`/`studs_*` fields describe extents, not connection planes (the `3659` arch cache says 37.41 LDU, the file measures 28).
-- Never read library `.dat` files. Part lookup: find-constructions-and-parts.
+- Never read library `.dat` files. Part lookup: [find-constructions-and-parts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/SKILL.md).
 
 ## Construction recipes
 
@@ -175,16 +175,16 @@ Small checked plans in `examples/recipes/`, each passing `review` with matching 
 
 ## Declared checks
 
-- A section's `mechanism` (`ground`, `input`/`inputs`, `outputs`, `pivots`, `dof`, all placement paths) declares what should move; `build` checks it against the built pose. Named inline `structure` contracts declare intended connections. See technic and ports-and-contracts.
-- Inline flexible placements go in the same `steps`: flexible-parts.
-- The builder emits UTF-8 without BOM, CRLF, headers, comments and steps. New part geometry, textures or local colours need extra review: ldraw-format.
+- A section's `mechanism` (`ground`, `input`/`inputs`, `outputs`, `pivots`, `dof`, all placement paths) declares what should move; `build` checks it against the built pose. Named inline `structure` contracts declare intended connections. See [technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md) and [ports-and-contracts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/ports-and-contracts/SKILL.md).
+- Inline flexible placements go in the same `steps`: [flexible-parts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/flexible-parts/SKILL.md).
+- The builder emits UTF-8 without BOM, CRLF, headers, comments and steps. New part geometry, textures or local colours need extra review: [ldraw-format](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/ldraw-format/SKILL.md).
 
 ## Source docs
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/cards/plan.md
-- docs/agent/reference/plans.md
-- docs/agent/guides/place-parts.md
-- docs/agent/guides/compose-modules.md
-- examples/recipes/README.md
+- [docs/agent/cards/plan.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/references/docs-agent-cards-plan.md)
+- [docs/agent/reference/plans.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/references/docs-agent-reference-plans.md)
+- [docs/agent/guides/place-parts.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/references/docs-agent-guides-place-parts.md)
+- [docs/agent/guides/compose-modules.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/references/docs-agent-guides-compose-modules.md)
+- [examples/recipes/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/references/examples-recipes-README.md)

@@ -67,5 +67,5 @@ The face is authored flat (-Y out of the face, +Z toward the ears, origin at the
 
 Verbatim copies, for details not covered above:
 
-- examples/parrot/README.md
-- examples/cat/README.md
+- [examples/parrot/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/animals-and-objects/references/examples-parrot-README.md)
+- [examples/cat/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/animals-and-objects/references/examples-cat-README.md)

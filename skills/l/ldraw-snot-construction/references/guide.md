@@ -8,7 +8,7 @@ Build a panel flat, studs up, in its own section. Then seat the whole section by
 {"id": "flank", "ref": "flank.ldr", "colour": 15, "on": {"to": "core", "face": "-Z", "stud": 0, "socket_at": [-30, 8, 0], "roll": 90}}
 ```
 
-`socket_at` is in the section's frame, and its underside faces +Y as with any part built upright. A module has no socket list, so give `roll` or `orient` explicitly. The Halcyon's starboard flank, for example, is seated with `"on": {"to": "hull/flank-mount-0-s", "face": "-Z", "stud": 0, "socket_at": [-110, 0, 10], "roll": -90}` (spacecraft).
+`socket_at` is in the section's frame, and its underside faces +Y as with any part built upright. A module has no socket list, so give `roll` or `orient` explicitly. The Halcyon's starboard flank, for example, is seated with `"on": {"to": "hull/flank-mount-0-s", "face": "-Z", "stud": 0, "socket_at": [-110, 0, 10], "roll": -90}` ([spacecraft](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/spacecraft/SKILL.md)).
 
 ## 4. Hang parts underneath
 
@@ -22,7 +22,7 @@ Studs that point down, or parts built downward from a surface, use `under`: the 
 
 ## 5. Round off blocky edges
 
-Curved parts seat on side studs like any other part, which is how SNOT softens a boxy outline. **Every vehicle must get this pass** (procedure and parts table: the silhouette pass in design-models).
+Curved parts seat on side studs like any other part, which is how SNOT softens a boxy outline. **Every vehicle must get this pass** (procedure and parts table: the silhouette pass in [design-models](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/SKILL.md)).
 
 ```json
 {"id": "core", "ref": "30414.dat", "colour": 71, "on": {"to": "base"}},
@@ -39,7 +39,7 @@ Curved parts seat on side studs like any other part, which is how SNOT softens a
 
 - Cover studs that face outward with tiles unless they are a deliberate texture; review warns with `appearance.exposed_side_studs`.
 - Five plates (40 LDU) equal two studs (`5 × 8 = 2 × 20`): use this to line up sideways and upright grids. Each connector's own offset still matters.
-- The snap workflow covers interfaces other than studs.
+- The [snap workflow](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/connectors-and-snapping/SKILL.md) covers interfaces other than studs.
 
 ## Worked reference: the parrot head
 
@@ -93,7 +93,7 @@ These coordinates belong to these parts; do not turn them into universal offsets
 
 ## Angle a detail around one stud
 
-A part attached at one socket may turn in-plane, so its free end leaves the grid: diagonal trim, ears, markings, small curves. In the cat face (`examples/cat/head.plan.json`) the left ear is `"on": {"to": "face-base", "stud": 1, "socket": 1, "roll": 45}`, which yields the fractional origin `[-37.071067812,-8,17.071067812]`. On a top stud `roll` turns the same way as `yaw`. Never round such coordinates; and do not use this freedom on an assembly attached at two separate studs. More in animals-and-objects.
+A part attached at one socket may turn in-plane, so its free end leaves the grid: diagonal trim, ears, markings, small curves. In the cat face (`examples/cat/head.plan.json`) the left ear is `"on": {"to": "face-base", "stud": 1, "socket": 1, "roll": 45}`, which yields the fractional origin `[-37.071067812,-8,17.071067812]`. On a top stud `roll` turns the same way as `yaw`. Never round such coordinates; and do not use this freedom on an assembly attached at two separate studs. More in [animals-and-objects](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/animals-and-objects/SKILL.md).
 
 ## Keep articulation separate
 
@@ -118,7 +118,7 @@ flowchart TD
   F -.->|"its stud map in section coordinates shows all up or all down"| P["read the parent placement<br/>in the guide or board"]
 ```
 
-The parent often supplies the orientation or missing parts. Several database descriptions are wrong: read each guide's *Description check* first. Subject references: vehicles (Ferrari F40 bodywork), spacecraft (B-Wing, Halcyon; also `examples/10283-oms-pod/` side-stud core under a hinged shell, `examples/10030-micro-tantive/` lengthwise sideways hull).
+The parent often supplies the orientation or missing parts. Several database descriptions are wrong: read each guide's *Description check* first. Subject references: [vehicles](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/vehicles/SKILL.md) (Ferrari F40 bodywork), [spacecraft](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/spacecraft/SKILL.md) (B-Wing, Halcyon; also `examples/10283-oms-pod/` side-stud core under a hinged shell, `examples/10030-micro-tantive/` lengthwise sideways hull).
 
 ## Read the evidence honestly
 
@@ -172,7 +172,7 @@ Faces are the part's own directions (-Y is up). Indices count from 0 within a fa
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/cards/snot.md
-- docs/agent/guides/snot.md
-- docs/agent/reference/snot-interfaces.md
-- examples/parrot/README.md
+- [docs/agent/cards/snot.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/snot-construction/references/docs-agent-cards-snot.md)
+- [docs/agent/guides/snot.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/snot-construction/references/docs-agent-guides-snot.md)
+- [docs/agent/reference/snot-interfaces.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/snot-construction/references/docs-agent-reference-snot-interfaces.md)
+- [examples/parrot/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/snot-construction/references/examples-parrot-README.md)

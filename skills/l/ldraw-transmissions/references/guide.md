@@ -74,7 +74,7 @@ An **inspiration** study (63 parts; `manual export` is blocked because the shock
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/mechanism-patterns/transmissions.md
-- examples/worm-drive/GUIDE.md
-- examples/differential/GUIDE.md
-- examples/42075-differential-axle/GUIDE.md
+- [docs/agent/guides/mechanism-patterns/transmissions.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/references/docs-agent-guides-mechanism-patterns-transmissions.md)
+- [examples/worm-drive/GUIDE.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/references/examples-worm-drive-GUIDE.md)
+- [examples/differential/GUIDE.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/references/examples-differential-GUIDE.md)
+- [examples/42075-differential-axle/GUIDE.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/references/examples-42075-differential-axle-GUIDE.md)

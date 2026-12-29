@@ -1,5 +1,0 @@
-name: "launch_playbook"
-title: "Launch Playbook"
-description: "Coordinate a launch from T-30 to T+30: owners, run-of-show, internal and external comms, rollback and retro Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

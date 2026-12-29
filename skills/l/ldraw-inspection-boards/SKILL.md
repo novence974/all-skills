@@ -2,16 +2,13 @@
 name: "ldraw-inspection-boards"
 description: "Lay out multiple LDraw inspection views on a consistent board to compare pivots, colors and assemblies."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/inspection-boards/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/inspection-boards/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Inspection boards
 
@@ -21,9 +18,9 @@ Builds ready-made inspection boards with ldraw-xray board: overview (section in 
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/inspection-boards/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/inspection-boards). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
-A board is a ready-made set of views on one labelled `mosaic.png`. `ldraw-xray board TASK` builds one for a common question; each task has its own options (`ldraw-xray board TASK --help`). Single renders are in render-views; the contract and selectors in the root ldraw-xray skill.
+A board is a ready-made set of views on one labelled `mosaic.png`. `ldraw-xray board TASK` builds one for a common question; each task has its own options (`ldraw-xray board TASK --help`). Single renders are in [render-views](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/render-views/SKILL.md); the contract and selectors in the root [ldraw-xray](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/SKILL.md) skill.
 
 ## Tasks
 
@@ -55,7 +52,7 @@ ldraw-xray board cutaway 8071.mpd --section '8071 - cabin.ldr' --view front --de
 
 - `overview`, `stud-map` and `pivot` add the parent automatically when it is unique; pass `--parent NAME` when there are several.
 - Start an inspection with `overview`: it orients you before you ask a narrower question.
-- Pivot details (finding the axis with `axes`, choosing angles): pivots-and-connections.
+- Pivot details (finding the axis with `axes`, choosing angles): [pivots-and-connections](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections/SKILL.md).
 - Cut surfaces are not capped.
 
 ## Continue the workflow

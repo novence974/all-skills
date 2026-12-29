@@ -1,5 +1,0 @@
-name: "knowledge_ops"
-title: "Knowledge Ops"
-description: "Audit and repair an internal knowledge base — staleness, ownership gaps, orphans, duplication, and findability Use when this method fits the requested task."
-category: "business-operations"
-include_in_prompt: false

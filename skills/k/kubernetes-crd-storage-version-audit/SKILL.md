@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [kubernetes, crd, storage-version, migration, validation, audit]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/0f3fc695595faae4fcb8ef9d769da9fd040c741c/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0f3fc695595faae4fcb8ef9d769da9fd040c741c/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2682. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Kubernetes CRD Storage Version Audit
 
@@ -97,4 +94,4 @@ Expected result: PASS with stale-status caveat when status.storedVersions == ["v
 ## Sources and related skills
 
 - [Kubernetes Docs — Versions in CustomResourceDefinitions](https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definition-versioning/)
-- Related skills: kubernetes-ops, kubernetes-deployment, helm-chart-scaffolding, gitops-workflow.
+- Related skills: [kubernetes-ops](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/kubernetes-ops/SKILL.md), [kubernetes-deployment](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/kubernetes-deployment/SKILL.md), [helm-chart-scaffolding](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/helm-chart-scaffolding/SKILL.md), [gitops-workflow](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/gitops-workflow/SKILL.md).

@@ -3,18 +3,15 @@ name: kickinpon
 description: "Compare public Kickinpon workflows by phase, check reported compatibility and prepare a local plan before optional saves or reports."
 category: mcp
 risk: critical
-source: Shomiko/Kick-inPon.skill/tree/aaa0a5708826a4d2607d2cc86d72fcc7146f3e4c/skills/kickinpon
+source: https://github.com/Shomiko/Kick-inPon.skill/tree/aaa0a5708826a4d2607d2cc86d72fcc7146f3e4c/skills/kickinpon
 source_type: community
 source_repo: Shomiko/Kick-inPon.skill
 license: MIT
-license_source: Shomiko/Kick-inPon.skill/blob/aaa0a5708826a4d2607d2cc86d72fcc7146f3e4c/LICENSE
+license_source: https://github.com/Shomiko/Kick-inPon.skill/blob/aaa0a5708826a4d2607d2cc86d72fcc7146f3e4c/LICENSE
 author: Shomiko
 date_added: "2026-12-12"
 tags: [mcp, workflows, workflow-library, agent-tools]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Kickinpon workflow comparison
 
@@ -44,4 +41,4 @@ The service needs network access. Reports may omit failures or describe an older
 
 ## Source
 
-Adapted from Shomiko's Kickinpon guide under the included MIT license.
+Adapted from [Shomiko's Kickinpon guide](https://github.com/Shomiko/Kick-inPon.skill/tree/aaa0a5708826a4d2607d2cc86d72fcc7146f3e4c/skills/kickinpon) under the included MIT license.

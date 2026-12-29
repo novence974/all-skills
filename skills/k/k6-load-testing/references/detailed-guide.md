@@ -552,6 +552,6 @@ k6 run --out cloud load-test.js
 ## Additional Resources
 
 - [k6 Documentation](https://k6.io/docs/)
-- k6 Examples
+- [k6 Examples](https://github.com/grafana/k6/tree/master/examples)
 - [k6 Load Testing Guides](https://k6.io/guides/)
 - [k6 Cloud](https://k6.io/cloud/)

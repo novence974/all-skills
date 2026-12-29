@@ -2,16 +2,13 @@
 name: "ldraw-find-constructions-and-parts"
 description: "Research before and during planning: find construction lessons with knowledge search and knowledge show, browse reviewed real-set examples (examples --family, --details), inspect a reference's evidence and adapt its principle."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Find constructions and parts
 
@@ -21,7 +18,7 @@ Research before and during planning: find construction lessons with knowledge se
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
 Research before and during planning: find the construction lesson for each role in the brief, inspect a reference's evidence before reusing it, and answer specific part questions (number, variant, size, studs) without reading library files. **Construction knowledge comes first**: brief → retrieve guidance and examples → adapt their principles → build → inspect → repair → deliver. Part search answers specific questions inside that loop; it is not a way to design piece by piece.
 
@@ -39,7 +36,7 @@ Research before and during planning: find the construction lesson for each role 
 - Retrieve a few role-specific lessons, open their documentation and model source paths, and compare interfaces, scale and limits.
 - Default search covers current guides, construction lessons and tutorials. Inspiration, diagnostics, holds, archives and research need an explicit `--scope`.
 - **No match is useful information**: do not silently fill the list from a weaker source. Record the unresolved question and use raw discovery below.
-- `--family spaceship` interleaves source models by default; compare principles against the brief (spacecraft).
+- `--family spaceship` interleaves source models by default; compare principles against the brief ([spacecraft](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/spacecraft/SKILL.md)).
 - Families include `recipe`, `snot`, `submodel`, `vehicle`, `spaceship`, `aircraft`, `technic`, `mechanism`, `flex`. `examples --family F --details [QUERY]` lists detail packages.
 
 ## Continue the workflow
@@ -47,10 +44,3 @@ Research before and during planning: find the construction lesson for each role 
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 2. Answer a specific part question · 3. Broader raw-source discovery · Read references critically
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/ldraw/p` — runtime or user-project path, created during use.
-- `data/ldraw/parts` — runtime or user-project path, created during use.

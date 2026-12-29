@@ -3,7 +3,7 @@ name: jet-browser
 description: "Verify or integrate Jet Browser when a project needs isolated WPE WebKit sessions, native input, screenshots, ordered JSONL automation, or reproducible runtime checks."
 category: browser-automation
 risk: critical
-source: "masakaai/jet-browser"
+source: "https://github.com/masakaai/jet-browser"
 source_repo: masakaai/jet-browser
 source_type: official
 date_added: "2026-10-09"
@@ -11,11 +11,8 @@ author: masakaai
 tags: [browser, wpe-webkit, automation, docker, jsonl, testing]
 tools: [claude, codex]
 license: Apache-2.0
-license_source: "masakaai/jet-browser/blob/v0.9.0/LICENSE"
+license_source: "https://github.com/masakaai/jet-browser/blob/v0.9.0/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Jet Browser
 
@@ -84,7 +81,7 @@ Use semantic evidence for target selection and screenshots for visual verificati
 After inspecting the pinned source and receiving the required approvals:
 
 ```bash
-git clone --filter=blob:none --no-checkout masakaai/jet-browser.git
+git clone --filter=blob:none --no-checkout https://github.com/masakaai/jet-browser.git
 git -C jet-browser checkout --detach b0867303260212eaeb427970b9a7fc6f8eed2fe1
 cd jet-browser
 npm ci
@@ -151,8 +148,8 @@ This checks the public `linux/amd64` release image on a GitHub-hosted Linux runn
 
 ## Additional Resources
 
-- Jet Browser source
-- v0.9.0 release
-- Standalone demo
-- Agent tool catalog
-- Benchmark method
+- [Jet Browser source](https://github.com/masakaai/jet-browser)
+- [v0.9.0 release](https://github.com/masakaai/jet-browser/releases/tag/v0.9.0)
+- [Standalone demo](https://github.com/masakaai/jet-browser/blob/v0.9.0/docs/demo.md)
+- [Agent tool catalog](https://github.com/masakaai/jet-browser/blob/v0.9.0/docs/agent-tools.md)
+- [Benchmark method](https://github.com/masakaai/jet-browser/blob/v0.9.0/docs/benchmarks.md)

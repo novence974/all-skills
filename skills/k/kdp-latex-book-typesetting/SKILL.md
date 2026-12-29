@@ -10,18 +10,15 @@ date_added: "2026-12-23"
 author: xyou2425
 tags: [kdp, latex, book-typesetting, self-publishing, print, booktemplatespro]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/5e2576fe813d68e492c53034889d00022c74f3e1/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5e2576fe813d68e492c53034889d00022c74f3e1/LICENSE-CONTENT"
 license_attribution: "Original AAS guide by xyou2425 in PR #3531. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # KDP LaTeX Book Typesetting
 
 ## Overview
 
-The author of this contribution disclosed a paid listing campaign for [BookTemplatesPro](https://booktemplatespro.com/) in PR #3531. The examples use that vendor’s paid templates. You can apply the print checks to an existing licensed LaTeX template without purchasing anything. No template or vendor script is bundled.
+The author of this contribution disclosed a paid listing campaign for [BookTemplatesPro](https://booktemplatespro.com/) in [PR #3531](https://github.com/sickn33/agentic-awesome-skills/pull/3531). The examples use that vendor’s paid templates. You can apply the print checks to an existing licensed LaTeX template without purchasing anything. No template or vendor script is bundled.
 
 Each purchased template is a project folder, not a Word file: a modular `.sty` style file holding the design, `main.tex`, separated `frontmatter/` files (half title, title, copyright, dedication, contents, about the author), modular `content/` chapter files, `backmatter/`, a full-bleed cover wrapper with spine-width math, a `./build.sh` script, and an `AGENT_PROMPT.md` ingestion prompt written for AI coding assistants. This skill covers using that package end to end: check the manuscript and trim size, split the manuscript into chapter files, map it onto the template's semantic macros, compile interior and cover PDFs locally with XeLaTeX, and verify the output against KDP print requirements before upload.
 

@@ -62,7 +62,7 @@ Cockpit fittings `vehicle-fittings#pilot-cockpit`, `vehicle-fittings#jet-engine-
 
 ## Moving features
 
-Each package draws one pose. A pose is not travel: before claiming that a feature moves, draw the second pose, check the swept path against the airframe (motion-studies) and record what was not checked.
+Each package draws one pose. A pose is not travel: before claiming that a feature moves, draw the second pose, check the swept path against the airframe ([motion-studies](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/motion-studies/SKILL.md)) and record what was not checked.
 
 | Feature | Package | Check |
 |---|---|---|
@@ -97,9 +97,9 @@ Open the images and answer before delivery:
 - **Seams:** is the fuselage closed between nose, cabin and tail, with the canopy on a rim and the fin base on studs or pins?
 - **Tail:** is the tailplane behind the wing by at least the wing chord, with a real root for fin and tailplane?
 - **Underside:** inspect belly, gear bays and pylons from below.
-- **Softness (mandatory):** does a brick-built fuselage, nose, nacelle or wing edge still read as stacked boxes? Round those edges with SNOT curves (`5892-snot-nose` shows a nose) unless the type is genuinely angular. Procedure and before/after boards: the silhouette pass in design-models.
+- **Softness (mandatory):** does a brick-built fuselage, nose, nacelle or wing edge still read as stacked boxes? Round those edges with SNOT curves (`5892-snot-nose` shows a nose) unless the type is genuinely angular. Procedure and before/after boards: the silhouette pass in [design-models](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/SKILL.md).
 
-`./ldraw-agent vehicle check MODEL.mpd --profile aircraft` runs the generic geometry checks and reports `vehicle.interfaces_unreviewed`; without `--recipe` it does not know which parts you used. Boards and the review workflow: review-and-deliver.
+`./ldraw-agent vehicle check MODEL.mpd --profile aircraft` runs the generic geometry checks and reports `vehicle.interfaces_unreviewed`; without `--recipe` it does not know which parts you used. Boards and the review workflow: [review-and-deliver](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/review-and-deliver/SKILL.md).
 
 ## Evidence and limits
 
@@ -109,4 +109,4 @@ Each package carries its source hash, extraction record, source checks, BOM comp
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/aircraft.md
+- [docs/agent/guides/aircraft.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/aircraft/references/docs-agent-guides-aircraft.md)

@@ -6,12 +6,9 @@ risk: safe
 source: original
 date_added: "2026-03-11"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/0e16841fb6f7d29568db44fa4455d628a0e3ca63/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0e16841fb6f7d29568db44fa4455d628a0e3ca63/LICENSE"
 license_attribution: "Original guide submitted by tejasashinde in PR #264. Retain the MIT notice in LICENSE. Later AAS additions and referenced material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Keyword Extractor
 

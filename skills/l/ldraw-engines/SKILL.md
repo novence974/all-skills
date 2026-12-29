@@ -2,16 +2,13 @@
 name: "ldraw-engines"
 description: "Model piston and crank motion in a brick engine and check alignment through a full cycle."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Technic engines
 
@@ -21,9 +18,9 @@ Technic engines and reciprocating constructions: crank-and-connecting-rod engine
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
-Build piston engines, crankshafts and cam followers, for an engine bay or reused as a pump, workshop exhibit or industrial machine. Port placement and checks are in the parent technic skill. Source cases are the W16 and Defender studies (`examples/technic-studies/README.md`). Choose the actual construction before designing the bay around it.
+Build piston engines, crankshafts and cam followers, for an engine bay or reused as a pump, workshop exhibit or industrial machine. Port placement and checks are in the parent [technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md) skill. Source cases are the W16 and Defender studies (`examples/technic-studies/README.md`). Choose the actual construction before designing the bay around it.
 
 ## Crank-and-connecting-rod engines
 

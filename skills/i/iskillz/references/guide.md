@@ -27,7 +27,7 @@ the task needs an API that has no skill yet.
      sources lack.
    - **reStructuredText in a repo**, when no site is published: pass the
      root `.rst`, e.g.
-     `google-deepmind/mujoco/blob/main/doc/index.rst`.
+     `https://github.com/google-deepmind/mujoco/blob/main/doc/index.rst`.
 
    Pick the version the project uses: a tag (`--ref v1.2.3`, or in the
    URL) for a repo, the matching version path (`/en/1.2.3/`) for a site.
@@ -81,7 +81,7 @@ Every step reads and writes files in a workspace (`-o/--out`, default
 one go.
 
 ```bash
-python3 <skill-dir>/scripts/skilltree.py fetch org/lib/tree/main/docs -o work
+python3 <skill-dir>/scripts/skilltree.py fetch https://github.com/org/lib/tree/main/docs -o work
 python3 <skill-dir>/scripts/skilltree.py map <root printed by fetch> -o work
 python3 <skill-dir>/scripts/skilltree.py plan -o work
 python3 <skill-dir>/scripts/skilltree.py generate -o work
@@ -101,7 +101,7 @@ of it goes in `<out>/fetch/`: a remote source is reused on later runs unless
 | Source | Example | What happens |
 | --- | --- | --- |
 | local file or folder | `docs/`, `docs/index.md`, `_build/html/` | used in place (markdown), or converted (`.rst`, `.html`) |
-| git repo | `org/lib`, `git@...`, `....git` | shallow clone of just the docs folder (`docs/`, `doc/`) |
+| git repo | `https://github.com/org/lib`, `git@...`, `....git` | shallow clone of just the docs folder (`docs/`, `doc/`) |
 | GitHub/GitLab folder or file | `.../tree/<ref>/docs`, `.../blob/<ref>/doc/index.rst` | same, for that branch/tag and path |
 | docs website | `https://lib.readthedocs.io/en/stable/overview.html` | downloads the pages listed in the site's sidebar nav (or, without one, those linked below the start page's folder, up to `--max-pages`, default 500) |
 
@@ -128,7 +128,7 @@ mermaid diagram) before planning.
 ### 2. Plan
 
 You (or the `--agent`) group the docs into a skill tree following
-references/planning.md; the prompt is
+[references/planning.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/iskillz/references/planning.md); the prompt is
 `<out>/prompts/plan.md`, the answer `<out>/answers/plan.json`: root = core concepts, one
 subskill per task, reference pages in their own branch, non-usage pages
 (license, support, ...) left out. Review `plan.md` with the user. Edit
@@ -137,7 +137,7 @@ subskill per task, reference pages in their own branch, non-usage pages
 ### 3. Generate
 
 You (or the `--agent`, `-j` in parallel, default 4) write each node's body
-following references/writing.md, from that node's
+following [references/writing.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/iskillz/references/writing.md), from that node's
 source docs: one prompt per node in `<out>/prompts/<skill>/.../<node>.md`,
 answers in `<out>/answers/` at the same paths.
 The script adds the frontmatter, a linked **Subskills** list, and verbatim
@@ -197,8 +197,8 @@ so whoever runs it chooses, and knows, which agent writes the skill.
 Subskills are plain SKILL.md files in subdirectories, linked from their
 parent. Agents discover only the root skill and follow the links on demand.
 
-Worked example: examples/moonshine/ (Moonshine Voice).
+Worked example: [examples/moonshine/](https://github.com/anteloc/iskillz/tree/master/examples/moonshine) (Moonshine Voice).
 
 ## Adding tools
 
-See references/adding-tools.md.
+See [references/adding-tools.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/iskillz/references/adding-tools.md).

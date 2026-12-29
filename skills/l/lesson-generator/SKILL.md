@@ -9,7 +9,7 @@ source_type: "official"
 date_added: "2026-06-19"
 author: "DAIR.AI"
 license: "MIT"
-license_source: "dair-ai/dair-academy-plugins/blob/main/README.md#license"
+license_source: "https://github.com/dair-ai/dair-academy-plugins/blob/main/README.md#license"
 tags:
   - dair-academy
   - ai
@@ -20,15 +20,12 @@ tools:
   - cursor
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 ## When to Use
 
 Use when this workflow matches the user request: Build compact, standalone multi-lesson course artifacts with lesson navigation, objectives, flashcards, quizzes, and source links.
 
 
-_Source: dair-ai/dair-academy-plugins (MIT)._Use this skill when the user asks for an interactive lesson, mini-course, study guide, course module, flashcards, quizzes, knowledge checks, or a learning artifact.
+_Source: [dair-ai/dair-academy-plugins](https://github.com/dair-ai/dair-academy-plugins) (MIT)._Use this skill when the user asks for an interactive lesson, mini-course, study guide, course module, flashcards, quizzes, knowledge checks, or a learning artifact.
 
 Build a standalone multi-lesson course as a self-contained browser artifact. Do not assume any backend, database, or external service.
 

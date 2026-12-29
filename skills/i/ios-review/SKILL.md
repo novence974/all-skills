@@ -3,7 +3,7 @@ name: ios-review
 description: "Review an iPhone app screen or flow and list what to fix, most important first: navigation, layout, touch targets, accessibility, states and App Store issues."
 category: frontend
 risk: safe
-source: uxkin/agent/tree/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-review
+source: https://github.com/uxkin/agent/tree/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-review
 source_repo: uxkin/agent
 source_type: official
 date_added: "2026-10-29"
@@ -11,11 +11,8 @@ author: UXKIN
 tags: [ios, mobile, ui, review, accessibility, audit]
 tools: [claude, codex, cursor, copilot, gemini]
 license: MIT
-license_source: uxkin/agent/blob/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-review/LICENSE
+license_source: https://github.com/uxkin/agent/blob/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-review/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # iOS review · derived from UXKIN
 

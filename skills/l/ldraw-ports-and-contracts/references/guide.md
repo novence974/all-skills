@@ -97,5 +97,5 @@ Axis letters are the part's own axes; positions are local LDU. `hole-0..hole-6 â
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/reference/technic.md
-- docs/agent/reference/technic-parts.md
+- [docs/agent/reference/technic.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/ports-and-contracts/references/docs-agent-reference-technic.md)
+- [docs/agent/reference/technic-parts.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/ports-and-contracts/references/docs-agent-reference-technic-parts.md)

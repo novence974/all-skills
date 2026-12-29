@@ -3,7 +3,7 @@ name: isometric-style
 description: Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -69,7 +69,3 @@ Match project’s exact iso angles — do not invent per asset.
 |-------|-----------|----------|
 | Iso Camera | `references/iso-camera.md` | When needed |
 | Tile Footprints | `references/tile-footprints.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `isometric-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

@@ -195,9 +195,9 @@ For multiple poses, keep part identities and required lengths, regenerate each p
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/flex.md
-- docs/agent/reference/flex.md
-- examples/flex-basics/README.md
-- examples/pneumatic-press/README.md
-- examples/retained-chain-drive/README.md
-- examples/workshop-machine/README.md
+- [docs/agent/guides/flex.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/flexible-parts/references/docs-agent-guides-flex.md)
+- [docs/agent/reference/flex.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/flexible-parts/references/docs-agent-reference-flex.md)
+- [examples/flex-basics/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/flexible-parts/references/examples-flex-basics-README.md)
+- [examples/pneumatic-press/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/flexible-parts/references/examples-pneumatic-press-README.md)
+- [examples/retained-chain-drive/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/flexible-parts/references/examples-retained-chain-drive-README.md)
+- [examples/workshop-machine/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/flexible-parts/references/examples-workshop-machine-README.md)

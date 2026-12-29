@@ -2,16 +2,13 @@
 name: "ldraw-commands"
 description: "Choose an LDraw Nova command to find parts, inspect colors, build, validate or finalize a model."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/commands/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/commands/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Command reference
 
@@ -21,9 +18,9 @@ Every ./ldraw-agent command with its options, generated from the argument parser
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/commands/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/commands). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
-Every `./ldraw-agent` command and its options, generated from the argument parser. `./ldraw-agent COMMAND --help` prints the same text; output contracts, artifacts and exit codes are in cli-contracts. This summary lists the options that matter most; the verbatim copy below has every flag.
+Every `./ldraw-agent` command and its options, generated from the argument parser. `./ldraw-agent COMMAND --help` prints the same text; output contracts, artifacts and exit codes are in [cli-contracts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/cli-contracts/SKILL.md). This summary lists the options that matter most; the verbatim copy below has every flag.
 
 **Global options go before the command:** `--library` (parts library root; default `LDRAW_DIR`, then `LDRAWDIR`, then `data/ldraw`), `--shadow` (LDCad directory/zip/csl; repeatable; replaces `LDRAW_SHADOW` or `./data/offLibShadow`), `--no-shadow`.
 
@@ -50,9 +47,3 @@ Many commands that read a model accept the same selection and geometry options:
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Core commands · Specialist commands · Source docs
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `data/ldraw` — runtime or user-project path, created during use.

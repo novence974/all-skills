@@ -1,5 +1,0 @@
-name: "isms_audit_expert"
-title: "Isms Audit Expert"
-description: "ISMS auditing for ISO 27001 compliance, control assessment, and certification support, with a scheduler that turns a control risk CSV into an annual audit plan and checks Annex A coverage Use when this method fits the requested task."
-category: "ra-qm-team"
-include_in_prompt: false

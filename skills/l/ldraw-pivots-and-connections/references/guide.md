@@ -14,7 +14,7 @@ ldraw-xray connections 8071.mpd --section '8071 - front-axle.ldr'
 
 ## Connection and motion layers (recipes)
 
-These layers go into a recipe panel's `layers` list (recipes-and-python):
+These layers go into a recipe panel's `layers` list ([recipes-and-python](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/recipes-and-python/SKILL.md)):
 
 | Layer | Options and defaults | Shows |
 |---|---|---|
@@ -51,6 +51,6 @@ Images and reports do not establish fit, clearance, travel or stability. Several
 
 Verbatim copies, for details not covered above:
 
-- README.md
-- AGENTS.md
-- docs/reference.md
+- [README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections/references/README.md)
+- [AGENTS.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections/references/AGENTS.md)
+- [docs/reference.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections/references/docs-reference.md)

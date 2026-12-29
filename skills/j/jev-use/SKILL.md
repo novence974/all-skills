@@ -11,11 +11,8 @@ author: shitianfang
 tags: [agent-orchestration, mcp, routing, judgment, escalation]
 tools: [claude, codex]
 license: "MIT"
-license_source: "shitianfang/jev-use/blob/main/LICENSE"
+license_source: "https://github.com/shitianfang/jev-use/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Jev Use
 
@@ -149,7 +146,7 @@ Provider verdicts remain advisory, including high-confidence results and non-esc
 - Jev judges only what is in `state`; it has no view of your conversation, repository or tool history, so a thin `state` produces a thin judgment.
 - State has a size ceiling (roughly 30k tokens). Beyond it the request escalates as `oversized` instead of being judged.
 - Confidence is not uniform across backends: the default escalation threshold is `0.75`, but through the Vercel gateway no confidence field is returned and a top-minus-runner-up margin is used instead, with a default threshold of `0.4`.
-- The advantage is narrower than an unconfigured comparison suggests. The project publishes its losing runs in bench/RESULTS.md: against enum-constrained baselines the latency lead is about 3x, not the 14x an unconstrained comparison shows. The benchmarks in bench/examples/ are re-runnable scripts, so check the claim on your own workload.
+- The advantage is narrower than an unconfigured comparison suggests. The project publishes its losing runs in [bench/RESULTS.md](https://github.com/shitianfang/jev-use/blob/main/bench/RESULTS.md): against enum-constrained baselines the latency lead is about 3x, not the 14x an unconstrained comparison shows. The benchmarks in [bench/examples/](https://github.com/shitianfang/jev-use/tree/main/bench/examples) are re-runnable scripts, so check the claim on your own workload.
 - This skill does not replace environment-specific validation, testing, or expert review.
 
 ## Security & Safety Notes

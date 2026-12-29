@@ -122,7 +122,7 @@ A construction-learning study of `6208-1.mpd` (credit Merlijn Wissink [Legolijnt
 2. Separate spine/truss, cockpit tub, nose, wing roots, wings, engines, hull panels, service details and landing/display supports; record each module's origin, bounds, mounting parts and dependencies.
 3. Choose how each surface changes direction: bracket, side-stud brick, Technic interface or hinge. Build the support before its skin; keep a cutaway view while designing.
 4. Long wings and cantilevered engines need a bonded plate stack or braced frame. A bounding box touching the hull is not an attachment: keep a bare-frame or root close-up.
-5. Folding wings, ramps or retracting gear need the technic workflow and explicit motion checks; a static hinge pose does not show motion.
+5. Folding wings, ramps or retracting gear need the [technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md) workflow and explicit motion checks; a static hinge pose does not show motion.
 
 ## Make it attractive
 
@@ -135,13 +135,13 @@ A construction-learning study of `6208-1.mpd` (credit Merlijn Wissink [Legolijnt
 
 Run normal validation and BOM comparison (no car-wheel checks, flight physics or automatic symmetry checks). Render home/front/back/right/left/top/bottom plus exposed frame, cockpit and wing-root views. Judge front/top silhouette, side thickness, rear engines, canopy fit, negative space, detail density and underside supports, and revise after opening the images.
 
-**Mandatory silhouette pass:** where the hull, nose, pods or wing edges still read as stacked boxes, round them with SNOT curves (curved slopes back to back on pods as on the Halcyon, triple-curved wedges hung on side studs for a nose, curved skins on round plates as on the B-Wing), unless the design is deliberately faceted. Procedure, parts table and before/after boards: design-models. Delivery: review-and-deliver.
+**Mandatory silhouette pass:** where the hull, nose, pods or wing edges still read as stacked boxes, round them with SNOT curves (curved slopes back to back on pods as on the Halcyon, triple-curved wedges hung on side studs for a nose, curved skins on round plates as on the B-Wing), unless the design is deliberately faceted. Procedure, parts table and before/after boards: [design-models](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/SKILL.md). Delivery: [review-and-deliver](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/review-and-deliver/SKILL.md).
 
 ## Source docs
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/design-models.md
-- examples/halcyon/README.md
-- examples/b-wing-6208/README.md
-- examples/spaceship-atlas/README.md
+- [docs/agent/guides/design-models.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/spacecraft/references/docs-agent-guides-design-models.md)
+- [examples/halcyon/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/spacecraft/references/examples-halcyon-README.md)
+- [examples/b-wing-6208/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/spacecraft/references/examples-b-wing-6208-README.md)
+- [examples/spaceship-atlas/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/spacecraft/references/examples-spaceship-atlas-README.md)

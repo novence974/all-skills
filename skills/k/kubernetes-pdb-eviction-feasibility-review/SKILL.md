@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [kubernetes, pdb, maintenance]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/c249832dd04346a64bc97514e8e815e67283c4ed/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c249832dd04346a64bc97514e8e815e67283c4ed/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2835. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Kubernetes PDB Eviction Feasibility Review
 
@@ -62,6 +59,6 @@ Read one local record only. No API requests, eviction attempts or budget changes
 ## Sources and related skills
 
 - [Kubernetes 1.34 PodDisruptionBudget rounding](https://v1-34.docs.kubernetes.io/docs/tasks/run-application/configure-pdb/)
-- Kubernetes 1.34 disruption controller
-- kubernetes-ops
-- k8s-manifest-generator
+- [Kubernetes 1.34 disruption controller](https://github.com/kubernetes/kubernetes/blob/v1.34.0/pkg/controller/disruption/disruption.go)
+- [kubernetes-ops](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/kubernetes-ops/SKILL.md)
+- [k8s-manifest-generator](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/k8s-manifest-generator/SKILL.md)

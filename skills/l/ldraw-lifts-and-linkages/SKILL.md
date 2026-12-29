@@ -2,16 +2,13 @@
 name: "ldraw-lifts-and-linkages"
 description: "Technic lifts, links and indexed controls: orientation-preserving (parallelogram) lifts, paddles, pawls and indexing, and the surroundings a mechanism needs. Use when building a lifting arm, linkage, lever, ratchet or indexed control."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/lifts-and-linkages/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/lifts-and-linkages/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Technic lifts and linkages
 
@@ -21,11 +18,11 @@ Technic lifts, links and indexed controls: orientation-preserving (parallelogram
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/lifts-and-linkages/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/lifts-and-linkages). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
-Build orientation-preserving lifts, linkages, levers and indexed controls (paddles, pawls, ratchets) for platforms, loaders, service hatches and control details. Port placement and checks are in the parent technic skill. The source case is the Chiron lift and selector studies in `examples/technic-studies/README.md`.
+Build orientation-preserving lifts, linkages, levers and indexed controls (paddles, pawls, ratchets) for platforms, loaders, service hatches and control details. Port placement and checks are in the parent [technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md) skill. The source case is the Chiron lift and selector studies in `examples/technic-studies/README.md`.
 
-A checked starting plan: `technic-cylinder-lever` in `examples/recipes/` (a pneumatic cylinder raising a lever on a frictionless pin; write-plans).
+A checked starting plan: `technic-cylinder-lever` in `examples/recipes/` (a pneumatic cylinder raising a lever on a frictionless pin; [write-plans](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/SKILL.md)).
 
 ## Orientation-preserving lift (four-bar)
 
@@ -38,16 +35,10 @@ The Chiron wing study is a parallelogram: two fixed pivot axes, equal cranks, an
 
 For a cargo platform: keep the linkage core, add a real frame that fixes both pivots, lateral support for the wider deck and an accessible actuation interface. This is an adaptation idea that needs its own build and review, not an exported working recipe.
 
-Declare the intended movement with a `mechanism` contract (`pivots`, `dof`) so `build` checks it in the built pose (technic).
+Declare the intended movement with a `mechanism` contract (`pivots`, `dof`) so `build` checks it in the built pose ([technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md)).
 
 ## Continue the workflow
 
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Paddles, pawls and indexing · The surroundings are part of the construction · Source docs
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/recipes` — runtime or user-project path, created during use.

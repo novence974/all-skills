@@ -1,5 +1,0 @@
-name: "linkedin_content_repurposer"
-title: "Linkedin Content Repurposer"
-description: "Turns something made for another channel (a thread, a video or talk transcript, a blog post, a newsletter) into a post that reads as native to LinkedIn, without changing what the source says Use when this method fits the requested task."
-category: "tools"
-include_in_prompt: false

@@ -50,7 +50,7 @@ from urllib import request as urlrequest
 from xml.etree import ElementTree
 
 VERSION = "1.0"
-USER_AGENT = f"geo-seo-audit/{VERSION} (+Ces107/agent-forge; polite SEO audit)"
+USER_AGENT = f"geo-seo-audit/{VERSION} (+https://github.com/Ces107/agent-forge; polite SEO audit)"
 ROBOTS_TOKEN = "geo-seo-audit"
 MAX_BODY = 3_000_000
 MAX_SITEMAP_FILES = {"network": 25, "local": 500}

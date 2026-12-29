@@ -11,16 +11,13 @@ author: kubestellar
 tags: [kubernetes, multi-cluster, mcp, dashboard, cncf, devops, observability]
 tools: [claude, cursor, gemini, codex]
 license: "Apache-2.0"
-license_source: "kubestellar/console/blob/main/LICENSE"
+license_source: "https://github.com/kubestellar/console/blob/main/LICENSE"
 plugin:
   setup:
     type: manual
     summary: "Requires kc-agent binary (brew tap kubestellar/tap && brew install kc-agent)"
-    docs: "kubestellar/console#quick-start"
+    docs: "https://github.com/kubestellar/console#quick-start"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # KubeStellar Console
 
@@ -92,7 +89,7 @@ The project ships with agent skills accessible via `CLAUDE.md` and `AGENTS.md`:
   ```
 - The first `can-i` command must return `no`; the second should return `yes`. Then create or select a kubeconfig that actually authenticates as that ServiceAccount before running `kc-agent`.
 - Do not expose `kc-agent` on a public network without authentication.
-- Review SECURITY-AI.md for prompt injection and agent drift mitigations.
+- Review [SECURITY-AI.md](https://github.com/kubestellar/console/blob/main/docs/security/SECURITY-AI.md) for prompt injection and agent drift mitigations.
 
 ## Limitations
 
@@ -102,7 +99,7 @@ The project ships with agent skills accessible via `CLAUDE.md` and `AGENTS.md`:
 
 ## Links
 
-- GitHub
+- [GitHub](https://github.com/kubestellar/console)
 - [Website](https://console.kubestellar.io)
-- CLAUDE.md
-- AGENTS.md
+- [CLAUDE.md](https://github.com/kubestellar/console/blob/main/CLAUDE.md)
+- [AGENTS.md](https://github.com/kubestellar/console/blob/main/AGENTS.md)

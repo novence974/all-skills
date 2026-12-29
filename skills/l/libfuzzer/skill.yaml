@@ -1,5 +1,0 @@
-name: "libfuzzer"
-title: "libFuzzer"
-description: "Use libFuzzer for in-process coverage-guided fuzzing of C/C++ targets."
-category: "Security"
-include_in_prompt: false

@@ -88,6 +88,6 @@ Real-set building entries in the submodel atlas: 10 hinged corner roof, S03 patt
 
 Verbatim copies, for details not covered above:
 
-- examples/copper-lane/README.md
-- examples/copper-lane/visual-review.md
-- docs/reports/bookshop-source-audit.md
+- [examples/copper-lane/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/buildings/references/examples-copper-lane-README.md)
+- [examples/copper-lane/visual-review.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/buildings/references/examples-copper-lane-visual-review.md)
+- [docs/reports/bookshop-source-audit.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/buildings/references/docs-reports-bookshop-source-audit.md)

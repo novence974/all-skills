@@ -67,7 +67,7 @@ bin/jev-rerank --db data/ldraw-info.db \
   --query 'a heraldic shield for a castle' --show --json
 ```
 
-FTS is offline token-OR with BM25 ordering. Jev needs `TYPESAFE_API_KEY`; check availability first (see cli-contracts). There is no silent engine switch. Describe one part role per query. Part discovery filters to System by default: use `--construction all` or a Technic scope deliberately.
+FTS is offline token-OR with BM25 ordering. Jev needs `TYPESAFE_API_KEY`; check availability first (see [cli-contracts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/cli-contracts/SKILL.md)). There is no silent engine switch. Describe one part role per query. Part discovery filters to System by default: use `--construction all` or a Technic scope deliberately.
 
 ### Categories and other sources
 
@@ -153,5 +153,5 @@ Open the catalog's `index.html` and the views. Images are framed independently i
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/find-references.md
-- docs/agent/guides/part-information.md
+- [docs/agent/guides/find-references.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/references/docs-agent-guides-find-references.md)
+- [docs/agent/guides/part-information.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/references/docs-agent-guides-part-information.md)

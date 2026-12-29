@@ -1,223 +1,484 @@
 ---
-name: "landing-page-generator"
-description: "Generates high-converting Next.js/React landing pages with Tailwind CSS. Uses PAS, AIDA, and BAB frameworks for optimized copy/components (Heroes, Features, Pricing). Focuses on Core Web Vitals/SEO."
-category: "front-end"
-risk: "critical"
-source: "community"
-date_added: "2026-03-18"
-author: "alirezarezvani"
-tags: ["nextjs", "react", "tailwind", "landing-page", "marketing", "seo", "cro"]
-tools: ["claude", "cursor", "gemini"]
+name: landing-page-generator
+description: >
+  Plan and build landing pages: page structure, copy frameworks (PAS, AIDA, BAB),
+  CTA strategy, SEO meta and Core Web Vitals. Use when creating landing, campaign,
+  lead capture or conversion pages.
 license: MIT
-license_source: "alirezarezvani/claude-skills/blob/5adbfdce47c913d2bcffa8936b431e19d6ea177a/LICENSE"
-license_attribution: "Adapted for AAS from alirezarezvani/claude-skills (product-team/landing-page-generator/SKILL.md)."
+metadata:
+  version: 1.0.0
+  author: borghei
+  category: marketing
+  domain: conversion
+  updated: 2026-11-08
+  tags:
+    - landing-pages
+    - conversion
+    - copywriting
+    - seo
+    - core-web-vitals
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Landing Page Generator
 
-Generate high-converting landing pages from a product description. Output complete Next.js/React components with multiple section variants, proven copy frameworks, SEO optimization, and performance-first patterns. Not lorem ipsum — actual copy that converts.
+## What you get
 
-**Target:** LCP < 1s · CLS < 0.1 · INP < 200ms
-**Output:** TSX components + Tailwind styles + SEO meta + copy variants
+Paste your landing page HTML; get every weak CTA quoted with its position and a verdict you can act on.
+
+**Before** (`assets/flawed_landing_page.html`, the only buttons on the page):
+
+```html
+<h2>Why teams choose us</h2>
+<a class="btn" href="#">Learn more</a>
+<a class="btn" href="#">Explore</a>
+<a class="btn" href="#">Click here</a>
+```
+
+**After running `cta_analyzer.py`** (exit 1):
+
+```
+  Score: 35/100 (F) | CTAs Found: 3
+  Placement: Above-fold: 0 | Mid-page: 0 | Bottom: 3
+
+    "Learn more" | vague | bottom (94.5%) | Score: 20
+    "Explore" | vague | bottom (96.7%) | Score: 20
+    "Click here" | vague | bottom (97.8%) | Score: 20
+
+  Issues:
+    ! No CTA above the fold. Primary CTA must be visible without scrolling.
+    ! Vague CTA label: Learn more, Explore, Click here
+```
+
+Apply the fix (one verb-plus-outcome CTA above the fold and repeated at the bottom) and the same tool on `assets/sample_landing_page.html` scores 90/100 (A), `"Start my free trial"` twice, exit 0.
+
+**Quick start** (from this skill folder):
+
+```bash
+python3 scripts/cta_analyzer.py assets/flawed_landing_page.html
+python3 scripts/conversion_checklist.py assets/flawed_landing_page.html
+python3 scripts/page_speed_estimator.py assets/flawed_landing_page.html
+```
+
+For the whole job end to end, use the `cs-growth-marketer` agent (installed with the plugin, or `npx @borghei/claude-skills add-agent cs-growth-marketer`).
+
+---
+
+Design and build high-converting landing pages using proven copy frameworks, section patterns, and conversion optimization techniques. The agent settles the single goal first, builds only the sections the offer has material for, and checks CTAs, conversion basics and page weight with the bundled tools before launch.
+
+---
+
+## Table of Contents
+
+- [Keywords](#keywords)
+- [Quick Start](#quick-start)
+- [Core Workflows](#core-workflows)
+- [Conversion Optimization Checklist](#conversion-optimization-checklist)
+- [Design Style Reference](#design-style-reference)
+- [CTA Strategy](#cta-strategy)
+- [SEO and Performance](#seo-and-performance)
+- [Anti-Patterns](#anti-patterns)
+- [Best Practices](#best-practices)
+- [Integration Points](#integration-points)
+
+---
+
+## Keywords
+
+landing page, landing page design, conversion optimization, lead capture page, campaign page, marketing page, hero section, CTA strategy, landing page copy, landing page generator, promo page, conversion page, lead gen page, single-page site, landing page template, A/B testing, page layout, above the fold, social proof, pricing table, FAQ section, testimonial block
+
+---
 
 ## When to Use
-- You need to generate a marketing landing page in Next.js or React.
-- The task involves conversion-focused page structure, section variants, Tailwind styling, or SEO-aware copy.
-- You want complete landing-page output from a product description rather than isolated UI fragments.
 
-## Evidence and implementation limits
+- **A new landing, campaign or lead-capture page** needs a structure, copy plan and CTA strategy
+- **A page converts poorly** and needs a checklist pass on message match, CTA and friction
+- **Paid or email traffic** needs a page whose headline matches the ad or email
+- **A page reads generic** (template sections, vague buttons, invented proof) and needs fixing before launch
 
-No conversion outcome is guaranteed. Framework examples use fictional numbers/customer claims; publish only substantiated metrics, authorized logos/testimonials, actual guarantees and verified pricing. The referenced brand analyzer/UI-system/teardown paths are not bundled; use available reviewed tools or manual analysis. The scaffold is a partial starting point: it does not implement all hero variants, FAQ schema, billing toggles, integrations or a measured performance audit. Verify imports (Button/Image/Accordion/Check), accessibility, routing and actual build/render behavior. Never claim Core Web Vitals passed from source inspection alone.
+## Clarify First
 
-## Core Capabilities
+Before generating the page, settle the inputs below. When one is missing or vague and would change the result, ask about it; when it wouldn't, use a sensible default and say which one you used.
 
-- 5 hero section variants (centered, split, gradient, video-bg, minimal)
-- Feature sections (grid, alternating, cards with icons)
-- Pricing tables (2–4 tiers with feature lists and toggle)
-- FAQ accordion with schema markup
-- Testimonials (grid, carousel, single-quote)
-- CTA sections (banner, full-page, inline)
-- Footer (simple, mega, minimal)
-- 4 design styles with Tailwind class sets
+- **Conversion goal & offer:** the single action and what the visitor gets (every page has one goal and one CTA).
+- **Target audience & awareness level:** who they are and what they know (selects the copy framework PAS/AIDA/BAB).
+- **Key pain point & key benefit:** the problem and the primary outcome (drives the hero headline and Problem/Solution sections).
+- **Traffic source:** ads, email, or organic (sets message match and page adaptation).
+
+Ask about the two or three inputs that matter most for this request, not the whole list. If the user wants a result straight away, produce it and state your assumptions at the top.
+
+## Quick Start
+
+### Generate a Landing Page
+
+1. Gather inputs: product, audience, pain point, key benefit, offer
+2. Select design style (dark-saas, clean-minimal, bold-startup, enterprise)
+3. Choose copy framework (PAS, AIDA, BAB) based on audience awareness
+4. Build sections in order: Hero > Problem > Solution > Social Proof > How It Works > CTA
+5. Run conversion optimization checklist before publishing
+6. Set up A/B test for headline and CTA variants
+
+### Landing Page Brief Template
+
+```markdown
+## Landing Page Brief
+- Product/Service: [Name]
+- Value proposition: [One sentence]
+- Target audience: [Who and what they need]
+- Key pain point: [Primary problem you solve]
+- Key benefit: [Primary outcome they get]
+- Offer: [What you are offering — trial, demo, download, purchase]
+- Traffic source: [Where visitors come from — ads, email, organic]
+- Design style: [dark-saas / clean-minimal / bold-startup / enterprise]
+- Copy framework: [PAS / AIDA / BAB]
+```
 
 ---
 
-## Generation Workflow
+## Core Workflows
 
-Follow these steps in order for every landing page request:
+### Workflow 1: Full Landing Page Build [PROVEN]
 
-1. **Gather inputs** — collect product name, tagline, audience, pain point, key benefit, pricing tiers, design style, and copy framework using the trigger format below. Ask only for missing fields.
-2. **Analyze brand voice** (recommended) — if the user has existing brand content (website copy, blog posts, marketing materials), run it through `marketing-skill/content-production/scripts/brand_voice_analyzer.py` to get a voice profile (formality, tone, perspective). Use the profile to inform design style and copy framework selection:
-   - formal + professional → **enterprise** style, **AIDA** framework
-   - casual + friendly → **bold-startup** style, **BAB** framework
-   - professional + authoritative → **dark-saas** style, **PAS** framework
-   - casual + conversational → **clean-minimal** style, **BAB** framework
-3. **Select design style** — map the user's choice (or infer from brand voice analysis) to one of the four Tailwind class sets in the Design Style Reference.
-4. **Apply copy framework** — write all headline and body copy using the chosen framework (PAS / AIDA / BAB) before generating components. Match the voice profile's formality and tone throughout.
-5. **Generate sections in order** — Hero → Features → Pricing → FAQ → Testimonials → CTA → Footer. Skip sections not relevant to the product.
-6. **Validate against SEO checklist** — run through every item in the SEO Checklist before outputting final code. Fix any gaps inline.
-7. **Output final components** — deliver complete, copy-paste-ready TSX files with all Tailwind classes, SEO meta, and structured data included.
+**Step 1: Define the Single Goal**
+
+Every landing page has one purpose and one CTA. Define it before anything else:
+- What action do you want the visitor to take?
+- What does the visitor get in return?
+- What is the traffic source (this determines headline matching)?
+
+**Step 2: Select Copy Framework**
+
+| Framework | Best When | Audience Awareness Level |
+|-----------|-----------|------------------------|
+| PAS (Problem > Agitate > Solve) | Audience knows the problem | Problem-aware |
+| AIDA (Attention > Interest > Desire > Action) | Audience needs education | Unaware to problem-aware |
+| BAB (Before > After > Bridge) | Audience wants transformation | Solution-aware |
+
+**Step 3: Build Sections in Order**
+
+| Order | Section | Purpose |
+|-------|---------|---------|
+| 1 | Hero | Communicate value in 5 seconds |
+| 2 | Social proof bar | Build instant credibility |
+| 3 | Problem statement | Show you understand their pain |
+| 4 | Solution / Benefits | Present your answer |
+| 5 | How it works | Reduce perceived complexity |
+| 6 | Features with benefits | Detail what they get |
+| 7 | Testimonials | Proof from real customers |
+| 8 | Pricing (if applicable) | Help them decide |
+| 9 | FAQ | Handle objections |
+| 10 | Final CTA | Repeat the ask with risk reversal |
+
+**Step 4: Write Copy Per Section**
+
+Use the section-specific guidelines in `references/section-and-copy-library.md`.
+
+**Step 5: Optimize for Conversion**
+
+Run the Conversion Optimization Checklist and the three tools before launching:
+
+```bash
+python3 marketing/landing-page-generator/scripts/cta_analyzer.py page.html
+python3 marketing/landing-page-generator/scripts/conversion_checklist.py page.html --format json
+python3 marketing/landing-page-generator/scripts/page_speed_estimator.py page.html
+```
+
+Validation checkpoint: all three tools exit 0 (no vague label, a CTA within the first screen of
+copy, one h1, a viewport and a title, no FAIL in the speed estimate). The tools cannot tell real proof
+from invented proof: check by hand that every logo, quote and count on the page traces to the brief.
+
+### Workflow 2: Campaign Landing Page [PROVEN]
+
+For ad campaigns, email campaigns, or launch events:
+
+**Step 1: Message Match**
+
+The landing page headline MUST match the ad/email that drives traffic:
+- If ad says "Reduce churn by 30%," the landing page headline must say "Reduce churn by 30%"
+- Mismatched expectations cause immediate bounce
+
+**Step 2: Single Message Focus**
+
+Remove all navigation, sidebar links, and secondary CTAs:
+- No header navigation (removes exit paths)
+- No footer links except legal requirements
+- One CTA repeated 2-3 times on the page
+- Every section supports the single conversion goal
+
+**Step 3: Traffic Source Adaptation**
+
+| Traffic Source | Page Adaptation |
+|---------------|----------------|
+| Paid search (Google) | Lead with the searched keyword in H1 |
+| Paid social (Meta, LinkedIn) | Lead with the ad's hook/benefit |
+| Email campaign | Lead with the email's promise |
+| Organic search | Lead with the comprehensive answer |
+| Referral/partner | Lead with the referrer's context |
 
 ---
 
-## Triggering This Skill
+## Conversion Optimization Checklist
 
-```
-Product: [name]
-Tagline: [one sentence value prop]
-Target audience: [who they are]
-Key pain point: [what problem you solve]
-Key benefit: [primary outcome]
-Pricing tiers: [free/pro/enterprise or describe]
-Design style: dark-saas | clean-minimal | bold-startup | enterprise
-Copy framework: PAS | AIDA | BAB
-```
+### Above the Fold
+
+- [ ] Headline communicates value in under 6 seconds
+- [ ] CTA is visible without scrolling on mobile (375px viewport)
+- [ ] No more than one navigation option (or no navigation at all)
+- [ ] Subheadline adds specificity to the headline
+- [ ] Visual supports the message (not decorative)
+
+### Page-Wide
+
+- [ ] Single conversion goal throughout the page
+- [ ] CTA appears 2-3 times (hero, mid-page, footer)
+- [ ] Social proof appears within the first two scrolls
+- [ ] Every feature has a corresponding benefit
+- [ ] Objections addressed before the final CTA
+- [ ] Risk reversal stated near every CTA
+- [ ] No external links that compete with the CTA
+- [ ] Form asks for minimum required information
+
+### Trust and Credibility
+
+- [ ] Customer testimonials are named and specific
+- [ ] Company logos used with permission
+- [ ] Security badges and certifications visible if relevant
+- [ ] Privacy policy linked from any data collection form
+- [ ] Physical address or company information available
+
+### Mobile
+
+- [ ] Page loads under 3 seconds on mobile
+- [ ] CTA button is thumb-friendly (minimum 48px height)
+- [ ] Text is readable without zooming (16px minimum)
+- [ ] No horizontal scrolling
+- [ ] Forms are usable on mobile keyboards
 
 ---
 
 ## Design Style Reference
 
-| Style | Background | Accent | Cards | CTA Button |
-|---|---|---|---|---|
-| **Dark SaaS** | `bg-gray-950 text-white` | `violet-500/400` | `bg-gray-900 border border-gray-800` | `bg-violet-600 hover:bg-violet-500` |
-| **Clean Minimal** | `bg-white text-gray-900` | `blue-600` | `bg-gray-50 border border-gray-200 rounded-2xl` | `bg-blue-600 hover:bg-blue-700` |
-| **Bold Startup** | `bg-white text-gray-900` | `orange-500` | `shadow-xl rounded-3xl` | `bg-orange-500 hover:bg-orange-600 text-white` |
-| **Enterprise** | `bg-slate-50 text-slate-900` | `slate-700` | `bg-white border border-slate-200 shadow-sm` | `bg-slate-900 hover:bg-slate-800 text-white` |
+### Style Options
 
-> **Bold Startup** headings: add `font-black tracking-tight` to all `<h1>`/`<h2>` elements.
+| Style | Visual Tone | Best For |
+|-------|-----------|----------|
+| Dark SaaS | Dark backgrounds, one accent, at most one effect behind the product UI | Developer tools, technical products, modern SaaS |
+| Clean Minimal | White backgrounds, subtle borders, clean typography | Professional services, healthcare, education |
+| Bold Startup | Large typography, bright colors, dynamic layouts | Consumer products, startups, creative tools |
+| Enterprise | Muted tones, structured layouts, conservative design | B2B enterprise, finance, government |
 
----
+### Visual Hierarchy Rules
 
-## Copy Frameworks
-
-**PAS (Problem → Agitate → Solution)**
-- H1: Painful state they're in
-- Sub: What happens if they don't fix it
-- CTA: What you offer
-- *Example — H1:* "Your team wastes 3 hours a day on manual reporting" / *Sub:* "Every hour spent on spreadsheets is an hour not closing deals. Your competitors are already automated." / *CTA:* "Automate your reports in 10 minutes →"
-
-**AIDA (Attention → Interest → Desire → Action)**
-- H1: Bold attention-grabbing statement → Sub: Interesting fact or benefit → Features: Desire-building proof points → CTA: Clear action
-
-**BAB (Before → After → Bridge)**
-- H1: "[Before state] → [After state]" → Sub: "Here's how [product] bridges the gap" → Features: How it works (the bridge)
+1. Headline is the largest text element on the page
+2. CTA button is the most visually prominent element
+3. Supporting text is noticeably smaller than headlines
+4. White space separates sections and creates breathing room
+5. Color contrast meets WCAG AA standards (4.5:1 minimum for text)
+6. Recommended plan on pricing pages is visually distinguished
 
 ---
 
-## Representative Component: Hero (Centered Gradient — Dark SaaS)
+## CTA Strategy
 
-Use this as the structural template for all hero variants. Swap layout classes, gradient direction, and image placement for split, video-bg, and minimal variants.
+### CTA Placement
 
-```tsx
-export function HeroCentered() {
-  return (
-    <section className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-gray-950 px-4 text-center">
-      <div className="absolute inset-0 bg-gradient-to-b from-violet-900/20 to-transparent" />
-      <div className="pointer-events-none absolute -top-40 left-1/2 h-[600px] w-[600px] -translate-x-1/2 rounded-full bg-violet-600/20 blur-3xl" />
-      <div className="relative z-10 max-w-4xl">
-        <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/10 px-4 py-1.5 text-sm text-violet-300">
-          <span className="h-1.5 w-1.5 rounded-full bg-violet-400" />
-          Now in public beta
-        </div>
-        <h1 className="mb-6 text-5xl font-bold tracking-tight text-white md:text-7xl">
-          Ship faster.<br />
-          <span className="bg-gradient-to-r from-violet-400 to-pink-400 bg-clip-text text-transparent">
-            Break less.
-          </span>
-        </h1>
-        <p className="mx-auto mb-10 max-w-2xl text-xl text-gray-400">
-          The deployment platform that catches errors before your users do.
-          Zero config. Instant rollbacks. Real-time monitoring.
-        </p>
-        <div className="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-          <Button size="lg" className="bg-violet-600 text-white hover:bg-violet-500 px-8">
-            Start free trial
-          </Button>
-          <Button size="lg" variant="outline" className="border-gray-700 text-gray-300">
-            See how it works →
-          </Button>
-        </div>
-        <p className="mt-4 text-sm text-gray-500">No credit card required · 14-day free trial</p>
-      </div>
-    </section>
-  )
-}
+| Position | Purpose | Copy Approach |
+|----------|---------|---------------|
+| Hero | Primary conversion point | Action + benefit: "Start my free trial" |
+| After benefits | Capture interest momentum | The same button; the line under it carries the benefit just shown |
+| After social proof | Capitalize on trust | The same button; under it a real, sourced count if the client has one |
+| Page footer | Final catch | The same button; under it the risk reversal ("Free for 14 days, no card") |
+
+The button label stays word for word the same at every position, so the visitor sees one action;
+what changes is the supporting line under it. A secondary action (a demo, the pricing table) gets one
+other label, used the same way everywhere.
+
+### CTA Copy Formulas [PROVEN]
+
+```
+[Action Verb] + [What They Get]
 ```
 
----
+Never a label that names nothing: "Learn more", "Read more", "Discover", "Explore", "Click here",
+"Submit" or "Unlock". `cta_analyzer.py` scores these as `vague`.
+- "Start my free trial"
+- "Get the complete guide"
+- "See pricing for my team"
+- "Create my first dashboard"
 
-## Other Section Patterns
+### Supporting CTA Text
 
-### Feature Section (Alternating)
-
-Map over a `features` array with `{ title, description, image, badge }`. Toggle layout direction with `i % 2 === 1 ? "lg:flex-row-reverse" : ""`. Use `<Image>` with explicit `width`/`height` and `rounded-2xl shadow-xl`. Wrap in `<section className="py-24">` with `max-w-6xl` container.
-
-### Pricing Table
-
-Map over a `plans` array with `{ name, price, description, features[], cta, highlighted }`. Highlighted plan gets `border-2 border-violet-500 bg-violet-950/50 ring-4 ring-violet-500/20`; others get `border border-gray-800 bg-gray-900`. Render `null` price as "Custom". Use `<Check>` icon per feature row. Layout: `grid gap-8 lg:grid-cols-3`.
-
-### FAQ with Schema Markup
-
-Inject `FAQPage` JSON-LD via `<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />` inside the section. Map FAQs with `{ q, a }` into shadcn `<Accordion>` with `type="single" collapsible`. Container: `max-w-3xl`.
-
-### Testimonials, CTA, Footer
-
-- **Testimonials:** Grid (`grid-cols-1 md:grid-cols-3`) or single-quote hero block with avatar, name, role, and quote text.
-- **CTA Banner:** Full-width section with headline, subhead, and two buttons (primary + ghost). Add trust signals (money-back guarantee, logo strip) immediately below.
-- **Footer:** Logo + nav columns + social links + legal. Use `border-t border-gray-800` separator.
+Below the button, reduce friction:
+- "No credit card required"
+- "Set up in 2 minutes"
+- "Cancel anytime"
+- "Free for 14 days"
+- A real customer count, never a rounded "10,000+"
 
 ---
 
-## SEO Checklist
+## SEO and Performance
 
-- [ ] `<title>` tag: primary keyword + brand (50–60 chars)
-- [ ] Meta description: benefit + CTA (150–160 chars)
-- [ ] OG image: 1200×630px with product name and tagline
+### SEO Checklist
+
+- [ ] Title tag: primary keyword + brand, 50-60 characters
+- [ ] Meta description: benefit + CTA, 150-160 characters
 - [ ] H1: one per page, includes primary keyword
-- [ ] Structured data: FAQPage, Product, or Organization schema
+- [ ] OG image: 1200x630px with product name and value proposition
 - [ ] Canonical URL set
-- [ ] Image alt text on all `<Image>` components
-- [ ] robots.txt and sitemap.xml configured
-- [ ] Core Web Vitals: LCP < 1s, CLS < 0.1
+- [ ] Image alt text on all images
+- [ ] Structured data: FAQPage schema if FAQ section exists
 - [ ] Mobile viewport meta tag present
-- [ ] Internal linking to pricing and docs
 
-> **Validation step:** Before outputting final code, verify every checklist item above is satisfied. Fix any gaps inline — do not skip items.
+### Performance Targets
 
----
-
-## Performance Targets
-
-| Metric | Target | Technique |
-|---|---|---|
-| LCP | < 1s | Preload hero image, use `priority` on Next/Image |
-| CLS | < 0.1 | Set explicit width/height on all images |
-| INP | < 200ms | Defer non-critical JS, use `loading="lazy"` |
-| TTFB | < 200ms | Use ISR or static generation for landing pages |
-| Bundle | < 100KB JS | Audit with `@next/bundle-analyzer` |
+| Metric | Target | How to Achieve |
+|--------|--------|---------------|
+| Largest Contentful Paint (LCP) | Under 2.5 seconds | Optimize hero image, use modern formats (WebP/AVIF) |
+| Cumulative Layout Shift (CLS) | Under 0.1 | Set explicit dimensions on all images and embeds |
+| Interaction to Next Paint (INP) | 200ms or less | Defer non-critical JavaScript, break up long tasks (INP replaced FID in March 2024) |
+| Time to First Byte (TTFB) | Under 600ms | Use CDN, server-side rendering, or static generation |
+| Total page weight | Under 1MB | Compress images, minimize JavaScript bundles |
 
 ---
 
-## Common Pitfalls
+## Anti-Patterns
 
-- Hero image not preloaded — add `priority` prop to first `<Image>`
-- Missing mobile breakpoints — always design mobile-first with `sm:` prefixes
-- CTA copy too vague — "Get started" beats "Learn more"; "Start free trial" beats "Sign up"
-- Pricing page missing trust signals — add money-back guarantee and testimonials near CTA
-- No above-the-fold CTA on mobile — ensure button is visible without scrolling on 375px viewport
+### The Template Section Stack
+**Mistake:** Every section built as eyebrow, claim heading, short lede and three icon cards, with a strip of round figures under the hero.
+**Why it happens:** It fits any offer, so it is what templates and generators produce first, and it looks finished at a glance.
+**Instead:** Keep only the sections the offer has material for. A section with nothing true to say goes; the order in Workflow 1 is a maximum, not a checklist.
+
+### Invented Proof
+**Mistake:** "Trusted by 10,000+ teams", three polished testimonials and a logo wall that nobody can source.
+**Why it happens:** Social proof ranks high for conversion, and an empty proof slot looks unfinished.
+**Instead:** Only proof the client can source and has permission to show, quoted exactly. Without it, show plain facts (price, trial terms, a verifiable count) or nothing. Invented reviews also carry legal risk under consumer-protection rules.
+
+### Vague Buttons
+**Mistake:** "Learn more", "Explore" or "Get started" as the main action.
+**Why it happens:** They fit every page and feel low-pressure.
+**Instead:** A verb plus what the visitor gets ("Start my free trial", "Book a demo for my team"), worded the same in the hero, mid-page and the close.
+
+### Hype in Place of Facts
+**Mistake:** Headlines built from "seamless", "cutting-edge", "unlock the power of", "next-level".
+**Why it happens:** Without a fact sheet, adjectives fill the space where specifics should go.
+**Instead:** Name the category and one measured benefit from the brief. If no fact exists, a plainer line beats an inflated one.
+
+## Best Practices
+
+1. **One page, one goal** — Every element on the page must serve the single conversion objective. If it does not help convert, remove it.
+
+2. **Match the message** — The landing page headline must mirror the ad, email, or link that drove the visit. Mismatched expectations are the top bounce cause.
+
+3. **Remove navigation** — Landing pages should have no header navigation, no sidebar, and no footer links except legal requirements. Every exit path is a lost conversion.
+
+4. **Mobile first** — Design for 375px viewport first. The majority of ad traffic arrives on mobile devices.
+
+5. **Above-the-fold CTA** — The primary CTA must be visible without scrolling on both desktop and mobile.
+
+6. **Social proof early** — Place credibility signals within the first two scrolls. Trust is a prerequisite for conversion.
+
+7. **Minimize form fields** — Every additional field reduces conversion. Ask for the minimum needed to qualify the lead.
+
+8. **Speed is conversion** — Every second of load time reduces conversion rate by approximately 7%. Optimize aggressively.
+
+9. **Test relentlessly** — The headline alone can produce 20-50% conversion differences. A/B test every high-impact element.
+
+10. **Risk reversal near every CTA** — "No credit card required," "Money-back guarantee," "Cancel anytime." Remove the last objection at the moment of decision.
 
 ---
 
-## Related Skills
+## Integration Points
 
-- **Brand Voice Analyzer** (`marketing-skill/content-production/scripts/brand_voice_analyzer.py`) — Run before generation to establish voice profile and ensure copy consistency
-- **UI Design System** (`product-team/ui-design-system/`) — Generate design tokens from brand color before building the page
-- **Competitive Teardown** (`product-team/competitive-teardown/`) — Competitive positioning informs landing page messaging and differentiation
+- **Marketing Site Builder** (`engineering/marketing-site-builder`) — Use when building the page (a campaign page here drops the nav; a site page there keeps a short one): one system, copy-tell and copy-device lint, consistency, structure, access and style checks, run together by `finish_gate.py` with written waivers and a round limit.
+- **Copywriting** — Use for the copy layer. Landing Page Generator handles structure and optimization. Copywriting handles the words.
+- **Ad Creative** — Use for the ads driving traffic to the landing page. Ensure message match between ad and page.
+- **Marketing Psychology** — Use psychological principles (anchoring, social proof, loss aversion) to strengthen page elements.
+- **Campaign Analytics** — Use to measure landing page performance and feed insights into optimization.
+- **Brand Guidelines** — Reference brand visual and voice standards for consistency.
+- **Content Humanizer** — Use if page copy sounds robotic or generic after initial drafting.
 
-## Limitations
-- Use this skill only when the task clearly matches the scope described above.
-- Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
-- Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
+---
+
+## Troubleshooting
+
+| Symptom | Likely Cause | Fix |
+|---------|-------------|-----|
+| High bounce rate from paid traffic | Headline doesn't match the ad | Ensure exact message match between ad copy and landing page H1. |
+| CTA below fold on mobile | Hero section too tall or CTA not prioritized | Test on 375px viewport. CTA must be visible without scrolling. |
+| Good traffic but zero conversions | Conversion tracking broken | Verify pixel fires on thank-you page. Test with a real conversion. |
+| Slow page load (>3s mobile) | Unoptimized images, heavy JS | Run `page_speed_estimator.py`. Convert images to WebP, defer non-critical JS. |
+| Form submissions but no leads in CRM | Form-to-CRM integration broken | Test form submission end-to-end. Check webhook/API connection. |
+| Multiple CTAs confusing visitors | Too many conversion paths | Single goal per landing page. All CTAs drive the same action. |
+| Low conversion despite good copy | No social proof or risk reversal | Run `conversion_checklist.py`. Add the real, attributed proof the client has, and a true risk reversal ("no credit card") near CTAs; never invent either. |
+
+---
+
+## Success Criteria
+
+- Conversion rate above 6.6% (2025 median across industries) for primary CTA
+- Page loads under 3 seconds on mobile (LCP under 2.5s, CLS under 0.1)
+- CTA visible above fold on both desktop (1440px) and mobile (375px)
+- Single conversion goal with no competing navigation or exit paths
+- Message match: landing page headline mirrors the traffic source (ad, email, link)
+- Social proof visible within first two scrolls
+- A/B test running on headline or CTA at all times for high-traffic pages
+
+---
+
+## Scope & Limitations
+
+**In Scope:** Landing page structure, section patterns, copy framework application, conversion optimization, CTA strategy, SEO meta tags, A/B testing framework, design style guidance.
+
+**Out of Scope:** Page copy writing (use copywriting), paid ad campaigns driving traffic (use paid-ads), CMS/website builder administration, analytics platform setup. Building the page itself on one design system, with copy-tell linting, design-value consistency and a static structure gate, is covered by `engineering/marketing-site-builder`.
+
+**Limitations:** Conversion benchmarks vary significantly by industry, traffic source, and offer type. The 6.6% median is across all industries; SaaS trials may see 10-25% while e-commerce may see 2-3%.
+
+---
+
+## Files
+
+### Tools Overview
+
+### 1. Page Speed Estimator (`scripts/page_speed_estimator.py`)
+Estimates Core Web Vitals from HTML source: LCP, CLS risk, script/image analysis, and conversion impact.
+
+```bash
+python3 scripts/page_speed_estimator.py page.html
+python3 scripts/page_speed_estimator.py page.html --format json
+```
+
+### 2. CTA Analyzer (`scripts/cta_analyzer.py`)
+Analyzes CTA placement, copy strength, friction level, and consistency across the landing page.
+
+```bash
+python3 scripts/cta_analyzer.py page.html
+python3 scripts/cta_analyzer.py page.html --format json
+```
+
+### 3. Conversion Checklist (`scripts/conversion_checklist.py`)
+Runs a 22-point conversion audit from source (structure, CTAs, proof, trust, SEO, mobile, form length) and grades it.
+
+```bash
+python3 scripts/conversion_checklist.py page.html
+python3 scripts/conversion_checklist.py page.html --format json
+```
+
+All three take `--format text|json` (`--json` still works). Exit codes:
+
+| Script | 0 | 1 | 2 |
+|---|---|---|---|
+| `cta_analyzer.py` | no blocking issue | no CTA, none within the first 60 words of visible copy, or a vague label | missing, unreadable or non-HTML file |
+| `conversion_checklist.py` | every gating check passes | H1 missing, more than one H1, no CTA, no viewport or no title | as above |
+| `page_speed_estimator.py` | no FAIL check | page over 1MB, or estimated LCP or CLS risk in the poor band | as above |
+
+The proof checks in `conversion_checklist.py` (logos, testimonials, counts) only report what is
+missing and never set the exit code: the fix for a missing proof element is the client's real proof
+or nothing.
+
+### Reference Documentation
+
+| File | Purpose |
+|------|---------|
+| `assets/sample_landing_page.html` | A small trial-signup page; all three tools exit 0 |
+| `assets/flawed_landing_page.html` | Two h1s, vague labels below the first screen, no viewport, six images without dimensions; all three exit 1 |
+| `assets/malformed_landing_page.html` | Plain text with an `.html` name; all three exit 2 |
+| `references/section-and-copy-library.md` | Hero, problem, solution, how-it-works, social proof, pricing, FAQ and final CTA patterns; PAS, AIDA and BAB mapped onto the page; A/B testing framework and test log |

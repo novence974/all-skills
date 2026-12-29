@@ -17,12 +17,9 @@ tags:
 tools:
   - claude
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/84c36e93f7bd3a185a3a7ee7c0c2479fe486231e/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/84c36e93f7bd3a185a3a7ee7c0c2479fe486231e/LICENSE-CONTENT"
 license_attribution: "Guide contributed by voidborne-d in 84c36e93f7bd. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Λ (Lambda) Language
 
@@ -115,5 +112,5 @@ Both agents need the same atom table loaded. Lossy decoding is fine: if A says `
 
 ## Reference
 
-- Source: voidborne-d/lambda-lang
+- Source: https://github.com/voidborne-d/lambda-lang
 - Benchmarks, full atom tables, and Go reference implementation live in the source repo.

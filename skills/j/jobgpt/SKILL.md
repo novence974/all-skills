@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-23"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/d1139bc95cd442b48fea651ea465f81a0bbd2478/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d1139bc95cd442b48fea651ea465f81a0bbd2478/LICENSE-CONTENT"
 license_attribution: "Guide submitted by captainjackrana in PR #388. The maintainers integrated the submission with edits. Tool and service terms are separate. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # JobGPT - Job Search Automation
 
@@ -103,8 +100,8 @@ The skill uses `get_application_stats` for an aggregated overview - total counts
 ## Additional Resources
 
 - [JobGPT Platform](https://6figr.com/jobgpt-ai) - Sign up and manage your account
-- MCP Server Repo - Source code and setup guides
-- Skills Repo - This skill's source
+- [MCP Server Repo](https://github.com/6figr-com/jobgpt-mcp-server) - Source code and setup guides
+- [Skills Repo](https://github.com/6figr-com/skills) - This skill's source
 - [npm Package](https://www.npmjs.com/package/jobgpt-mcp-server) - Install via npm
 
 ## Limitations

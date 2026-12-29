@@ -170,7 +170,7 @@ the level must never trap them; a one-way drop into a dead end fails that call.
 
 ## References
 
-- `references/pacing-and-flow.md`: read when shaping the tension curve, designing the
+- [`references/pacing-and-flow.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/level-design/references/pacing-and-flow.md): read when shaping the tension curve, designing the
   introduce-develop-twist-test loop for a new mechanic, choosing gating tools, guiding players
   through 2D or 3D space, or running a blockout review.
 
@@ -187,5 +187,5 @@ Last verified: 2026-11-11.
 
 - Godot 4.7: `CSGShape3D` docs say CSG has a significant CPU cost and is meant for prototyping;
   `bake_static_mesh()` and `bake_collision_shape()` turn it into static resources
-  (godotengine/godot/blob/4.7-stable/modules/csg/doc_classes/CSGShape3D.xml).
+  (https://github.com/godotengine/godot/blob/4.7-stable/modules/csg/doc_classes/CSGShape3D.xml).
 - The jump measurement, pacing check and reachability check were run on Godot 4.7.2 headless.

@@ -6,14 +6,11 @@ risk: none
 source: self
 source_type: self
 license: MIT
-license_source: "angelon000/sonnaru-mcp/blob/22aa68e8a482a29bf80896a1b9453c1b89592fff/LICENSE"
+license_source: "https://github.com/angelon000/sonnaru-mcp/blob/22aa68e8a482a29bf80896a1b9453c1b89592fff/LICENSE"
 date_added: "2026-12-01"
 author: angelon000
 tags: [korean, localization, translation, ux-writing, proofreading, i18n]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Korean Text Self-Check
 
@@ -123,6 +120,6 @@ Pure text reasoning on text the user supplies. No files are written, no network 
 
 ## Sources and related skills
 
-- Original work by the author, first published in angelon000/sonnaru-mcp at commit `22aa68e8a482a29bf80896a1b9453c1b89592fff` (`skills/korean-text-qa/SKILL.md`), MIT license retained in `LICENSE`. This copy is restructured to the repository skill template, with an added example and limitations.
+- Original work by the author, first published in https://github.com/angelon000/sonnaru-mcp at commit `22aa68e8a482a29bf80896a1b9453c1b89592fff` (`skills/korean-text-qa/SKILL.md`), MIT license retained in `LICENSE`. This copy is restructured to the repository skill template, with an added example and limitations.
 - National Institute of Korean Language, Korean orthography and loanword orthography: https://korean.go.kr
 - Related skills: `i18n-localization`, `text-translator`, `ux-copy`.

@@ -2,16 +2,13 @@
 name: "ldraw-suspension-steering"
 description: "Check the motion of a brick steering rack or suspension through its range of travel."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Technic suspension and steering
 
@@ -21,11 +18,11 @@ Technic suspension and steering: suspension corners, shock absorbers and fixed m
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
-Build wheel corners (wishbones, knuckles, shocks) and rack-and-pinion steering, and combine them with drive. Port placement and checks are in the parent technic skill. Choose a corner's parts and mounting geometry **before** fixing track, body width, arches or chassis height. Source cases: the Defender and standalone suspension studies (`examples/technic-studies/README.md`).
+Build wheel corners (wishbones, knuckles, shocks) and rack-and-pinion steering, and combine them with drive. Port placement and checks are in the parent [technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md) skill. Choose a corner's parts and mounting geometry **before** fixing track, body width, arches or chassis height. Source cases: the Defender and standalone suspension studies (`examples/technic-studies/README.md`).
 
-Checked starting plans in `examples/recipes/`: `technic-rack-steering` (kingpin hubs, L-liftarm arms, 1×7 rack, 1 degree of freedom) and `technic-suspension-arm` (swing arm on a frictionless pin with a 6.5L shock) — see write-plans.
+Checked starting plans in `examples/recipes/`: `technic-rack-steering` (kingpin hubs, L-liftarm arms, 1×7 rack, 1 degree of freedom) and `technic-suspension-arm` (swing arm on a frictionless pin with a 6.5L shock) — see [write-plans](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/SKILL.md).
 
 ## Suspension corners
 
@@ -48,9 +45,3 @@ The Defender corner: equal parallel upper/lower wishbones, an upright knuckle, g
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Shocks and fixed mounts · Rack steering · Combining steering, suspension and drive
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/recipes` — runtime or user-project path, created during use.

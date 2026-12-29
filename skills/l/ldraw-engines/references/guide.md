@@ -52,6 +52,6 @@ The Defender inline-six uses liftarm cams lifting guided axle followers, with no
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/mechanism-patterns/engines.md
-- examples/piston-crank/GUIDE.md
-- examples/42050-v8-engine/GUIDE.md
+- [docs/agent/guides/mechanism-patterns/engines.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/references/docs-agent-guides-mechanism-patterns-engines.md)
+- [examples/piston-crank/GUIDE.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/references/examples-piston-crank-GUIDE.md)
+- [examples/42050-v8-engine/GUIDE.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/references/examples-42050-v8-engine-GUIDE.md)

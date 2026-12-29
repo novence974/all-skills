@@ -1,5 +1,0 @@
-name: "let-fate-decide"
-title: "Let Fate Decide"
-description: "Use cryptographic randomness (tarot-style draw) to break ties in vague planning."
-category: "Development"
-include_in_prompt: false

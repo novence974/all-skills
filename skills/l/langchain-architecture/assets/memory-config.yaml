@@ -1,3 +1,0 @@
-# Bundled template for langchain-architecture: replace placeholder values before use.
-name: "{{name}}"
-description: "{{description}}"

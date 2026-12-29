@@ -2,16 +2,13 @@
 name: "ldraw-pivots-and-connections"
 description: "Inspect brick connections and test candidate pivots with fixed-camera images at several angles."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Pivots and connections
 
@@ -21,9 +18,9 @@ Finds rotation axes and checks connections: ldraw-xray axes (candidate point/dir
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
-Locate where a part could rotate, show it posed through a range of angles, and check which parts touch, which float and which may overlap. Commands: `axes`, `board pivot`, `connections`, plus the recipe layers `pose`, `axis`, `contacts`, `collisions` and `components`. Everything here is **evidence, not proof**: confirm visually before claiming a fit, a gap or a motion. Selectors and the JSON contract are in the root ldraw-xray skill.
+Locate where a part could rotate, show it posed through a range of angles, and check which parts touch, which float and which may overlap. Commands: `axes`, `board pivot`, `connections`, plus the recipe layers `pose`, `axis`, `contacts`, `collisions` and `components`. Everything here is **evidence, not proof**: confirm visually before claiming a fit, a gap or a motion. Selectors and the JSON contract are in the root [ldraw-xray](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/SKILL.md) skill.
 
 ## Find a rotation axis
 

@@ -3,11 +3,11 @@ name: keepmacawake
 description: "Keep a MacBook with Apple silicon awake with the lid closed during a long agent task, with the keepmacawake command of the Keep Mac Awake app."
 category: productivity
 risk: critical
-source: bartdudzic/keepmacawake/tree/f64ce3db2669311aeca40b21c1bdba9db4f1e56d/plugins/keep-mac-awake/skills/keepmacawake
+source: https://github.com/bartdudzic/keepmacawake/tree/f64ce3db2669311aeca40b21c1bdba9db4f1e56d/plugins/keep-mac-awake/skills/keepmacawake
 source_type: community
 source_repo: bartdudzic/keepmacawake
 license: MIT
-license_source: bartdudzic/keepmacawake/blob/f64ce3db2669311aeca40b21c1bdba9db4f1e56d/plugins/keep-mac-awake/LICENSE
+license_source: https://github.com/bartdudzic/keepmacawake/blob/f64ce3db2669311aeca40b21c1bdba9db4f1e56d/plugins/keep-mac-awake/LICENSE
 date_added: "2026-10-30"
 author: keepmacawake
 tags: [macos, macbook, lid-closed, keep-awake, sleep, long-running-tasks]
@@ -16,11 +16,8 @@ metadata:
   publisher: Keep Mac Awake
   homepage: https://keepmacawake.com/?utm_source=agentic-awesome-skills&utm_medium=referral&utm_campaign=listing
   docs: https://keepmacawake.com/agents.md
-  repository: bartdudzic/keepmacawake
+  repository: https://github.com/bartdudzic/keepmacawake
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Keep Mac Awake
 
@@ -131,6 +128,6 @@ Expected result: the agent runs keepmacawake start --hours 3 --json, gets "confi
 ## Sources and related skills
 
 - Agent guide: https://keepmacawake.com/agents.md
-- Adapted from the pinned upstream skill; its MIT notice is retained in [LICENSE](LICENSE).
-- Source of this skill (MIT): bartdudzic/keepmacawake/tree/main/plugins/keep-mac-awake/skills/keepmacawake
+- Adapted from the [pinned upstream skill](https://github.com/bartdudzic/keepmacawake/tree/f64ce3db2669311aeca40b21c1bdba9db4f1e56d/plugins/keep-mac-awake/skills/keepmacawake); its MIT notice is retained in [LICENSE](LICENSE).
+- Source of this skill (MIT): https://github.com/bartdudzic/keepmacawake/tree/main/plugins/keep-mac-awake/skills/keepmacawake
 - Related: `@anti-sleep` (caffeinate, lid open).

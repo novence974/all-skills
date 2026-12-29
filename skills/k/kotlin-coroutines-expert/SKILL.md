@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/5c85082b3f747a2eaf4767b3cc9ae523e6718c02/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5c85082b3f747a2eaf4767b3cc9ae523e6718c02/LICENSE"
 license_attribution: "Guide submitted by nikolasdehor in PR #119. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Kotlin Coroutines Expert
 

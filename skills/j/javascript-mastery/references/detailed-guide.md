@@ -630,9 +630,9 @@ const value2 = 0 || "default"; // "default" (0 is falsy)
 
 ## Resources
 
-- 33 JS Concepts
+- [33 JS Concepts](https://github.com/leonardomso/33-js-concepts)
 - [JavaScript.info](https://javascript.info/)
 - [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-- You Don't Know JS
+- [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
 
 Examples are independent teaching blocks; concatenating them causes duplicate declarations and intentional errors stop later statements. Event-loop ordering describes the simple example, not all browser/Node phases. Promise.all returns response objects here, does not parse JSON or reject HTTP error statuses, and does not cancel other operations on rejection.

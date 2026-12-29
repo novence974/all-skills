@@ -1,5 +1,0 @@
-name: lighting
-description: "Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via"
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

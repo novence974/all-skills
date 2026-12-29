@@ -4,21 +4,18 @@ description: 'Use YYLO Ledger task management: create, list, search, get, mark, 
   archive, deps, ready, order and merge with dependencies.'
 category: project-management
 risk: critical
-source: yylo-dev/yylo-skills
+source: https://github.com/yylo-dev/yylo-skills
 source_repo: yylo-dev/yylo-skills
 source_type: community
 date_added: '2026-09-19'
 license: MIT
-license_source: yylo-dev/yylo-skills/blob/main/LICENSE
+license_source: https://github.com/yylo-dev/yylo-skills/blob/main/LICENSE
 compatibility: Requires the `yy` CLI (YYLO Ledger 0.3.x+) installed and a routed Ledger
   controller; git and bash for worktree tasks. Command help (`yy ledger --help`) is
   authoritative for the installed runtime.
 argument-hint: '[command or workflow question]'
 enable-shell-directives: true
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## YYLO Ledger CLI Reference
 
@@ -219,4 +216,4 @@ yy ledger ready --limit 5
 yy ledger get TASK_ID
 ```
 
-> Adapted from yylo-dev/yylo-skills (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.
+> Adapted from [yylo-dev/yylo-skills](https://github.com/yylo-dev/yylo-skills) (MIT) - v2.0.1; frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance.

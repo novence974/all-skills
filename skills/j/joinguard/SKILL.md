@@ -9,12 +9,9 @@ date_added: "2026-12-18"
 author: alphaleapjasper
 tags: [sql, analytics, text-to-sql, data-quality, sqlite, duckdb, postgres]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ed26cb9ffe54cffda2a7e9965d4633075c7d40cc/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ed26cb9ffe54cffda2a7e9965d4633075c7d40cc/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3341. External tools and code have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # joinguard
 
@@ -32,7 +29,7 @@ It differs from general SQL-writing skills in that it checks the query against t
 
 ## Prerequisites
 
-- Obtain approval before downloading joinguard into a unique private temporary directory created with `mktemp -d` or equivalent. Verify HEAD matches v0.1.0 commit `45e1132cd615154178dacf227d879a5e4433c9f0` and inspect the code before use.
+- Obtain approval before downloading [joinguard](https://github.com/alphaleapjasper/joinguard) into a unique private temporary directory created with `mktemp -d` or equivalent. Verify HEAD matches v0.1.0 commit `45e1132cd615154178dacf227d879a5e4433c9f0` and inspect the code before use.
 - Create an isolated Python 3.10+ virtual environment there. With separate installation approval, install only verified, version-pinned dependencies and transitive dependencies from a trusted hash-locked manifest (`sqlglot`, `pyyaml`, plus `duckdb` or `psycopg[binary]` as needed). Stop if verification fails. Use that environment's Python for `<clone>/skills/joinguard/scripts/jg`, abbreviated `jg`.
 - Require genuinely read-only database credentials enforced by the server, or an OS-enforced read-only local database. A SELECT check alone cannot enforce permissions.
 
@@ -123,5 +120,5 @@ Illustrative, using the example store in the joinguard repository:
 
 ## Sources and related skills
 
-- Source and full docs: alphaleapjasper/joinguard (MIT license)
+- Source and full docs: https://github.com/alphaleapjasper/joinguard (MIT license)
 - Map file format: `references/map-format.md`

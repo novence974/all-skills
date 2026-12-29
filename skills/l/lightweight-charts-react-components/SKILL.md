@@ -3,18 +3,15 @@ name: lightweight-charts-react-components
 description: "Build and debug React financial charts with realtime candles, viewport-preserving history, indicator panes, markers, and chart API refs using lightweight-charts-react-components."
 category: development
 risk: critical
-source: ukorvl/lightweight-charts-react-components/tree/0368191127568e48aef6f7bda2ff3900e8e24756/skills/lightweight-charts-react-components
+source: https://github.com/ukorvl/lightweight-charts-react-components/tree/0368191127568e48aef6f7bda2ff3900e8e24756/skills/lightweight-charts-react-components
 source_repo: ukorvl/lightweight-charts-react-components
 source_type: community
 license: MIT
-license_source: ukorvl/lightweight-charts-react-components/blob/0368191127568e48aef6f7bda2ff3900e8e24756/skills/lightweight-charts-react-components/LICENSE
+license_source: https://github.com/ukorvl/lightweight-charts-react-components/blob/0368191127568e48aef6f7bda2ff3900e8e24756/skills/lightweight-charts-react-components/LICENSE
 date_added: "2026-11-01"
 author: ukorvl
 tags: [react, typescript, financial-charts, lightweight-charts]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # lightweight-charts-react-components guide
 
@@ -202,7 +199,7 @@ results separately from expected behavior.
 
 ## Sources and related skills
 
-Adapted from ukorvl/lightweight-charts-react-components
+Adapted from [ukorvl/lightweight-charts-react-components](https://github.com/ukorvl/lightweight-charts-react-components/tree/0368191127568e48aef6f7bda2ff3900e8e24756/skills/lightweight-charts-react-components)
 at commit `0368191127568e48aef6f7bda2ff3900e8e24756`. Original author: ukorvl.
 The upstream MIT notice is retained in [LICENSE](LICENSE).
 
@@ -211,8 +208,8 @@ prerequisites, operational boundaries, example request, and limitations. The
 upstream chart recipes and all nine reference files are retained unchanged.
 There are no claims of TradingView endorsement or independent skill adoption.
 
-Related catalog skills: react-best-practices
-for general React performance, claude-d3js-skill
-for D3 visualizations, and longbridge-market-data
+Related catalog skills: [react-best-practices](https://github.com/sickn33/agentic-awesome-skills/blob/1ed5976b000fc0df2910d32ed33717794da1bee2/skills/react-best-practices/SKILL.md)
+for general React performance, [claude-d3js-skill](https://github.com/sickn33/agentic-awesome-skills/blob/1ed5976b000fc0df2910d32ed33717794da1bee2/skills/claude-d3js-skill/SKILL.md)
+for D3 visualizations, and [longbridge-market-data](https://github.com/sickn33/agentic-awesome-skills/blob/1ed5976b000fc0df2910d32ed33717794da1bee2/skills/longbridge-market-data/SKILL.md)
 for provider-specific data access. They do not document this wrapper's `.api()`
 readiness, `reactive` ownership, pane nesting, and history viewport restoration.

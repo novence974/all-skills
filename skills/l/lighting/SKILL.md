@@ -3,7 +3,7 @@ name: lighting
 description: Cinematic and game lighting in Blender including three-point lighting, HDRI, horror lighting, volumetrics, rim lighting, and mood-driven illumination. Use for look development and scene atmosphere via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -128,7 +128,3 @@ Anisotropy: 0.3–0.8 for visible light shafts
 |-------|-----------|-----------|
 | Horror setups | `references/horror-lighting-setups.md` | Horror scenes |
 | Cinematic rigs | `references/cinematic-light-rigs.md` | Portfolio renders |
-
-
----
-Source: arjun988/blender-skills (skill `lighting`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

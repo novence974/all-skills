@@ -11,11 +11,8 @@ author: cclank
 tags: [video, explainer, ai-presenter, ffmpeg, narration]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "cclank/lanshu-create-ai-presenter-video/blob/main/LICENSE"
+license_source: "https://github.com/cclank/lanshu-create-ai-presenter-video/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Lanshu Create AI Presenter Video
 
@@ -41,7 +38,7 @@ Plan and review a narrated explainer using Lanshu's presenter or styled route. T
 
 ## Runtime prerequisite
 
-Pinned upstream reference: cclank/lanshu-create-ai-presenter-video at 762d3ee42623b75a4ec63ad6aa61ace69d78ce6e.
+Pinned upstream reference: [cclank/lanshu-create-ai-presenter-video at 762d3ee42623b75a4ec63ad6aa61ace69d78ce6e](https://github.com/cclank/lanshu-create-ai-presenter-video/tree/762d3ee42623b75a4ec63ad6aa61ace69d78ce6e).
 
 This entry does not install that package. A separate installation task must obtain consent before download, fetch exactly the pinned commit into private temporary storage, verify the commit and complete tree, inspect every bundled file and dependency (scripts, tests, hooks, assets and manifests), and obtain approval before activation. Pin and verify dependencies and browser tooling too. Do not activate moving branches, resolve an unreviewed npm cache, or treat a virtual environment as a sandbox.
 

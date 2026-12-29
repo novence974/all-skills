@@ -3,7 +3,7 @@ name: landing-page
 description: "Build landing, home and pricing pages that look like a real product instead of AI output: honest copy, one design system, checked on phone and desktop."
 category: frontend
 risk: safe
-source: uxkin/agent/tree/ee24e34dd0d2361417a48b96e4a0ad4e27d251ca/.agents/skills/design-md
+source: https://github.com/uxkin/agent/tree/ee24e34dd0d2361417a48b96e4a0ad4e27d251ca/.agents/skills/design-md
 source_repo: uxkin/agent
 source_type: official
 date_added: "2026-10-28"
@@ -11,11 +11,8 @@ author: UXKIN
 tags: [ui, frontend, landing-page, web-design, copywriting, responsive]
 tools: [claude, codex, cursor, copilot, gemini]
 license: MIT
-license_source: uxkin/agent/blob/ee24e34dd0d2361417a48b96e4a0ad4e27d251ca/LICENSE
+license_source: https://github.com/uxkin/agent/blob/ee24e34dd0d2361417a48b96e4a0ad4e27d251ca/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Landing page · derived from UXKIN
 

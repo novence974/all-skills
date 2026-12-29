@@ -84,7 +84,7 @@ Run these yourself and report the result:
 
 ## References
 
-- Read `references/butler-ci.md` when uploading from CI (GitHub Actions or GitLab), installing
+- Read [`references/butler-ci.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/itch-publish/references/butler-ci.md) when uploading from CI (GitHub Actions or GitLab), installing
   a pinned butler, needing a flag not shown above, or adding an in-game update check.
 - Primary docs: [butler manual](https://itch.io/docs/butler/),
   [HTML5 uploads](https://itch.io/docs/creators/html5),
@@ -113,7 +113,7 @@ Last verified: 2026-11-30.
   no tag.
 - **Most Recent:** a page enters Most Recent only on its first public publish; Draft and
   Restricted pages are not listed.
-- Sources: butler releases,
+- Sources: [butler releases](https://github.com/itchio/butler/releases/tag/v15.32.0),
   [Pushing builds](https://itch.io/docs/butler/pushing.html),
   [HTML5 uploads](https://itch.io/docs/creators/html5),
   [quality guidelines](https://itch.io/docs/creators/quality-guidelines),

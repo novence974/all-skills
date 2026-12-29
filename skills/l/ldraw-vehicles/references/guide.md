@@ -2,7 +2,7 @@
 
 ## Choose dedicated parts before building substitutes
 
-Compare whole vehicles for silhouette, then query one cab, bogie, wing, engine or hull role at a time (find-constructions-and-parts). `discover parts SAVED_SEARCH.json` exposes the fittings used in matched constructions. Use real seats, steering wheels, windscreens, mudguards, motorcycle frames, boat hulls, engine housings, printed instruments and cargo containers where they suit; reserve their envelopes and build the structure to their interfaces. Brick-built alternatives are fine when a dedicated part does not fit; state why in the brief.
+Compare whole vehicles for silhouette, then query one cab, bogie, wing, engine or hull role at a time ([find-constructions-and-parts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/SKILL.md)). `discover parts SAVED_SEARCH.json` exposes the fittings used in matched constructions. Use real seats, steering wheels, windscreens, mudguards, motorcycle frames, boat hulls, engine housings, printed instruments and cargo containers where they suit; reserve their envelopes and build the structure to their interfaces. Brick-built alternatives are fine when a dedicated part does not fit; state why in the brief.
 
 ```sh
 ./ldraw-agent vehicle details driver-cockpit --output output/cockpit.plan.json
@@ -32,11 +32,11 @@ Real-set vehicle details in the submodel atlas (`./ldraw-agent examples --family
 3. Reserve both wheel wells. Add real fenders or supported brick-built arches. A hollow fender's AABB is not its internal clearance.
 4. Establish a continuous shoulder/sill line and coherent bonnet-to-cabin transitions. Slopes shape it, with measured sockets and real support.
 5. Fit glazing and any interior before closing the roof. Avoid a tall plate stack masquerading as a sports-car cabin; treat windscreen rake, roof width and overhang as one composition.
-6. Add supported front/rear fascias and restrained details: paired headlights, red tail lamps, grille, bumpers, mirrors, handles, exhaust or cargo fittings. Every sideways tile needs a real side-stud interface (snot-construction).
+6. Add supported front/rear fascias and restrained details: paired headlights, red tail lamps, grille, bumpers, mirrors, handles, exhaust or cargo fittings. Every sideways tile needs a real side-stud interface ([snot-construction](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/snot-construction/SKILL.md)).
 7. Cap selected broad surfaces with long tiles or curves. Leave studs only where they support something or add deliberate character.
-8. **Mandatory:** inspect the silhouette and round off the blocky edges (bonnet and roof edges, nose and tail, arches, fenders; bow, stern and bilge for boats; tank and fairings for motorcycles) with SNOT curves where the subject is rounded. Follow the silhouette pass in design-models; the London bus roof (`10258-rounded-roof`: curved-top bricks on brackets) and the F40 studies are the vehicle lessons to start from.
+8. **Mandatory:** inspect the silhouette and round off the blocky edges (bonnet and roof edges, nose and tail, arches, fenders; bow, stern and bilge for boats; tank and fairings for motorcycles) with SNOT curves where the subject is rounded. Follow the silhouette pass in [design-models](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/SKILL.md); the London bus roof (`10258-rounded-roof`: curved-top bricks on brackets) and the F40 studies are the vehicle lessons to start from.
 
-Expose chassis, axles, body, cab and front/rear fascias as separate sections (write-plans). Python helpers use X/Z in studs and height in LDU through the `Module`/builder API. New body families author their own modules around measured wheel interfaces; do not stretch existing plans.
+Expose chassis, axles, body, cab and front/rear fascias as separate sections ([write-plans](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/SKILL.md)). Python helpers use X/Z in studs and height in LDU through the `Module`/builder API. New body families author their own modules around measured wheel interfaces; do not stretch existing plans.
 
 ## Ferrari F40: SNOT bodywork reference
 
@@ -70,7 +70,7 @@ Review front three-quarter, true side, front, rear, top and underside; view the 
 - Do roof thickness, glazing, interior and body width agree at this scale?
 - Are long surfaces cleanly seamed with an organized palette? Remove random stripes, excess studs, oversized roof lips, unrelated trim.
 - Are tyres clear of arches, sills and underbody, and paired wheels aligned? Inspect both sides.
-- Does the outline still read as stacked boxes where the subject is rounded? Complete the silhouette pass (design-models) with before/after boards.
+- Does the outline still read as stacked boxes where the subject is rounded? Complete the silhouette pass ([design-models](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/SKILL.md)) with before/after boards.
 - Boats: hull/helm proportions, deck access, hull-side clearance, floor vs waterline. Motorcycles: frame/fairing fit, wheel alignment, handlebars, saddle, luggage clearance.
 
 Record image paths, findings and revisions; regenerate checks, BOM and renders from the final plan. Keep `physical_validity: not_proven` and state untested rolling freedom, strength, driver fit and part/colour availability.
@@ -79,5 +79,5 @@ Record image paths, findings and revisions; regenerate checks, BOM and renders f
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/design-models.md
-- examples/ferrari-f40/README.md
+- [docs/agent/guides/design-models.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/vehicles/references/docs-agent-guides-design-models.md)
+- [examples/ferrari-f40/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/vehicles/references/examples-ferrari-f40-README.md)

@@ -6,14 +6,11 @@ risk: safe
 source: self
 source_type: self
 license: MIT
-license_source: "Tomsabay/ios-appstore-preflight/blob/93984fa151fb593484fd32df07798034fcc2c4fd/LICENSE"
+license_source: "https://github.com/Tomsabay/ios-appstore-preflight/blob/93984fa151fb593484fd32df07798034fcc2c4fd/LICENSE"
 date_added: "2026-11-29"
 author: Tomsabay
 tags: [ios, swift, swiftui, app-store, preflight]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # iOS App Store Pre-Flight Rejection Auditor
 
@@ -76,4 +73,4 @@ Read-only static inspection (`risk: safe`). Makes no edits to project files, cer
 ## Sources and related skills
 
 - [Current Apple App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/).
-- MIT-licensed upstream reference.
+- [MIT-licensed upstream reference](https://github.com/Tomsabay/ios-appstore-preflight/tree/93984fa151fb593484fd32df07798034fcc2c4fd).

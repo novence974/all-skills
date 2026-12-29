@@ -3,7 +3,7 @@ name: launch-check
 description: "Bounded pre-launch audit of a live URL for AI-built apps: exposed secret keys, open Supabase/Firebase tables, security headers, phone layout, search and speed."
 category: security
 risk: critical
-source: "Ces107/agent-forge/tree/main/skills/launch-check"
+source: "https://github.com/Ces107/agent-forge/tree/main/skills/launch-check"
 source_repo: Ces107/agent-forge
 source_type: official
 date_added: "2026-10-21"
@@ -11,11 +11,8 @@ author: Ces107
 tags: [security, pre-launch, vibe-coding, supabase, firebase, security-headers, seo, audit]
 tools: [claude, codex, cursor, gemini]
 license: "MIT"
-license_source: "Ces107/agent-forge/blob/main/LICENSE"
+license_source: "https://github.com/Ces107/agent-forge/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Launch Check
 

@@ -70,7 +70,7 @@ Add a `mechanism` to the section, beside `steps`. For the axle above:
 - `"pivots": [["arm", "rail"]]` lists pairs that must turn about each other (`technic.pivot_locked`).
 - `./ldraw-agent technic trace PLAN` prints the rigid groups, joints and gear meshes.
 
-A section's `structure` contract names joints that must exist and their assembly order: see ports-and-contracts. Motion or travel studies are optional: motion-studies.
+A section's `structure` contract names joints that must exist and their assembly order: see [ports-and-contracts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/ports-and-contracts/SKILL.md). Motion or travel studies are optional: [motion-studies](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/motion-studies/SKILL.md).
 
 ## Construction rules
 
@@ -87,26 +87,26 @@ A section's `structure` contract names joints that must exist and their assembly
 - A half pin with a stud (`4274`) in a beam hole gives a single stud for a tile or plate.
 - Panels (such as `64782`) and fairings hang on pins and axle-pins: seat the pin in the frame first, then the panel on it.
 
-Keep the skeleton's main lines clear and the palette controlled. Compare all seven views and a thumbnail; fix proportions and unsupported mounts before decoration. A vehicle body clad in System bricks also gets the mandatory silhouette pass (design-models).
+Keep the skeleton's main lines clear and the palette controlled. Compare all seven views and a thumbnail; fix proportions and unsupported mounts before decoration. A vehicle body clad in System bricks also gets the mandatory silhouette pass ([design-models](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/SKILL.md)).
 
 ## Choose a construction by function
 
 | Intended feature | Pattern | Subskill |
 |---|---|---|
-| Visible drive route | parallel gears: keep shaft lines and tooth planes | transmissions |
-| Drive around a corner | bevel train: support each shaft, retain the drum | transmissions |
-| Slow adjustment | worm drive beside the finite threaded span | transmissions |
-| Split an axle or drivetrain | differential: carrier, side gears, spider | transmissions |
-| Route drive past obstacles | Cardan shafts: centres, yokes, crosses, phasing | transmissions |
-| Select a transmission path | driving rings: loose vs axle-locked gears | transmissions |
-| Compact visible reciprocation | cam followers above phased cams | engines |
-| Recognizable crank engine | slider cranks: rods, crank, guides distinct | engines |
-| Independent wheel corners | wishbones and shocks on real mounts | suspension-steering |
-| Steerable front axle | rack, tie rods and knuckles | suspension-steering |
-| Raise a platform without tilting | four-bar lift with matched arms | lifts-and-linkages |
-| Indexed control detail | paddles and pawls with return and detent | lifts-and-linkages |
+| Visible drive route | parallel gears: keep shaft lines and tooth planes | [transmissions](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/SKILL.md) |
+| Drive around a corner | bevel train: support each shaft, retain the drum | [transmissions](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/SKILL.md) |
+| Slow adjustment | worm drive beside the finite threaded span | [transmissions](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/SKILL.md) |
+| Split an axle or drivetrain | differential: carrier, side gears, spider | [transmissions](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/SKILL.md) |
+| Route drive past obstacles | Cardan shafts: centres, yokes, crosses, phasing | [transmissions](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/SKILL.md) |
+| Select a transmission path | driving rings: loose vs axle-locked gears | [transmissions](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/SKILL.md) |
+| Compact visible reciprocation | cam followers above phased cams | [engines](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/SKILL.md) |
+| Recognizable crank engine | slider cranks: rods, crank, guides distinct | [engines](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/SKILL.md) |
+| Independent wheel corners | wishbones and shocks on real mounts | [suspension-steering](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/SKILL.md) |
+| Steerable front axle | rack, tie rods and knuckles | [suspension-steering](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/SKILL.md) |
+| Raise a platform without tilting | four-bar lift with matched arms | [lifts-and-linkages](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/lifts-and-linkages/SKILL.md) |
+| Indexed control detail | paddles and pawls with return and detent | [lifts-and-linkages](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/lifts-and-linkages/SKILL.md) |
 
-These are patterns, not a list of permitted subjects: a car's wing linkage can teach a cargo lift. Real-set starting examples are placed by coordinates; read them for proportions and part choices, then build with ports. The `technic-*` recipes in `examples/recipes/` are small checked plans to copy (write-plans).
+These are patterns, not a list of permitted subjects: a car's wing linkage can teach a cargo lift. Real-set starting examples are placed by coordinates; read them for proportions and part choices, then build with ports. The `technic-*` recipes in `examples/recipes/` are small checked plans to copy ([write-plans](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/write-plans/SKILL.md)).
 
 ## Find references in real sets
 
@@ -117,22 +117,22 @@ These are patterns, not a list of permitted subjects: a car's wing linkage can t
 ./ldraw-agent discover search submodels 'a compact braced chassis frame' --construction technic-structure --engine fts --limit 5
 ```
 
-`search submodels` reads the official sets' section titles; `discover` ranks and prepares them (find-constructions-and-parts). Inspect a reference's parent: it often supplies what the section lacks (the pinion for a steering rack, the bearings for a gearbox).
+`search submodels` reads the official sets' section titles; `discover` ranks and prepares them ([find-constructions-and-parts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/SKILL.md)). Inspect a reference's parent: it often supplies what the section lacks (the pinion for a steering rack, the bearings for a gearbox).
 
 ## Subskills
 
 Read the one that matches your task:
 
-- transmissions: Technic transmission patterns: parallel gear trains, bevel trains and winches, worm-driven adjustment, differentials, Cardan shafts (U-joints), selectors and driving rings, with worked references (worm-drive support module, differential in an axle frame, 42075 differential rear axle mounted tilted). Use when transmitting or turning drive, building a gearbox, differential, winch or worm drive.
-- engines: Technic engines and reciprocating constructions: crank-and-connecting-rod engines, cam followers and how to integrate an engine's appearance, with worked references (single-cylinder piston and crank, 42050 V8 crank train under the cylinder banks). Use when building a piston engine, crankshaft, cam or any reciprocating mechanism.
-- suspension-steering: Technic suspension and steering: suspension corners, shock absorbers and fixed mounts, rack-and-pinion steering, and combining steering, suspension and drive, with worked references (steering rack carriage, 8081 steerable front axle whose pinion lives in the parent). Use when building a vehicle chassis with steering, wishbones, swing arms or shocks.
-- lifts-and-linkages: Technic lifts, links and indexed controls: orientation-preserving (parallelogram) lifts, paddles, pawls and indexing, and the surroundings a mechanism needs. Use when building a lifting arm, linkage, lever, ratchet or indexed control.
-- motion-studies: Mechanism relations and the optional motion study: interface graphs, partitioning by rigidity, choosing inputs, gear and joint relations in the correct frame, technic trace, and the separate ldraw-mecha animation project, with the supported gear drive starter. Use only when a brief asks to show or verify motion; static mechanisms are checked by the build.
-- ports-and-contracts: Reference for measured Technic interfaces: naming intended connections, measured ports and real lengths, checking mechanisms in the built pose, joint and restraint contracts, the automatic Technic checks, and a by-role table of the most used Technic parts with their hole, grip and shaft ports. Use when looking up a Technic part's ports, writing a section's structure or mechanism contract, or interpreting a technic.* diagnostic in depth.
+- [transmissions](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/SKILL.md): Technic transmission patterns: parallel gear trains, bevel trains and winches, worm-driven adjustment, differentials, Cardan shafts (U-joints), selectors and driving rings, with worked references (worm-drive support module, differential in an axle frame, 42075 differential rear axle mounted tilted). Use when transmitting or turning drive, building a gearbox, differential, winch or worm drive.
+- [engines](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/engines/SKILL.md): Technic engines and reciprocating constructions: crank-and-connecting-rod engines, cam followers and how to integrate an engine's appearance, with worked references (single-cylinder piston and crank, 42050 V8 crank train under the cylinder banks). Use when building a piston engine, crankshaft, cam or any reciprocating mechanism.
+- [suspension-steering](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/SKILL.md): Technic suspension and steering: suspension corners, shock absorbers and fixed mounts, rack-and-pinion steering, and combining steering, suspension and drive, with worked references (steering rack carriage, 8081 steerable front axle whose pinion lives in the parent). Use when building a vehicle chassis with steering, wishbones, swing arms or shocks.
+- [lifts-and-linkages](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/lifts-and-linkages/SKILL.md): Technic lifts, links and indexed controls: orientation-preserving (parallelogram) lifts, paddles, pawls and indexing, and the surroundings a mechanism needs. Use when building a lifting arm, linkage, lever, ratchet or indexed control.
+- [motion-studies](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/motion-studies/SKILL.md): Mechanism relations and the optional motion study: interface graphs, partitioning by rigidity, choosing inputs, gear and joint relations in the correct frame, technic trace, and the separate ldraw-mecha animation project, with the supported gear drive starter. Use only when a brief asks to show or verify motion; static mechanisms are checked by the build.
+- [ports-and-contracts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/ports-and-contracts/SKILL.md): Reference for measured Technic interfaces: naming intended connections, measured ports and real lengths, checking mechanisms in the built pose, joint and restraint contracts, the automatic Technic checks, and a by-role table of the most used Technic parts with their hole, grip and shaft ports. Use when looking up a Technic part's ports, writing a section's structure or mechanism contract, or interpreting a technic.* diagnostic in depth.
 
 ## Source docs
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/cards/technic.md
-- docs/agent/guides/technic.md
+- [docs/agent/cards/technic.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/references/docs-agent-cards-technic.md)
+- [docs/agent/guides/technic.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/references/docs-agent-guides-technic.md)

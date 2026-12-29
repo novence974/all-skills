@@ -1,5 +1,0 @@
-name: isometric-style
-description: "Isometric and strategy-game art direction for Blender including diorama framing, true-iso camera setup, readable silhouettes, and tile asset rules."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

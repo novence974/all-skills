@@ -16,12 +16,9 @@ triggers:
   - "togaf architecture advice"
   - "it framework selection"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/3ee243d71ceb0e61a48abb1c2ff0f3c02ba280d6/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/3ee243d71ceb0e61a48abb1c2ff0f3c02ba280d6/LICENSE-CONTENT"
 license_attribution: "Guide submitted by edudeftones-cloud in PR #530. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # IT Manager Pro (Elite Leadership Advisor)
 

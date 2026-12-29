@@ -11,11 +11,8 @@ author: sarveshkishortalele
 tags: [linkedin, content-creation, social-media, marketing, newsletter, carousel, content-calendar, feedback-based, seo, copywriting]
 tools: [claude]
 license: "MIT"
-license_source: "sarveshtalele/linkedin-content-skill/blob/main/LICENSE"
+license_source: "https://github.com/sarveshtalele/linkedin-content-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # LinkedIn Content Generator
 
@@ -464,4 +461,4 @@ LINKEDIN_CONTENT_MEMORY="$HOME/private/project-a/linkedin.md" python3 "$SKILL_SC
 
 - [LinkedIn Algorithm Guide (Official)](https://www.linkedin.com/help/linkedin/answer/a522537)
 - [LinkedIn Newsletter Best Practices](https://www.linkedin.com/help/linkedin/answer/a544800)
-- Source Repository — linkedin-content-skill
+- [Source Repository — linkedin-content-skill](https://github.com/sarveshtalele/linkedin-content-skill)

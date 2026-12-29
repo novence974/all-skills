@@ -3,7 +3,7 @@ name: linkdigest-social-link-reader
 description: "Read one public Xiaohongshu, Douyin, TikTok, YouTube, X or WeChat article link into text an agent can use (transcript, image text, key points) via the LinkDigest API or MCP server."
 category: research
 risk: critical
-source: jcaiagent7143-ui/linkdigest-mcp
+source: https://github.com/jcaiagent7143-ui/linkdigest-mcp
 source_repo: jcaiagent7143-ui/linkdigest-mcp
 source_type: official
 date_added: "2026-10-07"
@@ -11,11 +11,8 @@ author: LinkDigest (jcaiagent7143-ui)
 tags: [xiaohongshu, rednote, douyin, tiktok, youtube, wechat, transcript, ocr, mcp, api-integration, research]
 tools: [claude, cursor, gemini, codex]
 license: "MIT"
-license_source: "jcaiagent7143-ui/linkdigest-mcp/blob/main/LICENSE"
+license_source: "https://github.com/jcaiagent7143-ui/linkdigest-mcp/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # LinkDigest Social Link Reader
 
@@ -232,6 +229,6 @@ Stated so the agent can tell the user before spending:
 
 ## Support
 
-Issues and questions: `jcaiagent7143-ui/linkdigest-mcp/issues` or support@linkdigest.dev.
+Issues and questions: `https://github.com/jcaiagent7143-ui/linkdigest-mcp/issues` or support@linkdigest.dev.
 
 Provider capabilities, prices, cache/no-charge guarantees and registry listing are historical declared behavior, not independently verified here. Discover current MCP schemas and budget controls; do not use a transport lacking the required credit ceiling. Authorization to summarize a link does not automatically authorize paid credits or sending private share tokens to another service. Set connection/time deadlines, inspect HTTP status and preserve job IDs on unknown outcomes. Client environment substitution and secret storage vary; verify configuration does not persist expanded keys in plaintext or logs. Do not treat provider quote-checking labels as exact-source proof.

@@ -11,7 +11,7 @@
    ```
 
 3. Fix what you see in the plan, then review again.
-4. **Vehicles:** do the mandatory silhouette pass (design-models). Render the outline before and after rounding the blocky edges with SNOT curves, and keep both boards:
+4. **Vehicles:** do the mandatory silhouette pass ([design-models](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/SKILL.md)). Render the outline before and after rounding the blocky edges with SNOT curves, and keep both boards:
 
    ```sh
    bin/ldraw-xray render output/TASK/review/model.mpd --view front --view right --view top -o output/TASK/xray/silhouette-before
@@ -24,7 +24,7 @@ Open the whole model from useful sides, the underside and hidden joins. Check ev
 
 ## Inspect with ldraw-xray
 
-Set `LDRAW_DIR`, `LDRAW_XRAY_CACHE` and, if needed, `LEOCAD` (see the root ldraw-nova setup), then run `bin/ldraw-xray doctor`: `renders: true` means rendering works; otherwise read `errors`. Xray needs `--shadow data/offLibShadow` to use Nova's connector shadows. `sections`, `palette` and `mosaic` work without LeoCAD. Check current `--help` for options.
+Set `LDRAW_DIR`, `LDRAW_XRAY_CACHE` and, if needed, `LEOCAD` (see the root [ldraw-nova](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/SKILL.md) setup), then run `bin/ldraw-xray doctor`: `renders: true` means rendering works; otherwise read `errors`. Xray needs `--shadow data/offLibShadow` to use Nova's connector shadows. `sections`, `palette` and `mosaic` work without LeoCAD. Check current `--help` for options.
 
 ```sh
 bin/ldraw-xray sections output/task/model.mpd
@@ -113,6 +113,6 @@ Record image paths, source identity, findings, corrections and unresolved limits
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/cards/review.md
-- docs/agent/guides/review-models.md
-- docs/agent/guides/xray.md
+- [docs/agent/cards/review.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/review-and-deliver/references/docs-agent-cards-review.md)
+- [docs/agent/guides/review-models.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/review-and-deliver/references/docs-agent-guides-review-models.md)
+- [docs/agent/guides/xray.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/review-and-deliver/references/docs-agent-guides-xray.md)

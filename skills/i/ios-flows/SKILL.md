@@ -3,7 +3,7 @@ name: ios-flows
 description: "Plan an iPhone app flow from how real apps handle it: onboarding, sign-up, paywalls, permissions, cancellation, account deletion and settings."
 category: frontend
 risk: safe
-source: uxkin/agent/tree/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-flows
+source: https://github.com/uxkin/agent/tree/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-flows
 source_repo: uxkin/agent
 source_type: official
 date_added: "2026-10-29"
@@ -11,11 +11,8 @@ author: UXKIN
 tags: [ios, mobile, ux, user-flows, onboarding, paywall]
 tools: [claude, codex, cursor, copilot, gemini]
 license: MIT
-license_source: uxkin/agent/blob/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-flows/LICENSE
+license_source: https://github.com/uxkin/agent/blob/0c44dd6e44f565643fcf45339fce19d0696f9b8c/plugins/mobile-app-design/skills/ios-flows/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # iOS flows · derived from UXKIN
 

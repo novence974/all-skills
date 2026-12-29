@@ -7,15 +7,12 @@ source: community
 source_repo: codegiveness/kernel-prompt
 source_type: community
 license: MIT
-license_source: codegiveness/kernel-prompt/blob/main/LICENSE
+license_source: https://github.com/codegiveness/kernel-prompt/blob/main/LICENSE
 date_added: "2026-10-10"
 author: codegiveness
 tags: [prompt-engineering, meta-prompting, prompt-optimization, agent-handoff]
 tools: []
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Kernel Prompt
 
@@ -64,4 +61,4 @@ User: "please see <path/to/module> and improve its readability and performance, 
 - Produces a prompt, not the task's result; the user or another agent still has to run it, and a clearer prompt does not guarantee a correct answer.
 - Asks one round of questions before drafting unless the user says "no questions" or "just write it", so it adds a turn to quick requests.
 - Reads mentioned files, URLs, and repositories only as context; it cannot fill in facts that neither the context nor the user supplies, and marks those decisions open instead.
-- Upstream source: codegiveness/kernel-prompt (this copy adds catalog frontmatter, When to Use, and Limitations).
+- Upstream source: https://github.com/codegiveness/kernel-prompt (this copy adds catalog frontmatter, When to Use, and Limitations).

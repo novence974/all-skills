@@ -2,15 +2,12 @@
 name: json-canvas
 description: Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.
 risk: critical
-source: "kepano/obsidian-skills"
+source: "https://github.com/kepano/obsidian-skills"
 date_added: "2026-03-21"
 license: MIT
-license_source: "obsidianmd/obsidian-skills/blob/bb9ec95e1b59c3471bd6fd77a78a4042430bfac3/LICENSE"
+license_source: "https://github.com/obsidianmd/obsidian-skills/blob/bb9ec95e1b59c3471bd6fd77a78a4042430bfac3/LICENSE"
 license_attribution: "Adapted for AAS from obsidianmd/obsidian-skills (skills/json-canvas/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # JSON Canvas Skill
 
@@ -259,7 +256,7 @@ See [references/EXAMPLES.md](references/EXAMPLES.md) for full canvas examples in
 ## References
 
 - [JSON Canvas Spec 1.0](https://jsoncanvas.org/spec/1.0/)
-- JSON Canvas GitHub
+- [JSON Canvas GitHub](https://github.com/obsidianmd/jsoncanvas)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

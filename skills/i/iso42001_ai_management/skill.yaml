@@ -1,5 +1,0 @@
-name: "iso42001_ai_management"
-title: "Iso42001 Ai Management"
-description: "Check a self-attested ISO/IEC 42001:2023 AI Management System profile and per-system AI impact assessment against clauses 4-10 and Annex A, and list each gap with a concrete fix Use when this method fits the requested task."
-category: "ra-qm-team"
-include_in_prompt: false

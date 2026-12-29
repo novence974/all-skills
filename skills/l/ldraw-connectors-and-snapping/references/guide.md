@@ -79,4 +79,4 @@ Touring on the road: holder origin Y=-30, wheel axis Y=-25, holder stud plane Y=
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/reference/connections.md
+- [docs/agent/reference/connections.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/connectors-and-snapping/references/docs-agent-reference-connections.md)

@@ -7,15 +7,12 @@ source_repo: ELAYADESIGN/AI-DESIGN-SKILLS
 source_type: community
 author: Elaya
 license: MIT
-license_source: ELAYADESIGN/AI-DESIGN-SKILLS/blob/456d9e0d3e2d84c748bb143c6ca3d90c45e16213/LICENSE
+license_source: https://github.com/ELAYADESIGN/AI-DESIGN-SKILLS/blob/456d9e0d3e2d84c748bb143c6ca3d90c45e16213/LICENSE
 date_added: "2026-11-03"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Landing Page Design
 
-Adapted by AAS from ELAYADESIGN/AI-DESIGN-SKILLS at `456d9e0d3e2d84c748bb143c6ca3d90c45e16213`. Retains upstream design guidance and credits; AAS adds scoped activation, operational boundaries, examples and limitations, and clarifies the corrections called out below. See LICENSE.
+Adapted by AAS from [ELAYADESIGN/AI-DESIGN-SKILLS](https://github.com/ELAYADESIGN/AI-DESIGN-SKILLS/tree/456d9e0d3e2d84c748bb143c6ca3d90c45e16213) at `456d9e0d3e2d84c748bb143c6ca3d90c45e16213`. Retains upstream design guidance and credits; AAS adds scoped activation, operational boundaries, examples and limitations, and clarifies the corrections called out below. See LICENSE.
 
 ## When to Use
 
@@ -49,7 +46,7 @@ This skill has two halves. **Part A** decides what the page says and how it is s
 
 Apply to the landing-page or related UI surface explicitly in scope; do not automatically extend this system to unrelated dashboards or components. When a rule here conflicts with a framework default, this file wins. When the user's explicit prompt conflicts with a rule, the user wins.
 
-**Companion skill.** For upgrading an *existing* site rather than building a new one, use `redesign-existing-projects` (elayadesign/redesign-skill). It diagnoses generic patterns and defers to this file for every concrete value.
+**Companion skill.** For upgrading an *existing* site rather than building a new one, use `redesign-existing-projects` ([github.com/elayadesign/redesign-skill](https://github.com/elayadesign/redesign-skill)). It diagnoses generic patterns and defers to this file for every concrete value.
 
 ---
 
@@ -234,9 +231,9 @@ Then build section by section per A6.
 
 ## Credits
 
-The no invented facts rule and reduced motion support for the tagline reveal were suggested by @allen-baler in #1.
+The no invented facts rule and reduced motion support for the tagline reveal were suggested by [@allen-baler](https://github.com/allen-baler) in [#1](https://github.com/elayadesign/ai-design-skills/pull/1).
 
-Parts of this skill were adapted from taste-skill by Leon Lin ([@LexnLin](https://x.com/LexnLin)), MIT licensed. Its redesign audit structure, content realism checks, and motion and navigation ideas informed the matching sections here, which have since been rewritten.
+Parts of this skill were adapted from [taste-skill](https://github.com/Leonxlnx/taste-skill) by Leon Lin ([@LexnLin](https://x.com/LexnLin)), MIT licensed. Its redesign audit structure, content realism checks, and motion and navigation ideas informed the matching sections here, which have since been rewritten.
 
 <details>
 <summary>taste-skill license</summary>

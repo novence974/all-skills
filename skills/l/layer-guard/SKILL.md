@@ -11,9 +11,6 @@ license: MIT
 tags: [coding-agents, file-placement, mcp, hooks]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Layer Guard
 
 ## Overview
@@ -84,4 +81,4 @@ Installation modifies user-owned tools, rules and selected host settings. The MC
 
 ## Sources and related skills
 
-Layer Guard setup guide · MIT license · File Organizer
+[Layer Guard setup guide](https://github.com/ztxtech/layer-guard/tree/main/skills/layer-guard) · [MIT license](https://github.com/ztxtech/layer-guard/blob/main/LICENSE) · [File Organizer](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/file-organizer)

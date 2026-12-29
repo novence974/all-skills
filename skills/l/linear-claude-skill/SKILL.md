@@ -2,15 +2,12 @@
 name: linear-claude-skill
 description: "Manage Linear issues, projects, and teams"
 risk: safe
-source: "wrsmith108/linear-claude-skill"
+source: "https://github.com/wrsmith108/linear-claude-skill"
 date_added: "2026-02-27"
 license: MIT
-license_source: "wrsmith108/linear-claude-skill/blob/daedb565901f11e70ae5d07e6b59bac82c07f078/LICENSE"
-license_attribution: "MIT applies to the upstream guide adapted for AAS from wrsmith108/linear-claude-skill/blob/daedb565901f11e70ae5d07e6b59bac82c07f078/SKILL.md. The original material is in references/detailed-guide.md. Retain LICENSE. Later AAS prose has separate terms."
+license_source: "https://github.com/wrsmith108/linear-claude-skill/blob/daedb565901f11e70ae5d07e6b59bac82c07f078/LICENSE"
+license_attribution: "MIT applies to the upstream guide adapted for AAS from https://github.com/wrsmith108/linear-claude-skill/blob/daedb565901f11e70ae5d07e6b59bac82c07f078/SKILL.md. The original material is in references/detailed-guide.md. Retain LICENSE. Later AAS prose has separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## Detailed Guide
 

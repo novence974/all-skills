@@ -19,11 +19,11 @@ $EDITOR out/overview/recipe.json
 ldraw-xray board run out/overview/recipe.json --output out/overview-v2/
 ```
 
-Recipe format: recipes-and-python.
+Recipe format: [recipes-and-python](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/recipes-and-python/SKILL.md).
 
 ## Source docs
 
 Verbatim copies, for details not covered above:
 
-- README.md
-- AGENTS.md
+- [README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/inspection-boards/references/README.md)
+- [AGENTS.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/inspection-boards/references/AGENTS.md)

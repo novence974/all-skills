@@ -3,7 +3,7 @@ name: invokely-statistics
 description: "Use Invokely MCP to find official statistics, retrieve values and series, compare or rank places, and report each figure with its period, unit, and source citation."
 category: data
 risk: safe
-source: estevecastells/awesome-copilot/blob/9d96d33228f753cf26d7da5115598da2c19ad900/skills/invokely-statistics/SKILL.md
+source: https://github.com/estevecastells/awesome-copilot/blob/9d96d33228f753cf26d7da5115598da2c19ad900/skills/invokely-statistics/SKILL.md
 source_repo: estevecastells/awesome-copilot
 source_type: community
 date_added: "2026-10-12"
@@ -11,11 +11,8 @@ author: Esteve Castells
 tags: [invokely, mcp, statistics, official-data, citations]
 tools: [claude, codex, cursor, gemini]
 license: MIT
-license_source: estevecastells/awesome-copilot/blob/9d96d33228f753cf26d7da5115598da2c19ad900/LICENSE
+license_source: https://github.com/estevecastells/awesome-copilot/blob/9d96d33228f753cf26d7da5115598da2c19ad900/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Invokely Statistics
 
@@ -123,5 +120,5 @@ Then pass the exact indicator and place IDs returned by that search to `get_valu
 
 - [Invokely agent documentation](https://invokely.ai/docs)
 - [Invokely pricing](https://invokely.ai/pricing)
-- Source skill at the pinned public commit
-- Originating awesome-copilot PR #4950, open and unmerged when this skill was added
+- [Source skill at the pinned public commit](https://github.com/estevecastells/awesome-copilot/blob/9d96d33228f753cf26d7da5115598da2c19ad900/skills/invokely-statistics/SKILL.md)
+- [Originating awesome-copilot PR #4950](https://github.com/github/awesome-copilot/pull/4950), open and unmerged when this skill was added

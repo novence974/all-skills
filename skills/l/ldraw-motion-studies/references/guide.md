@@ -91,11 +91,11 @@ Parent the planet to its carrier; determine its sign from the selected contact a
 - Test off-grid angles, both signs, multiple revolutions and asymmetric inputs. Deliberately break one coupling and require a failure: a gear animated independently of its axle can pass at rest.
 - `--require-constrained` detects bodies without a cross-body check; it does not prove sufficient constraints. Reopen the animation in a fresh Blender process and assess clearance.
 - Record supported motion, unresolved contacts and untested effects separately. `technic check` is for fixed supports, not a motion solver.
-- Nominal fit and sampled motion are not physical certification. Animations and `.blend`/`.glb` files are not default deliverables (review-and-deliver).
+- Nominal fit and sampled motion are not physical certification. Animations and `.blend`/`.glb` files are not default deliverables ([review-and-deliver](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/review-and-deliver/SKILL.md)).
 
 ## Source docs
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/mechanisms.md
-- examples/gear-drive/README.md
+- [docs/agent/guides/mechanisms.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/motion-studies/references/docs-agent-guides-mechanisms.md)
+- [examples/gear-drive/README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/motion-studies/references/examples-gear-drive-README.md)

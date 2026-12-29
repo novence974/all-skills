@@ -2,16 +2,13 @@
 name: "ldraw-animals-and-objects"
 description: "Design recognizable LDraw animals and objects from silhouette, joint placement and distinctive small details."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/animals-and-objects/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/animals-and-objects/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Animals and objects
 
@@ -21,9 +18,9 @@ Builds animals and small organic subjects with SNOT details: the tropical parrot
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/animals-and-objects/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/animals-and-objects). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
-Build animals, characters and other organic shapes: a small SNOT core for the head, details angled around one stud, compact repeatable limbs and posed joints. Two prepared references teach it: the **tropical parrot** (fixed perpendicular SNOT head) and the **cat** (diagonal details and compact joints). Shared principles are in design-models; the parrot head's exact offsets and SNOT seats are worked through in snot-construction.
+Build animals, characters and other organic shapes: a small SNOT core for the head, details angled around one stud, compact repeatable limbs and posed joints. Two prepared references teach it: the **tropical parrot** (fixed perpendicular SNOT head) and the **cat** (diagonal details and compact joints). Shared principles are in [design-models](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/design-models/SKILL.md); the parrot head's exact offsets and SNOT seats are worked through in [snot-construction](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/snot-construction/SKILL.md).
 
 For an animal, establish silhouette, pose and expressive features at the chosen scale, and test articulation and support separately. For an object, define its proportions, readable controls and actual seams. Use the references' connections without inheriting their whole appearance.
 

@@ -1,5 +1,0 @@
-name: "interview_me"
-title: "Requirements Discovery Interviewer"
-description: "Interactive interview mode where the AI asks probing questions to clarify ambiguous software requirements. Use when this method fits the requested task."
-category: "Communication"
-include_in_prompt: false

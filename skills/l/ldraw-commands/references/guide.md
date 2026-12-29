@@ -91,13 +91,13 @@ Hidden from `--help`; their guides say when to use them.
 | `cad-check FILE` | LeoCAD import/export smoke test | `--timeout`, `--section`, `--colour` |
 | `glb FILE` | Semantic GLB export (only on explicit request) | `--output` (required), `--timeout` (180) |
 
-Usage of these: find-constructions-and-parts (`discover`, `catalog`, `search`), connectors-and-snapping (`connectors`, `snap`), review-and-deliver (`manual`, `finalize`).
+Usage of these: [find-constructions-and-parts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/SKILL.md) (`discover`, `catalog`, `search`), [connectors-and-snapping](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/connectors-and-snapping/SKILL.md) (`connectors`, `snap`), [review-and-deliver](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/review-and-deliver/SKILL.md) (`manual`, `finalize`).
 
 ## Source docs
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/reference/commands.md
+- [docs/agent/reference/commands.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/reference/commands/references/docs-agent-reference-commands.md)
 
 ## Examples
 

@@ -1,5 +1,0 @@
-name: "interview_system_designer"
-title: "Interview System Designer"
-description: "Design interview loops, competency rubrics and question banks, and check interviewer calibration on exported interview results Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

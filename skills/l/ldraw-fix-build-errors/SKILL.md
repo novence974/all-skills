@@ -2,16 +2,13 @@
 name: "ldraw-fix-build-errors"
 description: "Reads and acts on build, review and validate diagnostics: checks_passed, errors with their placement paths, warnings by code, next."
 risk: "critical"
-source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/fix-build-errors/SKILL.md"
+source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/fix-build-errors/SKILL.md"
 source_repo: "anteloc/ldraw-nova"
 source_type: "community"
 date_added: "2026-12-13"
 license: "AGPL-3.0"
-license_source: "anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
+license_source: "https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Fix build errors
 
@@ -21,9 +18,9 @@ Reads and acts on build, review and validate diagnostics: checks_passed, errors 
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/fix-build-errors/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/anteloc/ldraw-nova/tree/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/fix-build-errors). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. The CLI and parts library are separate. Check model and part licenses before distribution.
 
-Read the summary that `build`, `review` and `validate` print and turn each diagnostic into a concrete change to the plan. Also: what the checks cover and what a pass does not prove. The overall build loop is in the root ldraw-nova skill.
+Read the summary that `build`, `review` and `validate` print and turn each diagnostic into a concrete change to the plan. Also: what the checks cover and what a pass does not prove. The overall build loop is in the root [ldraw-nova](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/SKILL.md) skill.
 
 ## Read the summary
 
@@ -52,10 +49,10 @@ If two repairs of the same interface fail, rebuild that interface alone in a sma
 | `appearance.exposed_side_studs` | Bare sideways studs show. Cover them with tiles unless they are intended. |
 | `appearance.glass_obstructed` | A part sits right behind or in front of a window pane, so the window looks blocked. |
 | `part.alias_or_internal` | The part number has moved: use `replacement`. |
-| `technic.*` | A Technic rule failed: see the fix table in technic. |
+| `technic.*` | A Technic rule failed: see the fix table in [technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md). |
 | `coverage.*` | Something a check could not cover. Not an error, but look at those parts in the images. |
 
-Warnings do not fail a build. Every `appearance.*` and `assembly.*` warning still names parts a person will notice: check them in the render before delivering (review-and-deliver).
+Warnings do not fail a build. Every `appearance.*` and `assembly.*` warning still names parts a person will notice: check them in the render before delivering ([review-and-deliver](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/review-and-deliver/SKILL.md)).
 
 ## Continue the workflow
 

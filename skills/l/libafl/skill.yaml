@@ -1,5 +1,0 @@
-name: "libafl"
-title: "LibAFL Fuzzing"
-description: "Build custom fuzzers with LibAFL when off-the-shelf tools do not fit."
-category: "Development"
-include_in_prompt: false

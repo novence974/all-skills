@@ -3,7 +3,7 @@ name: krexa
 description: "Turn a trading idea, post or video into fixed rules, backtest and paper-trade them, and request a user-approved live agent through Krexa's MCP server. Cannot move funds."
 category: finance
 risk: critical
-source: "Krexa-xyz/skills/tree/4a757951918c1a393d7840f2401f2d2f0b5afb3c/skills/krexa"
+source: "https://github.com/Krexa-xyz/skills/tree/4a757951918c1a393d7840f2401f2d2f0b5afb3c/skills/krexa"
 source_repo: Krexa-xyz/skills
 source_type: official
 date_added: "2026-10-17"
@@ -11,11 +11,8 @@ author: Krexa
 tags: [krexa, crypto, trading, backtesting, paper-trading, mcp, solana, hyperliquid, polymarket]
 tools: [claude, codex, cursor, gemini]
 license: "MIT-0"
-license_source: "Krexa-xyz/skills/blob/4a757951918c1a393d7840f2401f2d2f0b5afb3c/LICENSE"
+license_source: "https://github.com/Krexa-xyz/skills/blob/4a757951918c1a393d7840f2401f2d2f0b5afb3c/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Krexa
 

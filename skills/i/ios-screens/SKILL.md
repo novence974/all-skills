@@ -1,21 +1,19 @@
 ---
 name: ios-screens
-description: "Build iPhone app screens that feel native: navigation, sheets, Dynamic Type, dark mode, permissions and paywalls, checked on small and large iPhones."
-category: frontend
-risk: safe
-source: uxkin/agent/tree/main/.agents/skills/ios-screens
-source_repo: uxkin/agent
-source_type: official
-date_added: "2026-10-12"
-author: UXKIN
-tags: [ios, iphone, swiftui, react-native, mobile, ui]
-tools: [claude, codex, cursor, copilot, gemini]
+description: 'Build iPhone app screens that feel native: navigation, sheets, Dynamic Type, dark mode, permissions and paywalls, checked on small and large iPhones.'
 license: MIT
-license_source: uxkin/agent/blob/main/LICENSE
+metadata:
+  aas-category: frontend
+  aas-risk: safe
+  aas-source: https://github.com/uxkin/agent/tree/main/.agents/skills/ios-screens
+  aas-source-repo: uxkin/agent
+  aas-source-type: official
+  aas-date-added: '2026-10-12'
+  aas-author: UXKIN
+  aas-tags: '["ios","iphone","swiftui","react-native","mobile","ui"]'
+  aas-tools: '["claude","codex","cursor","copilot","gemini"]'
+  aas-license-source: https://github.com/uxkin/agent/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # iOS screens · by UXKIN
 

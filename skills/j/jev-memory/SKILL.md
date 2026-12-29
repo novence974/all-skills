@@ -3,18 +3,15 @@ name: jev-memory
 description: "Set up an explicitly requested Claude Code memory mod using Treg and Jev, with informed consent for prompt transmission, recurring charges and local preference storage."
 category: development
 risk: critical
-source: superdesigndev/treg
+source: https://github.com/superdesigndev/treg
 source_repo: superdesigndev/treg
 source_type: official
 license: LicenseRef-Treg
-license_source: superdesigndev/treg/blob/cf3955032ef8f15dfeff90a84ae24e31583e93e8/LICENSE
+license_source: https://github.com/superdesigndev/treg/blob/cf3955032ef8f15dfeff90a84ae24e31583e93e8/LICENSE
 author: superdesigndev
 upstream_commit: cf3955032ef8f15dfeff90a84ae24e31583e93e8
 date_added: "2026-11-06"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Jev memory for Claude Code
 
@@ -60,7 +57,7 @@ The mod lives in the treg repo at `examples/claude-code-mods/jev-memory`, inside
 marketplace. Fetch only that folder, register it, install:
 
 ```bash
-git clone --filter=blob:none --no-checkout --sparse superdesigndev/treg ~/.claude/treg-mods
+git clone --filter=blob:none --no-checkout --sparse https://github.com/superdesigndev/treg ~/.claude/treg-mods
 git -C ~/.claude/treg-mods sparse-checkout set examples/claude-code-mods
 git -C ~/.claude/treg-mods checkout --detach cf3955032ef8f15dfeff90a84ae24e31583e93e8
 # Inspect the complete mod and hook code before registering the local marketplace.
@@ -161,13 +158,6 @@ folder until you delete it.
 
 ## Limitations and provenance
 
-This is a locally adapted import of the canonical `skills/jev-memory/SKILL.md` at the pinned upstream revision. The complete upstream license is retained in [LICENSE](LICENSE): Apache 2.0 **with additional terms**, including restrictions on hosted/managed/embedded services; it is not unmodified Apache-2.0 and is not relicensed under AAS's MIT license. Only client workflow documentation is imported, not the registry server. Review those terms before redistribution or service embedding.
+This is a locally adapted import of the canonical `skills/jev-memory/SKILL.md` at [the pinned upstream revision](https://github.com/superdesigndev/treg/tree/cf3955032ef8f15dfeff90a84ae24e31583e93e8/skills/jev-memory). The complete upstream license is retained in [LICENSE](LICENSE): Apache 2.0 **with additional terms**, including restrictions on hosted/managed/embedded services; it is not unmodified Apache-2.0 and is not relicensed under AAS's MIT license. Only client workflow documentation is imported, not the registry server. Review those terms before redistribution or service embedding.
 
 Connected behavior requires compatible CLI/MCP capabilities, authorization and potentially paid providers. Source/schema validation does not establish live provider availability, current prices or task success. No live account, payment, outreach, media generation or memory installation was tested during this import.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/claude-code-mods` — runtime or user-project path, created during use.
-- `examples/claude-code-mods/jev-memory` — runtime or user-project path, created during use.

@@ -50,7 +50,7 @@ ldraw-xray render 8071.mpd --xray 'ref:8071 - cabin.ldr' --highlight 'ref:8071 -
 ldraw-xray render 8071.mpd --section '8071 - cabin.ldr' --xray '!ref:chair.ldr|!ref:steeringWheel.ldr' --output out/
 ```
 
-For a before/after comparison from three sides use the `xray` board (inspection-boards).
+For a before/after comparison from three sides use the `xray` board ([inspection-boards](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/inspection-boards/SKILL.md)).
 
 ## Build steps
 
@@ -89,5 +89,5 @@ ldraw-xray palette          # what each colour means
 
 Verbatim copies, for details not covered above:
 
-- README.md
-- AGENTS.md
+- [README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/render-views/references/README.md)
+- [AGENTS.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/render-views/references/AGENTS.md)

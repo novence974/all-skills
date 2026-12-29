@@ -24,7 +24,7 @@ Layers apply **in order**.
 - Recolouring and x-ray flatten selected child models, so explicit colours inside them also change. Later operations can replace earlier colours.
 - Highlighting moves the selection to a synthetic final step. Ghosting replaces other parts' colours, so inspection colours survive only on highlighted parts. Steps cannot combine with highlight or ghost.
 - Content layers edit the section, which also changes its appearance inside a parent. Parent highlighting works on parent placements; it cannot highlight leaves inside the child.
-- Connection overlays and source-step renders need an isolated section; connection overlays ignore poses. Apply `xray` before `contacts` to see markers between parts (pivots-and-connections).
+- Connection overlays and source-step renders need an isolated section; connection overlays ignore poses. Apply `xray` before `contacts` to see markers between parts ([pivots-and-connections](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/pivots-and-connections/SKILL.md)).
 
 Example close-up composition:
 
@@ -119,5 +119,5 @@ session.board("out/recipe.json", output="replay")
 
 Verbatim copies, for details not covered above:
 
-- docs/reference.md
-- README.md
+- [docs/reference.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/recipes-and-python/references/docs-reference.md)
+- [README.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-xray/recipes-and-python/references/README.md)

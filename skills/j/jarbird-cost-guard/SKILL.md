@@ -4,19 +4,16 @@ description: "Compare live OpenRouter and JarBird model prices, flag top-up fee 
 category: llm-development
 technologies: [csv, jarbird, openrouter]
 risk: safe
-source: elevenyellow/openrouter-vs-jarbird-live/tree/597932cfff8a1a2e54f84f145035ee60ef3bd6e1/skills/jarbird-cost-guard
+source: https://github.com/elevenyellow/openrouter-vs-jarbird-live/tree/597932cfff8a1a2e54f84f145035ee60ef3bd6e1/skills/jarbird-cost-guard
 source_repo: elevenyellow/openrouter-vs-jarbird-live
 source_type: community
 license: MIT
-license_source: elevenyellow/openrouter-vs-jarbird-live/blob/597932cfff8a1a2e54f84f145035ee60ef3bd6e1/LICENSE
+license_source: https://github.com/elevenyellow/openrouter-vs-jarbird-live/blob/597932cfff8a1a2e54f84f145035ee60ef3bd6e1/LICENSE
 upstream_commit: 597932cfff8a1a2e54f84f145035ee60ef3bd6e1
 author: elevenyellow
 date_added: "2026-12-23"
 tags: [openrouter, llm-pricing, cost-optimization, prompt-caching, mcp, zdr]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # JarBird Cost Guard
 
@@ -84,7 +81,7 @@ Risk is `safe`: the skill only reads public endpoints and writes nothing. Only q
 
 ## Sources and related skills
 
-- Source repository: elevenyellow/openrouter-vs-jarbird-live (MIT, pinned at 597932cfff8a1a2e54f84f145035ee60ef3bd6e1)
+- Source repository: https://github.com/elevenyellow/openrouter-vs-jarbird-live (MIT, pinned at 597932cfff8a1a2e54f84f145035ee60ef3bd6e1)
 - Live comparator: https://jarbird.com/compare/
 - Prompt caching guide: https://jarbird.com/pricing/prompt-caching/
 - Relay safety and ZDR limits: https://jarbird.com/safety/

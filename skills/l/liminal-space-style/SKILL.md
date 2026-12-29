@@ -3,7 +3,7 @@ name: liminal-space-style
 description: Liminal space and Backrooms art direction for Blender with empty transitional architecture, wrong familiarity, and endless repetition.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -24,7 +24,3 @@ Backrooms, empty mall, empty school, poolrooms, hotels, offices
 3. Stained carpet / yellowed walls (variant-dependent)
 4. No narrative clutter — emptiness is the story
 5. Soft wrongness over jump scares
-
-
----
-Source: arjun988/blender-skills (skill `liminal-space-style`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

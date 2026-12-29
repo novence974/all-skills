@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [kubernetes, maintenance, inventory]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/c249832dd04346a64bc97514e8e815e67283c4ed/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c249832dd04346a64bc97514e8e815e67283c4ed/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2835. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Kubernetes Node Drain Inventory Review
 
@@ -62,6 +59,6 @@ Use authorized local evidence. The harness reads the declared snapshot and has n
 ## Sources and related skills
 
 - [Kubernetes 1.34 kubectl drain](https://v1-34.docs.kubernetes.io/docs/reference/kubectl/generated/kubectl_drain/)
-- kubectl v0.34.0 drain filters
-- kubernetes-ops
-- k8s-manifest-generator
+- [kubectl v0.34.0 drain filters](https://github.com/kubernetes/kubectl/blob/v0.34.0/pkg/drain/filters.go)
+- [kubernetes-ops](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/kubernetes-ops/SKILL.md)
+- [k8s-manifest-generator](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/k8s-manifest-generator/SKILL.md)

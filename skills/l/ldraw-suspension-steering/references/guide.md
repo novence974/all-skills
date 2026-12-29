@@ -46,7 +46,7 @@ The source steering/drivetrain and suspension references are separate rigs: one 
 
 - Give each shared hub, knuckle, arm and shaft **one** occurrence. Reconcile joint centres and bearing/steering roles before bodywork.
 - Record whether the delivered corner steers, articulates, drives or combines these.
-- Check the combined geometry at the chosen pose; declare what should move with a `mechanism` contract (technic). Drive through U-joints: transmissions.
+- Check the combined geometry at the chosen pose; declare what should move with a `mechanism` contract ([technic](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/SKILL.md)). Drive through U-joints: [transmissions](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/transmissions/SKILL.md).
 
 Exported modules place the whole source section with a proper transform; `source_origin` is a positioning frame, not a connector. Operation notes certify no motion, load or physical operation.
 
@@ -54,6 +54,6 @@ Exported modules place the whole source section with a proper transform; `source
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/guides/mechanism-patterns/suspension-steering.md
-- examples/steering-rack/GUIDE.md
-- examples/8081-front-axle/GUIDE.md
+- [docs/agent/guides/mechanism-patterns/suspension-steering.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/references/docs-agent-guides-mechanism-patterns-suspension-steering.md)
+- [examples/steering-rack/GUIDE.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/references/examples-steering-rack-GUIDE.md)
+- [examples/8081-front-axle/GUIDE.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/technic/suspension-steering/references/examples-8081-front-axle-GUIDE.md)

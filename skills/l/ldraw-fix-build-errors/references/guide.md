@@ -5,7 +5,7 @@
 | Diagnostic family | Action |
 |---|---|
 | `syntax.*`, `parse.*`, `number.*` | Go to the indicated source line. Rebuild the record with all fields; replace nonfinite coordinates; remove prose from operational records. |
-| `model.unknown_part`, `mpd.unresolved_submodel` | Search the real library (find-constructions-and-parts); match the exact FILE name and include transitive submodels. Never invent an ID. |
+| `model.unknown_part`, `mpd.unresolved_submodel` | Search the real library ([find-constructions-and-parts](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/find-constructions-and-parts/SKILL.md)); match the exact FILE name and include transitive submodels. Never invent an ID. |
 | `mpd.cycle`, `mpd.duplicate_section`, `mpd.library_shadow` | Unique assembly names, acyclic references, main block first, no library filenames. |
 | `matrix.singular`, `assembly.nonrigid` | Recompute a proper rotation (`orient`, `matrix`). Do not "repair" a mirrored part via colour or BFC. |
 | `colour.*`, `model.unknown_colour` | Use a real palette code (`colours QUERY`); give the root an explicit colour instead of 16. Colour 24 is for edges. |
@@ -52,8 +52,8 @@ These use part bounds, vertices and connector positions, not images: confirm eac
 
 Verbatim copies, for details not covered above:
 
-- docs/agent/cards/checks.md
-- docs/agent/reference/validation.md
+- [docs/agent/cards/checks.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/fix-build-errors/references/docs-agent-cards-checks.md)
+- [docs/agent/reference/validation.md](https://github.com/anteloc/ldraw-nova/blob/4070dfeab438a75719a9777b49be52a38c654f2b/.agents/skills/ldraw-nova/fix-build-errors/references/docs-agent-reference-validation.md)
 
 ## Examples
 

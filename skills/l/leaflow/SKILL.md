@@ -10,12 +10,9 @@ author: Leaflow
 tags: [leaflow, cloud, deployment, containers, databases, fleet, kubernetes, llm-gateway, sandbox, mcp]
 tools: [claude, codex, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/6a1a33247b4915ee3dee12beba648536c99e4ea4/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/6a1a33247b4915ee3dee12beba648536c99e4ea4/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3387. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Leaflow
 
@@ -127,7 +124,7 @@ leaflow --version
 
 Obtain explicit user approval before installing the CLI or running
 `leaflow update`. When installing, pin to a reviewed release tag from
-`LeaflowNET/leaflow/releases` rather than a moving
+`https://github.com/LeaflowNET/leaflow/releases` rather than a moving
 `@latest` ref, verify the archive against that release's `checksums.txt` in an
 isolated temporary directory, and do not pipe a remote installer script into a
 shell:
@@ -135,12 +132,12 @@ shell:
 ```bash
 # Option A: Go install pinned to a reviewed release tag
 VERSION=v0.83.0  # reviewed release tag
-go install "LeaflowNET/leaflow/cmd/leaflow@${VERSION}"
+go install "github.com/LeaflowNET/leaflow/cmd/leaflow@${VERSION}"
 
 # Option B: Verified release binary in an isolated temp directory
 # Replace <reviewed-version> and <os_arch> from GitHub Releases
 tmp="$(mktemp -d)"
-base="LeaflowNET/leaflow/releases/download/v<reviewed-version>"
+base="https://github.com/LeaflowNET/leaflow/releases/download/v<reviewed-version>"
 asset="leaflow_<reviewed-version>_<os_arch>.tar.gz"
 curl --fail --location --silent --show-error --output "$tmp/$asset" "$base/$asset"
 curl --fail --location --silent --show-error --output "$tmp/checksums.txt" "$base/checksums.txt"
@@ -338,7 +335,7 @@ the script via `exec-sandbox-command`, and the sandbox is deleted afterward.
 
 - Leaflow Agent Guide: https://leaflow.net/agents.md
 - Leaflow Documentation Index: https://docs.leaflow.net/llms.txt
-- Leaflow CLI (MIT): LeaflowNET/leaflow
+- Leaflow CLI (MIT): https://github.com/LeaflowNET/leaflow
 - Model Catalog: https://llm.leaflow.cloud/v1/models
 - Console: https://console.leaflow.net
 - Related: `@deploy-to-vercel` for serverless web hosting, `@azd-deployment`

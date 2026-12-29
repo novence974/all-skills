@@ -48,7 +48,7 @@ from urllib import request as urlrequest
 
 VERSION = "1.0"
 HERE = Path(__file__).resolve().parent
-USER_AGENT = f"launch-check/{VERSION} (+Ces107/agent-forge; passive pre-launch check)"
+USER_AGENT = f"launch-check/{VERSION} (+https://github.com/Ces107/agent-forge; passive pre-launch check)"
 MAX_HTML = 3_000_000
 MAX_ASSET = 3_000_000
 MAX_ASSETS = 20

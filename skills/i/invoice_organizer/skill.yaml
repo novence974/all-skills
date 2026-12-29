@@ -1,5 +1,0 @@
-name: "invoice_organizer"
-title: "Invoice Organizer"
-description: "Categorize invoices and receipts by vendor, expense, and tax bucket, detect duplicates, and produce a tax-ready monthly summary Use when this method fits the requested task."
-category: "personal-productivity"
-include_in_prompt: false

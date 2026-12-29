@@ -9,12 +9,9 @@ author: dbhat93
 tags: [interview, job-search, coaching, career, storybank, negotiation]
 tools: [claude]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/fd8781564d84c5f0c38434b09f14c2b2c96f123c/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/fd8781564d84c5f0c38434b09f14c2b2c96f123c/LICENSE"
 license_attribution: "Guide submitted by dbhat93 in PR #272. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Interview Coach
 
@@ -103,7 +100,7 @@ expectations?" moment with a defensible range and exact scripts.
 
 ## Source
 
-dbhat93/job-search-os
+https://github.com/dbhat93/job-search-os
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

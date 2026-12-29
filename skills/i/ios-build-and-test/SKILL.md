@@ -3,7 +3,7 @@ name: ios-build-and-test
 description: "Build, test, launch and screenshot an iOS app on a Mac with Xcode, and report the evidence. Use for builds, Simulator tests, crash checks or PR proof."
 category: development
 risk: critical
-source: MacSwarm/ios-agent-kit/tree/a68b1b3409958b7984348e9fe95e30a4fcb66331/skills/ios-build-and-test
+source: https://github.com/MacSwarm/ios-agent-kit/tree/a68b1b3409958b7984348e9fe95e30a4fcb66331/skills/ios-build-and-test
 source_repo: MacSwarm/ios-agent-kit
 source_type: community
 date_added: "2026-12-20"
@@ -11,15 +11,12 @@ author: Macswarm
 tags: [ios, xcode, ios-simulator, xcodebuild, testing, swift]
 tools: [claude, codex]
 license: MIT
-license_source: MacSwarm/ios-agent-kit/blob/a68b1b3409958b7984348e9fe95e30a4fcb66331/LICENSE
+license_source: https://github.com/MacSwarm/ios-agent-kit/blob/a68b1b3409958b7984348e9fe95e30a4fcb66331/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Build and test iOS on a Mac
 
-Imported from MacSwarm/ios-agent-kit at `a68b1b3409958b7984348e9fe95e30a4fcb66331`. Copyright 2026 Macswarm; MIT license retained in LICENSE. AAS adaptation: frontmatter, the When to Use, Examples, Limitations and Safety sections, and the source note.
+Imported from [MacSwarm/ios-agent-kit](https://github.com/MacSwarm/ios-agent-kit/tree/a68b1b3409958b7984348e9fe95e30a4fcb66331/skills/ios-build-and-test) at `a68b1b3409958b7984348e9fe95e30a4fcb66331`. Copyright 2026 Macswarm; MIT license retained in LICENSE. AAS adaptation: frontmatter, the When to Use, Examples, Limitations and Safety sections, and the source note.
 
 ## Overview
 
@@ -165,6 +162,6 @@ version, the build result, test totals from the xcresulttool summary, and .build
 
 ## Sources and related skills
 
-- Source: MacSwarm/ios-agent-kit, skills/ios-build-and-test, MIT.
+- Source: [MacSwarm/ios-agent-kit, skills/ios-build-and-test](https://github.com/MacSwarm/ios-agent-kit/tree/a68b1b3409958b7984348e9fe95e30a4fcb66331/skills/ios-build-and-test), MIT.
 - Related: `ios-debugger-agent`, `ios-developer`.
 - Apple docs: [xcodebuild](https://developer.apple.com/documentation/xcode), [simctl](https://developer.apple.com/documentation/xcode/installing-additional-simulator-runtimes).
