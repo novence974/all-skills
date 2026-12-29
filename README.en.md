@@ -1,35 +1,50 @@
-# The Complete Skills Library — 4,627 Ready-to-Use Skills
+# all-skills
 
 [العربية](README.md) · [English](README.en.md)
 
-**Every skill you need, in one place.** I put every skill I have installed into this repo: 4,627 of them, sorted alphabetically. Each one gets its own folder with all its files and its explanation, so you don't have to hunt around.
+This repo holds 4,627 skills for AI coding agents. They are the skills I kept installing and trying out myself, and I got tired of hunting for them across dozens of different repos, so I put them all in one place. If you use a coding agent and need a ready-made skill for some specific job, there is a decent chance it is already here.
 
-All of these skills are composable and open to further development: take any skill, build on it, adapt it, and grow it to fit what you need, or combine several skills together in one workflow.
+One thing worth knowing up front: the skills are kept exactly as their authors wrote them. I collected and organized them, I did not rewrite them. So quality and style vary from one skill to the next, which is what you would expect from work that came from many different people rather than one author.
 
-I built the collection on 2026-12-26. It holds 22,273 files including each skill explanation and runs about 135.9 MB before compression.
+## Installing a skill
 
-An open-source library of AI agent skills: programming, web and app development, UI/UX design, cybersecurity and penetration testing, data analysis and machine learning, automation, marketing and content writing, games and 3D, cloud and DevOps, and much more. Every skill is ready to copy and use with your agent, with Arabic and English explanations.
-
-## What's in here?
-
-Start with `INDEX.md` if you're looking for a specific skill. It's sorted, and next to each skill you'll find its title, what it does, and how many files it has.
-
-The skills are grouped inside `skills/` by their first letter: `skills/<letter>/<name>/`, with skills starting with a digit under `skills/0-9/`. I grouped them this way so every folder shows in full instead of hiding entries: each letter holds fewer than a thousand skills, so all of them are visible with nothing missing. Inside each folder there's a `SKILL.md` with the full explanation and usage steps, a `skill.yaml` with the registration data, and an `EXPLANATION-ar.md` with an Arabic explanation and a list of the skill's files. Everything else, references, scripts, examples, and assets, is there as it came.
-
-## Using them
-
-Install a single skill directly by its path — the fastest route, since it does not download the whole repository:
+The quickest way is to install the one skill you need, by its path:
 
 ```bash
 npx skills add novence974/all-skills/skills/c/clone_ui_verification
 ```
 
-Swap in the letter and skill name you need: `skills/<letter>/<name>`. Or copy the skill's folder, from its letter folder, into your agent's skills directory. Want the whole set? Copy `skills/` as it is, but note the repository is large (over 22,000 files), so cloning it in full takes a while. Your agent picks each skill up from its `SKILL.md` and `skill.yaml`.
+The path is the skill's first letter followed by its name: `skills/<letter>/<name>`. Try `skills/a/a11y_audit` for an accessibility audit, or `skills/s/seo`, or `skills/f/figma`. Swap in whatever letter and name you are after; the command stays the same.
 
-## Before you run anything
+Why by path? Because this repo is big, over 22,000 files, and cloning all of it for a single skill is slow for no reason. Installing by path fetches just that skill and finishes in seconds. I tested this myself on several skills before writing it down here.
 
-Check any skill yourself before you use it or run it on your machine or your accounts. Read its `SKILL.md`, see what it needs and what it does, and try it somewhere safe the first time. I'm not responsible for any damage or problem that comes from using a skill in this collection, whether that's wrong information, a script that doesn't suit your setup, or an external connection you didn't notice. You use them at your own risk.
+If you would rather do it by hand, copy the skill's folder out of `skills/` into your agent's skills directory. Your agent will pick it up from the `SKILL.md` inside.
+
+## Finding the right skill
+
+Start with [`INDEX.md`](INDEX.md). Every skill is listed there with a short description of what it does. The skills themselves sit under `skills/`, grouped by their first letter, with the ones starting with a digit under `skills/0-9/`. Alphabetical order is not the cleverest way to organize anything, I know, but it keeps every folder small enough for GitHub to display in full, and that mattered more to me than a tidy-looking taxonomy.
+
+Roughly, here is what is inside:
+
+- **Programming and development:** building apps and sites, code review, testing, APIs. See `skills/a/app-builder`
+- **Design and interfaces:** pixel-faithful UI cloning, accessibility audits, Figma work. See `skills/c/clone_ui_verification` and `skills/a/a11y_audit`
+- **Security:** security audits and penetration testing with the usual tools. See `skills/s/security-audit`
+- **Marketing and content:** SEO, copywriting, landing pages. See `skills/s/seo` and `skills/c/copywriting`
+- **Games and 3D:** game development, turning images into 3D models. See `skills/g/game-development` and `skills/i/img2threejs`
+- **Video and motion:** editing and effects. See `skills/a/after-effects`
+
+There is plenty more besides: data, cloud, automation, productivity. The index is the real reference, not this list.
+
+## A straight word about safety
+
+These skills contain scripts and commands that run on your machine, so do not install one and run it without reading it first. I did check the collection over: every skill has a valid `SKILL.md`, I syntax-checked the scripts without executing them, and I fixed the broken links and missing files I found. But that is not a guarantee that every skill is safe or right for your setup, and I cannot honestly promise that about other people's work.
+
+What I would do, and do myself: read the `SKILL.md` before installing, look at what the skill asks for and what it runs, and try it somewhere disposable the first time. Whatever you run from here is on you.
+
+## Contributing
+
+Found a skill with a missing file, a broken link, or a wrong description in the index? Open an issue with the skill's name and exactly what is wrong, or send a pull request if you already have a fix. One boundary though: I do not edit the skills' own text, because that is their authors' work. Fixes I will take are the ones about the collection, the index, and the links, or a new skill added with its source and license made clear.
 
 ## License
 
-The full license is in [`LICENSE`](LICENSE). The compilation and original material are MIT © 2026 novence974. Every third-party skill keeps its own original license and attribution inside its folder, unchanged.
+The collection itself, and the material I wrote, is under the [MIT License](LICENSE), © 2026 novence974. Each individual skill belongs to its author and stays under its own original license inside its folder; see [`NOTICE.md`](NOTICE.md) for the details. If a skill's license is not clear, do not assume MIT covers it. Ask the original author.

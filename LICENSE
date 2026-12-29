@@ -19,34 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## Third-party skills notice / إشعار مهارات الطرف الثالث
-
-This repository is a collection of skills curated and published by novence974.
-The MIT License above covers the collection itself and original material created
-by novence974 in this repository, including indexes, explanations, and packaging.
-It does not automatically cover skills created by other people.
-
-Skills in `skills/` come from their respective authors and source repositories.
-Each skill remains subject to its own license and attribution requirements.
-License and attribution notices provided with a skill are kept in its folder—for
-example, in `SKILL.md`, `LICENSE`, or `NOTICE`—or in its source indexes under
-`indexes/`. This file does not replace or remove those notices.
-
-If a skill's license is not clear, do not assume this repository's MIT License
-gives permission to reuse it. Check with the original author.
-
-هذا المستودع مجموعة من المهارات جمعها ونشرها novence974. ينطبق ترخيص MIT
-أعلاه على التجميع نفسه وعلى المواد الأصلية التي أنشأها novence974 في هذا
-المستودع، بما فيها الفهارس والشروح وتجهيز الحزمة. ولا يشمل تلقائيًا المهارات
-التي أنشأها أشخاص آخرون.
-
-المهارات الموجودة داخل `skills/` مصدرها مؤلفوها ومستودعاتهم الأصلية. وتبقى كل
-مهارة خاضعة لترخيصها ومتطلبات الإسناد الخاصة بها. وتظل إشعارات الترخيص والإسناد
-المرفقة بالمهارة محفوظة في مجلدها، مثل `SKILL.md` أو `LICENSE` أو `NOTICE`، أو
-ضمن فهارس المصادر في `indexes/`. لا يستبدل هذا الملف تلك الإشعارات ولا يحذفها.
-
-إذا لم يكن ترخيص مهارة ما واضحًا، فلا تفترض أن ترخيص MIT لهذا المستودع يمنحك
-إذنًا بإعادة استخدامها؛ تحقّق من مؤلفها الأصلي.
