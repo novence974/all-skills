@@ -24,8 +24,6 @@ Copy the folder of the skill you need, from its letter folder, into your agent's
 
 Check any skill yourself before you use it or run it on your machine or your accounts. Read its `SKILL.md`, see what it needs and what it does, and try it somewhere safe the first time. I'm not responsible for any damage or problem that comes from using a skill in this collection, whether that's wrong information, a script that doesn't suit your setup, or an external connection you didn't notice. You use them at your own risk.
 
-Some skills also need outside tools or accounts. The details are in each skill's own `SKILL.md`. Don't switch on any external connection or paid service without the owner's say-so.
-
 ## License
 
 The full license is in [`LICENSE`](LICENSE). The compilation and original material are MIT © 2026 novence974. Every third-party skill keeps its own original license and attribution inside its folder, unchanged.
