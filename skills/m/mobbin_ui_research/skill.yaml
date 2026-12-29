@@ -1,0 +1,5 @@
+name: "mobbin_ui_research"
+title: "Mobbin UI Research"
+description: "Search real app screens, flows and website sections on Mobbin to ground UI design decisions. Use when this specific workflow fits the requested task."
+category: "Design"
+include_in_prompt: false

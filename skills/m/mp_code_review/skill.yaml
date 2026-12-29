@@ -1,0 +1,5 @@
+name: "mp_code_review"
+title: "TypeScript Code Review Master"
+description: "Deep TypeScript review checking type-narrowing, inference safety, avoid `any`, and performance. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

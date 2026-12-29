@@ -1,0 +1,5 @@
+name: "neon_postgres"
+title: "Neon Serverless Postgres"
+description: "Use Neon Serverless Postgres with branching and claimable database provisioning. Use when this specific workflow fits the requested task."
+category: "Data"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "mp_tdd"
+title: "Matt Pocock TDD Methodology"
+description: "TypeScript-first Test Driven Development: write type contracts and unit tests to guide API design. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

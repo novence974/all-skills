@@ -1,0 +1,20 @@
+---
+name: neon-retrofuturism
+description: Neon, vaporwave, synthwave, and retrofuturistic mood/art direction for Blender with grid horizons, chrome, and dusk palettes.
+license: MIT
+metadata:
+  author: arjun988
+  version: "1.0.0"
+  domain: blender
+  role: specialist
+  triggers: neon, vaporwave, synthwave, retrofuturistic, outrun, retrowave, neon nights
+  related-skills: sci-fi-punk-worlds, lighting, materials, compositing, environment-artist
+---
+
+# Neon / Retrofuturism
+
+Sunset gradients. Grid perspective. Chrome + neon. 80s future memory.
+
+
+---
+Source: arjun988/blender-skills (skill `neon-retrofuturism`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

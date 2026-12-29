@@ -1,0 +1,5 @@
+name: "mutation-testing"
+title: "Mutation Testing"
+description: "Configure mutation testing, analyze surviving mutants and strengthen weak tests."
+category: "Development"
+include_in_prompt: false

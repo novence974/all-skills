@@ -1,0 +1,5 @@
+name: "nano_banana_pro"
+title: "Nano Banana Pro Image Generation"
+description: "Generate/edit images with Google's Nano Banana Pro (Gemini image model): prompt structure, reference images, consistency, aspect ratios. Use for Gemini image generation tasks."
+category: "Creation"
+include_in_prompt: false

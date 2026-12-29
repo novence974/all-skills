@@ -1,0 +1,5 @@
+name: "nda_triage"
+title: "Nda Triage"
+description: "Rapid NDA screening with GREEN/YELLOW/RED classification and a 10-point checklist Use when this method fits the requested task."
+category: "legal"
+include_in_prompt: false
