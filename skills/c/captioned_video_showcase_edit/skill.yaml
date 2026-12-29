@@ -1,0 +1,5 @@
+name: "captioned_video_showcase_edit"
+title: "Captioned Video Showcase Edit"
+description: "Edit raw video into a captioned showcase: transcribe, human-review transcript, cut silences, burn/style captions, export. Use for turning recordings into shareable captioned clips."
+category: "Creation"
+include_in_prompt: false

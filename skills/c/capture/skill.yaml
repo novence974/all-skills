@@ -1,0 +1,5 @@
+name: "capture"
+title: "Capture"
+description: "Triage a capture log (JSON or markdown bullets) into action / project / reference / someday / drop with a rewritten next action per item, and audit whether the capture habit works (staleness, unexecutable phrasing, leaky sources) Use when this method fits the requested task."
+category: "personal-productivity"
+include_in_prompt: false

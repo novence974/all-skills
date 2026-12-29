@@ -1,0 +1,5 @@
+name: "changedetection_monitoring"
+title: "changedetection.io Monitoring"
+description: "Monitor competitor pages, industry news and policy or document changes as a research alerting layer. Use when this specific workflow fits the requested task."
+category: "Research"
+include_in_prompt: false

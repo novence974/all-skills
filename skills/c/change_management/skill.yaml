@@ -1,0 +1,5 @@
+name: "change_management"
+title: "Change Management"
+description: "Framework and three offline tools for rolling out organizational changes using ADKAR adapted for startups: readiness scoring, adoption-vs-compliance tracking and a dated communication plan Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

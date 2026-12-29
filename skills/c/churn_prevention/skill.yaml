@@ -1,0 +1,5 @@
+name: "churn_prevention"
+title: "Churn Prevention"
+description: "SaaS churn reduction: cancel flow design, dynamic save offers, exit survey analysis, dunning sequences, payment recovery, win-back campaigns and churn impact modeling Use when this method fits the requested task."
+category: "business-growth"
+include_in_prompt: false

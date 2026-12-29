@@ -1,0 +1,5 @@
+name: "capa_officer"
+title: "Capa Officer"
+description: "CAPA system management for medical device QMS: root cause analysis, corrective action planning, effectiveness verification, and a CAPA-log checker that flags overdue items and incomplete records Use when this method fits the requested task."
+category: "ra-qm-team"
+include_in_prompt: false

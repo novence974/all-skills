@@ -1,0 +1,5 @@
+name: "cfo_advisor"
+title: "Cfo Advisor"
+description: "Financial leadership advisor with three calculators: SaaS health scorecard, burn and runway analysis, multi-scenario projections Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

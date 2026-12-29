@@ -1,0 +1,5 @@
+name: "changelog_generator"
+title: "Changelog Generator"
+description: "Generate changelogs and release notes from Conventional Commits with semver bump detection, Keep a Changelog formatting, and monorepo scopes Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

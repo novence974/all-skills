@@ -1,0 +1,5 @@
+name: "ceo_advisor"
+title: "Ceo Advisor"
+description: "Executive leadership guidance for strategic decisions, org development, and stakeholder management Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

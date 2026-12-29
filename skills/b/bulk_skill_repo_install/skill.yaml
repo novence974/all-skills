@@ -1,0 +1,8 @@
+name: "bulk_skill_repo_install"
+title: "Bulk Skill Repository Install"
+description: "Install the new skills from a repository the user supplies, skipping duplicates by name and function, never running its scripts, and verifying the installed count and discovery afterwards."
+category: "Learning and customization"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

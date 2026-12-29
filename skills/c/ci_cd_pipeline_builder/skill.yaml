@@ -1,0 +1,5 @@
+name: "ci_cd_pipeline_builder"
+title: "Ci Cd Pipeline Builder"
+description: "Generates GitHub Actions or GitLab CI pipelines from a repo's stack, lints pipelines for security and reliability gaps, and finds missing caches Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

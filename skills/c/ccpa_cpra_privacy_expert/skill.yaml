@@ -1,0 +1,5 @@
+name: "ccpa_cpra_privacy_expert"
+title: "Ccpa Cpra Privacy Expert"
+description: "Checks a self-reported CCPA/CPRA compliance profile and maps a personal information inventory, with a quoted finding and a fix for every gap Use when this method fits the requested task."
+category: "ra-qm-team"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "browser_testing_devtools"
+title: "Browser Testing with Chrome DevTools"
+description: "Diagnose runtime console errors, network waterfails, DOM mutations, and memory leaks using DevTools. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

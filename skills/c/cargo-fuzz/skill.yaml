@@ -1,0 +1,5 @@
+name: "cargo-fuzz"
+title: "cargo-fuzz"
+description: "Fuzz Rust targets with cargo-fuzz/libFuzzer."
+category: "Security"
+include_in_prompt: false

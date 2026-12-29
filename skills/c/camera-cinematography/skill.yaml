@@ -1,0 +1,5 @@
+name: camera-cinematography
+description: "Cinematic camera work in Blender including framing, lenses, composition, camera animation, and shot language beyond basic rendering setup via MCP."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT
