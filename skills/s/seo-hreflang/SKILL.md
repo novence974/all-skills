@@ -1,27 +1,19 @@
 ---
 name: seo-hreflang
-description: >
-  Hreflang and international SEO audit, validation, and generation. Detects
-  common mistakes, validates language/region codes, and generates correct
-  hreflang implementations. Use when user says "hreflang", "i18n SEO",
-  "international SEO", "multi-language", "multi-region", or "language tags".
-risk: critical
-source: "AgriciDaniel/claude-seo"
-date_added: "2026-03-21"
-user-invokable: true
-argument-hint: "[url]"
-allowed-tools:
-  - Read
-  - Grep
-  - Glob
-  - WebFetch
+description: 'Hreflang and international SEO audit, validation, and generation. Detects common mistakes, validates language/region codes, and generates correct hreflang implementations. Use when user says "hreflang", "i18n SEO", "international SEO", "multi-language", "multi-region", or "language tags".
+
+  '
 license: MIT
-license_source: "agricidaniel/claude-seo/blob/eba939c1a390fca5551bf5b1daa269206bde00f7/LICENSE"
-license_attribution: "Adapted for AAS from agricidaniel/claude-seo (skills/seo-hreflang/SKILL.md)."
+metadata:
+  aas-risk: critical
+  aas-source: https://github.com/AgriciDaniel/claude-seo
+  aas-date-added: '2026-03-21'
+  aas-user-invokable: 'true'
+  aas-argument-hint: '[url]'
+  aas-license-source: https://github.com/agricidaniel/claude-seo/blob/eba939c1a390fca5551bf5b1daa269206bde00f7/LICENSE
+  aas-license-attribution: Adapted for AAS from agricidaniel/claude-seo (skills/seo-hreflang/SKILL.md).
+allowed-tools: Read Grep Glob WebFetch
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Hreflang & International SEO
 

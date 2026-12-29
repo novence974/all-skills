@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: ShianMike
 tags: [rust, tower, middleware, async, backpressure]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8473c8cb559a530b2ce2455c5ebc232a44c2517f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8473c8cb559a530b2ce2455c5ebc232a44c2517f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2772. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Tower Service Readiness
 
@@ -67,8 +64,8 @@ Run [Call the ready handle](references/call-the-ready-handle.md). A real Tower `
 
 ## Related Skills and Documentation
 
-- Axum development for in-process route tests.
-- Rust async patterns
+- [Axum development](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/axum-development/SKILL.md) for in-process route tests.
+- [Rust async patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md)
 - [Tower Service readiness and cloning](https://docs.rs/tower/0.5.3/tower/trait.Service.html#be-careful-when-cloning-inner-services)
 - [Tower ServiceExt::oneshot](https://docs.rs/tower/0.5.3/tower/trait.ServiceExt.html#method.oneshot)
 - [Tower ConcurrencyLimit](https://docs.rs/tower/0.5.3/tower/limit/concurrency/struct.ConcurrencyLimit.html)

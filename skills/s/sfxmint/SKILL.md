@@ -3,7 +3,7 @@ name: sfxmint
 description: "Find and add free CC0 sound effects to an app, game or video by event, set or description over a keyless API or MCP; generate a missing sound with an API key."
 category: media
 risk: safe
-source: "sfxmint/sfxmint-mcp/blob/edce59b646cea067846206a927707dc79aa3c5f2/skills/sfxmint/SKILL.md"
+source: "https://github.com/sfxmint/sfxmint-mcp/blob/edce59b646cea067846206a927707dc79aa3c5f2/skills/sfxmint/SKILL.md"
 source_repo: "sfxmint/sfxmint-mcp"
 source_type: official
 date_added: "2026-10-31"
@@ -11,11 +11,8 @@ author: SFXMint
 tags: [audio, sound-effects, gamedev, cc0, mcp, api]
 tools: [claude, cursor, codex, gemini]
 license: "CC0-1.0"
-license_source: "sfxmint/sfxmint-mcp/blob/master/LICENSE"
+license_source: "https://github.com/sfxmint/sfxmint-mcp/blob/master/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SFXMint
 
@@ -105,6 +102,6 @@ These are illustrative; the slugs returned depend on the live library.
 
 ## Sources and related skills
 
-- Upstream skill (CC0-1.0): sfxmint/sfxmint-mcp/tree/master/skills/sfxmint, pinned at `edce59b646cea067846206a927707dc79aa3c5f2`. This version is restructured to the collection's template; it leaves out the upstream integration snippets and set table, and describes the same API.
+- Upstream skill (CC0-1.0): https://github.com/sfxmint/sfxmint-mcp/tree/master/skills/sfxmint, pinned at `edce59b646cea067846206a927707dc79aa3c5f2`. This version is restructured to the collection's template; it leaves out the upstream integration snippets and set table, and describes the same API.
 - API docs: https://sfxmint.com/api/docs · OpenAPI: https://sfxmint.com/api/openapi.json · Licence: https://sfxmint.com/license
 - Related: `soundza` (another sound library with MCP and generation).

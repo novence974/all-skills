@@ -1,32 +1,74 @@
-# Example
+# Worked example — one minute of a narrated documentary
 
-Bundled reference for the **shot-sheet-qc** skill. `SKILL.md` in the skill root is the source of truth; this file completes the reference it points to.
+A complete miniature: the first 60 seconds of *Harbour Lights*, a narrated
+documentary segment about a harbour logbook, planned with this skill and
+checked against its first render. Everything below is filled in the way a
+real production fills it — including the two shots the check failed.
 
-## Skill purpose
+## Production
 
-Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished render against the sheet with a contact-sheet check before delivery.
+- Title: *Harbour Lights — the St. Bride's logbook* (segment 1)
+- Target length: 01:00
+- Delivery format: MP4, 1920×1080, 30 fps
+- Renderer / composition: Remotion, composition `HarbourLightsSeg1`
 
-## Where this file is used
+## Ingredients (frozen before shots were written)
 
-- two-sequence sheet with its check results is in `references/example.md`.
+| ID | Name | Authority description | Locks |
+|----|------|------------------------|-------|
+| L1 | St. Bride's harbour at dawn | Reference photo `refs/harbour-dawn.jpg`: stone pier running left to right, red-roofed net loft at the pier head, open water beyond | Pier and net loft appear in every L1 frame; no modern marina pontoons anywhere |
+| P1 | The harbour master | Interview still `refs/harbour-master.png`: man in his sixties, grey beard, yellow oilskin jacket | Oilskin stays yellow in every shot; face unchanged across shots |
+| D1 | The 1911 harbour logbook | Archive scan `refs/logbook-1911.png`: ruled pages, copperplate handwriting, the entry dated 14 March 1911 | Page content is the scan itself — never re-drawn, re-typed, or "cleaned up" |
 
-## Guidance
+## Establishing plate
 
-Apply the shot-sheet-qc workflow from `SKILL.md` to the **example** topic: confirm the goal and inputs first, follow the skill's steps in order, and verify the result against the skill's own checks before reporting completion. Do not invent tool output, file contents, or external facts; read the real inputs and state plainly what could not be verified.
+| Plate ID | Location | Composition | Reused at |
+|----------|----------|-------------|-----------|
+| PLATE-L1 | L1 | Locked-off wide from the pier root: pier left to right, net loft at the head, dawn light | 01-01, 02-03 |
 
-## Related sections in SKILL.md
+## Sequence 01 (00:00–00:30) — The harbour wakes
 
-- Purpose
-- Method
-- Step 1: Lock the ingredients
-- Step 2: Lock one establishing plate per location
-- Step 3: Write the shot sheet
-- Step 4: Render pass 1
-- Step 5: Run the contact-sheet check
-- Step 6: Fix, re-render, reassemble, re-check
+| Shot | Start–End | Ingredients | Subject and action | Framing | Audio line | Negative locks |
+|------|-----------|-------------|--------------------|---------|------------|----------------|
+| 01-01 | 00:00–00:10 | PLATE-L1 | The harbour at dawn, water still, first light on the net loft roof | Locked-off wide | "St. Bride's has kept a logbook since 1893." | No boat movement; no text overlay |
+| 01-02 | 00:10–00:20 | P1, L1 | P1 walks the pier toward camera, lantern carried in his right hand | Medium, slow push-in | "Every morning, the harbour master writes the night down." | Lantern in the right hand, not the left; oilskin yellow |
+| 01-03 | 00:20–00:30 | L1 | Gulls lift off the pier as a fishing boat crosses the frame right to left | Wide, pan left following the boat | MUSIC ONLY | Boat crosses right to left, never reversed; no modern pontoons |
 
-## Verification
+## Sequence 02 (00:30–01:00) — The entry for 14 March
 
-- The referenced path exists inside the installed skill folder.
-- The work follows `SKILL.md`; this file adds no conflicting instruction.
-- Any placeholder, missing input, or unverified claim is reported explicitly.
+| Shot | Start–End | Ingredients | Subject and action | Framing | Audio line | Negative locks |
+|------|-----------|-------------|--------------------|---------|------------|----------------|
+| 02-01 | 00:30–00:40 | P1, D1 | P1 opens the logbook on the net-loft table | Close on hands and book | "The entry for the fourteenth of March, 1911, is four words long." | Book opens toward camera; oilskin cuffs visible at the wrists |
+| 02-02 | 00:40–00:50 | D1 | The 14 March entry fills the frame as the camera drifts down the page | Macro, slow drift down | "'Wind north. Sea moderate. All home.'" | Page is the archive scan; handwriting is copperplate, not print |
+| 02-03 | 00:50–01:00 | PLATE-L1 | The locked plate again, dawn light unchanged, exactly as 01-01 | Locked-off wide (same plate) | "All home. It was not, that night, true." | Framing and light identical to 01-01; no new elements |
+
+## Contact-sheet check — pass 1 verdicts
+
+Stills extracted per `references/contact-sheet-qc.md` (start + midpoint per
+shot, tiled per sequence). Four shots passed outright. Two did not:
+
+| Shot | Subject | Action | Timing | Locks | Verdict |
+|------|---------|--------|--------|-------|---------|
+| 01-01 | PASS | PASS | PASS | PASS | PASS |
+| 01-02 | PASS | PASS | PASS | PASS | PASS |
+| 01-03 | PASS | PASS | FAIL | PASS | FAIL — the first frame of the gulls appears at 00:18.9, 1.1 s before the planned start at 00:20 |
+| 02-01 | PASS | PASS | PASS | PASS | PASS |
+| 02-02 | FAIL | PASS | PASS | FAIL | FAIL — midpoint still shows a tidy notebook page in printed type, not the archive scan; D1's lock ("page content is the scan itself") is violated |
+| 02-03 | PASS | PASS | PASS | PASS | PASS |
+
+## Fixes and pass 2
+
+- **01-03 (timing):** the gull clip's head was trimmed by 1.1 s in the
+  composition so the cut lands at 00:20. Sequence 01 re-rendered only.
+- **02-02 (subject + locks):** the generated page was replaced with the
+  actual `refs/logbook-1911.png` scan composited as the page, drift kept.
+  Sequence 02 re-rendered only.
+
+Pass 2 re-checked sequences 01 and 02 only, on the reassembled delivery
+file: both failed shots now PASS on every criterion, and the repeated
+`ffprobe` probe of the assembled file shows the promised 01:00 duration
+and one audio stream. Delivery gate, both windows measured: 00:00–00:30
+measures `mean_volume` −21.8 dB (not silence) and its two narration lines
+land inside their shots' windows in sheet order; 00:30–01:00 measures
+`mean_volume` −23.4 dB (not silence), and its three narration lines land
+inside their shots' windows in sheet order. Segment cleared for delivery.

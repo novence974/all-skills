@@ -1,21 +1,13 @@
 ---
-name: "signed-audit-trails-recipe"
-description: "Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls. Use when explaining, evaluating, or demonstrating the pattern before committing to the protect-mcp runtime hooks. Covers Cedar policy, Ed25519 receipts, offline verification, tamper detection, CI/CD"
+name: signed-audit-trails-recipe
+description: Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls. Use when explaining, evaluating, or demonstrating the pattern before committing to the protect-mcp runtime hooks. Covers Cedar policy, Ed25519 receipts, offline verification, tamper detection, CI/CD integration, and SLSA composition.
 ---
-
-# Signed Audit Trails Recipe
-
-## Purpose
-
-Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls. Use when explaining, evaluating, or demonstrating the pattern before committing to the protect-mcp runtime hooks. Covers Cedar policy, Ed25519 receipts, offline verification, tamper detection, CI/CD
-
-## Method
 
 # Signed Audit Trails for Claude Code Tool Calls
 
 Cookbook-style walkthrough for cryptographically signed receipts on every
 Claude Code tool call. This is the teaching skill. For the runtime
-implementation, install the `protect-mcp` plugin.
+implementation, install the [`protect-mcp`](../../../protect-mcp/) plugin.
 
 ## What this gives you
 
@@ -55,7 +47,7 @@ replaces an existing key:
 
 ```bash
 if [ ! -e ./protect-mcp.key ]; then
-  d=$(mktemp -d) && npx protect-mcp@0.32.4 init --dir "$d" && mv "$d/keys/gateway.json" ./protect-mcp.key
+  d=$(mktemp -d) && (cd / && npx protect-mcp@0.32.4 init --dir "$d") && mv "$d/keys/gateway.json" ./protect-mcp.key
 fi
 chmod 600 ./protect-mcp.key
 ```
@@ -115,7 +107,9 @@ Pass the `publicKey` value from `./protect-mcp.key` to the verifier:
 
 ```bash
 PUB=$(node -p 'JSON.parse(require("fs").readFileSync("./protect-mcp.key")).publicKey')
-npx @veritasacta/verify@0.11.1 --replay-chain ./receipts/receipts.jsonl --key "$PUB"
+# npx runs programs from node_modules in the current folder and its parents first.
+# Start it in /, because the agent can write in the project and in /tmp.
+(cd / && npx @veritasacta/verify@0.11.1 --replay-chain "$OLDPWD/receipts/receipts.jsonl" --key "$PUB")
 ```
 
 Exit codes:
@@ -141,7 +135,7 @@ lines[-1] = json.dumps(r)
 open(path, 'w').write('\n'.join(lines) + '\n')
 "
 
-npx @veritasacta/verify@0.11.1 --replay-chain ./receipts/receipts.jsonl --key "$PUB"
+(cd / && npx @veritasacta/verify@0.11.1 --replay-chain "$OLDPWD/receipts/receipts.jsonl" --key "$PUB")
 ```
 
 The verifier exits with code `1` and reports which line failed. The
@@ -179,7 +173,7 @@ The receipt format has four independent implementations today:
 |----------------|----------|----------|
 | [protect-mcp](https://www.npmjs.com/package/protect-mcp) | TypeScript | Claude Code, Cursor, MCP hosts |
 | [protect-mcp-adk](https://pypi.org/project/protect-mcp-adk/) | Python | Google Agent Development Kit |
-| sb-runtime | Rust | OS-level sandbox (Landlock + seccomp) |
+| [sb-runtime](https://github.com/ScopeBlind/sb-runtime) | Rust | OS-level sandbox (Landlock + seccomp) |
 | APS governance hook | Python | CrewAI, LangChain |
 
 A receipt produced by any of them verifies against
@@ -222,7 +216,7 @@ documents the pattern using the ResourceDescriptor shape:
 The SLSA provenance is signed by the builder identity; the receipt
 attestation is signed by the supervisor-hook identity. Two trust domains,
 cross-referenced at the byproduct layer. See
-slsa-framework/slsa#1594
+[slsa-framework/slsa#1594](https://github.com/slsa-framework/slsa/issues/1594)
 for the composition discussion.
 
 ## Common pitfalls
@@ -247,9 +241,9 @@ create the policy in Step 2.
 
 ## Related in this marketplace
 
-- `protect-mcp` — the runtime hook implementation
+- [`protect-mcp`](../../../protect-mcp/) — the runtime hook implementation
   (use this plugin in production)
-- `review-agent-governance` — require
+- [`review-agent-governance`](../../../review-agent-governance/) — require
   human approval before review-surface actions; composes with protect-mcp
 
 ## References
@@ -260,24 +254,7 @@ create the policy in Step 2.
 - [Cedar policy language](https://docs.cedarpolicy.com/)
 - [protect-mcp on npm](https://www.npmjs.com/package/protect-mcp)
 - [@veritasacta/verify on npm](https://www.npmjs.com/package/@veritasacta/verify)
-- in-toto/attestation#549 — Decision Receipt predicate proposal
+- [in-toto/attestation#549](https://github.com/in-toto/attestation/pull/549) — Decision Receipt predicate proposal
 - [agent-commit build type](https://refs.arewm.com/agent-commit/v0.2) — SLSA provenance for agent-produced commits
-- Microsoft Agent Governance Toolkit (`examples/protect-mcp-governed/`)
-- AWS Cedar for Agents
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-- Signing keys belong in a secure store or the user's own settings, never in chat, code, or logs; do not upload receipts containing private data to external services without approval.
-
-## Source and attribution
-
-Adapted from the skill `signed-audit-trails-recipe` in plugin `signed-audit-trails` of wshobson/agents (`plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/protect-mcp-governed` — runtime or user-project path, created during use.
+- [Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) (`examples/protect-mcp-governed/`)
+- [AWS Cedar for Agents](https://github.com/cedar-policy/cedar-for-agents)

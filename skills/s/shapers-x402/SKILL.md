@@ -3,18 +3,15 @@ name: shapers-x402
 description: "Discover and verify engineers and scientists from public work (GitHub PRs, ORCID papers, patents, SBIR) over stateless Base USDC x402 endpoints."
 category: mcp
 risk: critical
-source: Luca-Blight/shapers-mcp
+source: https://github.com/Luca-Blight/shapers-mcp
 source_repo: Luca-Blight/shapers-mcp
 source_type: community
 license: MIT
-license_source: Luca-Blight/shapers-mcp/blob/aa3a27e7f0a3936ffdbf0a77bfe489a1f41a9ccd/LICENSE
+license_source: https://github.com/Luca-Blight/shapers-mcp/blob/aa3a27e7f0a3936ffdbf0a77bfe489a1f41a9ccd/LICENSE
 date_added: "2026-12-11"
 author: Luca-Blight
 tags: [mcp, x402, usdc, technical-recruiting, research, patents, sourcing]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Shapers x402 Talent & Provenance Skill
 
@@ -84,5 +81,5 @@ Expected result: A 5-candidate table citing exact handle/identifier, credited pu
 
 ## Sources and related skills
 
-- Canonical upstream source: Luca-Blight/shapers-mcp (`skills/shapers-x402/SKILL.md`) (MIT License, commit `aa3a27e7f0a3936ffdbf0a77bfe489a1f41a9ccd`).
+- Canonical upstream source: [Luca-Blight/shapers-mcp (`skills/shapers-x402/SKILL.md`)](https://github.com/Luca-Blight/shapers-mcp/blob/aa3a27e7f0a3936ffdbf0a77bfe489a1f41a9ccd/skills/shapers-x402/SKILL.md) (MIT License, commit `aa3a27e7f0a3936ffdbf0a77bfe489a1f41a9ccd`).
 - Related skills in catalog: `ai-dev-jobs-mcp` (job-board listings rather than primary-source builder verification).

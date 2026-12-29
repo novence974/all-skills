@@ -3,7 +3,7 @@ name: shipvela-publish
 description: "Publish an explicitly selected website through the user's connected Shipvela MCP account, track the exact deployment, and return its live HTTPS URL after success."
 category: development
 risk: critical
-source: stefanautomateed/shipvela-codex/tree/main/skills/shipvela-publish
+source: https://github.com/stefanautomateed/shipvela-codex/tree/main/skills/shipvela-publish
 source_repo: stefanautomateed/shipvela-codex
 source_type: community
 date_added: "2026-10-06"
@@ -11,11 +11,8 @@ author: Content Petit LLC
 tags: [deployment, hosting, mcp, static-websites]
 tools: [codex]
 license: MIT
-license_source: stefanautomateed/shipvela-codex/blob/main/LICENSE
+license_source: https://github.com/stefanautomateed/shipvela-codex/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Publish with Shipvela
 

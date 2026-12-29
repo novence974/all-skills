@@ -3,7 +3,7 @@ name: seo-drift
 description: "Snapshot a site's SEO state and detect ranking, indexation, metadata, canonical, robots, schema, and on-page regressions over time."
 category: marketing
 risk: safe
-source: nowork-studio/NotFair/tree/main/seo/seo-drift
+source: https://github.com/nowork-studio/NotFair/tree/main/seo/seo-drift
 source_repo: nowork-studio/NotFair
 source_type: official
 date_added: "2026-07-22"
@@ -11,11 +11,8 @@ author: nowork-studio
 tags: [seo, monitoring, search-console, technical-seo, regression-testing]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: nowork-studio/NotFair/blob/main/LICENSE
+license_source: https://github.com/nowork-studio/NotFair/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SEO Drift Monitoring
 
@@ -23,7 +20,7 @@ license_source: nowork-studio/NotFair/blob/main/LICENSE
 
 Capture a known-good SEO baseline and compare later snapshots against it so regressions become visible. The skill combines search-performance data with live on-page checks to surface ranking drops, deindexation, overwritten metadata, directive changes, and missing schema before they quietly cost traffic.
 
-This portable version is adapted from the official `seo-drift` skill in NotFair.
+This portable version is adapted from the official [`seo-drift` skill in NotFair](https://github.com/nowork-studio/NotFair/tree/main/seo/seo-drift).
 
 ## When to Use
 

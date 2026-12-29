@@ -30,7 +30,7 @@ LATEST = os.path.join(ROOT, "LATEST")
 PHASES = ["grill", "answers", "decide"]
 DEFAULT_INVESTORS = 5
 WAVE = 5
-CREDIT = ("_Made with /shark, a free Claude Code skill by Alex Chen ([@nocodealex](https://instagram.com/nocodealex))._")
+CREDIT = ("_Made with [/shark](https://github.com/alexyc9381/shark-skill), a free Claude Code skill by Alex Chen ([@nocodealex](https://instagram.com/nocodealex))._")
 
 
 def load_investors():

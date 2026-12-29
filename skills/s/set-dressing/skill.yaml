@@ -1,5 +1,0 @@
-name: set-dressing
-description: "Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

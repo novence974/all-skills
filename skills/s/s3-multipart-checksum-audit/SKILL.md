@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [s3, sha256, storage]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # S3 Multipart Checksum Audit
 
@@ -63,5 +60,5 @@ Read only explicitly selected regular files from an authorized, stable local dir
 
 - [S3 2006-03-01 checksum structure](https://docs.aws.amazon.com/AmazonS3/latest/API/API_Checksum.html)
 - [S3 upload integrity and multipart algorithms](https://docs.aws.amazon.com/AmazonS3/latest/userguide/checking-object-integrity-upload.html)
-- aws-s3
-- cloud-architect
+- [aws-s3](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/aws-s3/SKILL.md)
+- [cloud-architect](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/cloud-architect/SKILL.md)

@@ -3,22 +3,19 @@ name: scarf-single-cell
 description: "Analyze single-cell RNA-seq at million-cell scale with Scarf: out-of-core Zarr stores on disk or object storage, provenance-tracked artifacts, audited QC, clustering, markers and donor comparisons."
 category: science
 risk: critical
-source: "NygenAnalytics/scarf/tree/master/skills/scarf-single-cell"
+source: "https://github.com/NygenAnalytics/scarf/tree/master/skills/scarf-single-cell"
 source_repo: NygenAnalytics/scarf
 source_type: official
 date_added: "2026-10-05"
 author: NygenAnalytics
 license: BSD-3-Clause
-license_source: "NygenAnalytics/scarf/blob/master/LICENSE"
+license_source: "https://github.com/NygenAnalytics/scarf/blob/master/LICENSE"
 compatibility: Requires Python 3.12+ and scarf 1.0.0rc17 or newer (pip install "scarf[extra]>=1.0.0rc17"; add the cytebase extra and network access for Cytebase datasets).
 metadata:
   version: "0.4"
 tags: [single-cell, scrna-seq, bioinformatics, genomics, zarr, out-of-core, python]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Scarf single-cell analysis
 
@@ -29,7 +26,7 @@ It does not use or describe `scarf.agent`.
 
 Read this file first. Then open only the reference modules you need (index below). Paths in this
 skill are relative to the skill directory. The maintained copy lives in the Scarf repository at
-NygenAnalytics/scarf/tree/master/skills/scarf-single-cell.
+<https://github.com/NygenAnalytics/scarf/tree/master/skills/scarf-single-cell>.
 The upstream author reports running recipes on the 10x 5K PBMC documentation dataset.
 This catalog review did not run Scarf or reproduce those results; timings, counts and observations
 are upstream examples, not performance guarantees or biological thresholds. APIs target the
@@ -344,13 +341,7 @@ routing, handoff) and `reference/api/<module>.html` (exact signatures).
 
 Copyright (c) 2026, Nygen Analytics AB. Licensed under the BSD 3-Clause License; the full text is
 in `references/LICENSE.md`. The maintained copy lives in NygenAnalytics/scarf at
-NygenAnalytics/scarf/tree/master/skills/scarf-single-cell. This catalogue
+<https://github.com/NygenAnalytics/scarf/tree/master/skills/scarf-single-cell>. This catalogue
 copy adds catalogue frontmatter and the "When to Use This Skill", "Limitations", "Security & Safety
 Notes" and "Source and License" sections, and leaves out `scripts/inspect_store.py`. The analysis
 guidance is otherwise unchanged.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/inspect_store.py` — executable script not bundled in this catalog entry.

@@ -3,18 +3,15 @@ name: scrapingrabbit
 description: "Fetch public web data as JSON (YouTube transcripts, social profiles, Amazon and Walmart products, Google Maps, News and Trends, SEO checks) through the paid ScrapingRabbit API."
 category: data
 risk: critical
-source: scrapingrabbit/scrapingrabbit-skills/tree/9b123f9a3de7211418b9e3e63222594b8bcc89ce
+source: https://github.com/scrapingrabbit/scrapingrabbit-skills/tree/9b123f9a3de7211418b9e3e63222594b8bcc89ce
 source_type: community
 source_repo: scrapingrabbit/scrapingrabbit-skills
 license: MIT
-license_source: scrapingrabbit/scrapingrabbit-skills/blob/9b123f9a3de7211418b9e3e63222594b8bcc89ce/LICENSE
+license_source: https://github.com/scrapingrabbit/scrapingrabbit-skills/blob/9b123f9a3de7211418b9e3e63222594b8bcc89ce/LICENSE
 date_added: "2026-12-18"
 author: scrapingrabbit
 tags: [web-data, youtube, google-maps, ecommerce, seo, api]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ScrapingRabbit
 
@@ -22,7 +19,7 @@ tags: [web-data, youtube, google-maps, ecommerce, seo, api]
 
 Fetches public web data from the [ScrapingRabbit](https://scrapingrabbit.com) API with plain `curl` GET requests and returns JSON, so the agent can summarize, compare or analyze the real data instead of guessing or asking the user to paste it. One API key covers YouTube (transcripts, comments, channels, playlists), TikTok, Instagram, Snapchat and X profiles and videos, Amazon, Walmart and App Store products and reviews, Google autocomplete, News, Trends, Maps, Flights, Hotels, Patents and Scholar, and SEO checks such as domain age, domain authority and website traffic.
 
-Unlike the Apify skills, which run Apify Actors on the Apify platform, this skill calls one fixed REST API with a fixed endpoint list and a per-call credit price. This bundle is a script-free version of the skill in scrapingrabbit/scrapingrabbit-skills: it has no helper scripts and no in-chat sign-up, and it reads the key only from an environment variable.
+Unlike the Apify skills, which run Apify Actors on the Apify platform, this skill calls one fixed REST API with a fixed endpoint list and a per-call credit price. This bundle is a script-free version of the skill in [scrapingrabbit/scrapingrabbit-skills](https://github.com/scrapingrabbit/scrapingrabbit-skills): it has no helper scripts and no in-chat sign-up, and it reads the key only from an environment variable.
 
 ## When to Use
 
@@ -248,6 +245,6 @@ Expected result: one search call; the agent filters the returned businesses by r
 ## Sources and related skills
 
 - API docs: https://scrapingrabbit.com/docs
-- Full skill with helper scripts and in-chat sign-up: scrapingrabbit/scrapingrabbit-skills (MIT)
-- MCP server with the same data: scrapingrabbit/scrapingrabbit-mcp (MIT)
+- Full skill with helper scripts and in-chat sign-up: https://github.com/scrapingrabbit/scrapingrabbit-skills (MIT)
+- MCP server with the same data: https://github.com/scrapingrabbit/scrapingrabbit-mcp (MIT)
 - Related: the `apify-*` skills (Apify Actors) for sites this API does not cover.

@@ -6,14 +6,11 @@ risk: critical
 source: self
 source_type: self
 license: MIT
-license_source: "scrapely-app/scrapely-mcp/blob/7de533859cc09a0f3395c81d81fdd2da04590686/LICENSE"
+license_source: "https://github.com/scrapely-app/scrapely-mcp/blob/7de533859cc09a0f3395c81d81fdd2da04590686/LICENSE"
 date_added: "2026-11-11"
 author: Scrape.ly
 tags: [web-scraping, data-extraction, google-maps, lead-generation, api]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Scrape.ly Scrape
 
@@ -113,5 +110,5 @@ Starting a run spends money from the user's Scrape.ly balance. Get explicit appr
 ## Sources and related skills
 
 - API docs: https://scrape.ly/docs/api-overview
-- MCP server and source (MIT), skill at commit `7de533859cc09a0f3395c81d81fdd2da04590686`: scrapely-app/scrapely-mcp/tree/7de533859cc09a0f3395c81d81fdd2da04590686/skills/scrapely-scrape
+- MCP server and source (MIT), skill at commit `7de533859cc09a0f3395c81d81fdd2da04590686`: https://github.com/scrapely-app/scrapely-mcp/tree/7de533859cc09a0f3395c81d81fdd2da04590686/skills/scrapely-scrape
 - When the Scrape.ly MCP server is connected, its `search-actors`, `call-actor` and `get-actor-output` tools do the same steps without `curl`.

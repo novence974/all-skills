@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: ShianMike
 tags: [rust, yrs, yjs, crdt, offline-sync, shared-map]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/91a40012cfe2eb2f7daa63235a49fe3dfed0f099/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/91a40012cfe2eb2f7daa63235a49fe3dfed0f099/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2701. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Yrs Shared Map Identity
 
@@ -70,6 +67,6 @@ Run the [two-replica fixture](references/concurrent-nested-map-creation.md). It 
 
 ## Related Skills and Documentation
 
-- For Rust client state and persistence, see Robius State Management.
-- For Rust development, see Rust Pro.
+- For Rust client state and persistence, see [Robius State Management](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/robius-state-management/SKILL.md).
+- For Rust development, see [Rust Pro](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-pro/SKILL.md).
 - See [Yrs shared and integrated types](https://docs.rs/yrs/latest/yrs/), [MapRef conflict resolution](https://docs.rs/yrs/latest/yrs/types/map/struct.MapRef.html), and the [Yjs map API](https://docs.yjs.dev/api/shared-types/y.map).

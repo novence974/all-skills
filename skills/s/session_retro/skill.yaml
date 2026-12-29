@@ -1,5 +1,0 @@
-name: "session_retro"
-title: "Session Retro"
-description: "Review a coding-agent session and turn its failures and waste into ranked fixes to the agent's environment Use when this method fits the requested task."
-category: "workflow"
-include_in_prompt: false

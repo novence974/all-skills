@@ -2,7 +2,7 @@
 
 > Adapted upstream reference snapshot; local corrections below are not a regenerated upstream artifact.
 
-A Shopify embedded app on Firebase, scaffolded by Nitrogen.
+A Shopify embedded app on Firebase, scaffolded by [Nitrogen](https://github.com/mksd0398/nitrogen).
 This is for AI coding agents, and anyone else, working in this project.
 
 ## Layout

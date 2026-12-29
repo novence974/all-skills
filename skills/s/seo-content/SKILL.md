@@ -5,7 +5,7 @@ description: >
   Use when user says "content quality", "E-E-A-T", "content analysis",
   "readability check", "thin content", or "content audit".
 risk: critical
-source: "AgriciDaniel/claude-seo"
+source: "https://github.com/AgriciDaniel/claude-seo"
 date_added: "2026-03-21"
 user-invokable: true
 argument-hint: "[url]"
@@ -15,19 +15,16 @@ allowed-tools:
   - Glob
   - WebFetch
 license: MIT
-license_source: "agricidaniel/claude-seo/blob/eba939c1a390fca5551bf5b1daa269206bde00f7/LICENSE"
+license_source: "https://github.com/agricidaniel/claude-seo/blob/eba939c1a390fca5551bf5b1daa269206bde00f7/LICENSE"
 license_attribution: "Adapted for AAS from agricidaniel/claude-seo (skills/seo-content/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 ## Supporting material availability
 
 This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
 
 - `seo/references/eeat-framework.md`
 
-Obtain the required material from the declared upstream source, or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
+Obtain the required material from the [declared upstream source](https://github.com/AgriciDaniel/claude-seo), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
 
 
 # Content Quality & E-E-A-T Analysis

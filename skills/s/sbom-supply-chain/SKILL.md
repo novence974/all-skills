@@ -5,12 +5,12 @@ description: Generate, sign, and verify SBOMs and provenance attestations to sec
   or compliance evidence for releases.
 category: security
 risk: critical
-source: BagelHole/DevOps-Security-Agent-Skills
+source: https://github.com/BagelHole/DevOps-Security-Agent-Skills
 source_repo: BagelHole/DevOps-Security-Agent-Skills
 source_type: community
 date_added: '2026-09-20'
 license: MIT
-license_source: BagelHole/DevOps-Security-Agent-Skills/blob/main/LICENSE
+license_source: https://github.com/BagelHole/DevOps-Security-Agent-Skills/blob/main/LICENSE
 compatibility: Requires the relevant security tooling (scanners, vault CLIs) and an
   authorized scope for any active assessment. Docs-only; helper scripts and templates
   not bundled.
@@ -18,9 +18,6 @@ metadata:
   author: devops-skills
   version: '1.0'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SBOM & Supply Chain Security
 
@@ -164,7 +161,7 @@ cosign sign --key cosign.key ghcr.io/acme/api@sha256:abc123...
 
 # Verify keyless signature
 cosign verify \
-  --certificate-identity=acme/api/.github/workflows/build.yml@refs/heads/main \
+  --certificate-identity=https://github.com/acme/api/.github/workflows/build.yml@refs/heads/main \
   --certificate-oidc-issuer=https://token.actions.githubusercontent.com \
   ghcr.io/acme/api@sha256:abc123...
 
@@ -188,7 +185,7 @@ cosign attest --predicate sbom-spdx.json \
 # Verify SBOM attestation
 cosign verify-attestation \
   --type cyclonedx \
-  --certificate-identity=acme/api/.github/workflows/build.yml@refs/heads/main \
+  --certificate-identity=https://github.com/acme/api/.github/workflows/build.yml@refs/heads/main \
   --certificate-oidc-issuer=https://token.actions.githubusercontent.com \
   ghcr.io/acme/api@sha256:abc123...
 
@@ -208,13 +205,13 @@ jq '.predicate' statement.json
 # Create a custom provenance attestation
 cat > provenance.json << 'EOF'
 {
-  "buildType": "acme/build-system@v1",
+  "buildType": "https://github.com/acme/build-system@v1",
   "builder": {
-    "id": "acme/api/.github/workflows/build.yml@refs/heads/main"
+    "id": "https://github.com/acme/api/.github/workflows/build.yml@refs/heads/main"
   },
   "invocation": {
     "configSource": {
-      "uri": "git+acme/api@refs/heads/main",
+      "uri": "git+https://github.com/acme/api@refs/heads/main",
       "digest": { "sha1": "abc123def456" },
       "entryPoint": ".github/workflows/build.yml"
     }
@@ -230,7 +227,7 @@ cat > provenance.json << 'EOF'
   },
   "materials": [
     {
-      "uri": "git+acme/api@refs/heads/main",
+      "uri": "git+https://github.com/acme/api@refs/heads/main",
       "digest": { "sha1": "abc123def456" }
     },
     {
@@ -346,7 +343,7 @@ spec:
           attestors:
             - entries:
                 - keyless:
-                    subject: "acme/*"
+                    subject: "https://github.com/acme/*"
                     issuer: "https://token.actions.githubusercontent.com"
                     rekor:
                       url: "https://rekor.sigstore.dev"
@@ -392,7 +389,7 @@ any_critical if {
 
 signed_by_ci if {
     input.signature.issuer == "https://token.actions.githubusercontent.com"
-    input.signature.subject == "acme/api/.github/workflows/build.yml@refs/heads/main"
+    input.signature.subject == "https://github.com/acme/api/.github/workflows/build.yml@refs/heads/main"
 }
 ```
 
@@ -439,6 +436,6 @@ signed_by_ci if {
 which <tool> && <tool> --help | head -n 20
 ```
 
-> Adapted from BagelHole/DevOps-Security-Agent-Skills (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: helper scripts and templates not bundled.
+> Adapted from [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) (MIT); frontmatter, When to Use/Limitations, and safety boundaries added for upstream compliance. Docs-only import: helper scripts and templates not bundled.
 
 The OPA input must come from a trusted verifier bound to the same immutable artifact digest; caller-supplied signature fields are not signature verification. The added scan_succeeded field is an adapter contract, not raw Grype output: validate completion, freshness and report schema before evaluation. Do not ignore critical vulnerabilities merely because no fix exists. Attestation verification also requires predicate/subject/content-policy validation; signature existence does not establish safe dependencies or compliance. The provenance JSON is a historical schema sketch, not proof of SLSA level. Pin and verify actual tool flags/output formats; deep cdxgen analysis can invoke build tools/install dependencies, so isolate untrusted projects. Scope registry writes, signing identities, transparency-log disclosure and admission-policy rollout.

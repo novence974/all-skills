@@ -1,5 +1,0 @@
-name: "secure-workflow-guide"
-title: "Secure Contract Workflow"
-description: "Run a secure development workflow for contracts: threat model, tests, static analysis, audit, deployment checks."
-category: "Security"
-include_in_prompt: false

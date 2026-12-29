@@ -3,23 +3,20 @@ name: sales-profit-health-audit
 description: "Audit two adjacent 7-day e-commerce order windows for net sales, gross margin, AOV, refunds, channel comparison, and SKU exception flags."
 category: business
 risk: safe
-source: gmvdotdev/skills/tree/7fd55d7c2dc03301c85861f8b53422bdb12772e8/sales-profit-health-audit
+source: https://github.com/gmvdotdev/skills/tree/7fd55d7c2dc03301c85861f8b53422bdb12772e8/sales-profit-health-audit
 source_repo: gmvdotdev/skills
 source_type: community
 upstream_commit: 7fd55d7c2dc03301c85861f8b53422bdb12772e8
 author: gmvdotdev
 license: MIT
-license_source: gmvdotdev/skills/blob/7fd55d7c2dc03301c85861f8b53422bdb12772e8/sales-profit-health-audit/LICENSE
+license_source: https://github.com/gmvdotdev/skills/blob/7fd55d7c2dc03301c85861f8b53422bdb12772e8/sales-profit-health-audit/LICENSE
 date_added: "2026-12-07"
 tags: [ecommerce, shopify, sales-audit, gross-margin, refunds, unit-economics, analytics]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Sales & Profit Health Audit
 
-Adapted into standalone instruction-only form from gmvdotdev/skills at commit `7fd55d7c2dc03301c85861f8b53422bdb12772e8` (MIT license retained in `LICENSE`). This source-only skill omits the optional upstream `scripts/run.mjs` CLI binary so it runs purely via read-only agent analysis or optional user-supplied exports.
+Adapted into standalone instruction-only form from [gmvdotdev/skills](https://github.com/gmvdotdev/skills/tree/7fd55d7c2dc03301c85861f8b53422bdb12772e8/sales-profit-health-audit) at commit `7fd55d7c2dc03301c85861f8b53422bdb12772e8` (MIT license retained in `LICENSE`). This source-only skill omits the optional upstream `scripts/run.mjs` CLI binary so it runs purely via read-only agent analysis or optional user-supplied exports.
 
 ## Overview
 
@@ -201,12 +198,6 @@ Expected structured output *(illustrative)*:
 
 ## Sources and related skills
 
-- **Upstream source (pinned):** gmvdotdev/skills — `sales-profit-health-audit` (`7fd55d7`) (MIT License; retained in `LICENSE`).
+- **Upstream source (pinned):** [gmvdotdev/skills — `sales-profit-health-audit` (`7fd55d7`)](https://github.com/gmvdotdev/skills/tree/7fd55d7c2dc03301c85861f8b53422bdb12772e8/sales-profit-health-audit) (MIT License; retained in `LICENSE`).
 - **Upstream reference page:** [GMV — Sales & Profit Health Audit](https://gmv.dev/tools/sales-profit-health-audit).
 - **Related skills in this repository:** `monthly-closing-statements`, `shopify-review-triage`, `apify-ecommerce`, `etsy-shop-sales-history`, `pangolinfo-amazon-data-research`.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/run.mjs` — executable script not bundled in this catalog entry.

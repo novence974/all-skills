@@ -151,7 +151,7 @@ Point `res://save.gd` at the game's own save script. The truncated file makes Go
 
 ## References
 
-- `references/versioning-and-migration.md`: read when evolving a schema (additive, rename and
+- [`references/versioning-and-migration.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/save-systems/references/versioning-and-migration.md): read when evolving a schema (additive, rename and
   removal migrations), keeping a save corpus, rotating backups, choosing JSON vs binary,
   writing load-time validation, finding where saves live per engine, or setting up Steam Cloud.
 

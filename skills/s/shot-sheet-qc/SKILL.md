@@ -1,15 +1,7 @@
 ---
-name: "shot-sheet-qc"
-description: "Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished render against the sheet with a contact-sheet check before delivery."
+name: shot-sheet-qc
+description: Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished render against the sheet with a contact-sheet check before delivery.
 ---
-
-# Shot Sheet Qc
-
-## Purpose
-
-Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished render against the sheet with a contact-sheet check before delivery.
-
-## Method
 
 # Shot sheet planning and render QC
 
@@ -131,13 +123,3 @@ No paid requirements: every tool above is free and open source, except that
 Remotion itself is free for individuals and small teams and needs its own
 company licence at larger sizes (see the plugin README). The author of this
 skill has no commercial ties to any of these tools.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `shot-sheet-qc` in plugin `motion-design` of wshobson/agents (`plugins/motion-design/skills/shot-sheet-qc/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

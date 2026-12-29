@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [shacl, rdf, validation]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/8feb46896fd72691fa98dad12c08e879b10e8697/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2873. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SHACL Core Validation Regression Testing
 
@@ -62,7 +59,7 @@ Build graphs from the supplied bounded JSON. No RDF parser, network resolution, 
 ## Sources and related skills
 
 - [W3C SHACL Recommendation 20 July 2017](https://www.w3.org/TR/2017/REC-shacl-20170720/)
-- pySHACL v0.30.1
+- [pySHACL v0.30.1](https://github.com/RDFLib/pySHACL/tree/v0.30.1)
 - [RDFLib 7.4.0](https://rdflib.readthedocs.io/en/7.4.0/)
-- data-engineer
-- database-design
+- [data-engineer](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/data-engineer/SKILL.md)
+- [database-design](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/database-design/SKILL.md)

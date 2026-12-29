@@ -11,11 +11,8 @@ author: sandbaseai
 tags: [mcp, ai-models, api-gateway, inference, media-generation]
 tools: [claude, cursor, gemini, codex]
 license: Apache-2.0
-license_source: "sandbaseai/cli/blob/main/LICENSE"
+license_source: "https://github.com/sandbaseai/cli/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SandBase MCP
 
@@ -52,7 +49,7 @@ release, and verify its published SHA-256:
 ```sh
 review_dir="$(mktemp -d)"
 cd "$review_dir"
-curl -fLO sandbaseai/cli/releases/download/v0.1.17/sandbaseai-cli-0.1.17.tgz
+curl -fLO https://github.com/sandbaseai/cli/releases/download/v0.1.17/sandbaseai-cli-0.1.17.tgz
 printf '%s  %s\n' '1ad535b2899ca460b57b3c268aef278fee28fd28e649a89b92951514fd71fffa' 'sandbaseai-cli-0.1.17.tgz' | shasum -a 256 -c -
 ```
 
@@ -192,6 +189,6 @@ Start with one output and conservative dimensions before scaling up.
 
 ## Additional Resources
 
-- Official repository
-- Installation and MCP documentation
+- [Official repository](https://github.com/sandbaseai/cli)
+- [Installation and MCP documentation](https://github.com/sandbaseai/cli#readme)
 - [SandBase model catalog](https://www.sandbase.ai/explore)

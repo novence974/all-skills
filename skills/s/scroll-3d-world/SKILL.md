@@ -11,9 +11,6 @@ author: instax-dutta
 tags: [threejs, landing-page, scroll-animation, webgl, diorama, camera-path]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # scroll-3d-world
 
 ## Overview
@@ -187,6 +184,6 @@ do not commit them blindly.
 
 - Three.js: <https://threejs.org>
 - Upstream repository, including the engine, the template and the diorama kit:
-  instax-dutta/scroll-3d-world
+  <https://github.com/instax-dutta/scroll-3d-world>
 - Pair with `brand-vibes` when the palette and type should come from a real design
   language.

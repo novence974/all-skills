@@ -2,8 +2,6 @@
 
 Modern frontend development standards for accessibility, testing, TypeScript, and Tailwind CSS.
 
----
-
 ## Table of Contents
 
 - [Accessibility (a11y)](#accessibility-a11y)
@@ -12,8 +10,6 @@ Modern frontend development standards for accessibility, testing, TypeScript, an
 - [Tailwind CSS](#tailwind-css)
 - [Project Structure](#project-structure)
 - [Security](#security)
-
----
 
 ## Accessibility (a11y)
 
@@ -204,8 +200,6 @@ const srOnly = 'absolute w-px h-px p-0 -m-px overflow-hidden whitespace-nowrap b
 </button>
 ```
 
----
-
 ## Testing Strategies
 
 ### Component Testing with Testing Library
@@ -377,8 +371,6 @@ test.describe('Checkout flow', () => {
 });
 ```
 
----
-
 ## TypeScript Patterns
 
 ### Component Props
@@ -537,9 +529,9 @@ function isApiSuccess<T>(response: ApiResponse<T>): response is ApiSuccess<T> {
 }
 ```
 
----
-
 ## Tailwind CSS
+
+Examples use a JS config; on Tailwind v4 load it from CSS with `@config "../tailwind.config.ts";` or move tokens into an `@theme` block.
 
 ### Component Variants with CVA
 
@@ -664,8 +656,6 @@ module.exports = {
 <div className="animate-fade-in">Fading in</div>
 ```
 
----
-
 ## Project Structure
 
 ### Feature-Based Structure
@@ -719,8 +709,6 @@ export { Dialog, DialogTrigger, DialogContent } from './Dialog';
 // Usage
 import { Button, Input, Card } from '@/components/ui';
 ```
-
----
 
 ## Security
 
@@ -804,9 +792,3 @@ export async function GET() {
   return Response.json(await response.json());
 }
 ```
-
-## Snapshot limitations
-
-Examples are excerpts, not production certification. Scaffolder dependencies target historical Next14/React18/Tailwind3 and require a supported, patched dependency plan before installation. Optional scaffold feature templates are incomplete and now reject generation. Generated React/Vite config needs matching aliases, TS JSX and lint setup; auth requires server enforcement, not a frontend HOC. Components/tests assume application imports/styles and fixtures. Bundle scores and KB tables are advisory heuristics, not measured output or grounds to replace packages automatically.
-
-Client components can be server-prerendered: localStorage initializers may cause hydration mismatch; read after mount with a loading boundary and handle errors/key changes. useAsync/DataFetcher examples need cancellation, stale-response and error handling. Custom select/dialog examples omit full keyboard/focus restoration/inert-background behavior; prefer tested primitives. Persist no bearer tokens in localStorage, clear session data on logout, and enforce authorization in API routes. Never share personalized cached data without user/tenant-scoped keys. Match params, fetch caching, revalidateTag, Image preload and dynamic SSR APIs to the installed Next version.

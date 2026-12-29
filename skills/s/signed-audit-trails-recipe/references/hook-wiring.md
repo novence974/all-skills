@@ -1,32 +1,38 @@
-# Hook Wiring
+# Hook wiring for the signed audit trail recipe
 
-Bundled reference for the **signed-audit-trails-recipe** skill. `SKILL.md` in the skill root is the source of truth; this file completes the reference it points to.
+The `protect-mcp` plugin registers both hooks for Step 1 of the recipe in its
+`hooks/hooks.json`. Installing the plugin adds them, so you do not need to
+edit `.claude/settings.json`.
 
-## Skill purpose
+```json
+{
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": ".*", "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/evaluate.sh" }] }
+    ],
+    "PostToolUse": [
+      { "matcher": ".*", "hooks": [{ "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/sign.sh" }] }
+    ]
+  }
+}
+```
 
-Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls. Use when explaining, evaluating, or demonstrating the pattern before committing to the protect-mcp runtime hooks. Covers Cedar policy, Ed25519 receipts, offline verification, tamper detection, CI/CD
+Claude Code sends each hook event to the command as JSON on stdin, and it does
+not set `TOOL_NAME` or `TOOL_INPUT` variables. Each script reads the JSON with
+`node` and passes the fields to protect-mcp as flags:
 
-## Where this file is used
+- `evaluate.sh` reads `tool_name` and `tool_input`, and it runs
+  `protect-mcp@0.32.4 evaluate --policy ./protect.cedar --tool <name> --input <json>`.
+  Exit 0 allows the call, and exit 2 blocks it. If the evaluator cannot run,
+  the script also exits 2, so the call is blocked.
+- `sign.sh` reads `tool_name`, and it runs
+  `protect-mcp@0.32.4 sign --tool <name> --receipts ./receipts/ --key ./protect-mcp.key`.
+  The hook passes only the tool name and appends each receipt to
+  `./receipts/receipts.jsonl`. It captures the CLI summary, leaving stdout
+  empty, and checks `signed: true` plus a matching persisted `request_id`.
+  Signer failures retain their exit code
+  and stderr; an empty or malformed summary fails too. It does not use
+  `--format claude`, which would try to reread the consumed stdin.
 
-- [`references/hook-wiring.md`](references/hook-wiring.md) for the hook
-
-## Guidance
-
-Apply the signed-audit-trails-recipe workflow from `SKILL.md` to the **hook wiring** topic: confirm the goal and inputs first, follow the skill's steps in order, and verify the result against the skill's own checks before reporting completion. Do not invent tool output, file contents, or external facts; read the real inputs and state plainly what could not be verified.
-
-## Related sections in SKILL.md
-
-- Purpose
-- Method
-- What this gives you
-- When to use the pattern
-- Step 1: Install the hook configuration
-- Step 2: Write a Cedar policy
-- Step 3: Use Claude Code normally
-- Step 4: Inspect a receipt
-
-## Verification
-
-- The referenced path exists inside the installed skill folder.
-- The work follows `SKILL.md`; this file adds no conflicting instruction.
-- Any placeholder, missing input, or unverified claim is reported explicitly.
+Set `PROTECT_MCP_POLICY`, `PROTECT_MCP_RECEIPTS`, or `PROTECT_MCP_KEY` to
+change these paths.

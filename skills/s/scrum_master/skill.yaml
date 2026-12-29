@@ -1,5 +1,0 @@
-name: "scrum_master"
-title: "Scrum Master"
-description: "Scores sprint health, forecasts velocity with a seeded Monte Carlo, checks whether retro action items land, and turns roster data into sprint capacity. Every finding quotes your data and gives a fix Use when this method fits the requested task."
-category: "project-management"
-include_in_prompt: false

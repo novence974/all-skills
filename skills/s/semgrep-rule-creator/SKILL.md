@@ -10,12 +10,9 @@ risk: critical
 source: community
 date_added: "2026-03-06"
 license: CC-BY-SA-4.0
-license_source: "trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
-license_attribution: "Adapted for AAS from Trail of Bits. Original: trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/semgrep-rule-creator/skills/semgrep-rule-creator/SKILL.md. See LICENSE for the ShareAlike terms."
+license_source: "https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/LICENSE"
+license_attribution: "Adapted for AAS from Trail of Bits. Original: https://github.com/trailofbits/skills/blob/c6097699e4553f0dda4db615330f4a5097c4ff99/plugins/semgrep-rule-creator/skills/semgrep-rule-creator/SKILL.md. See LICENSE for the ShareAlike terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Semgrep Rule Creator
 
@@ -178,7 +175,7 @@ Semgrep Rule Progress:
 2. [Pattern Syntax](https://semgrep.dev/docs/writing-rules/pattern-syntax)
 3. [ToB Testing Handbook - Semgrep](https://appsec.guide/docs/static-analysis/semgrep/advanced/)
 4. [Constant propagation](https://semgrep.dev/docs/writing-rules/data-flow/constant-propagation)
-5. Writing Rules Index
+5. [Writing Rules Index](https://github.com/semgrep/semgrep-docs/tree/main/docs/writing-rules/)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

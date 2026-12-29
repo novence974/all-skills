@@ -11,11 +11,8 @@ author: mksd0398
 tags: [shopify, shopify-app, firebase, cloud-functions, firestore, polaris, app-bridge]
 tools: [claude, cursor, codex, copilot, gemini]
 license: "MIT"
-license_source: "mksd0398/nitrogen/blob/master/LICENSE"
+license_source: "https://github.com/mksd0398/nitrogen/blob/master/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Shopify Apps on Firebase, with Nitrogen
 
@@ -28,7 +25,7 @@ Two rules come before anything else:
 - **Working inside an app?** Read its `AGENTS.md` first; it is the project's own guide. Apps made before Nitrogen 3.4 have none, so read [references/app-guide.md](references/app-guide.md) instead. It is the same guide, written for TypeScript; a JavaScript app has `.js` files.
 - **Building UI?** Use [references/polaris.md](references/polaris.md) for every Polaris web component, and [references/app-bridge.md](references/app-bridge.md) for the `shopify` global. Never use Polaris React or `@shopify/app-bridge-react`.
 
-Adapted from the upstream skill (MIT). Nitrogen is an independent project, not affiliated with or endorsed by Shopify or Google.
+Adapted from the [upstream skill](https://github.com/mksd0398/nitrogen/tree/master/skills/shopify-firebase-app) (MIT). Nitrogen is an independent project, not affiliated with or endorsed by Shopify or Google.
 
 ## When to Use This Skill
 
@@ -222,7 +219,7 @@ Before any authorized deploy, inspect the actual generated source and dependenci
 
 ## Additional Resources
 
-- Nitrogen on GitHub (MIT licence)
+- [Nitrogen on GitHub](https://github.com/mksd0398/nitrogen) (MIT licence)
 - [`@mksd0398/nitrogen` on npm](https://www.npmjs.com/package/@mksd0398/nitrogen)
-- Upstream skill, also installable with `npx skills add mksd0398/nitrogen`
+- [Upstream skill](https://github.com/mksd0398/nitrogen/tree/master/skills/shopify-firebase-app), also installable with `npx skills add mksd0398/nitrogen`
 - Bundled references, copied from the upstream skill: [Polaris web components](references/polaris.md), [App Bridge](references/app-bridge.md), [App guide](references/app-guide.md)

@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
+license_source: "https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
 license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/shellcheck-configuration/SKILL.md). The bundled MIT notice includes the updated upstream credits."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # ShellCheck Configuration and Static Analysis
 
@@ -58,7 +55,7 @@ brew install shellcheck
 apt-get install shellcheck
 
 # From source
-git clone koalaman/shellcheck.git
+git clone https://github.com/koalaman/shellcheck.git
 cd shellcheck
 make build
 make install
@@ -103,7 +100,7 @@ explicitly; scope suppressions narrowly with a recorded reason.
 - SC3010: `[[ ... ]]` is not POSIX sh; use a valid `[ ... ]` or case construct.
 
 See [SC2086](https://www.shellcheck.net/wiki/SC2086) and the
-official project/options.
+[official project/options](https://github.com/koalaman/shellcheck).
 
 ## Practical Configuration Examples
 
@@ -412,7 +409,7 @@ shellcheck --format=quiet script.sh
 
 ## Resources
 
-- **ShellCheck GitHub**: koalaman/shellcheck
+- **ShellCheck GitHub**: https://github.com/koalaman/shellcheck
 - **ShellCheck Wiki**: https://www.shellcheck.net/wiki/
 - **Error Code Reference**: https://www.shellcheck.net/
 

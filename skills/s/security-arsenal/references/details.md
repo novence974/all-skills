@@ -323,7 +323,7 @@ cat saml.xml | base64 -w0  # Re-encode
 ## GF PATTERN NAMES (tomnomnom/gf)
 
 ```bash
-# Install: tomnomnom/gf
+# Install: https://github.com/tomnomnom/gf
 # Usage: cat urls.txt | gf PATTERN
 
 gf xss          # XSS parameters

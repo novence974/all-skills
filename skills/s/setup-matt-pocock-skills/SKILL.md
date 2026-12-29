@@ -10,7 +10,7 @@ source_type: "community"
 date_added: "2026-06-19"
 author: "Matt Pocock"
 license: "MIT"
-license_source: "mattpocock/skills/blob/main/LICENSE"
+license_source: "https://github.com/mattpocock/skills/blob/main/LICENSE"
 tags:
   - engineering
   - workflow
@@ -21,9 +21,6 @@ tools:
   - cursor
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Setup Matt Pocock's Skills
 
 ## When to Use
@@ -31,7 +28,7 @@ tools:
 Use when this workflow matches the user request: Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.
 
 
-_Source: mattpocock/skills (MIT)._
+_Source: [mattpocock/skills](https://github.com/mattpocock/skills) (MIT)._
 
 Scaffold the per-repo configuration that the engineering skills assume:
 
@@ -161,10 +158,3 @@ Tell the user the setup is complete and which engineering skills will now read f
 - Requires the upstream tool, account, API key, or local setup when the workflow names one.
 - Does not authorize destructive, production, paid, or external-message actions without explicit user approval.
 - Validate generated artifacts or recommendations against the user's real sources before treating them as final.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/adr` — runtime or user-project path, created during use.
-- `docs/agents` — runtime or user-project path, created during use.

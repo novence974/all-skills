@@ -3,7 +3,7 @@ name: set-dressing
 description: Set dressing and environmental storytelling placement for interiors and exteriors using prop density, narrative clusters, and readability rules via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -74,7 +74,3 @@ Layout locked → Hero narrative props → Secondary clusters
 |-------|-----------|----------|
 | Story Clusters | `references/story-clusters.md` | When needed |
 | Density Map | `references/density-map.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `set-dressing`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

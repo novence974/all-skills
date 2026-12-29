@@ -11,12 +11,9 @@ author: "Alex Chen (@nocodealex)"
 tags: [business, startup, pitch, investors, subagents, feedback]
 tools: [claude]
 license: "MIT"
-license_source: "alexyc9381/shark-skill/blob/main/LICENSE"
+license_source: "https://github.com/alexyc9381/shark-skill/blob/main/LICENSE"
 argument-hint: "[--investors N] [--seed S] <the business idea>"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # shark
 
@@ -137,4 +134,4 @@ State is private local data: run in a trusted directory, keep .shark out of vers
 
 ## Source
 
-By Alex Chen ([@nocodealex](https://instagram.com/nocodealex)). Original repo with tests and a real example run: alexyc9381/shark-skill
+By Alex Chen ([@nocodealex](https://instagram.com/nocodealex)). Original repo with tests and a real example run: https://github.com/alexyc9381/shark-skill

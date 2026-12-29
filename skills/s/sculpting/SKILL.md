@@ -3,7 +3,7 @@ name: sculpting
 description: Blender sculpting for organic and hard surface detail using Dyntopo, multiresolution, brushes, alpha workflow, wrinkles, and damage. Use when high-frequency surface detail is needed before retopology in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -132,7 +132,3 @@ Before retopo handoff provide:
 |-------|-----------|-----------|
 | Brush settings | `references/brush-guide.md` | Detail pass |
 | Bake workflow | `../texture-workflow/SKILL.md` | Game asset handoff |
-
-
----
-Source: arjun988/blender-skills (skill `sculpting`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

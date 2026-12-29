@@ -3,18 +3,15 @@ name: sequenzy-email-marketing
 description: "Operate Sequenzy email campaigns through an authorized CLI or MCP connection: inspect audiences, prepare drafts, schedule approved sends, and verify delivery results."
 category: marketing
 risk: critical
-source: Sequenzy/skills/tree/eba0df500fc71489b115044ebb97e63de32bf61a/skills/sequenzy-email-marketing
+source: https://github.com/Sequenzy/skills/tree/eba0df500fc71489b115044ebb97e63de32bf61a/skills/sequenzy-email-marketing
 source_repo: Sequenzy/skills
 source_type: community
 license: MIT
-license_source: Sequenzy/skills/blob/eba0df500fc71489b115044ebb97e63de32bf61a/LICENSE
+license_source: https://github.com/Sequenzy/skills/blob/eba0df500fc71489b115044ebb97e63de32bf61a/LICENSE
 date_added: "2026-11-02"
 author: Sequenzy
 tags: [email-marketing, campaigns, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Sequenzy Email Marketing
 
@@ -110,10 +107,10 @@ Reads can expose subscriber personal data. Return only information needed for th
 
 ## Sources and related skills
 
-- Pinned upstream guide
+- [Pinned upstream guide](https://github.com/Sequenzy/skills/blob/eba0df500fc71489b115044ebb97e63de32bf61a/skills/sequenzy-email-marketing/SKILL.md)
 - [Sequenzy MCP documentation](https://docs.sequenzy.com/concepts/mcp)
 - [Sequenzy CLI documentation](https://docs.sequenzy.com/concepts/cli)
-- Email sequence strategy
+- [Email sequence strategy](https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/email-sequence)
 - Retained upstream MIT license: `LICENSE` in this bundle
 
 The two files in this adaptation are this guide and the retained license. Upstream's broad command references and client-specific metadata are not copied because this narrower workflow has no dependency on them. Consult current tool help for exact parameter syntax.

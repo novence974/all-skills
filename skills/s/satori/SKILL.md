@@ -14,9 +14,6 @@ license: Apache-2.0
 license_source: "https://raw.githubusercontent.com/MetcalfSolutions/Satori/v6.5.5/LICENSE"
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Satori
 
 ## Overview
@@ -25,7 +22,7 @@ This catalog entry describes Satori v6.5.5, an open-source reflective companion.
 
 Satori helps you see clearly enough to return to human relationships and human care. If it works, you will need it less, not more. Satori works alongside therapy, not as a replacement for it.
 
-The upstream project provides additional distributions and implementation details at MetcalfSolutions/Satori. Installing or enabling those components requires the user's authorization.
+The upstream project provides additional distributions and implementation details at github.com/MetcalfSolutions/Satori. Installing or enabling those components requires the user's authorization.
 
 ## When to Use This Skill
 
@@ -71,4 +68,4 @@ In a reflective turn, ask what the person wants from the conversation. Summarize
 
 ## Execution boundaries
 
-The referenced architecture and protocols are hosted at upstream v6.5.5. This catalog adaptation does not attest upstream benchmark results or storage encryption. Offer supportive, non-diagnostic reflection; do not invent a therapy session protocol or infer a clinical condition. Protect sensitive disclosures and do not promise confidentiality beyond the actual host policy.
+The referenced architecture and protocols are hosted at [upstream v6.5.5](https://github.com/MetcalfSolutions/Satori/tree/2b1f837c95cb3a6507a25d10b82731ce8adf3a3a). This catalog adaptation does not attest upstream benchmark results or storage encryption. Offer supportive, non-diagnostic reflection; do not invent a therapy session protocol or infer a clinical condition. Protect sensitive disclosures and do not promise confidentiality beyond the actual host policy.

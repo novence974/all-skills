@@ -1,31 +1,49 @@
-# Shot Sheet Template
+# Shot sheet template
 
-Bundled template for the **shot-sheet-qc** skill. `SKILL.md` in the skill root is the source of truth; this file completes the reference it points to.
+Copy this file per production. Fill the ingredient list first and freeze it;
+write plates second; write shots last. Field definitions are in the skill's
+Steps 1–3 — this file is the blank form only, plus the verdict table the
+contact-sheet check fills in.
 
-## Skill purpose
+## Production
 
-Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipeline. Lock the ingredients, write a timed shot sheet, then verify the finished render against the sheet with a contact-sheet check before delivery.
+- Title:
+- Target length: (mm:ss)
+- Delivery format: (e.g. MP4, 1920×1080, 30 fps)
+- Renderer / composition:
 
-## Where this file is used
+## Ingredients (frozen before shots are written)
 
-- The blank template is in `references/shot-sheet-template.md`; a filled
+| ID | Name | Authority description (reference + where it lives) | Locks |
+|----|------|------------------------------------------------------|-------|
+| L1 |      |                                                      |       |
+| P1 |      |                                                      |       |
+| D1 |      |                                                      |       |
 
-## Template
+## Establishing plates (one per location)
 
-Replace every `{{placeholder}}` with the project's real values before use. Delete sections that do not apply instead of leaving them empty.
+| Plate ID | Location | Composition / framing / time of day | Reused at shots |
+|----------|----------|-------------------------------------|-----------------|
+| PLATE-L1 | L1       |                                     |                 |
 
-```text
-Title: {{title}}
-Owner: {{owner}}
-Goal: {{goal}}
-Inputs: {{inputs}}
-Steps: {{steps}}
-Output: {{output}}
-Verification: {{how the result is checked}}
-```
+## Sequence 01 (00:00–00:30) — <sequence title>
 
-## Verification
+| Shot | Start–End | Ingredients | Subject and action | Framing | Audio line | Negative locks |
+|------|-----------|-------------|--------------------|---------|------------|----------------|
+| 01-01 | 00:00–00:10 |           |                    |         |            |                |
+| 01-02 | 00:10–00:20 |           |                    |         |            |                |
+| 01-03 | 00:20–00:30 |           |                    |         |            |                |
 
-- The referenced path exists inside the installed skill folder.
-- The work follows `SKILL.md`; this file adds no conflicting instruction.
-- Any placeholder, missing input, or unverified claim is reported explicitly.
+## Sequence 02 (00:30–01:00) — <sequence title>
+
+| Shot | Start–End | Ingredients | Subject and action | Framing | Audio line | Negative locks |
+|------|-----------|-------------|--------------------|---------|------------|----------------|
+| 02-01 | 00:30–00:40 |           |                    |         |            |                |
+| 02-02 | 00:40–00:50 |           |                    |         |            |                |
+| 02-03 | 00:50–01:00 |           |                    |         |            |                |
+
+## Contact-sheet verdicts (filled in by the check, one row per shot)
+
+| Shot | Subject | Action | Timing | Locks | Verdict |
+|------|---------|--------|--------|-------|---------|
+| 01-01 | PASS/FAIL | PASS/FAIL | PASS/FAIL | PASS/FAIL | PASS, or FAIL — <mismatch named> |

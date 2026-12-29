@@ -2,17 +2,14 @@
 name: seo
 description: "Run a broad SEO audit across technical SEO, on-page SEO, schema, sitemaps, content quality, AI search readiness, and GEO. Use as the umbrella skill when the user asks for a full SEO analysis or strategy."
 risk: critical
-source: "AgriciDaniel/claude-seo"
+source: "https://github.com/AgriciDaniel/claude-seo"
 date_added: "2026-03-21"
 user-invokable: true
 argument-hint: "[command] [url]"
 license: MIT
-license_source: "agricidaniel/claude-seo/blob/eba939c1a390fca5551bf5b1daa269206bde00f7/LICENSE"
+license_source: "https://github.com/agricidaniel/claude-seo/blob/eba939c1a390fca5551bf5b1daa269206bde00f7/LICENSE"
 license_attribution: "Adapted for AAS from agricidaniel/claude-seo (seo/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SEO: Universal SEO Analysis Skill
 

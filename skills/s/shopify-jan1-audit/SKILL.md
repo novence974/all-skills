@@ -9,12 +9,9 @@ date_added: "2026-12-16"
 author: stephanet88
 tags: [shopify, shopify-apps, compliance, network-access, webhooks, access-tokens, static-analysis]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ce1d8a488187bc434a7cb2d3896a9eac60ac973d/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ce1d8a488187bc434a7cb2d3896a9eac60ac973d/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3313. External tools and code have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Shopify January 2027 App Audit
 
@@ -22,7 +19,7 @@ license_attribution: "Original AAS prose contributed in PR #3313. External tools
 
 On 1 January 2027 Shopify delists public apps, and blocks new installs, when they still use non-expiring offline access tokens or lack a required `network_access` declaration. This skill checks an app repository for those problems and for nearby deadlines, then reports each finding with its file and line.
 
-It runs the MIT licensed shopify-jan1-audit CLI, pinned to a full commit SHA. It is read-only static analysis: it reports problems and does not fix them.
+It runs the MIT licensed [shopify-jan1-audit](https://github.com/stephanet88/shopify-jan1-audit) CLI, pinned to a full commit SHA. It is read-only static analysis: it reports problems and does not fix them.
 
 `shopify-apps` and `shopify-development` explain how to build apps. This skill answers a narrower question: what in this existing repository conflicts with the dated requirements?
 
@@ -61,7 +58,7 @@ To read the source before running it, clone to a temporary directory instead:
 
 ```bash
 review_dir="$(mktemp -d)"
-git clone stephanet88/shopify-jan1-audit.git "$review_dir"
+git clone https://github.com/stephanet88/shopify-jan1-audit.git "$review_dir"
 git -C "$review_dir" checkout --detach e8123dfe993af1ca650f165ab8450b837e977976
 # Inspect cli.js and package.json, then:
 node "$review_dir/cli.js" /path/to/shopify-app --json
@@ -128,6 +125,6 @@ version, the insecure allowed_sources entry, and the insecure storefront call.
 - [Network access declarations requirement](https://shopify.dev/changelog/posts/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store) and the [`network_access` reference](https://shopify.dev/docs/apps/build/cli-for-apps/app-configuration#network_access).
 - [Expiring offline access tokens requirement](https://shopify.dev/changelog/posts/expiring-offline-access-tokens-required-for-all-public-apps-as-of-january-1-2027).
 - [Shopify API versioning](https://shopify.dev/docs/api/usage/versioning) for webhook version support dates.
-- Offline token coordination issue, the background for `refresh-race`.
-- shopify-jan1-audit source at the pinned commit, MIT licensed, by the author of this skill.
+- [Offline token coordination issue](https://github.com/Shopify/shopify-app-js/issues/3583), the background for `refresh-race`.
+- [shopify-jan1-audit source at the pinned commit](https://github.com/stephanet88/shopify-jan1-audit/tree/e8123dfe993af1ca650f165ab8450b837e977976), MIT licensed, by the author of this skill.
 - Related skills: `shopify-apps`, `shopify-development`.

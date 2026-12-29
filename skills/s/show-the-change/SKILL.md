@@ -3,18 +3,15 @@ name: show-the-change
 description: "Explain a specific project change to non-programmers, with evidence and practical checks."
 category: development
 risk: safe
-source: LydiaTools/show-the-change/tree/f81d5bd297cea1014e2a52b8744e1dd4a2136c18/skills/show-the-change
+source: https://github.com/LydiaTools/show-the-change/tree/f81d5bd297cea1014e2a52b8744e1dd4a2136c18/skills/show-the-change
 source_repo: LydiaTools/show-the-change
 source_type: community
 date_added: "2026-11-01"
 author: LydiaTools
 license: MIT
-license_source: LydiaTools/show-the-change/blob/f81d5bd297cea1014e2a52b8744e1dd4a2136c18/LICENSE
+license_source: https://github.com/LydiaTools/show-the-change/blob/f81d5bd297cea1014e2a52b8744e1dd4a2136c18/LICENSE
 tags: [change-explanation, non-technical, acceptance, evidence]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Show the change
 

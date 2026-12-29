@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [safari, webextension, manifest-v3, swift, macos, ios, browser-extension]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/4c928aef109485c9312339490e61ab2da4d42285/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/4c928aef109485c9312339490e61ab2da4d42285/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2659. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Safari Extension Expert
 
@@ -63,6 +60,6 @@ Request the minimum `permissions` and `host_permissions` needed. Never embed API
 
 ## Related Skills and Documentation
 
-- For Chrome-specific Manifest V3 extensions (side panel, `declarativeNetRequest`, Chrome APIs), see Chrome Extension Developer.
-- For iOS App Store preflight checks, see iOS App Store Preflight.
+- For Chrome-specific Manifest V3 extensions (side panel, `declarativeNetRequest`, Chrome APIs), see [Chrome Extension Developer](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/chrome-extension-developer/SKILL.md).
+- For iOS App Store preflight checks, see [iOS App Store Preflight](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ios-appstore-preflight/SKILL.md).
 - See Apple's official documentation on [Safari Web Extensions](https://developer.apple.com/documentation/safariservices/safari-web-extensions), [Converting a Web Extension for Safari](https://developer.apple.com/documentation/safariservices/converting-a-web-extension-for-safari), and [Messaging Between the App and JavaScript](https://developer.apple.com/documentation/safariservices/messaging-between-the-app-and-javascript-in-a-safari-web-extension).

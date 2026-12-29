@@ -3,18 +3,15 @@ name: siever-ci
 description: Periodic GitHub Actions CI and test-trustworthiness audit combining objective job/step snapshots, actionlint/zizmor static checks, fake-green test triage, and 3x Red-Green fault-injection hardening.
 category: development
 risk: critical
-source: LeonEvo1103/siever
+source: https://github.com/LeonEvo1103/siever
 source_repo: LeonEvo1103/siever
 source_type: community
 license: MIT
-license_source: LeonEvo1103/siever/blob/435cd7c0f0fc30fddc90713eb86ebdba4e8675e7/LICENSE
+license_source: https://github.com/LeonEvo1103/siever/blob/435cd7c0f0fc30fddc90713eb86ebdba4e8675e7/LICENSE
 date_added: '2026-12-22'
 author: LeonEvo1103
 tags: [testing, ci-cd, github-actions, verification, flaky-tests]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Siever CI Governance (`siever-ci`)
 
@@ -43,7 +40,7 @@ tags: [testing, ci-cd, github-actions, verification, flaky-tests]
 
 ## Workflow
 
-1. **Collect objective snapshot (read-only):** Prefer a saved snapshot. For live access, obtain approval and review the external Siever checkout first. Its external script `skills/siever-ci/scripts/ci_snapshot.py` accepts `--repo-dir`, `--days` and `--out`. Use a read-only token and a private output directory. Never run untrusted project code with credentials. Inspect `actions_telemetry.job_sampling`, `reconciliation`, `actionlint`, and `zizmor` fields.
+1. **Collect objective snapshot (read-only):** Prefer a saved snapshot. For live access, obtain approval and review [the external Siever checkout](https://github.com/LeonEvo1103/siever/tree/435cd7c0f0fc30fddc90713eb86ebdba4e8675e7) first. Its external script `skills/siever-ci/scripts/ci_snapshot.py` accepts `--repo-dir`, `--days` and `--out`. Use a read-only token and a private output directory. Never run untrusted project code with credentials. Inspect `actions_telemetry.job_sampling`, `reconciliation`, `actionlint`, and `zizmor` fields.
 2. **Attribute completed jobs:** Classify each reconciled job's steps into six fixed buckets (`e2e`, `integration`, `unit`, `build_release`, `static_policy`, `other`) and report unreconciled jobs separately.
 3. **Propose PR 1 (Workflows only):** Verify every smell in source, reject false positives (such as intentional runner cleanup `chmod ... || true`), fix mutable checkout refs / swallowed errors / missing timeouts, and add safe path scoping or PR concurrency.
 4. **Triage fake-greens & harden hotspots (PR 2 — Tests only):** Inspect `skipped_samples`, `hardcoded_sleep_samples`, and recent `fix:` commits in a disposable checkout. Prove 3–5 high-churn invariants with 3× Green on clean code and 3× Red on controlled fault injection (handing off AI-agent E2E to `surfaceloom-verify` or native E2E runners).

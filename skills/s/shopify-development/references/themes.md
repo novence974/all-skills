@@ -495,5 +495,5 @@ Access custom data:
 
 - Theme Development: https://shopify.dev/docs/themes
 - Liquid Reference: https://shopify.dev/docs/api/liquid
-- Dawn Theme: Shopify/dawn
+- Dawn Theme: https://github.com/Shopify/dawn
 - Theme Check: https://shopify.dev/docs/themes/tools/theme-check

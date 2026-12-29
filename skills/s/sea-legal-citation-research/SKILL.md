@@ -10,9 +10,6 @@ author: ilhamfp
 tags: [legal, legislation, citation-verification, southeast-asia, indonesia, singapore, malaysia, brunei, sri-lanka, mcp]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Southeast & South Asia Legal Citation Research
 
 ## Overview
@@ -100,6 +97,6 @@ Expected result:
 
 ## Sources and related skills
 
-- Official Pasal.id MCP & documentation (Indonesia): https://pasal.id/hubungkan (`Aturio/pasal-id-mcp`)
-- Official Aturio regional readers & MCP documentation (SG, MY, BN, LK): Aturio/aturio-readers
+- Official Pasal.id MCP & documentation (Indonesia): https://pasal.id/hubungkan (`https://github.com/Aturio/pasal-id-mcp`)
+- Official Aturio regional readers & MCP documentation (SG, MY, BN, LK): https://github.com/Aturio/aturio-readers
 - Related skills in this catalog: `lex` (US/EU/CA legal context and contract scaffolding), `advogado-especialista` (Brazilian legal research), `legal-advisor` (policy drafting).

@@ -1,5 +1,0 @@
-name: "ruzzy"
-title: "Ruzzy Ruby Fuzzing"
-description: "Fuzz Ruby code/extensions with Ruzzy."
-category: "Development"
-include_in_prompt: false

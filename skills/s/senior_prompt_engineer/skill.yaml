@@ -1,5 +1,0 @@
-name: "senior_prompt_engineer"
-title: "Senior Prompt Engineer"
-description: "Prompt engineering and LLM evaluation Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

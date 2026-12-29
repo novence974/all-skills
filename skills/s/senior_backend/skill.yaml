@@ -1,5 +1,0 @@
-name: "senior_backend"
-title: "Senior Backend"
-description: "Builds and reviews Node.js REST APIs on PostgreSQL: OpenAPI-to-route scaffolding, schema and index analysis with migrations, HTTP load tests with a CI gate Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

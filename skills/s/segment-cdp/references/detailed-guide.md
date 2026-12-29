@@ -86,6 +86,6 @@ Report what ran, exact package/configuration versions, delivery/retention bounda
 ## References
 
 - [Segment HTTP API](https://segment.com/docs/connections/sources/catalog/libraries/server/http-api/)
-- Stripe webhook verification implementation
+- [Stripe webhook verification implementation](https://github.com/stripe/stripe-node/blob/master/src/Webhooks.ts)
 
 Related specialist roles are optional responsibilities, not installed tools or automatic delegation authority.

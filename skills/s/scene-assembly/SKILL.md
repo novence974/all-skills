@@ -3,7 +3,7 @@ name: scene-assembly
 description: Large scene layout in Blender with collections, linking, overrides, streaming-friendly organization, and set assembly via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -90,7 +90,3 @@ Prefer non-destructive linking for repeated kits.
 |-------|-----------|----------|
 | Collection Template | `references/collection-template.md` | When needed |
 | Linking Overrides | `references/linking-overrides.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `scene-assembly`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

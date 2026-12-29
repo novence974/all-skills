@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: ShianMike
 tags: [rust, tracing, tokio, spans, observability, async]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/bded8d8fb21948b851be7a4f873e6bbeced43890/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/bded8d8fb21948b851be7a4f873e6bbeced43890/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2815. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Tracing Async Spans
 
@@ -71,6 +68,6 @@ Run the [structured parent-check fixture](references/async-span-parent-leak.md).
 
 ## Related Skills and Documentation
 
-- For broader Tokio patterns and task instrumentation, see Rust Async Patterns.
-- For tracing across process boundaries, see Distributed Tracing.
+- For broader Tokio patterns and task instrumentation, see [Rust Async Patterns](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-async-patterns/SKILL.md).
+- For tracing across process boundaries, see [Distributed Tracing](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/distributed-tracing/SKILL.md).
 - The tracing APIs document [Span::enter](https://docs.rs/tracing/latest/tracing/struct.Span.html#method.enter), [Instrument](https://docs.rs/tracing/latest/tracing/trait.Instrument.html), and [Context::event_span](https://docs.rs/tracing-subscriber/latest/tracing_subscriber/layer/struct.Context.html#method.event_span).

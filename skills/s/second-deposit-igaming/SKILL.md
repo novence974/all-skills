@@ -11,11 +11,8 @@ author: "Yevhen Sychov"
 tags: [igaming, crm, retention, analytics, csv, xlsx, python]
 tools: [claude]
 license: "MIT"
-license_source: "igamingsychov/second-deposit-igaming/blob/main/LICENSE"
+license_source: "https://github.com/igamingsychov/second-deposit-igaming/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # second-deposit-igaming: why first-time depositors skip the second deposit
 
@@ -25,7 +22,7 @@ For industry professionals (casino CRM, retention, product and analytics teams).
 
 A Claude Code skill that reads casino back-office exports (deposits with all attempts; optionally withdrawals, bonuses, bets and players) as CSV or XLSX with any column names. It assigns every first-time depositor (FTD) one of 12 heuristic signals for not making a second deposit, estimates missed second deposits and Sum Dep per reason against a norm of similar players, computes 24 metrics, shows exploratory segments selected by an uncorrected heuristic z score and builds a list of recent FTDs for CRM with an action that depends on the player's state and country rules. Calculations run in local Python scripts (python3 3.9 or newer, standard library only). The inspector suppresses raw cell values; file/sheet/column names and small aggregates may still identify people. Review output locally before sharing.
 
-Source repository: igamingsychov/second-deposit-igaming (MIT, author Yevhen Sychov). The detailed instructions after the English sections are the Russian skill text with local review corrections. Support files used by the instructions: `scripts/`, `references/`, `examples/`.
+Source repository: https://github.com/igamingsychov/second-deposit-igaming (MIT, author Yevhen Sychov). The detailed instructions after the English sections are the Russian skill text with local review corrections. Support files used by the instructions: `scripts/`, `references/`, `examples/`.
 
 ## When to Use
 
@@ -149,9 +146,3 @@ The text below includes local safety and correctness amendments.
 - Ответственная игра: игроки с флагами из `rg_flags` исключены и из расчета, и из списка. Без флагов контактный список не включать.
 
 Определения сценариев, пороги и формулы: `references/scenarios.md`. Форматы выгрузок и `mapping.json`: `references/data.md`.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `examples/export-example.xlsx` — binary/example asset not bundled in this catalog entry.

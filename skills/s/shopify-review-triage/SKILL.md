@@ -11,11 +11,8 @@ author: alfredtech2026
 tags: [shopify, app-store-reviews, customer-feedback, triage, product-management, support]
 tools: [claude, cursor, codex, gemini, antigravity]
 license: "MIT"
-license_source: "alfredtech2026/shopify-app-review-brief/blob/main/LICENSE"
+license_source: "https://github.com/alfredtech2026/shopify-app-review-brief/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Shopify Review Triage — public low-star reviews to a P0–P3 brief
 
@@ -424,7 +421,7 @@ places:
 - [Free in-browser worksheet that automates the first pass](https://alfredtech2026.github.io/shopify-app-review-brief/tools/review-triage-worksheet.html)
 - [Two worked sample briefs over real public reviews](https://alfredtech2026.github.io/shopify-app-review-brief/#samples)
 
-Upstream source repository: alfredtech2026/shopify-app-review-brief (MIT).
+Upstream source repository: [alfredtech2026/shopify-app-review-brief](https://github.com/alfredtech2026/shopify-app-review-brief) (MIT).
 
 ## Counting and uncertainty rules
 

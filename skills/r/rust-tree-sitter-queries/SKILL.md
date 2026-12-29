@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: ShianMike
 tags: [rust, tree-sitter, ast, queries, syntax-analysis, utf-8]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/cedcdc4f7d98581a0f406bead9f5d15e392b43ca/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/cedcdc4f7d98581a0f406bead9f5d15e392b43ca/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2700. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Rust Tree-sitter Queries
 
@@ -70,6 +67,6 @@ Run the [top-level capture fixture](references/top-level-captures-and-byte-range
 
 ## Related Skills and Documentation
 
-- For the ast-grep CLI and YAML codemods, see ast-grep Codemods.
-- For Rust project and Cargo setup, see Systems Programming Rust Project.
+- For the ast-grep CLI and YAML codemods, see [ast-grep Codemods](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/ast-grep-codemods/SKILL.md).
+- For Rust project and Cargo setup, see [Systems Programming Rust Project](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/systems-programming-rust-project/SKILL.md).
 - Tree-sitter documents [query syntax](https://tree-sitter.github.io/tree-sitter/using-parsers/queries/1-syntax.html), [the Rust query cursor](https://docs.rs/tree-sitter/latest/tree_sitter/struct.QueryCursor.html), and [the Rust grammar binding](https://docs.rs/tree-sitter-rust/latest/tree_sitter_rust/).

@@ -7,14 +7,11 @@ source: community
 source_repo: cherry-nft/shuffle-social-calendar
 source_type: community
 license: MIT-0
-license_source: cherry-nft/shuffle-social-calendar/blob/2ae61e6ce60f8e50717c902cab41d8dea73d66f2/LICENSE
+license_source: https://github.com/cherry-nft/shuffle-social-calendar/blob/2ae61e6ce60f8e50717c902cab41d8dea73d66f2/LICENSE
 date_added: "2026-12-18"
 author: cherry-nft
 tags: [social-media, calendar, scheduling, shuffle, mcp, read-only]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Shuffle social calendar
 

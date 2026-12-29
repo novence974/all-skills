@@ -7,12 +7,9 @@ date_added: "2026-03-28"
 tags: [multi-tenancy, saas, row-level-security, postgresql, tenant-isolation]
 tools: [claude, cursor, gemini]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/c75b0672799c60c27dc2932bfc9848184f1604a9/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/c75b0672799c60c27dc2932bfc9848184f1604a9/LICENSE-CONTENT"
 license_attribution: "Guide submitted by sx4im in PR #411. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SaaS Multi-Tenant Architecture
 

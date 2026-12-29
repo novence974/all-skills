@@ -9,12 +9,9 @@ date_added: "2026-11-26"
 author: ozko00
 tags: [japan, tax, freelance, furusato-nozei, ideco, finance, cli]
 license: MIT
-license_source: "ozko00/setsuzei/blob/489450c7b8ee8752c11523f87dbae82b2a8a2252/LICENSE"
+license_source: "https://github.com/ozko00/setsuzei/blob/489450c7b8ee8752c11523f87dbae82b2a8a2252/LICENSE"
 license_attribution: "Adapted from ozko00/setsuzei for AAS. See LICENSE for the upstream notice."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Setsuzei: Japanese Year-End Tax Savings Estimate
 
@@ -22,7 +19,7 @@ license_attribution: "Adapted from ozko00/setsuzei for AAS. See LICENSE for the 
 
 Estimates Japanese national income tax and local resident tax for a freelancer or a person with a side job, and how much each of four year-end measures would still reduce them: furusato nozei (hometown tax donation), iDeCo, Small Enterprise Mutual Aid (shokibo kigyo kyosai), and the blue-return special deduction (aoiro shinkoku, 100k / 550k / 650k yen). It also computes two deductions that are claimed on the return, the medical-expense deduction (compared with the self-medication regime) and the life-insurance premium deduction, and lists which fields of the final tax return (kakutei shinkokusho, forms 1 and 2) the amounts go in.
 
-The skill does not let the model do tax arithmetic. It collects the user's projected figures, runs the open-source `setsuzei` CLI (ozko00/setsuzei, MIT), and explains the CLI's JSON output. Rates and thresholds live in the CLI's data file with a primary-source URL per number (National Tax Agency, Ministry of Internal Affairs and Communications, e-Gov).
+The skill does not let the model do tax arithmetic. It collects the user's projected figures, runs the open-source `setsuzei` CLI (https://github.com/ozko00/setsuzei, MIT), and explains the CLI's JSON output. Rates and thresholds live in the CLI's data file with a primary-source URL per number (National Tax Agency, Ministry of Internal Affairs and Communications, e-Gov).
 
 Scope: tax year 2026 (Reiwa 8) income tax and the fiscal 2027 resident tax that follows from it. Other skills in this catalog cover bookkeeping registers and accounting setups; none computes Japanese personal tax.
 
@@ -176,7 +173,7 @@ Expected result: current tax 713,900 yen (income tax 329,800 + resident tax 384,
 
 ## Sources and related skills
 
-- CLI source, tests, and the list of what is and is not calculated: ozko00/setsuzei
-- Per-number primary sources: ozko00/setsuzei/blob/v0.6.1/src/data/2026.ts
+- CLI source, tests, and the list of what is and is not calculated: https://github.com/ozko00/setsuzei
+- Per-number primary sources: https://github.com/ozko00/setsuzei/blob/v0.6.1/src/data/2026.ts
 - Browser version of the same calculation (no install): https://ozko00.github.io/setsuzei/
 - Related in this catalog: `tax-register` and `expense-accounting` build record-keeping templates; they do not estimate personal tax.

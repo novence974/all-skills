@@ -1,5 +1,0 @@
-name: "senior_data_scientist"
-title: "Senior Data Scientist"
-description: "Experiment sizing, feature profiling with leakage checks, and model evaluation from saved predictions, plus causal-inference workflows Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

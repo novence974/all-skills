@@ -534,5 +534,5 @@ class WeaviateVectorStore:
 
 - [Pinecone Docs](https://docs.pinecone.io/)
 - [Qdrant Docs](https://qdrant.tech/documentation/)
-- pgvector
+- [pgvector](https://github.com/pgvector/pgvector)
 - [Weaviate Docs](https://weaviate.io/developers/weaviate)

@@ -365,4 +365,4 @@ sast:
 
 Bandit JSON is not GitLab’s SAST report schema; the example stores raw artifacts only. Execute separate scan steps/jobs if both reports are required after one fails. Pin approved tool/ruleset/action versions before production use and scan untrusted source without running its build scripts or privileged hooks. Framework snippets are partial settings, not complete middleware stacks; CORS is not authorization. Referenced security-*.md files are not bundled.
 
-Primary references: [Bandit CLI](https://bandit.readthedocs.io/en/latest/man/bandit.html), ESLint Security, [Semgrep CLI](https://docs.semgrep.dev/cli-reference).
+Primary references: [Bandit CLI](https://bandit.readthedocs.io/en/latest/man/bandit.html), [ESLint Security](https://github.com/eslint-community/eslint-plugin-security), [Semgrep CLI](https://docs.semgrep.dev/cli-reference).

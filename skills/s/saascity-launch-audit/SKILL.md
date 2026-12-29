@@ -3,19 +3,16 @@ name: saascity-launch-audit
 description: "Audit homepage launch readiness, filter 1,600+ startup directories by Ahrefs DR and dofollow status via SaaSCity's keyless MCP, and check live directory backlinks."
 category: marketing
 risk: critical
-source: best-directories/directory-submission-skill
+source: https://github.com/best-directories/directory-submission-skill
 source_repo: best-directories/directory-submission-skill
 source_type: official
 upstream_commit: 243e8d02768b5bf4f952dd90c3a6949cd3ea96e2
 license: MIT
-license_source: best-directories/directory-submission-skill/blob/243e8d02768b5bf4f952dd90c3a6949cd3ea96e2/LICENSE
+license_source: https://github.com/best-directories/directory-submission-skill/blob/243e8d02768b5bf4f952dd90c3a6949cd3ea96e2/LICENSE
 date_added: "2026-11-27"
 author: best-directories
 tags: [marketing, seo, launch, directories, backlinks, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # SaaSCity Launch Audit & Directory Discovery
 
@@ -114,7 +111,7 @@ Expected result:
 
 ## Sources and related skills
 
-- Upstream open-source Lite skill (MIT): best-directories/directory-submission-skill (pinned to commit `243e8d02768b5bf4f952dd90c3a6949cd3ea96e2`)
+- Upstream open-source Lite skill (MIT): [best-directories/directory-submission-skill](https://github.com/best-directories/directory-submission-skill) (pinned to commit `243e8d02768b5bf4f952dd90c3a6949cd3ea96e2`)
 - Keyless MCP documentation: [saascity.io/mcp](https://saascity.io/mcp)
 - Public free dofollow directory index: [saascity.io/free-dofollow-directories](https://saascity.io/free-dofollow-directories)
 - Full directory submission kit overview: [saascity.io/agent-directory-submission-skill](https://saascity.io/agent-directory-submission-skill)
