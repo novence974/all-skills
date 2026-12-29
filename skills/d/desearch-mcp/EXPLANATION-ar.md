@@ -1,0 +1,18 @@
+# شرح مهارة: desearch-mcp
+
+## الاسم والعنوان
+- مجلد المهارة: `skills/desearch-mcp/`
+- العنوان: Desearch MCP
+- الترتيب في الفهرس العام: 1297 من 4628
+
+## وش تسوي هذه المهارة؟
+Use Desearch MCP when the user chooses Desearch for web research, X posts, people discovery, or company search and enrichment. Confirm before starting billed background tasks.
+
+## الشرح الكامل بالتفصيل
+الشرح التفصيلي الكامل، ومتى تُستخدم المهارة، وخطواتها، وقواعدها، موجود في ملف `SKILL.md` داخل هذا المجلد نفسه، وهو الملف الأساسي الذي يقرأه الوكيل عند تفعيل المهارة. ملف `skill.yaml` (إن وجد) فيه بيانات التسجيل والاكتشاف.
+
+## ملفات هذه المهارة (1 ملف)
+- `SKILL.md`
+
+## ملاحظة أمان
+السكربتات المرفقة (إن وجدت) منسوخة كما هي ولم تُشغَّل أثناء بناء هذه الحزمة. لا تشغّل أي سكربت إلا بعد مراجعته.

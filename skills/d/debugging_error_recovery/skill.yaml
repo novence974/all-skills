@@ -1,0 +1,5 @@
+name: "debugging_error_recovery"
+title: "Debugging & Error Recovery Protocols"
+description: "Graceful degradation strategies, automated retry policies with jitter, and circuit breaker implementations. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false

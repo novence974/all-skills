@@ -1,0 +1,5 @@
+name: "customer_interview_script"
+title: "Customer Interview Script"
+description: "Writes and times a customer interview script that collects past-behavior stories, not opinions Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

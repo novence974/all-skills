@@ -1,0 +1,5 @@
+name: "deploy_to_vercel"
+title: "Deploy to Vercel Pro"
+description: "Zero-configuration production deployment, edge routing, preview branches, and analytics setup on Vercel. Use when this method fits the requested task."
+category: "Privacy"
+include_in_prompt: false

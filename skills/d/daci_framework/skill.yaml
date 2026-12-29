@@ -1,0 +1,5 @@
+name: "daci_framework"
+title: "Daci Framework"
+description: "Assign Driver, Approver, Contributor and Informed roles for the decisions that keep stalling, then roll the chart out Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

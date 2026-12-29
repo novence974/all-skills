@@ -1,0 +1,19 @@
+# شرح مهارة: deja-handoff
+
+## الاسم والعنوان
+- مجلد المهارة: `skills/deja-handoff/`
+- العنوان: deja-handoff
+- الترتيب في الفهرس العام: 1276 من 4628
+
+## وش تسوي هذه المهارة؟
+Build a structured continuation brief from a past local coding session so another AI coding agent can pick up where it left off without losing settled decisions.
+
+## الشرح الكامل بالتفصيل
+الشرح التفصيلي الكامل، ومتى تُستخدم المهارة، وخطواتها، وقواعدها، موجود في ملف `SKILL.md` داخل هذا المجلد نفسه، وهو الملف الأساسي الذي يقرأه الوكيل عند تفعيل المهارة. ملف `skill.yaml` (إن وجد) فيه بيانات التسجيل والاكتشاف.
+
+## ملفات هذه المهارة (2 ملف)
+- `LICENSE`
+- `SKILL.md`
+
+## ملاحظة أمان
+السكربتات المرفقة (إن وجدت) منسوخة كما هي ولم تُشغَّل أثناء بناء هذه الحزمة. لا تشغّل أي سكربت إلا بعد مراجعته.

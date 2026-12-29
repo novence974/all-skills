@@ -1,0 +1,5 @@
+name: "customer_feedback_triage"
+title: "Customer Feedback Triage"
+description: "Cluster, score and route inbound feature requests from support, sales, NPS and exec asks, and draft honest replies Use when this method fits the requested task."
+category: "project-management"
+include_in_prompt: false

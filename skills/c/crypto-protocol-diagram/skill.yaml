@@ -1,0 +1,5 @@
+name: "crypto-protocol-diagram"
+title: "Crypto Protocol Diagram"
+description: "Diagram cryptographic protocols: parties, messages, keys and trust assumptions."
+category: "Development"
+include_in_prompt: false

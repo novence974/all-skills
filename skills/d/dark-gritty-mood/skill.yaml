@@ -1,0 +1,5 @@
+name: dark-gritty-mood
+description: "Dark, grim, gritty, rusty, abandoned, decayed, industrial, lonely, and melancholic mood direction for Blender."
+include_in_prompt: false
+source: arjun988/blender-skills
+license: MIT

@@ -1,0 +1,5 @@
+name: "deep_research"
+title: "Deep Literature & Fact Research"
+description: "Thorough multi-source research methodology with cross-referencing, academic citations, and bias detection. Use when this method fits the requested task."
+category: "Learning and customization"
+include_in_prompt: false

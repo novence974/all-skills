@@ -1,0 +1,5 @@
+name: "data_quality_auditor"
+title: "Data Quality Auditor"
+description: "Audit data quality across pipelines, warehouses, and stores Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "data_scientist"
+title: "Data Scientist"
+description: "Experiment design and A/B readouts (sample size, sample-ratio and contamination checks, tests with intervals), feature screening for leakage, model evaluation against a no-skill baseline, and fair experiment comparison Use when this method fits the requested task."
+category: "data-analytics"
+include_in_prompt: false

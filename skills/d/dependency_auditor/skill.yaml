@@ -1,0 +1,5 @@
+name: "dependency_auditor"
+title: "Dependency Auditor"
+description: "Inventories project dependencies, flags license conflicts and unresolved licenses, and phases upgrades across Python, Node.js, Go, Rust and Ruby; its vulnerability table is a small offline sample Use when this method fits the requested task."
+category: "engineering"
+include_in_prompt: false

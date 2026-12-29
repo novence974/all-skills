@@ -1,0 +1,5 @@
+name: "cs_onboard"
+title: "Cs Onboard"
+description: "Structured C-suite onboarding via a founder interview that captures company context into a persistent file used by all advisory skills Use when this method fits the requested task."
+category: "c-level-advisor"
+include_in_prompt: false

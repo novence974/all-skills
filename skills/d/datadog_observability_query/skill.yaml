@@ -1,0 +1,5 @@
+name: "datadog_observability_query"
+title: "Datadog Observability Query"
+description: "Query and analyze Datadog logs, metrics, monitors and traces via REST API. Use when this specific workflow fits the requested task."
+category: "Observability"
+include_in_prompt: false

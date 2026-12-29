@@ -1,0 +1,5 @@
+name: "deprecation_migration"
+title: "Deprecation & Version Migration"
+description: "Systematic migration playbooks to safely upgrade major framework versions and phase out deprecated APIs. Use when this method fits the requested task."
+category: "Creation"
+include_in_prompt: false
