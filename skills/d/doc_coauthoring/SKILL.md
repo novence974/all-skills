@@ -1,6 +1,6 @@
 ---
 name: "doc_coauthoring"
-description: "doc coauthoring"
+description: "Start from the user goal and the current state of the work. Apply this method for iterative document drafting framework with tone adaptation, structured outlining, and executive editing."
 ---
 
 # Collaborative Document Co-Authoring

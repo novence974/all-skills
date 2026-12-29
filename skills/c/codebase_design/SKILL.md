@@ -1,6 +1,6 @@
 ---
 name: "codebase_design"
-description: "codebase design"
+description: "Start from the user goal and the current state of the work. Apply this method for design scalable, decoupled codebases with clear dependency flow, ports & adapters, and clean interfaces."
 ---
 
 # Modular Codebase Design Principles

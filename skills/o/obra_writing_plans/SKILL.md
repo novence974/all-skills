@@ -1,6 +1,6 @@
 ---
 name: "obra_writing_plans"
-description: "obra writing plans"
+description: "Start from the user goal and the current state of the work. Apply this method for structured breakdown of complex software tasks into verifiable, bite sized checkpoints before writing code."
 ---
 
 # Step-by-Step Software Planning

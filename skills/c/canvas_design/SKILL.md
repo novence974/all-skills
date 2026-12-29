@@ -1,6 +1,6 @@
 ---
 name: "canvas_design"
-description: "canvas design"
+description: "Start from the user goal and the current state of the work. Apply this method for interactive 2d animations, generative graphics, and custom chart rendering using html5 canvas."
 ---
 
 # HTML5 Canvas Visuals & Generative Art

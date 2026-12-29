@@ -1,5 +1,5 @@
 ---
-name: go
+name: super-code-go
 description: "Language-specific super-code guidelines for go."
 risk: safe
 source: community

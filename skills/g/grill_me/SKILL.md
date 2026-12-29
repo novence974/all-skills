@@ -1,6 +1,6 @@
 ---
 name: "grill_me"
-description: "grill me"
+description: "Start from the user goal and the current state of the work. Apply this method for interrogate the developer with tough architectural questions to uncover blind spots before coding."
 ---
 
 # Interactive Architecture Griller

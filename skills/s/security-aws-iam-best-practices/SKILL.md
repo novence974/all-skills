@@ -1,5 +1,5 @@
 ---
-name: aws-iam-best-practices
+name: security-aws-iam-best-practices
 description: "IAM policy review, hardening, and least privilege implementation"
 category: security
 risk: critical

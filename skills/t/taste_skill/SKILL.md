@@ -1,6 +1,6 @@
 ---
 name: "taste_skill"
-description: "taste skill"
+description: "Start from the user goal and the current state of the work. Apply this method for equips coding agents with disciplined editorial art direction, visual pacing, quiet micro interactions, and browser finish checks to eliminate generic ai temp"
 ---
 
 # Anti-Slop Frontend Taste & Art Direction

@@ -1,5 +1,5 @@
 ---
-name: aws-compliance-checker
+name: security-aws-compliance-checker
 description: "Automated compliance checking against CIS, PCI-DSS, HIPAA, and SOC 2 benchmarks"
 category: security
 risk: critical

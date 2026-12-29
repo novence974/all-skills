@@ -1,6 +1,6 @@
 ---
 name: "top100_pdf"
-description: "top100 pdf"
+description: "Start from the user goal and the current state of the work. Apply this method for read, extract, merge, parse tables, and programmatically generate complex pdf documents."
 ---
 
 # PDF Document Master

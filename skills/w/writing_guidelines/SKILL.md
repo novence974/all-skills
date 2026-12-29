@@ -1,6 +1,6 @@
 ---
 name: "writing_guidelines"
-description: "writing guidelines"
+description: "Start from the user goal and the current state of the work. Apply this method for author clear technical guides, api documentation, readmes, and tutorials that developers love reading."
 ---
 
 # Technical Writing & Documentation

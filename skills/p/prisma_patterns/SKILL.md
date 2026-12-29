@@ -1,6 +1,6 @@
 ---
 name: "prisma_patterns"
-description: "prisma patterns"
+description: "Start from the user goal and the current state of the work. Apply this method for idiomatic schema design, migration strategies, and type safe relational queries using prisma orm."
 ---
 
 # Prisma ORM Database Patterns

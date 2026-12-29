@@ -1,5 +1,5 @@
 ---
-name: pc-games
+name: game-development-pc-games
 description: "PC and console game development principles. Engine selection, platform features, optimization strategies."
 risk: safe
 source: community

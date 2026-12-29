@@ -1,6 +1,6 @@
 ---
 name: "responsive_design"
-description: "responsive design"
+description: "Start from the user goal and the current state of the work. Apply this method for modern mobile first css architecture using container queries, css grid, clamp() scaling, and subgrid."
 ---
 
 # Fluid Responsive Web Design

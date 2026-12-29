@@ -1,5 +1,5 @@
 ---
-name: security-checklist
+name: monopoly-security-checklist
 description: Review a scoped architecture against evidence-based network, identity, data, secrets, dependency and incident-response controls.
 source: community
 date_added: "2026-06-14"

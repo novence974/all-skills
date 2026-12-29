@@ -1,6 +1,6 @@
 ---
 name: "marketing_campaign"
-description: "marketing campaign"
+description: "Start from the user goal and the current state of the work. Apply this method for data driven marketing campaign planning, audience segmentation, content calendars, and conversion funnels."
 ---
 
 # Marketing Campaign Strategy

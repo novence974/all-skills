@@ -1,6 +1,6 @@
 ---
 name: "ponytail_audit"
-description: "ponytail audit"
+description: "Start from the user goal and the current state of the work. Apply this method for senior engineer repository audit ranking correctness, security vulnerabilities, real load bottlenecks, missing tests, and dead code to delete."
 ---
 
 # Full-Repo Engineering & Security Audit

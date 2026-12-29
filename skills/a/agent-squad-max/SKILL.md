@@ -1,5 +1,5 @@
 ---
-name: max
+name: agent-squad-max
 description: "Cleans up and improves existing code without changing behavior."
 risk: safe
 source: community

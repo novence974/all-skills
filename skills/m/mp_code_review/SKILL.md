@@ -1,6 +1,6 @@
 ---
 name: "mp_code_review"
-description: "mp code review"
+description: "Start from the user goal and the current state of the work. Apply this method for deep typescript review checking type narrowing, inference safety, avoid any , and performance."
 ---
 
 # TypeScript Code Review Master

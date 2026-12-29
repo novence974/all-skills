@@ -1,6 +1,6 @@
 ---
 name: "shipping_and_launch"
-description: "shipping and launch"
+description: "Start from the user goal and the current state of the work. Apply this method for end to end launch checklist: dns verification, health check endpoints, rollout strategies, and rollback plans."
 ---
 
 # Shipping & Production Launch Protocol

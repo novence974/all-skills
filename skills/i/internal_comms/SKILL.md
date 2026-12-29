@@ -1,6 +1,6 @@
 ---
 name: "internal_comms"
-description: "internal comms"
+description: "Start from the user goal and the current state of the work. Apply this method for draft clear engineering updates, company announcements, incident post mortems, and release notes."
 ---
 
 # Internal Communications & Updates

@@ -1,5 +1,5 @@
 ---
-name: scale-benchmarks
+name: monopoly-scale-benchmarks
 description: Reference document for monopoly scale-benchmarks.
 source: community
 date_added: "2026-06-14"

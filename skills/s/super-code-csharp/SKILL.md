@@ -1,5 +1,5 @@
 ---
-name: csharp
+name: super-code-csharp
 description: "Language-specific super-code guidelines for csharp."
 risk: safe
 source: community

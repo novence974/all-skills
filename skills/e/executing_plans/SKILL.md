@@ -1,6 +1,6 @@
 ---
 name: "executing_plans"
-description: "executing plans"
+description: "Start from the user goal and the current state of the work. Apply this method for deterministic execution of architectural plans with automatic error recovery and state checkpointing."
 ---
 
 # Autonomous Plan Execution

@@ -1,6 +1,6 @@
 ---
 name: "writing_for_agents"
-description: "writing for agents"
+description: "Start from the user goal and the current state of the work. Apply this method for author unambiguous, machine parseable system prompts and markdown instructions for ai coding agents."
 ---
 
 # Writing Instructions for AI Agents

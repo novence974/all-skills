@@ -1,6 +1,6 @@
 ---
 name: "deep_research"
-description: "deep research"
+description: "Start from the user goal and the current state of the work. Apply this method for thorough multi source research methodology with cross referencing, academic citations, and bias detection."
 ---
 
 # Deep Literature & Fact Research

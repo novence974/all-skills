@@ -1,6 +1,6 @@
 ---
 name: "mp_diagnosing_bugs"
-description: "mp diagnosing bugs"
+description: "Start from the user goal and the current state of the work. Apply this method for trace subtle stack traces, isolate regression commits, and construct minimal reproductions for bugs."
 ---
 
 # Diagnosing Engineering Bugs

@@ -1,6 +1,6 @@
 ---
 name: "brand_guidelines"
-description: "brand guidelines"
+description: "Start from the user goal and the current state of the work. Apply this method for develop unified visual identities, color tokens, typography scales, and voice guidelines for products."
 ---
 
 # Brand Guidelines & Identity System

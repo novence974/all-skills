@@ -1,5 +1,5 @@
 ---
-name: sendblue-api
+name: sendblue-sendblue-api
 description: "Send and receive iMessage, SMS, and RCS from application code via the Sendblue HTTP API — text, media, group messages, send styles, reactions, typing indicators, status callbacks, and inbound webhooks."
 category: api-integration
 risk: critical

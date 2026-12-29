@@ -1,6 +1,6 @@
 ---
 name: "slack_gif_creator"
-description: "slack gif creator"
+description: "Start from the user goal and the current state of the work. Apply this method for create lightweight animated gifs, branded emoji reactions, and video snippets optimized for slack."
 ---
 
 # Custom Slack GIF & Meme Creator

@@ -1,6 +1,6 @@
 ---
 name: "django_security"
-description: "django security"
+description: "Start from the user goal and the current state of the work. Apply this method for security audit protocols for django: csrf protection, sql injection prevention, cors, and auth hardening."
 ---
 
 # Django Security Hardening

@@ -1,6 +1,6 @@
 ---
 name: "deploy_to_vercel"
-description: "deploy to vercel"
+description: "Start from the user goal and the current state of the work. Apply this method for zero configuration production deployment, edge routing, preview branches, and analytics setup on vercel."
 ---
 
 # Deploy to Vercel Pro

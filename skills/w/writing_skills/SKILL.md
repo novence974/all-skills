@@ -1,6 +1,6 @@
 ---
 name: "writing_skills"
-description: "writing skills"
+description: "Start from the user goal and the current state of the work. Apply this method for standardized authoring rules for writing declarative, self documenting agent skills with crisp yaml frontmatter."
 ---
 
 # Agent Skill Authoring & Formatting

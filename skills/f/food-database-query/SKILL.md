@@ -1,6 +1,6 @@
 ---
 name: food-database-query
-description: Food Database Query
+description: "技能名称 : Food Database Query 技能类型 : 数据查询与分析 创建日期 : 2026 01 06 版本 : v1.0"
 risk: critical
 source: community
 date_added: "2026-03-06"

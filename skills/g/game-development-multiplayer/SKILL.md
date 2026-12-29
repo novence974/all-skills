@@ -1,5 +1,5 @@
 ---
-name: multiplayer
+name: game-development-multiplayer
 description: "Multiplayer game development principles. Architecture, networking, synchronization."
 risk: none
 source: community

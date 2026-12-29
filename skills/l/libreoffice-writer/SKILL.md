@@ -1,5 +1,5 @@
 ---
-name: writer
+name: libreoffice-writer
 description: "Document creation, format conversion (ODT/DOCX/PDF), mail merge, and automation with LibreOffice Writer."
 category: document-processing
 risk: safe

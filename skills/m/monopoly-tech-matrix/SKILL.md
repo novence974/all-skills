@@ -1,5 +1,5 @@
 ---
-name: tech-matrix
+name: monopoly-tech-matrix
 description: Reference document for monopoly tech-matrix.
 source: community
 date_added: "2026-06-14"

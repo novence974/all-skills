@@ -1,6 +1,6 @@
 ---
 name: "react_native_skills"
-description: "react native skills"
+description: "Start from the user goal and the current state of the work. Apply this method for cross platform mobile engineering with react native, expo, native bridging, and responsive gestures."
 ---
 
 # React Native Mobile Skills

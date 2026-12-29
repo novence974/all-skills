@@ -1,6 +1,6 @@
 ---
 name: "top100_pptx"
-description: "top100 pptx"
+description: "Start from the user goal and the current state of the work. Apply this method for design, layout, and generate presentation slide decks with consistent visual hierarchy and theme palettes."
 ---
 
 # PowerPoint Presentation (PPTX)

@@ -1,6 +1,6 @@
 ---
 name: "mem_search"
-description: "mem search"
+description: "Start from the user goal and the current state of the work. Apply this method for layered workflow for querying past agent sessions filtering observation ids and timelines before retrieving raw tool payloads to save context tokens."
 ---
 
 # Persistent Cross-Session Agent Memory Search

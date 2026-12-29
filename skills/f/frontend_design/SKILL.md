@@ -1,6 +1,6 @@
 ---
 name: "frontend_design"
-description: "frontend design"
+description: "Start from the user goal and the current state of the work. Apply this method for design high converting, modern web interfaces with micro interactions, responsive typography, and design tokens."
 ---
 
 # Frontend UI/UX Design System

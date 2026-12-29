@@ -1,5 +1,5 @@
 ---
-name: 3d-games
+name: game-development-3d-games
 description: "3D game development principles. Rendering, shaders, physics, cameras."
 risk: none
 source: community

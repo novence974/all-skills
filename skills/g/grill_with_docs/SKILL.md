@@ -1,6 +1,6 @@
 ---
 name: "grill_with_docs"
-description: "grill with docs"
+description: "Start from the user goal and the current state of the work. Apply this method for challenge proposed architectures and pull requests against official upstream library documentation."
 ---
 
 # Documentation Stress-Testing

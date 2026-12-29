@@ -1,6 +1,6 @@
 ---
 name: "springboot_security"
-description: "springboot security"
+description: "Start from the user goal and the current state of the work. Apply this method for enterprise authentication and authorization with spring security, jwt, oauth2, and rbac filters."
 ---
 
 # Spring Boot Security Architecture

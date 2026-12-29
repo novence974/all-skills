@@ -1,6 +1,6 @@
 ---
 name: "understand_explain"
-description: "understand explain"
+description: "Start from the user goal and the current state of the work. Apply this method for produces structured deep dive explanations of files, functions, and modules mapped through dependency, call chain, and architectural knowledge graphs."
 ---
 
 # Codebase Knowledge-Graph Deep Explainer

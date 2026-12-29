@@ -1,5 +1,5 @@
 ---
-name: idea-evaluator-pro
+name: idea-evaluator-idea-evaluator-pro
 description: "The Pro Agent persona for idea evaluation. Logically supports an idea, arguing for its market fit, feasibility, and potential."
 category: agent-persona
 risk: safe

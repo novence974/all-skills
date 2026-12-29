@@ -1,6 +1,6 @@
 ---
 name: "redis_patterns"
-description: "redis patterns"
+description: "Start from the user goal and the current state of the work. Apply this method for production caching strategies, rate limiting, distributed locking, and pub/sub pipelines with redis."
 ---
 
 # Redis Caching & Pub/Sub Patterns

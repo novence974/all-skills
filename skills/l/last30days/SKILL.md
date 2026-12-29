@@ -1,6 +1,6 @@
 ---
 name: "last30days"
-description: "last30days"
+description: "Start from the user goal and the current state of the work. Apply this method for researches real world developer sentiment and emerging updates from the past 30 days across reddit, x, hacker news, and web sources."
 ---
 
 # Last 30 Days Community & Trend Research

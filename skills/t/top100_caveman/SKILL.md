@@ -1,6 +1,6 @@
 ---
 name: "top100_caveman"
-description: "top100 caveman"
+description: "Start from the user goal and the current state of the work. Apply this method for cuts coding agent output tokens by up to 65% by removing conversational fluff while keeping every technical fact, command, and diff intact."
 ---
 
 # Token-Saving Terse Coding Mode (Caveman)

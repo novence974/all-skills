@@ -1,5 +1,5 @@
 ---
-name: elixir
+name: super-code-elixir
 description: "Language-specific super-code guidelines for elixir."
 risk: safe
 source: community

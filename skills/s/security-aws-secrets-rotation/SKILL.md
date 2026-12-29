@@ -1,5 +1,5 @@
 ---
-name: aws-secrets-rotation
+name: security-aws-secrets-rotation
 description: "Automate AWS secrets rotation for RDS, API keys, and credentials"
 category: security
 risk: critical

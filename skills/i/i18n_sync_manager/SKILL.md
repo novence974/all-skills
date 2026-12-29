@@ -1,6 +1,6 @@
 ---
 name: "i18n_sync_manager"
-description: "i18n sync manager"
+description: "Start from the user goal and the current state of the work. Apply this method for automated extraction, synchronization, and translation key validation across multi language json files."
 ---
 
 # i18n Localization Sync Manager

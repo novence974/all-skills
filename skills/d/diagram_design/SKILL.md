@@ -1,6 +1,6 @@
 ---
 name: "diagram_design"
-description: "diagram design"
+description: "Start from the user goal and the current state of the work. Apply this method for generates 52 semantic diagram types architecture, er/database schemas, sequence flows, and state machines as self contained html/svg/png visuals."
 ---
 
 # Editorial Architecture & Engineering Diagrams

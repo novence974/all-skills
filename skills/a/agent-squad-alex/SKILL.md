@@ -1,5 +1,5 @@
 ---
-name: alex
+name: agent-squad-alex
 description: "Turns requirements into a precise, dependency-aware implementation plan."
 risk: safe
 source: community

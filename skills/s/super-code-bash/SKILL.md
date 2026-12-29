@@ -1,5 +1,5 @@
 ---
-name: bash
+name: super-code-bash
 description: "Language-specific super-code guidelines for bash."
 risk: safe
 source: community

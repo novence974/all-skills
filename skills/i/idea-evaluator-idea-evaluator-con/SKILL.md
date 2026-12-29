@@ -1,5 +1,5 @@
 ---
-name: idea-evaluator-con
+name: idea-evaluator-idea-evaluator-con
 description: "The Con Agent persona for idea evaluation. Critiques an idea by identifying potential flaws, risks, and market challenges."
 category: agent-persona
 risk: safe

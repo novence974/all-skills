@@ -1,5 +1,5 @@
 ---
-name: mobile-games
+name: game-development-mobile-games
 description: "Mobile game development principles. Touch input, battery, performance, app stores."
 risk: safe
 source: community

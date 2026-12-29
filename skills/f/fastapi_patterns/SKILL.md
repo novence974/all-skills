@@ -1,6 +1,6 @@
 ---
 name: "fastapi_patterns"
-description: "fastapi patterns"
+description: "Start from the user goal and the current state of the work. Apply this method for best practices for scalable python apis using fastapi, pydantic v2, dependency injection, and async routers."
 ---
 
 # FastAPI Production Patterns

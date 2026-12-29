@@ -1,6 +1,6 @@
 ---
 name: "code_review_quality"
-description: "code review quality"
+description: "Start from the user goal and the current state of the work. Apply this method for review code for idiomatic patterns, architectural hygiene, security boundaries, and documentation completeness."
 ---
 
 # Code Review & Architectural Quality

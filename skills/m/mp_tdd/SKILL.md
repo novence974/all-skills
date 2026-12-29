@@ -1,6 +1,6 @@
 ---
 name: "mp_tdd"
-description: "mp tdd"
+description: "Start from the user goal and the current state of the work. Apply this method for typescript first test driven development: write type contracts and unit tests to guide api design."
 ---
 
 # Matt Pocock TDD Methodology

@@ -1,6 +1,6 @@
 ---
 name: "using_git_worktrees"
-description: "using git worktrees"
+description: "Start from the user goal and the current state of the work. Apply this method for manage concurrent branches in separate working directories without clobbering stashes or context switching."
 ---
 
 # Git Worktrees Multi-Tasking

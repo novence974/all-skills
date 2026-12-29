@@ -1,6 +1,6 @@
 ---
 name: "theme_factory"
-description: "theme factory"
+description: "Start from the user goal and the current state of the work. Apply this method for generate cohesive light, dark, and high contrast color palettes with automatic wcag contrast math."
 ---
 
 # Design System Theme Factory

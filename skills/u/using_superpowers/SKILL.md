@@ -1,6 +1,6 @@
 ---
 name: "using_superpowers"
-description: "using superpowers"
+description: "Start from the user goal and the current state of the work. Apply this method for harness the full superpowers skill library to augment coding agents with systematic workflows."
 ---
 
 # Superpowers Agent Framework

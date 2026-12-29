@@ -1,6 +1,6 @@
 ---
 name: "to_tickets"
-description: "to tickets"
+description: "Start from the user goal and the current state of the work. Apply this method for transform broad engineering specifications into concise, ready to execute jira/linear tickets."
 ---
 
 # Spec-to-Tickets Breakdown

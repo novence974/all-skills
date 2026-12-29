@@ -1,6 +1,6 @@
 ---
 name: "code_simplification"
-description: "code simplification"
+description: "Start from the user goal and the current state of the work. Apply this method for refactor convoluted code into clean, readable, single responsibility functions without changing behavior."
 ---
 
 # Code Simplification & Pruning

@@ -1,6 +1,6 @@
 ---
 name: "interview_me"
-description: "interview me"
+description: "Start from the user goal and the current state of the work. Apply this method for interactive interview mode where the ai asks probing questions to clarify ambiguous software requirements."
 ---
 
 # Requirements Discovery Interviewer

@@ -1,5 +1,5 @@
 ---
-name: sendblue-notify
+name: sendblue-sendblue-notify
 description: "Text the user's phone when a long-running task, agent turn, or scheduled job finishes — via @sendblue/cli for outbound, optionally wired to a Claude Code Stop hook for automatic fire."
 category: automation
 risk: critical

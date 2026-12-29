@@ -1,6 +1,6 @@
 ---
 name: "top100_impeccable"
-description: "top100 impeccable"
+description: "Start from the user goal and the current state of the work. Apply this method for design director toolkit with specialized critique, polish, layout, color, typography, and animation modes for production web and mobile uis."
 ---
 
 # Production UI Craft, Critique & Polish

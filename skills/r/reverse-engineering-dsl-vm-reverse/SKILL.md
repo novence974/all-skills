@@ -1,5 +1,5 @@
 ---
-name: dsl-vm-reverse
+name: reverse-engineering-dsl-vm-reverse
 description: "Reverse JavaScript-based custom DSL/VM interpreters and risk-control engines: identify IIFE/switch-based opcode dispatch, extract opcode tables, and capture runtime semantics."
 risk: critical
 source: "zhaoxuya520/reverse-skill"

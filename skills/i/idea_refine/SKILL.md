@@ -1,6 +1,6 @@
 ---
 name: "idea_refine"
-description: "idea refine"
+description: "Start from the user goal and the current state of the work. Apply this method for turn raw concepts into crisp value propositions, user journeys, feature mvp scopes, and pitch summaries."
 ---
 
 # Product Idea Refinement

@@ -1,6 +1,6 @@
 ---
 name: "claude_api"
-description: "claude api"
+description: "Start from the user goal and the current state of the work. Apply this method for best practices for anthropic claude api: prompt caching, streaming responses, tool calling, and token budgeting."
 ---
 
 # Claude API Integration Patterns

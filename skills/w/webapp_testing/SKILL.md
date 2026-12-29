@@ -1,6 +1,6 @@
 ---
 name: "webapp_testing"
-description: "webapp testing"
+description: "Start from the user goal and the current state of the work. Apply this method for automated browser testing with playwright and puppeteer across user journeys, forms, and viewports."
 ---
 
 # End-to-End Web App Testing

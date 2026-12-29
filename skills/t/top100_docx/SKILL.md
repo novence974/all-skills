@@ -1,6 +1,6 @@
 ---
 name: "top100_docx"
-description: "top100 docx"
+description: "Start from the user goal and the current state of the work. Apply this method for create, format, and modify microsoft word documents with structured headings, tables, and styles."
 ---
 
 # Word Document (DOCX) Handler

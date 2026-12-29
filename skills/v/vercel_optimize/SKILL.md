@@ -1,6 +1,6 @@
 ---
 name: "vercel_optimize"
-description: "vercel optimize"
+description: "Start from the user goal and the current state of the work. Apply this method for fine tune vercel edge middleware, image optimization cdn, asset cache headers, and cold start reduction."
 ---
 
 # Vercel Performance & Edge Optimization

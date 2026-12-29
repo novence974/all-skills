@@ -1,6 +1,6 @@
 ---
 name: "algorithmic_art"
-description: "algorithmic art"
+description: "Start from the user goal and the current state of the work. Apply this method for mathematical pattern generation using shaders, svg geometry, noise functions, and fractal algorithms."
 ---
 
 # Algorithmic Art & Generative Patterns

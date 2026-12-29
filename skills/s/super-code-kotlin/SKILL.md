@@ -1,5 +1,5 @@
 ---
-name: kotlin
+name: super-code-kotlin
 description: "Language-specific super-code guidelines for kotlin."
 risk: safe
 source: community

@@ -1,6 +1,6 @@
 ---
 name: "mcp_builder"
-description: "mcp builder"
+description: "Start from the user goal and the current state of the work. Apply this method for build, test, and package model context protocol (mcp) servers to expose apis and tools to ai agents."
 ---
 
 # Model Context Protocol (MCP) Builder

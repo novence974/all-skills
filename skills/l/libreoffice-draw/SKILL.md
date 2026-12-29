@@ -1,5 +1,5 @@
 ---
-name: draw
+name: libreoffice-draw
 description: "Vector graphics and diagram creation, format conversion (ODG/SVG/PDF) with LibreOffice Draw."
 category: graphics-processing
 risk: safe

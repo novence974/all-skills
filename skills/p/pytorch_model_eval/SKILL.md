@@ -1,6 +1,6 @@
 ---
 name: "pytorch_model_eval"
-description: "pytorch model eval"
+description: "Start from the user goal and the current state of the work. Apply this method for model benchmarking, validation loss curves, precision recall metrics, and inference profiling in pytorch."
 ---
 
 # PyTorch Model Evaluation & Metrics

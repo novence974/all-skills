@@ -1,6 +1,6 @@
 ---
 name: "to_spec"
-description: "to spec"
+description: "Start from the user goal and the current state of the work. Apply this method for convert high level product requirement documents (prd) into rigorous engineering architecture specs."
 ---
 
 # PRD to Technical Specification

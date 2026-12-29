@@ -1,5 +1,5 @@
 ---
-name: patterns
+name: monopoly-patterns
 description: Reference document for monopoly patterns.
 source: community
 date_added: "2026-06-14"

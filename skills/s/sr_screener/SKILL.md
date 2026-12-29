@@ -1,6 +1,6 @@
 ---
 name: "sr_screener"
-description: "sr screener"
+description: "Start from the user goal and the current state of the work. Apply this method for accelerate medical and scientific systematic reviews by screening abstracts against inclusion/exclusion criteria."
 ---
 
 # Systematic Review Paper Screener

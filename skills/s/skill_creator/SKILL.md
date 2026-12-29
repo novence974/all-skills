@@ -1,6 +1,6 @@
 ---
 name: "skill_creator"
-description: "skill creator"
+description: "Start from the user goal and the current state of the work. Apply this method for author, structure, and test new ai agent skills following official anthropic and standard specifications."
 ---
 
 # AI Skill Creator & Architect

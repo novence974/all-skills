@@ -1,5 +1,5 @@
 ---
-name: game-design
+name: game-development-game-design
 description: "Game design principles. GDD structure, balancing, player psychology, progression."
 risk: none
 source: community

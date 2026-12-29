@@ -1,6 +1,6 @@
 ---
 name: speckit-updater
-description: SpecKit Safe Update
+description: "This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:"
 risk: critical
 source: community
 date_added: "2026-03-06"

@@ -1,6 +1,6 @@
 ---
 name: "swiftui_patterns"
-description: "swiftui patterns"
+description: "Start from the user goal and the current state of the work. Apply this method for modern reactive ios app architecture using swiftui, observation state, navigation stacks, and previews."
 ---
 
 # SwiftUI Native iOS Patterns

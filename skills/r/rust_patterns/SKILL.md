@@ -1,6 +1,6 @@
 ---
 name: "rust_patterns"
-description: "rust patterns"
+description: "Start from the user goal and the current state of the work. Apply this method for zero cost abstractions, memory safe lifetimes, trait architectures, and error propagation in rust."
 ---
 
 # Rust Idiomatic Systems Patterns

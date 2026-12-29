@@ -1,5 +1,5 @@
 ---
-name: scala
+name: super-code-scala
 description: "Language-specific super-code guidelines for scala."
 risk: safe
 source: community

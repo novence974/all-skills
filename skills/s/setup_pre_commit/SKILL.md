@@ -1,6 +1,6 @@
 ---
 name: "setup_pre_commit"
-description: "setup pre commit"
+description: "Start from the user goal and the current state of the work. Apply this method for configure lefthook, husky, eslint, prettier, and git hook scripts to enforce code hygiene on commit."
 ---
 
 # Pre-Commit Hooks & Lint Guardrails

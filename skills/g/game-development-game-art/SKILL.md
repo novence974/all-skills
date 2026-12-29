@@ -1,5 +1,5 @@
 ---
-name: game-art
+name: game-development-game-art
 description: "Game art principles. Visual style selection, asset pipeline, animation workflow."
 risk: none
 source: community

@@ -1,6 +1,6 @@
 ---
 name: "context_engineering"
-description: "context engineering"
+description: "Start from the user goal and the current state of the work. Apply this method for maximize llm context efficiency: compact transcripts, eliminate redundant tokens, and structure memory."
 ---
 
 # Agent Context Window Engineering

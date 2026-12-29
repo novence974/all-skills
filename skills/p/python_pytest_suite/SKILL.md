@@ -1,6 +1,6 @@
 ---
 name: "python_pytest_suite"
-description: "python pytest suite"
+description: "Start from the user goal and the current state of the work. Apply this method for advanced test automation with pytest fixtures, parameterization, mocking, and coverage analysis."
 ---
 
 # Python Pytest Automation Suite

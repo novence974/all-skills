@@ -1,5 +1,5 @@
 ---
-name: c
+name: super-code-c
 description: "Language-specific super-code guidelines for c."
 risk: safe
 source: community

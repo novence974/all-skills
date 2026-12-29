@@ -1,6 +1,6 @@
 ---
 name: "top100_triage"
-description: "top100 triage"
+description: "Start from the user goal and the current state of the work. Apply this method for rapidly triage bug reports and feature requests: verify reproducibility, assign severities, and tag."
 ---
 
 # Issue Triage & Prioritization

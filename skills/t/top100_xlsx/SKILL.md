@@ -1,6 +1,6 @@
 ---
 name: "top100_xlsx"
-description: "top100 xlsx"
+description: "Start from the user goal and the current state of the work. Apply this method for create, compute, analyze, and format excel spreadsheets with complex formulas and financial models."
 ---
 
 # Excel Spreadsheet (XLSX) Pro

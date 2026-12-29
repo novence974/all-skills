@@ -1,5 +1,5 @@
 ---
-name: typescript
+name: super-code-typescript
 description: "Language-specific super-code guidelines for typescript."
 risk: safe
 source: community

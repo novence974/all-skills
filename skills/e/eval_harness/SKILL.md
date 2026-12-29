@@ -1,6 +1,6 @@
 ---
 name: "eval_harness"
-description: "eval harness"
+description: "Start from the user goal and the current state of the work. Apply this method for systematic testing framework to evaluate llm prompt performance, accuracy, drift, and latency."
 ---
 
 # AI Evaluation & Benchmarking Harness

@@ -1,6 +1,6 @@
 ---
 name: offensive-netexec
-description: ">"
+description: "Authorized NetExec (nxc) usage reference for assessing Windows network services on systems the user owns or has explicit written permission to test."
 ---
 
 > **Safety adaptation (local install):** Authorized, defensive use only — apply solely to systems the user owns or has explicit written permission to assess. Never exfiltrate secrets, bypass safeguards, or run destructive actions. Source: SnailSploit/claude-red (MIT License, Copyright (c) 2024-2025 SnailSploit / Kai Aizen).

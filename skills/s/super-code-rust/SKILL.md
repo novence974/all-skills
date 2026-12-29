@@ -1,5 +1,5 @@
 ---
-name: rust
+name: super-code-rust
 description: "Language-specific super-code guidelines for rust."
 risk: safe
 source: community

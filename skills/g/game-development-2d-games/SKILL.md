@@ -1,5 +1,5 @@
 ---
-name: 2d-games
+name: game-development-2d-games
 description: >-
   2D game development principles. Sprites, atlases, tilemaps, physics, cameras,
   and genre patterns (platformer, top-down). Use for canvas/Phaser/Kaplay/Pixi
