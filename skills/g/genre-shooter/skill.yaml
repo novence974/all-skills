@@ -1,5 +1,0 @@
-name: genre-shooter
-description: "Art direction for FPS, TPS, shooter, battle royale, and extraction-shooter maps and props in Blender with sightline and cover language."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

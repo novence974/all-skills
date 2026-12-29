@@ -9,12 +9,9 @@ date_added: "2026-12-08"
 author: floo
 tags: [deployment, hosting, mcp, postgres, production]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/ba1f53c01b92748068f2e2a2d2fd2efaef817392/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/ba1f53c01b92748068f2e2a2d2fd2efaef817392/LICENSE-CONTENT"
 license_attribution: "Original guide by pdonohoe02 in PR #2969, integrated in PR #2972. Applies to AAS prose. External services and software have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Floo
 

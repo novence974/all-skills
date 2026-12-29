@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [geoparquet, parquet, pyarrow, geospatial, metadata, validation]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/e7205636ca0512a82ea59d6075c47a7857d42f79/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/e7205636ca0512a82ea59d6075c47a7857d42f79/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2687. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # GeoParquet Metadata Validation
 
@@ -89,4 +86,4 @@ Expected result: PASS with scope="metadata_only" and explicit CRS status (DEFAUL
 ## Sources and related skills
 
 - [GeoParquet 1.1.0 Specification](https://geoparquet.org/releases/v1.1.0/)
-- Related skills: geospatial-python, duckdb-analytics.
+- Related skills: [geospatial-python](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/geospatial-python/SKILL.md), [duckdb-analytics](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/duckdb-analytics/SKILL.md).

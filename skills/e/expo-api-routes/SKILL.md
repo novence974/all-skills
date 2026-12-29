@@ -1,17 +1,15 @@
 ---
 name: expo-api-routes
 description: Guidelines for creating API routes in Expo Router with EAS Hosting
-risk: critical
-source: expo/skills/tree/main/plugins/expo/skills/expo-api-routes
-source_repo: expo/skills
-source_type: official
-date_added: 2026-07-01
 license: MIT
-license_source: expo/skills/blob/main/LICENSE
+metadata:
+  aas-risk: critical
+  aas-source: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-api-routes
+  aas-source-repo: expo/skills
+  aas-source-type: official
+  aas-date-added: '2026-07-01'
+  aas-license-source: https://github.com/expo/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 ## When to Use API Routes
 

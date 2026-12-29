@@ -6,14 +6,11 @@ risk: none
 source: self
 source_type: self
 license: CC-BY-3.0
-license_source: google/eng-practices/blob/master/LICENSE
+license_source: https://github.com/google/eng-practices/blob/master/LICENSE
 date_added: "2026-11-16"
 author: instax-dutta
 tags: [code-review, pull-request, changelist, engineering-practices, communication, review-etiquette]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Google Code Review
 
@@ -146,10 +143,10 @@ private customer data from a diff into the review body.
 ## Sources and related skills
 
 - Google's engineering practices, CC-BY 3.0:
-  google/eng-practices
+  <https://github.com/google/eng-practices>
 - Upstream skill repository, including the full reviewer guide, developer guide
   and emergency policy:
-  instax-dutta/google-code-review
+  <https://github.com/instax-dutta/google-code-review>
 
 This skill text is a derivative of Google's eng-practices documentation and is
 distributed under CC BY 3.0, the same license as the source. It condenses and

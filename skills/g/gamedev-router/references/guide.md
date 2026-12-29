@@ -11,7 +11,7 @@ Check the target's build and runtime entry point before treating a bundled libra
 | 1 | Godot | `project.godot` | `skills/godot/` |
 | 2 | Unreal | `*.uproject` | `skills/unreal/` |
 | 3 | Unity | `Assets/` **and** `ProjectSettings/ProjectVersion.txt` | `skills/unity/` |
-| 4 | Ebitengine | `go.mod` requiring `hajimehoshi/ebiten/v2` | `skills/ebitengine/` |
+| 4 | Ebitengine | `go.mod` requiring `github.com/hajimehoshi/ebiten/v2` | `skills/ebitengine/` |
 | 5 | Bevy | `Cargo.toml` with a `bevy` dependency | `skills/other-engines/bevy-ecs/` |
 | 6 | Phaser | `package.json` dep `phaser` | `skills/web-engines/phaser-*` |
 | 7 | PixiJS | `package.json` dep `pixi.js` **in a game** (not a dashboard or chart) | `skills/web-engines/pixijs-rendering/` |
@@ -22,10 +22,10 @@ Check the target's build and runtime entry point before treating a bundled libra
 | 12 | Roblox | `*.rbxl(x)` / `*.project.json` (Rojo) | `skills/other-engines/roblox-*` |
 
 For secondary signals, the Godot-C#/Unity/Bevy, Defold/LÖVE/Lua and multi-web disambiguation
-rules, monorepos, and plain-text engine mentions, read `references/engine-detection.md`.
+rules, monorepos, and plain-text engine mentions, read [`references/engine-detection.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/router/references/engine-detection.md).
 
 **Read the pinned version first.** After identifying the engine, read its version from project
-metadata or dependency locks (sources in `references/engine-detection.md`) before choosing APIs.
+metadata or dependency locks (sources in [`references/engine-detection.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/router/references/engine-detection.md)) before choosing APIs.
 Existing projects keep their pinned version unless migration is requested; the catalog baseline
 is only for new projects. Each engine skill states its baseline; the catalog-wide table is
 `docs/VERSION-SUPPORT.md` in the source repository (it is not installed with the router).
@@ -176,7 +176,7 @@ in game code (achievements, overlay, lobbies) have no skill: point to the engine
 (GodotSteam, Steamworks.NET or Facepunch.Steamworks, Online Subsystem Steam) and say so.
 
 For the exhaustive per-skill trigger list and every engine binding, read
-`references/routing-table.md`.
+[`references/routing-table.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/router/references/routing-table.md).
 
 ## 4. Official vendor tools
 
@@ -229,7 +229,7 @@ will open the platformer skill's `feel-tuning.md` reference for the tuning numbe
   the portable concept/algorithm and defers to the engine skill for code; the **genre** skill owns
   structure/glue and links out instead of re-teaching a primitive. Shared requests follow §3c.
 - **Hand-offs:** when a genre's `composes` names a slot like `*-2d-movement`, bind it to the
-  detected engine. If that engine lacks the exact skill, see §7 and `references/routing-table.md`
+  detected engine. If that engine lacks the exact skill, see §7 and [`references/routing-table.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/router/references/routing-table.md)
   ("Binding gaps").
 
 ## 7. Unknown-engine & no-skill fallback
@@ -245,7 +245,7 @@ will open the platformer skill's `feel-tuning.md` reference for the tuning numbe
 4. Never invent an engine or load an engine skill on a guess.
 
 **Custom, proprietary, in-house, or unsupported engine:** keep that engine and its toolchain.
-Read `references/custom-engines.md` to map the relevant discipline/genre concepts onto verified
+Read [`references/custom-engines.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/router/references/custom-engines.md) to map the relevant discipline/genre concepts onto verified
 project APIs, using local documentation, headers/source, examples, and build/test commands.
 No catalog engine skill is required. Do not switch engines or invent a compatible API.
 
@@ -301,6 +301,6 @@ and offer to load it if the user confirms.
 ## References
 
 - Full engine fingerprints, secondary signals, version sources and disambiguation:
-  `references/engine-detection.md`.
-- Exhaustive per-skill trigger words, engine bindings, and binding gaps: `references/routing-table.md`.
-- Custom/proprietary or unsupported engine integration: `references/custom-engines.md`.
+  [`references/engine-detection.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/router/references/engine-detection.md).
+- Exhaustive per-skill trigger words, engine bindings, and binding gaps: [`references/routing-table.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/router/references/routing-table.md).
+- Custom/proprietary or unsupported engine integration: [`references/custom-engines.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/router/references/custom-engines.md).

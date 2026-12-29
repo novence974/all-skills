@@ -3,7 +3,7 @@ name: fact-check-x-complete
 description: "Compare claims from one or more AI answers, verify their citations against public primary sources, and produce an evidence-linked fact-check report without installing a bundled browser runtime."
 category: research
 risk: critical
-source: ASI2030/Fact-Check-X/tree/4dd7eef0452a4c31e4b3b3b0d643c9daeea7fdbe
+source: https://github.com/ASI2030/Fact-Check-X/tree/4dd7eef0452a4c31e4b3b3b0d643c9daeea7fdbe
 source_repo: ASI2030/Fact-Check-X
 source_type: official
 date_added: "2026-07-31"
@@ -11,11 +11,8 @@ author: ASI2030
 tags: [fact-checking, research, evidence, source-verification]
 tools: [claude, codex, cursor, gemini]
 license: Apache-2.0
-license_source: ASI2030/Fact-Check-X/blob/4dd7eef0452a4c31e4b3b3b0d643c9daeea7fdbe/LICENSE
+license_source: https://github.com/ASI2030/Fact-Check-X/blob/4dd7eef0452a4c31e4b3b3b0d643c9daeea7fdbe/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Fact-Check-X Complete
 

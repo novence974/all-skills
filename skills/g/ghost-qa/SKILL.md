@@ -17,12 +17,9 @@ tags:
   - e2e
   - mcp
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/2397"
-license_attribution: "Author declaration in PR #2397. AAS adaptation of the guide from avivgerz-hue/ghost-qa. See LICENSE from avivgerz-hue/ghost-qa/blob/dc728f3d00adf5b54cb3545ad5b830905b330d0a/LICENSE."
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/2397"
+license_attribution: "Author declaration in PR #2397. AAS adaptation of the guide from avivgerz-hue/ghost-qa. See LICENSE from https://github.com/avivgerz-hue/ghost-qa/blob/dc728f3d00adf5b54cb3545ad5b830905b330d0a/LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Ghost-QA — Autonomous Headless Playwright Browser QA Skill
 
@@ -76,4 +73,4 @@ For a disposable local dashboard with a mobile overflow report, run the viewport
 
 ## Sources
 
-- Ghost-QA project and setup
+- [Ghost-QA project and setup](https://github.com/avivgerz-hue/ghost-qa)

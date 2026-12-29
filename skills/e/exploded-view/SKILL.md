@@ -2,16 +2,13 @@
 name: "exploded-view"
 description: "Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x-ray shells, a section cut through the casing."
 risk: "safe"
-source: "Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/exploded-view/SKILL.md"
+source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/exploded-view/SKILL.md"
 source_repo: "Moh4696/open-3d-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE"
+license_source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Exploded view
 
@@ -21,7 +18,7 @@ Builds interactive 3D explainers of how a machine or product works, in three.js,
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/exploded-view/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/Moh4696/open-3d-skills/tree/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/exploded-view).
 
 People understand a machine when they see it come apart in the order it was put together, with each part named where it sits. This skill does that in the browser: parts slide apart along sensible lines, outer shells go ghostly or get cut open, and labels follow their parts without ever sitting on top of the model.
 
@@ -29,7 +26,7 @@ People understand a machine when they see it come apart in the order it was put 
 
 | File | What it does |
 | --- | --- |
-| `assets/explode.js` | `Exploder` (staged explode), `Labels` (pinned labels with leader lines), `Xray`, `Section` (clipping plane through shells), `Picker` (hover and click) |
+| [`assets/explode.js`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/exploded-view/assets/explode.js) | `Exploder` (staged explode), `Labels` (pinned labels with leader lines), `Xray`, `Section` (clipping plane through shells), `Picker` (hover and click) |
 | `assets/demo/` | A complete page: a code-built induction motor taken apart, with sliders, x-ray and section. `?explode=1`, `?cut=1`, `?xray=1` set the state |
 
 Requires three.js (r169 in the demo's import map). Build the model with `threejs-scene` techniques or load a GLB.
@@ -67,9 +64,3 @@ ex.set(t);   // 0 assembled .. 1 exploded; ease toward a target each frame for s
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Camera and framing · Driving it from scroll · Rendering
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/demo` — runtime or user-project path, created during use.

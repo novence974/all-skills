@@ -2,16 +2,13 @@
 name: "godot-2d-movement"
 description: "Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test."
 risk: "safe"
-source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-2d-movement/SKILL.md"
+source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-2d-movement/SKILL.md"
 source_repo: "gamedev-skills/awesome-gamedev-agent-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "Apache-2.0"
-license_source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
+license_source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Godot 2D Movement (4.x)
 
@@ -21,7 +18,7 @@ Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-dow
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Match the project’s engine version. Test the smallest playable case before integrating.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-2d-movement/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-2d-movement). Match the project’s engine version. Test the smallest playable case before integrating.
 
 Write `CharacterBody2D` controllers that land, run, jump and slide the way the engine expects,
 then prove it with a headless test. Targets **Godot 4.7**; check `config/features` in
@@ -44,7 +41,7 @@ then prove it with a headless test. Targets **Godot 4.7**; check `config/feature
 6. **Verify before you finish** (paths are relative to this skill's folder):
    - If `godot-nodes-scenes` is installed, run `python3 ../godot-nodes-scenes/scripts/check_godot_project.py <project>`
      after adding or moving scenes and scripts; fix every `ERROR`.
-   - Copy `assets/test_character_controller.gd` to `res://tests/`, set the action names at
+   - Copy [`assets/test_character_controller.gd`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-2d-movement/assets/test_character_controller.gd) to `res://tests/`, set the action names at
      the top to the project's, and run
      `godot --headless --path <project> --script res://tests/test_character_controller.gd -- res://player.tscn`.
      Exit 0 means the body landed, jumped and ran (or, floating, moved on both axes without
@@ -59,9 +56,3 @@ then prove it with a headless test. Targets **Godot 4.7**; check `config/feature
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Patterns · Gotchas · References
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/test_character_controller.gd` — file not bundled in this catalog entry.

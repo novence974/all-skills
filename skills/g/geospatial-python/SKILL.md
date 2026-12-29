@@ -9,12 +9,9 @@ date_added: "2026-11-30"
 author: ShianMike
 tags: [geospatial, geopandas, shapely, pyproj, rasterio, gis, crs]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/f9189e6e3315bc143f8d790a45e2bb612d6b1a9d/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/f9189e6e3315bc143f8d790a45e2bb612d6b1a9d/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2656. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Geospatial Python
 
@@ -58,6 +55,6 @@ Work on read-only copies or temporary output directories before overwriting geos
 
 ## Related Skills and Documentation
 
-- For labeled multi-dimensional array alignment on gridded scientific data, see Xarray Coordinate Alignment.
-- For tabular modeling and analysis workflows, see Data Scientist.
+- For labeled multi-dimensional array alignment on gridded scientific data, see [Xarray Coordinate Alignment](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/xarray-coordinate-alignment/SKILL.md).
+- For tabular modeling and analysis workflows, see [Data Scientist](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/data-scientist/SKILL.md).
 - See the official documentation for [GeoPandas projections](https://geopandas.org/en/stable/docs/user_guide/projections.html), [Shapely `make_valid`](https://shapely.readthedocs.io/en/stable/manual.html#shapely.make_valid), and [Rasterio coordinate systems](https://rasterio.readthedocs.io/en/stable/topics/crs.html).

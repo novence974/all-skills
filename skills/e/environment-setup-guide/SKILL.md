@@ -1,16 +1,14 @@
 ---
 name: environment-setup-guide
-description: "Guide developers through setting up development environments with proper tools, dependencies, and configurations"
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: Guide developers through setting up development environments with proper tools, dependencies, and configurations
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/4ee8a0361fe9a5291040544b1d28e11e88d54fb8/LICENSE"
-license_attribution: "Guide submitted by Mohammad-Faiz-Cloud-Engineer in PR #15. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/sickn33/agentic-awesome-skills/blob/4ee8a0361fe9a5291040544b1d28e11e88d54fb8/LICENSE
+  aas-license-attribution: 'Guide submitted by Mohammad-Faiz-Cloud-Engineer in PR #15. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms.'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Environment Setup Guide
 
@@ -130,7 +128,7 @@ npm --version   # Should show 10.x.x or higher
 
 \`\`\`bash
 # Clone the repository
-git clone your-repo/project.git
+git clone https://github.com/your-repo/project.git
 cd project
 
 # Install dependencies
@@ -489,8 +487,8 @@ echo "✅ Setup complete! Run 'npm run dev' to start"
 - [Docker Documentation](https://docs.docker.com/get-started/)
 - [Homebrew (macOS)](https://brew.sh/)
 - [Chocolatey (Windows)](https://chocolatey.org/)
-- nvm (Node Version Manager)
-- pyenv (Python Version Manager)
+- [nvm (Node Version Manager)](https://github.com/nvm-sh/nvm)
+- [pyenv (Python Version Manager)](https://github.com/pyenv/pyenv)
 
 ---
 

@@ -2,20 +2,17 @@
 name: go-playwright
 description: "Expert capability for robust, stealthy, and efficient browser automation using Playwright Go."
 risk: critical
-source: "playwright-community/playwright-go"
+source: "https://github.com/playwright-community/playwright-go"
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/d6fd03cea71825a19eb57c910b070d734c8c8ed0/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/d6fd03cea71825a19eb57c910b070d734c8c8ed0/LICENSE"
 license_attribution: "Guide submitted by 8hrsk in PR #71. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Playwright Go Automation Expert
 
 ## Overview
-This skill provides a comprehensive framework for writing high-performance, production-grade browser automation scripts using `playwright-community/playwright-go`. It enforces architectural best practices (contexts over instances), robust error handling, structured logging (Zap), and advanced human-emulation techniques to bypass anti-bot systems.
+This skill provides a comprehensive framework for writing high-performance, production-grade browser automation scripts using `github.com/playwright-community/playwright-go`. It enforces architectural best practices (contexts over instances), robust error handling, structured logging (Zap), and advanced human-emulation techniques to bypass anti-bot systems.
 
 ## When to Use This Skill
 - Use when the user asks to "scrape," "automate," or "test" a website using Go.
@@ -31,7 +28,7 @@ This skill provides a comprehensive framework for writing high-performance, prod
 - **External effects:** Navigation, page scripts and clicks can modify remote state; inspect and scope them before execution.
 
 ## Limitations
-- **Environment Dependencies:** Requires Playwright drivers and browsers to be installed (`go run playwright-community/playwright-go/cmd/playwright@<reviewed-exact-version> install --with-deps`).
+- **Environment Dependencies:** Requires Playwright drivers and browsers to be installed (`go run github.com/playwright-community/playwright-go/cmd/playwright@<reviewed-exact-version> install --with-deps`).
 - **Resource Intensity:** Launching full browser instances (even headless) consumes significant RAM/CPU. Use single-browser/multi-context architecture.
 - **Bot Detection:** While this skill includes stealth techniques, extremely strict anti-bot systems (e.g., rigorous Cloudflare settings) may still detect automation.
 - **CAPTCHAs:** Does not include built-in CAPTCHA solving capabilities.
@@ -67,7 +64,7 @@ To bypass anti-bot systems (Cloudflare, Akamai), the generated code must **imita
 
 ### 5. Documentation Usage
 - **Primary Source:** Check the official API documentation for the pinned playwright-go version before generating unfamiliar or version-sensitive calls.
-- **Fallback:** Refer to the official docs [playwright-go documentation](https://pkg.go.dev/playwright-community/playwright-go#section-documentation) when:
+- **Fallback:** Refer to the official docs [playwright-go documentation](https://pkg.go.dev/github.com/playwright-community/playwright-go#section-documentation) when:
   - You encounter an unknown error.
   - You need to implement complex network interception or authentication flows.
   - The API has changed significantly.

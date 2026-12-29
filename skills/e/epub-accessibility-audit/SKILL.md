@@ -9,12 +9,9 @@ date_added: "2026-12-01"
 author: Koushik-Katkam
 tags: [epub, epubcheck, accessibility, epub-a11y, validation, publishing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/52c8d00a804c81c837c6f569df043586a58a7ab5/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/52c8d00a804c81c837c6f569df043586a58a7ab5/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2692. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # EPUB Accessibility Audit
 
@@ -91,4 +88,4 @@ Expected result: Valid accessible EPUB passes structural and automated a11y chec
 
 - [W3C EPUB 3.3 Recommendation](https://www.w3.org/TR/epub-33/)
 - [W3C EPUB Accessibility 1.1](https://www.w3.org/TR/epub-a11y-11/)
-- Related skills: accessibility-compliance-accessibility-audit, better-accessibility, ui-a11y.
+- Related skills: [accessibility-compliance-accessibility-audit](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/accessibility-compliance-accessibility-audit/SKILL.md), [better-accessibility](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/better-accessibility/SKILL.md), [ui-a11y](https://github.com/sickn33/agentic-awesome-skills/blob/e4dcf3977b6d1e18a2539f630bd82c2433d283e2/skills/ui-a11y/SKILL.md).

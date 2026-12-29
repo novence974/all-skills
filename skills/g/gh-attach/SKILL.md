@@ -9,7 +9,7 @@ source_repo: sudosubin/gh-attach
 date_added: "2026-08-01"
 author: sudosubin
 license: MIT
-license_source: "sudosubin/gh-attach/blob/main/LICENSE"
+license_source: "https://github.com/sudosubin/gh-attach/blob/main/LICENSE"
 tags:
   - github
   - attachments
@@ -31,14 +31,11 @@ plugin:
     docs: SKILL.md
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Upload and download GitHub user-attachments (gh-attach)
 
 GitHub has **no public API** for user-attachments. The web UI uses an internal
-endpoint that mints `user-attachments` URLs whose visibility follows the
-repository they belong to. `gh-attach`
+endpoint that mints `github.com/user-attachments` URLs whose visibility follows the
+repository they belong to. [`gh-attach`](https://github.com/sudosubin/gh-attach)
 (MIT, sudosubin) replicates that drag-and-drop flow as a `gh` CLI extension, so an
 agent can upload a local file from the terminal, get a URL back, and later download
 an attachment URL to a file.

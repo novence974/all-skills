@@ -62,7 +62,7 @@ Use the repository’s pinned package manager and linker/hoisting configuration.
 
 ### `settings.gradle`
 
-Register the React Native Gradle plugin and Expo autolinking. Reference: bare-minimum template `settings.gradle`.
+Register the React Native Gradle plugin and Expo autolinking. Reference: [bare-minimum template `settings.gradle`](https://github.com/expo/expo/blob/main/templates/expo-template-bare-minimum/android/settings.gradle).
 
 ```groovy
 pluginManagement {
@@ -130,7 +130,7 @@ apply plugin: "com.facebook.react.rootproject"
 
 ### `app/build.gradle`
 
-Apply the React Native plugin and configure the `react { ... }` block. The full template is at bare-minimum `app/build.gradle`; the minimum that must change in your existing module:
+Apply the React Native plugin and configure the `react { ... }` block. The full template is at [bare-minimum `app/build.gradle`](https://github.com/expo/expo/blob/main/templates/expo-template-bare-minimum/android/app/build.gradle); the minimum that must change in your existing module:
 
 ```groovy
 apply plugin: "com.android.application"
@@ -279,7 +279,7 @@ The integrated approach drives iOS through CocoaPods + Expo modules autolinking,
 
 ### `ios/Podfile`
 
-Create (or update) `ios/Podfile` based on the bare-minimum Podfile. The essential lines:
+Create (or update) `ios/Podfile` based on the [bare-minimum Podfile](https://github.com/expo/expo/blob/main/templates/expo-template-bare-minimum/ios/Podfile). The essential lines:
 
 ```ruby
 require File.join(File.dirname(`node --print "require.resolve('expo/package.json')"`), "scripts/autolinking")

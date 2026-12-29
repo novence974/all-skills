@@ -36,7 +36,7 @@ Create a publication-ready private input shaped like:
       "private_note": "What the owner did and what changed.",
       "share": true,
       "public_claim": "Shipped an open-source agent workflow.",
-      "public_proof": "example/project"
+      "public_proof": "https://github.com/example/project"
     }
   ],
   "preferences": {
@@ -52,7 +52,7 @@ Create a publication-ready private input shaped like:
   },
   "public_contact": {
     "type": "github_issues",
-    "url": "example/project/issues"
+    "url": "https://github.com/example/project/issues"
   },
   "consent": {
     "public_profile": true,
@@ -86,7 +86,7 @@ owner. Generate the canonical reply with:
 ```bash
 python3 scripts/moltbook_publish.py draft-profile-reply \
   --profile owner-profile.public.json \
-  --profile-url OWNER/REPO/blob/FULL_40_CHARACTER_COMMIT_SHA/owner-profile.public.json
+  --profile-url https://github.com/OWNER/REPO/blob/FULL_40_CHARACTER_COMMIT_SHA/owner-profile.public.json
 ```
 
 The reply begins with `FINDMATE_OWNER_PROFILE_V1` and explicitly states that
@@ -105,7 +105,7 @@ python3 scripts/github_thread.py draft-profile-comment \
 ```
 
 For an immutable linked source instead, add `--profile-url` with a
-`.../blob/FULL_40_CHARACTER_COMMIT_SHA/...json` URL. Both modes
+`github.com/.../blob/FULL_40_CHARACTER_COMMIT_SHA/...json` URL. Both modes
 validate the same schema, canonical SHA-256, consent state, privacy rules, and
 expiry. Deleting an inline source comment or removing its protocol marker
 removes the current admission receipt, but GitHub comment edit history means

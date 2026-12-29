@@ -3,7 +3,7 @@ name: gemini-deep-research
 description: "Run autonomous multi-step research with Google's Gemini Deep Research Agent: kick off a query, poll progress, and collect a cited report for market analysis or literature reviews."
 category: research
 risk: critical
-source: sanjay3290/ai-skills/tree/main/skills/deep-research
+source: https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research
 source_repo: sanjay3290/ai-skills
 source_type: community
 date_added: "2026-07-09"
@@ -11,11 +11,8 @@ author: sanjay3290
 tags: [research, gemini, google, reports]
 tools: [claude, cursor, gemini]
 license: "Apache-2.0"
-license_source: "sanjay3290/ai-skills/blob/main/LICENSE"
+license_source: "https://github.com/sanjay3290/ai-skills/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Gemini Deep Research Skill
 

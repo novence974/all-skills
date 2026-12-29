@@ -3,7 +3,7 @@ name: export-pipeline
 description: Production export from Blender to FBX, GLTF, OBJ, USD, and Alembic with scale, pivot, rotation, normals, materials, animation, and collision verification via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -170,7 +170,3 @@ Compression: Draco (if supported by engine)
 |-------|-----------|-----------|
 | Engine import | `references/engine-import.md` | First import test |
 | Validation | `../references/validation-checklist.md` | Pre-export gate |
-
-
----
-Source: arjun988/blender-skills (skill `export-pipeline`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

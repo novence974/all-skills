@@ -5,19 +5,16 @@ compatibility: Requires the hosted Foliyo MCP connection at https://foliyo.io/mc
 category: document-processing
 technologies: [foliyo, html, mcp]
 risk: critical
-source: "jooliperbush/foliyo-mcp/blob/c69870da91ed5795724d2fc80f7b958d4c122ebf/skills/foliyo/SKILL.md"
+source: "https://github.com/jooliperbush/foliyo-mcp/blob/c69870da91ed5795724d2fc80f7b958d4c122ebf/skills/foliyo/SKILL.md"
 source_repo: "jooliperbush/foliyo-mcp"
 upstream_commit: c69870da91ed5795724d2fc80f7b958d4c122ebf
 source_type: community
 date_added: "2026-12-23"
 license: MIT
-license_source: "jooliperbush/foliyo-mcp/blob/c69870da91ed5795724d2fc80f7b958d4c122ebf/LICENSE"
+license_source: "https://github.com/jooliperbush/foliyo-mcp/blob/c69870da91ed5795724d2fc80f7b958d4c122ebf/LICENSE"
 author: Foliyo
 tags: [foliyo, publishing, reports, proposals, client-delivery, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Foliyo
 

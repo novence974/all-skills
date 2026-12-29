@@ -1,21 +1,19 @@
 ---
 name: fsi-compliance-checker
-description: "Maps code, architecture, and infrastructure changes to specific control IDs in PCI-DSS v4.0.1 and MAS TRM (Singapore financial regulator), producing an audit-traceable findings report with per-control remediation."
-category: security
-risk: critical
-source: community
-source_repo: timwukp/agent-skills-best-practice
-source_type: community
-date_added: "2026-06-12"
-author: timwukp
-tags: [compliance, pci-dss, mas-trm, fintech, banking, security-review, audit, financial-services]
-tools: [claude, cursor, gemini, codex, antigravity]
-license: "MIT"
-license_source: "timwukp/agent-skills-best-practice/blob/main/LICENSE"
+description: Maps code, architecture, and infrastructure changes to specific control IDs in PCI-DSS v4.0.1 and MAS TRM (Singapore financial regulator), producing an audit-traceable findings report with per-control remediation.
+license: MIT
+metadata:
+  aas-category: security
+  aas-risk: critical
+  aas-source: community
+  aas-source-repo: timwukp/agent-skills-best-practice
+  aas-source-type: community
+  aas-date-added: '2026-06-12'
+  aas-author: timwukp
+  aas-tags: '["compliance","pci-dss","mas-trm","fintech","banking","security-review","audit","financial-services"]'
+  aas-tools: '["claude","cursor","gemini","codex","antigravity"]'
+  aas-license-source: https://github.com/timwukp/agent-skills-best-practice/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # FSI Compliance Checker
 
@@ -125,7 +123,7 @@ Changes that almost always have compliance impact — check proactively when the
 
 ## Credits
 
-Adapted from timwukp/agent-skills-best-practice (MIT), where the skill ships with evals and a documented 4-layer test methodology (see the repo's TESTING.md).
+Adapted from [timwukp/agent-skills-best-practice](https://github.com/timwukp/agent-skills-best-practice) (MIT), where the skill ships with evals and a documented 4-layer test methodology (see the repo's TESTING.md).
 
 ## Evidence and framework boundaries
 

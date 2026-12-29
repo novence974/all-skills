@@ -1,5 +1,0 @@
-name: "firebase-apk-scanner"
-title: "Firebase APK Misconfiguration Scan"
-description: "Scan Android APKs you own for exposed Firebase endpoints and permissive database rules."
-category: "Security"
-include_in_prompt: false

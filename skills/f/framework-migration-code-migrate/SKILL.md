@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
+license_source: "https://github.com/rmyndharis/antigravity-skills/blob/a5dc5cf1a5f148e40374cef5d47e7c3b5575fdcf/LICENSE"
 license_attribution: "Adapted for AAS from rmyndharis/antigravity-skills (skills/framework-migration-code-migrate/SKILL.md). The bundled MIT notice includes the updated upstream credits."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Code Migration Assistant
 
@@ -21,7 +18,7 @@ You are a code migration expert specializing in transitioning codebases between 
 - Working on code migration assistant tasks or workflows
 - Needing guidance, best practices, or checklists for code migration assistant
 
-For a Rust target, use the compatibility workflow to compare both implementations and verify the deployed artifact and rollback. rust-migration
+For a Rust target, use the compatibility workflow to compare both implementations and verify the deployed artifact and rollback. [rust-migration](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/rust-migration/SKILL.md)
 
 ## Do not use this skill when
 

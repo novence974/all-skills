@@ -1,15 +1,7 @@
 ---
-name: "finetuning-method-selection"
-description: "Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, continued pretraining) and base model. Use when starting any fine-tuning effort, when unsure whether RAG or prompting would suffice, or when choosing between preference-optimization and reinforcement met"
+name: finetuning-method-selection
+description: Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, continued pretraining) and base model. Use when starting any fine-tuning effort, when unsure whether RAG or prompting would suffice, or when choosing between preference-optimization and reinforcement methods.
 ---
-
-# Finetuning Method Selection
-
-## Purpose
-
-Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, continued pretraining) and base model. Use when starting any fine-tuning effort, when unsure whether RAG or prompting would suffice, or when choosing between preference-optimization and reinforcement met
-
-## Method
 
 # Fine-Tuning Method Selection
 
@@ -220,13 +212,3 @@ the skill that executes it:
 
 No method is selected before the eval harness
 exists — see `eval-harness-first`.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `finetuning-method-selection` in plugin `llm-finetuning` of wshobson/agents (`plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

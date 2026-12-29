@@ -3,7 +3,7 @@ name: genre-survival
 description: Art direction for survival and survival-horror gameplay spaces in Blender emphasizing resource props, crafting readability, and tension routes.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -14,7 +14,3 @@ metadata:
 # Genre: Survival
 
 Resources must read at speed. Safe vs unsafe zones. Crafting benches iconic.
-
-
----
-Source: arjun988/blender-skills (skill `genre-survival`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

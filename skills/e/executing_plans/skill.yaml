@@ -1,5 +1,0 @@
-name: "executing_plans"
-title: "Autonomous Plan Execution"
-description: "Deterministic execution of architectural plans with automatic error recovery and state checkpointing. Use when this method fits the requested task."
-category: "Learning and customization"
-include_in_prompt: false

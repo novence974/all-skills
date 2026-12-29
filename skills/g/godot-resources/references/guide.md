@@ -65,7 +65,7 @@ func _initialize() -> void:
 
 ## References
 
-- Read `references/resource-patterns.md` when you need threaded loading with progress,
+- Read [`references/resource-patterns.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-resources/references/resource-patterns.md) when you need threaded loading with progress,
   `resource_local_to_scene`, `@tool` resources, a custom `ResourceFormatLoader`/`Saver`
   for a new file type, uid handling, or a registry layout for many data files.
 
@@ -86,7 +86,7 @@ Last verified: 2026-11-30 against Godot 4.7.2-stable (released 2026-08-18).
 - The text format writes `script_class` in the `[gd_resource]` header; since 4.6 it no
   longer writes or reads `load_steps`, so older files that carry it still load.
 
-Sources: Resource @ 4.7.2-stable,
-resource_format_text.cpp @ 4.7.2-stable,
+Sources: [Resource @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/Resource.xml),
+[resource_format_text.cpp @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/scene/resources/resource_format_text.cpp),
 [Resources](https://docs.godotengine.org/en/stable/tutorials/scripting/resources.html),
 [File paths in Godot projects](https://docs.godotengine.org/en/stable/tutorials/io/data_paths.html).

@@ -3,18 +3,15 @@ name: gemlatch-delegate
 description: "Delegate read-only repo recon, code review, or second opinions to Gemini Web via GemLatch to preserve scarce host quota."
 category: development
 risk: safe
-source: Zoybzo/gemlatch-delegate-skill/tree/7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8/skills/gemlatch-delegate
+source: https://github.com/Zoybzo/gemlatch-delegate-skill/tree/7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8/skills/gemlatch-delegate
 source_type: community
 source_repo: Zoybzo/gemlatch-delegate-skill
 author: Zoybzo
 license: MIT
-license_source: Zoybzo/gemlatch-delegate-skill/blob/7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8/LICENSE
+license_source: https://github.com/Zoybzo/gemlatch-delegate-skill/blob/7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8/LICENSE
 date_added: "2026-12-16"
 tags: [gemini-web, code-review, repository-recon, delegation, mcp]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # GemLatch Delegate (read-only Gemini Web subagent)
 
@@ -213,10 +210,10 @@ Flow:
 
 ## Sources and related skills
 
-- Upstream skill: Zoybzo/gemlatch-delegate-skill
+- Upstream skill: [Zoybzo/gemlatch-delegate-skill](https://github.com/Zoybzo/gemlatch-delegate-skill/tree/7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8/skills/gemlatch-delegate)
   at commit `7b7cf08e2dbdcdfb4fabc95f266cef17fc4b74e8` (MIT; `LICENSE` retained
   in this skill directory).
-- Gateway implementation: DicSeek/gemlatch.
+- Gateway implementation: [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch).
   This skill is not affiliated with GemLatch or Google.
 - Setup and troubleshooting references: [references/setup.md](references/setup.md)
   and [references/troubleshooting.md](references/troubleshooting.md).

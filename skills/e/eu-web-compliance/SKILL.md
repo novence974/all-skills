@@ -2,12 +2,12 @@
 name: eu-web-compliance
 description: Heuristic static scanner and implementation patterns for Next.js, React, and HTML frontends targeting GDPR/CNIL consent gating, EAA/WCAG 2.1 AA, and EU legal footers.
 risk: safe
-source: Guerrier-florian/eu-web-compliance
+source: https://github.com/Guerrier-florian/eu-web-compliance
 source_repo: Guerrier-florian/eu-web-compliance
 source_type: community
 author: Florian Guerrier
 license: MIT
-license_source: Guerrier-florian/eu-web-compliance/blob/main/LICENSE
+license_source: https://github.com/Guerrier-florian/eu-web-compliance/blob/main/LICENSE
 date_added: '2026-11-24'
 category: development
 tags:
@@ -19,9 +19,6 @@ tags:
   - compliance
   - frontend
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # EU web compliance
 

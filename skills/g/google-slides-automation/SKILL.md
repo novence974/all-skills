@@ -1,17 +1,14 @@
 ---
 name: google-slides-automation
-description: "Read and edit Google Slides through an available authenticated connector or reviewed API integration, with scoped changes and read-back verification."
+description: Read and edit Google Slides through an available authenticated connector or reviewed API integration, with scoped changes and read-back verification.
 license: Apache-2.0
-risk: critical
-source: community
-date_added: "2026-03-06"
 metadata:
   author: sanjay3290
-  version: "1.0"
+  version: '1.0'
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-03-06'
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Google Slides Automation
 

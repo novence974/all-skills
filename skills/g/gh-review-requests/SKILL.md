@@ -5,12 +5,9 @@ risk: safe
 source: community
 date_added: "2026-03-06"
 license: Apache-2.0
-license_source: "getsentry/skills/blob/360070a6ed7a7530ff1df26adb285807f4483ffa/LICENSE"
+license_source: "https://github.com/getsentry/skills/blob/360070a6ed7a7530ff1df26adb285807f4483ffa/LICENSE"
 license_attribution: "Adapted for AAS from getsentry/skills (plugins/sentry-skills/skills/gh-review-requests/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # GitHub Review Requests
 
@@ -59,7 +56,7 @@ Display results as a markdown table with full URLs:
 
 | # | Title | URL | Reason |
 |---|-------|-----|--------|
-| 1 | feat(kafka): add workflow to restart a broker | getsentry/ops/pull/19144 | opened by: evanh |
+| 1 | feat(kafka): add workflow to restart a broker | https://github.com/getsentry/ops/pull/19144 | opened by: evanh |
 
 If `total` is 0, say: "No unread review requests found for that team."
 

@@ -5,9 +5,9 @@ import (
 	"strings"
 	"time"
 
-	"go-rod/rod"
-	"go-rod/rod/lib/launcher"
-	"go-rod/stealth"
+	"github.com/go-rod/rod"
+	"github.com/go-rod/rod/lib/launcher"
+	"github.com/go-rod/stealth"
 )
 
 // stealth_page demonstrates using go-rod/stealth to bypass bot detection.

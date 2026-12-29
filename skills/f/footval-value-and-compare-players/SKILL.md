@@ -3,7 +3,7 @@ name: footval-value-and-compare-players
 description: "Explain what a footballer is worth with FootVal: its own transfer value next to the market value, the factors behind the gap, and comparisons of two to four players."
 category: data
 risk: safe
-source: "target1m/footval-mcp/tree/e852de8dd9b714a8b159e8d349d8f397f8f35870/skills/value-and-compare-players"
+source: "https://github.com/target1m/footval-mcp/tree/e852de8dd9b714a8b159e8d349d8f397f8f35870/skills/value-and-compare-players"
 source_repo: target1m/footval-mcp
 source_type: official
 date_added: "2026-10-22"
@@ -11,11 +11,8 @@ author: target1m
 tags: [footval, football, soccer, player-valuation, transfer-value, mcp]
 tools: [claude, cursor, gemini]
 license: MIT
-license_source: "target1m/footval-mcp/blob/e852de8dd9b714a8b159e8d349d8f397f8f35870/LICENSE"
+license_source: "https://github.com/target1m/footval-mcp/blob/e852de8dd9b714a8b159e8d349d8f397f8f35870/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Value a player, then explain the number
 

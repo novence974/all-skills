@@ -2,16 +2,13 @@
 name: fixing-motion-performance
 description: Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and blur effects. Use when animations stutter, transitions jank, or reviewing CSS/JS animation performance.
 risk: critical
-source: ibelick/ui-skills/tree/main/skills/fixing-motion-performance
+source: https://github.com/ibelick/ui-skills/tree/main/skills/fixing-motion-performance
 source_repo: ibelick/ui-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: ibelick/ui-skills/blob/main/LICENSE
+license_source: https://github.com/ibelick/ui-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # fixing-motion-performance
 ## When to Use

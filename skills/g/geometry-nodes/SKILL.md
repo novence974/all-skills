@@ -3,7 +3,7 @@ name: geometry-nodes
 description: Blender Geometry Nodes for procedural modeling, scatter systems, vegetation, buildings, pipes, cables, and reusable node groups. Use for procedural asset generation and instancing pipelines via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -131,7 +131,3 @@ Document which approach per target engine.
 |-------|-----------|-----------|
 | Scatter recipes | `references/scatter-systems.md` | Environment scatter |
 | Building generators | `references/building-generators.md` | Architectural procedural |
-
-
----
-Source: arjun988/blender-skills (skill `geometry-nodes`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

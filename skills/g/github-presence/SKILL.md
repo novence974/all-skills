@@ -2,16 +2,13 @@
 name: github-presence
 description: When the user wants to optimize their GitHub profile, README, or project discoverability. Trigger phrases include "GitHub README," "README optimization," "GitHub profile," "GitHub stars," "GitHub discoverability," "awesome lists," or "GitHub marketing."
 risk: critical
-source: jonathimer/devmarketing-skills/tree/main/skills/github-presence
+source: https://github.com/jonathimer/devmarketing-skills/tree/main/skills/github-presence
 source_repo: jonathimer/devmarketing-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: jonathimer/devmarketing-skills/blob/main/LICENSE
+license_source: https://github.com/jonathimer/devmarketing-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # GitHub Presence
 ## When to Use
@@ -58,9 +55,9 @@ GitHub is where developers evaluate your project before trying it. This skill co
   <p><strong>One compelling sentence explaining what this does.</strong></p>
 
   <!-- Badges -->
-  <img src="org/repo/workflows/CI/badge.svg" alt="CI">
+  <a href="https://github.com/org/repo/actions"><img src="https://github.com/org/repo/workflows/CI/badge.svg" alt="CI"></a>
   <a href="https://www.npmjs.com/package/name"><img src="https://img.shields.io/npm/v/name.svg" alt="npm version"></a>
-  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
+  <a href="https://github.com/org/repo/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
   <a href="https://discord.gg/invite"><img src="https://img.shields.io/discord/123456789" alt="Discord"></a>
 
   <br>
@@ -176,7 +173,7 @@ MIT © [Your Name](https://yoursite.com)
 
 ```markdown
 <!-- Build status -->
-CI
+![CI](https://github.com/org/repo/workflows/CI/badge.svg)
 
 <!-- npm version -->
 [![npm](https://img.shields.io/npm/v/package-name.svg)](https://www.npmjs.com/package/package-name)
@@ -191,7 +188,7 @@ CI
 [![Discord](https://img.shields.io/discord/SERVER_ID?color=7289da&logo=discord&logoColor=white)](https://discord.gg/invite)
 
 <!-- Stars -->
-[![GitHub stars](https://img.shields.io/github/stars/org/repo?style=social)](org/repo)
+[![GitHub stars](https://img.shields.io/github/stars/org/repo?style=social)](https://github.com/org/repo)
 ```
 
 ---
@@ -200,7 +197,7 @@ CI
 
 ### Setting Up Profile README
 
-1. Create a repository with your username (e.g., `yourname/yourname`)
+1. Create a repository with your username (e.g., `github.com/yourname/yourname`)
 2. Make that repository public and add nonempty `README.md` at its root.
 3. GitHub displays it on eligible personal profiles; managed user accounts do not support profile READMEs.
 
@@ -221,8 +218,8 @@ CI
 
 | Project | Description | Stars |
 |---------|-------------|-------|
-| Project 1 | Brief description | Stars |
-| Project 2 | Brief description | Stars |
+| [Project 1](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/github-presence/link) | Brief description | ![Stars](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/github-presence/badge) |
+| [Project 2](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/github-presence/link) | Brief description | ![Stars](https://github.com/jonathimer/devmarketing-skills/tree/main/skills/github-presence/badge) |
 
 ## Recent Blog Posts
 
@@ -330,7 +327,7 @@ jobs:
 
       - name: Commit changes
         run: |
-          git config --local user.email "action@"
+          git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add -- README.md
           git diff --quiet && git diff --staged --quiet || git commit -m "Update README"
@@ -375,7 +372,7 @@ jobs:
 
 ### Setting Up Sponsors
 
-1. Join GitHub Sponsors (sponsors)
+1. Join GitHub Sponsors (github.com/sponsors)
 2. Create compelling tier descriptions
 3. Set up funding.yml in repos
 

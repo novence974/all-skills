@@ -8,12 +8,9 @@ risk: critical
 source: community
 date_added: "2026-03-06"
 license: Apache-2.0
-license_source: "google-labs-code/stitch-skills/blob/a92f689a7f942cc1c061bb46a8bc8904f80c1aee/LICENSE"
+license_source: "https://github.com/google-labs-code/stitch-skills/blob/a92f689a7f942cc1c061bb46a8bc8904f80c1aee/LICENSE"
 license_attribution: "Adapted for AAS from google-labs-code/stitch-skills (skills/enhance-prompt/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Enhance Prompt for Stitch
 

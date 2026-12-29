@@ -142,7 +142,7 @@ func _ready() -> void:
 
 ## References
 
-- Read `references/replication-and-rpc.md` when you need the full `@rpc` argument rules,
+- Read [`references/replication-and-rpc.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-multiplayer/references/replication-and-rpc.md) when you need the full `@rpc` argument rules,
   `MultiplayerSpawner` with a custom `spawn_function`, synchronizer visibility filters,
   `SceneMultiplayer` authentication, transfer-mode choices, or a lobby skeleton.
 
@@ -162,7 +162,7 @@ Last verified: 2026-11-30 against Godot 4.7.2-stable (released 2026-08-18).
 - `MultiplayerSynchronizer.public_visibility` defaults to `true`; `MultiplayerSpawner.spawn()`
   errors without a `spawn_function`.
 
-Sources: SceneReplicationConfig @ 4.7.2-stable,
-ENetMultiplayerPeer @ 4.7.2-stable,
-OS.get_cmdline_user_args @ 4.7.2-stable,
+Sources: [SceneReplicationConfig @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/modules/multiplayer/doc_classes/SceneReplicationConfig.xml),
+[ENetMultiplayerPeer @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/modules/enet/doc_classes/ENetMultiplayerPeer.xml),
+[OS.get_cmdline_user_args @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/OS.xml),
 [High-level multiplayer](https://docs.godotengine.org/en/stable/tutorials/networking/high_level_multiplayer.html).

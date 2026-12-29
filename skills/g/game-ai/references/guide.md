@@ -50,9 +50,9 @@
 
 ## References
 
-- `references/pathfinding.md`: read when writing A* or a grid adapter by hand, choosing a
+- [`references/pathfinding.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/game-ai/references/pathfinding.md): read when writing A* or a grid adapter by hand, choosing a
   heuristic, or deciding between hand-rolled A*, `AStarGrid2D` and an engine navmesh.
-- `references/fsm-perception-steering.md`: read when implementing a hierarchical FSM, a
+- [`references/fsm-perception-steering.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/game-ai/references/fsm-perception-steering.md): read when implementing a hierarchical FSM, a
   sight/hearing sensor or priority-truncated steering.
 
 ## Related skills

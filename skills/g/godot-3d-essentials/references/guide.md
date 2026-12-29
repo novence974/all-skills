@@ -73,10 +73,10 @@ func build_floor(width: int, depth: int, item_id: int) -> void:
 
 ## References
 
-- Read `references/scene-and-environment.md` for Transform3D math, camera projection and
+- Read [`references/scene-and-environment.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-3d-essentials/references/scene-and-environment.md) for Transform3D math, camera projection and
   picking, the light table (including AreaLight3D costs), every Environment option, material
   fields, building a `MeshLibrary`, and baked or real-time GI.
-- `assets/check_3d_scene.gd` is the headless check used in step 7.
+- [`assets/check_3d_scene.gd`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-3d-essentials/assets/check_3d_scene.gd) is the headless check used in step 7.
 
 ## Related skills
 
@@ -98,8 +98,8 @@ Last verified: 2026-11-30 against the Godot 4.7.2 class reference, renderer sour
 - The AgX tonemapper exists since 4.4.
 - No-environment ambient: Forward+/Mobile fall back to the default clear colour
   (`render_scene_data_rd.cpp`); Compatibility has no fallback (`rasterizer_scene_gles3.cpp`).
-- Sources: Godot releases,
+- Sources: [Godot releases](https://github.com/godotengine/godot/releases),
   [Godot 4.7 release page](https://godotengine.org/releases/4.7),
   [Environment and post-processing](https://docs.godotengine.org/en/stable/tutorials/3d/environment_and_post_processing.html),
-  render_scene_data_rd.cpp @ 4.7.2,
-  rasterizer_scene_gles3.cpp @ 4.7.2.
+  [render_scene_data_rd.cpp @ 4.7.2](https://github.com/godotengine/godot/blob/4.7.2-stable/servers/rendering/renderer_rd/storage_rd/render_scene_data_rd.cpp),
+  [rasterizer_scene_gles3.cpp @ 4.7.2](https://github.com/godotengine/godot/blob/4.7.2-stable/drivers/gles3/rasterizer_scene_gles3.cpp).

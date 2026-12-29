@@ -111,7 +111,7 @@ func _initialize() -> void:
 
 ## References
 
-- Read `references/tileset-and-terrains.md` when you need atlas vs scene-collection
+- Read [`references/tileset-and-terrains.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-tilemap/references/tileset-and-terrains.md) when you need atlas vs scene-collection
   sources, the per-tile data layer types, terrain set modes and painting, coordinate
   helpers, Y-sorting, runtime tile-data overrides, or the TileMap-to-TileMapLayer
   migration steps.
@@ -131,8 +131,8 @@ Last verified: 2026-11-30 against Godot 4.7.2-stable (released 2026-08-18).
 - `TileMap` has been deprecated in favor of `TileMapLayer` since 4.3.
 - `TileMapLayer.tile_map_data` is stored as a `PackedByteArray` in scenes.
 
-Sources: TileMapLayer @ 4.7.2-stable,
-TileSet @ 4.7.2-stable,
-TileSetAtlasSource @ 4.7.2-stable,
-tile_map_layer.cpp @ 4.7.2-stable,
+Sources: [TileMapLayer @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/TileMapLayer.xml),
+[TileSet @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/TileSet.xml),
+[TileSetAtlasSource @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/TileSetAtlasSource.xml),
+[tile_map_layer.cpp @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/scene/2d/tile_map_layer.cpp),
 [Using TileMaps](https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html).

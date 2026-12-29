@@ -72,7 +72,7 @@ for w in weapons:
 
 ## References
 
-- `references/shooting-and-feel.md`: read when comparing hitscan and projectiles, writing the
+- [`references/shooting-and-feel.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/genres/fps-shooter/references/shooting-and-feel.md): read when comparing hitscan and projectiles, writing the
   ray query per engine (shooter exclusion, triggers, start-inside rules), falloff, disc spread
   and recoil offset code, TTK trade-offs, lag compensation, or the PvE enemy state machine.
 

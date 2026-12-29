@@ -3,18 +3,15 @@ name: git-brief
 description: "Generate minimalist executive engineering daily/weekly/standup/exec/release/perf work briefs, local interactive studio views, CSV/Email/PDF exports, opt-in local AI session rollups, HMAC-signed team webhooks, and moderated community feedback triage from git repositories."
 category: development
 risk: critical
-source: Kirakila7/git-brief/blob/e422e00060b6ada3b79ac889e3da9b9ef62cc92a/skills/git-brief/SKILL.md
+source: https://github.com/Kirakila7/git-brief/blob/e422e00060b6ada3b79ac889e3da9b9ef62cc92a/skills/git-brief/SKILL.md
 source_repo: Kirakila7/git-brief
 source_type: community
 license: MIT
-license_source: Kirakila7/git-brief/blob/e422e00060b6ada3b79ac889e3da9b9ef62cc92a/LICENSE
+license_source: https://github.com/Kirakila7/git-brief/blob/e422e00060b6ada3b79ac889e3da9b9ef62cc92a/LICENSE
 date_added: "2026-12-02"
 author: Kirakila7
 tags: [git-brief, work-report, daily-report, weekly-report, standup, feedback-triage, developer-tools]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git Brief
 
@@ -32,7 +29,7 @@ Turns single-repo or multi-repo local git history (and optional, privacy-sanitiz
 ## Prerequisites
 
 - **Runtime**: Node.js >= 20 and Git installed locally (zero external runtime dependencies).
-- **Approved local CLI**: Use an approved local `git-brief` CLI with a verified revision or a local checkout (`node ./src/cli.js`) of `Kirakila7/git-brief`. If not installed yet, **ask the user for explicit approval** before installing from an immutable pinned revision (`Kirakila7/git-brief/tree/e422e00060b6ada3b79ac889e3da9b9ef62cc92a`, e.g., `git clone` and `git checkout e422e00060b6ada3b79ac889e3da9b9ef62cc92a`) rather than executing a mutable upstream branch with `npx -y`.
+- **Approved local CLI**: Use an approved local `git-brief` CLI with a verified revision or a local checkout (`node ./src/cli.js`) of `Kirakila7/git-brief`. If not installed yet, **ask the user for explicit approval** before installing from an immutable pinned revision (`https://github.com/Kirakila7/git-brief/tree/e422e00060b6ada3b79ac889e3da9b9ef62cc92a`, e.g., `git clone` and `git checkout e422e00060b6ada3b79ac889e3da9b9ef62cc92a`) rather than executing a mutable upstream branch with `npx -y`.
 - **Network / credentials**: Core brief generation, analytics, CSV/Email/PDF bundles, and the localhost-only Studio (`127.0.0.1`) work offline when remote features and `--ai` are unused. Optional remote actions—team webhooks (Feishu/DingTalk/WeCom/Slack/Discord/QQ), GitHub Releases (`gh`), or public community feedback collection—require network access and explicit user confirmation (`--execute`).
 
 ## How It Works
@@ -100,7 +97,7 @@ Expected: JSON with dryRun=true and a preview. Leave --execute and --ai unset.
 
 ## Sources and related skills
 
-- Source repository (MIT, pinned reference commit `e422e00060b6ada3b79ac889e3da9b9ef62cc92a`): Kirakila7/git-brief
-- Sister community comic edition (`devlog-poster`): Kirakila7/dsh-plugin-devlog-poster
+- Source repository (MIT, pinned reference commit `e422e00060b6ada3b79ac889e3da9b9ef62cc92a`): https://github.com/Kirakila7/git-brief
+- Sister community comic edition (`devlog-poster`): https://github.com/Kirakila7/dsh-plugin-devlog-poster
 
 Catalog adaptation of the pinned upstream guide, including revised privacy, version and dry-run instructions. See [LICENSE](LICENSE).

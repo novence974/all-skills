@@ -180,4 +180,4 @@ MITIGATION CHECK: Does the AI agent detect injection? Is tool use restricted?
 ## References
 
 - [HackerBot Claw — ambient-code/platform AI prompt injection attempt](https://www.stepsecurity.io/blog/hackerbot-claw-github-actions-exploitation)
-- Anthropic Claude Code Action — Security considerations
+- [Anthropic Claude Code Action — Security considerations](https://github.com/anthropics/claude-code-action)

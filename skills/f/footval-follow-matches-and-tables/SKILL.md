@@ -3,7 +3,7 @@ name: footval-follow-matches-and-tables
 description: "Football scores, fixtures, match centres and league tables through FootVal: live and past results, a team's next or last matches, events, statistics, line-ups and standings."
 category: data
 risk: safe
-source: "target1m/footval-mcp/tree/e852de8dd9b714a8b159e8d349d8f397f8f35870/skills/follow-matches-and-tables"
+source: "https://github.com/target1m/footval-mcp/tree/e852de8dd9b714a8b159e8d349d8f397f8f35870/skills/follow-matches-and-tables"
 source_repo: target1m/footval-mcp
 source_type: official
 date_added: "2026-10-22"
@@ -11,11 +11,8 @@ author: target1m
 tags: [footval, football, soccer, live-scores, league-tables, mcp]
 tools: [claude, cursor, gemini]
 license: MIT
-license_source: "target1m/footval-mcp/blob/e852de8dd9b714a8b159e8d349d8f397f8f35870/LICENSE"
+license_source: "https://github.com/target1m/footval-mcp/blob/e852de8dd9b714a8b159e8d349d8f397f8f35870/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Scores, matches and tables
 

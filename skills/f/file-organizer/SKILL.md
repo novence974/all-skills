@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-02-27"
 license: Apache-2.0
-license_source: "ComposioHQ/awesome-claude-skills/blob/1b3f6521a820a8d5f63117ae5cdf1dc9e14dced2/README.md"
+license_source: "https://github.com/ComposioHQ/awesome-claude-skills/blob/1b3f6521a820a8d5f63117ae5cdf1dc9e14dced2/README.md"
 license_attribution: "Adapted from ComposioHQ/awesome-claude-skills (file-organizer/SKILL.md). The linked README declares Apache-2.0. The historical copy has additional local edits. Retain LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # File Organizer
 

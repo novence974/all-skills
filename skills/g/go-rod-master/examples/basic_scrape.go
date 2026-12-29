@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	"go-rod/rod"
-	"go-rod/rod/lib/input"
+	"github.com/go-rod/rod"
+	"github.com/go-rod/rod/lib/input"
 )
 
 // basic_scrape demonstrates a minimal go-rod scraping workflow:
@@ -19,7 +19,7 @@ func main() {
 	defer browser.MustClose()
 
 	// Navigate to the target page and wait for it to stabilize
-	page := browser.MustPage("").MustWaitStable()
+	page := browser.MustPage("https://github.com").MustWaitStable()
 
 	// Extract the page title via JavaScript evaluation
 	title := page.MustElement("title").MustEval(`() => this.innerText`).String()

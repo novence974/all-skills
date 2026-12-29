@@ -78,7 +78,7 @@ argocd login argocd.example.com --username admin
 ### Create Application
 ```bash
 argocd app create my-app \
-  --repo org/repo \
+  --repo https://github.com/org/repo \
   --path apps/my-app \
   --dest-server https://kubernetes.default.svc \
   --dest-namespace production

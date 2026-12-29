@@ -2,15 +2,12 @@
 name: frontend-slides
 description: Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files.
 risk: safe
-source: zarazhangrui/frontend-slides
+source: https://github.com/zarazhangrui/frontend-slides
 date_added: "2026-03-07"
 license: MIT
-license_source: "zarazhangrui/frontend-slides/blob/84d16176ed4b14caf312eb504404032bc3286034/LICENSE"
+license_source: "https://github.com/zarazhangrui/frontend-slides/blob/84d16176ed4b14caf312eb504404032bc3286034/LICENSE"
 license_attribution: "Adapted for AAS from Zara Zhang, zarazhangrui/frontend-slides (SKILL.md). Retain LICENSE for the imported text. AAS revisions and external assets have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Frontend Slides
 

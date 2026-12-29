@@ -1,15 +1,7 @@
 ---
-name: "file-conversion"
-description: "Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select installed tools, preserve originals, and verify the output."
+name: file-conversion
+description: Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select installed tools, preserve originals, and verify the output.
 ---
-
-# File Conversion
-
-## Purpose
-
-Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select installed tools, preserve originals, and verify the output.
-
-## Method
 
 # Local file conversion
 
@@ -163,14 +155,3 @@ properties. Keep files local throughout the conversion and delivery workflow.
 Command references: [FFmpeg](https://ffmpeg.org/ffmpeg.html),
 [Pandoc](https://pandoc.org/MANUAL.html), and
 [LibreOffice parameters](https://help.libreoffice.org/latest/en-US/text/shared/guide/start_parameters.html).
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-- Convert locally by default; never upload the user's files to conversion APIs or endpoints without explicit approval.
-
-## Source and attribution
-
-Adapted from the skill `file-conversion` in plugin `file-conversion` of wshobson/agents (`plugins/file-conversion/skills/file-conversion/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

@@ -10,12 +10,9 @@ date_added: "2026-12-23"
 author: mohammadowais3701
 tags: [cv, resume, git, career, evidence]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/5e2576fe813d68e492c53034889d00022c74f3e1/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5e2576fe813d68e492c53034889d00022c74f3e1/LICENSE-CONTENT"
 license_attribution: "Original AAS guide by mohammadowais3701 in PR #3533. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git Evidence CV
 

@@ -11,11 +11,8 @@ author: antonio
 tags: [nanobanana, gemini, google-ai-studio, image-generation, video-generation]
 tools: [claude, cursor, gemini, codex, antigravity]
 license: "MIT"
-license_source: "AntonioCardenas/generate-nanobanana/blob/main/LICENSE"
+license_source: "https://github.com/AntonioCardenas/generate-nanobanana/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Generate Nanobanana
 
@@ -23,7 +20,7 @@ license_source: "AntonioCardenas/generate-nanobanana/blob/main/LICENSE"
 
 `generate-nanobanana` calls Google's Gemini media models directly through the Gemini API — no third-party routing layer — to generate and edit images and video. It routes each request to the right model tier (draft, standard, quality, or video), loads real reference images instead of relying on text descriptions, gates every paid call behind explicit user approval, and writes a JSON sidecar next to every output recording the exact prompt, model, and cost. It describes a /generate workflow; this docs-only distribution does not register a command or include a runner.
 
-This skill adapts the workflow (model routing, reference-image handling, sidecar logging) from AntonioCardenas/generate-nanobanana. The actual request shapes in `references/` are reference snapshots requiring fresh verification against the live [Gemini API docs](https://ai.google.dev/gemini-api/docs/image-generation) rather than copied from that upstream repo, whose examples predate Google's migration to the Interactions API and use earlier request methods that may remain supported for some models. Model IDs, request contracts, and pricing all change on Google's own schedule — re-verify against the docs linked from each reference file before relying on this skill in a new session.
+This skill adapts the workflow (model routing, reference-image handling, sidecar logging) from [AntonioCardenas/generate-nanobanana](https://github.com/AntonioCardenas/generate-nanobanana). The actual request shapes in `references/` are reference snapshots requiring fresh verification against the live [Gemini API docs](https://ai.google.dev/gemini-api/docs/image-generation) rather than copied from that upstream repo, whose examples predate Google's migration to the Interactions API and use earlier request methods that may remain supported for some models. Model IDs, request contracts, and pricing all change on Google's own schedule — re-verify against the docs linked from each reference file before relying on this skill in a new session.
 
 ## When to Use This Skill
 
@@ -140,9 +137,3 @@ The skill resolves the `brand` reference set from `generations/refs/sets.json`, 
 Verify pinned SDK/API revision, request shape, supported input count/mime and model lifecycle before sending. The current image docs distinguish Lite limitations for multiple references/editing;14 inputs is not a universal limit. There is no bundled runtime proving API/output handling. Respect existing explicit generation budgets instead of repeating per-call approval when that scope already covers the call. A quote is an estimate, not a billing receipt.
 
 Inspect media before upload, confirm rights/consent, and scope linked reference paths so they cannot silently include private/unrelated files. Use protected logs, bounded input/output and request deadlines, inspect HTTP/API/finish status and safety blocks, validate base64 and actual MIME/dimensions/container before naming png/mp4. Missing output_image/output_video is not success. Write to unused non-symlink files atomically and preserve existing artifacts. Returned URIs are untrusted; permit only documented provider resources and never forward credentials across redirects/hosts. Do not fetch arbitrary URIs or derive a Files resource ID with naive last-path splitting. Remote jobs may continue after local timeout; reconcile status/cost. No generation/upload was run.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `references/editing` — runtime or user-project path, created during use.

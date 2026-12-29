@@ -10,11 +10,8 @@ date_added: "2026-12-09"
 author: rhinorescuejason-cpu
 tags: [ffmpeg, faster-whisper, subtitles, karaoke, silence-removal, youtube-shorts, video]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/d30c965d7d5443cb662c360ba0a5f7669b809fd6/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/d30c965d7d5443cb662c360ba0a5f7669b809fd6/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Faster-Whisper + FFmpeg Silence Cutter & Karaoke Captions
 
@@ -123,7 +120,7 @@ Illustrative expected result:
 
 ## Sources and related skills
 
-- Upstream MIT repository (pinned revision `d30c965d7d5443cb662c360ba0a5f7669b809fd6`): rhinorescuejason-cpu/ai-video-agent-skills
+- Upstream MIT repository (pinned revision `d30c965d7d5443cb662c360ba0a5f7669b809fd6`): [rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/d30c965d7d5443cb662c360ba0a5f7669b809fd6/skills/faster-whisper-karaoke-silence-cutter/SKILL.md)
 - Companion documentation & free local 9:16 safe-zone overlay checker: [ShortsCutAI — Faster-Whisper Silence Cutter & Karaoke Captions](https://shortscutai.com/skills/faster-whisper-karaoke-silence-cutter.html) · [9:16 Safe-Zone Checker](https://shortscutai.com/calculators/shorts-safe-zone-checker.html)
-- Upstream transcription engine (MIT): SYSTRAN/faster-whisper
+- Upstream transcription engine (MIT): [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)
 - Related merged skill: `ffmpeg-lufs-voiceover-mastering`

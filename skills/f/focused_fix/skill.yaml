@@ -1,5 +1,0 @@
-name: "focused_fix"
-title: "Focused Fix"
-description: "Constrain a bugfix to the smallest reviewable change: reproduce, patch, add a regression test, check the diff for scope creep Use when this method fits the requested task."
-category: "engineering"
-include_in_prompt: false

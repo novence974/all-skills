@@ -1,7 +1,7 @@
 # Setup guide (GemLatch + HTTPS tunnel + dedicated Chrome + Gemini Developer Mode)
 
 This guide describes one known-good deployment of the workflow. Check the
-GemLatch upstream docs for the current
+[GemLatch upstream docs](https://github.com/DicSeek/gemlatch) for the current
 flags and platform support; this repository is not affiliated with GemLatch.
 
 ## 1. Prerequisites
@@ -22,7 +22,7 @@ flags and platform support; this repository is not affiliated with GemLatch.
 ## 2. Install and configure the gateway
 
 Download/extract the GemLatch release from
-upstream releases and
+[upstream releases](https://github.com/DicSeek/gemlatch/releases/latest) and
 verify checksums. Keep the binary and config outside any repository you expose
 to the agent.
 

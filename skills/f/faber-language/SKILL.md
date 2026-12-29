@@ -11,11 +11,8 @@ author: ianzepp
 tags: [faber, programming-language, compiler, agents]
 tools: [claude, cursor, gemini, codex]
 license: "MIT OR Apache-2.0"
-license_source: "faberlang/faber"
+license_source: "https://github.com/faberlang/faber"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Faber Language
 
@@ -103,7 +100,7 @@ Expected output according to these illustrative examples (not executed in this r
 
 - Faber is experimental through 1.x; syntax and standard library names change between minor releases.
 - Release binaries exist for macOS arm64 and Linux x64 only.
-- Some emit targets ship only in the official binary; the open-source front end lives at faberlang/faber.
+- Some emit targets ship only in the official binary; the open-source front end lives at https://github.com/faberlang/faber.
 - This skill does not replace environment-specific validation, testing, or expert review.
 
 ## Security & Safety Notes

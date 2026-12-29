@@ -2,16 +2,13 @@
 name: frontend-architecture
 description: "A portable, framework-agnostic architecture style for any React or React Native frontend. Organizes apps into feature modules with page/screen directories, a strict server-state vs UI-state split, barrel-only cross-module imports, co-located styles, and clear component-promotion rules."
 risk: critical
-source: stareezy-1/frontend-architecture-skill/tree/main/skills/frontend-architecture
+source: https://github.com/stareezy-1/frontend-architecture-skill/tree/main/skills/frontend-architecture
 source_repo: stareezy-1/frontend-architecture-skill
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: stareezy-1/frontend-architecture-skill/blob/main/LICENSE
+license_source: https://github.com/stareezy-1/frontend-architecture-skill/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Frontend Architecture (portable, module-based)
 ## When to Use

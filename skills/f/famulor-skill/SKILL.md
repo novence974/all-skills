@@ -3,7 +3,7 @@ name: famulor-skill
 description: "Operate Famulor assistants, communication history, campaigns, knowledge, automations, telephony, and workspace administration through its hosted MCP server."
 category: api-integration
 risk: critical
-source: "bekservice/Famulor-Skill"
+source: "https://github.com/bekservice/Famulor-Skill"
 source_repo: bekservice/Famulor-Skill
 source_type: official
 date_added: "2026-08-23"
@@ -11,11 +11,8 @@ author: bekservice
 tags: [famulor, mcp, voice-ai, communication, automation]
 tools: [claude, codex, cursor, gemini]
 license: MIT
-license_source: "bekservice/Famulor-Skill/blob/main/LICENSE"
+license_source: "https://github.com/bekservice/Famulor-Skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Famulor
 

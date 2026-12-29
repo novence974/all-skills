@@ -11,9 +11,6 @@ author: genmagic
 tags: [mcp, video-generation, image-generation, music-generation, openai-compatible, multimodal, x402]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # GenMagic Media
 
 ## Overview

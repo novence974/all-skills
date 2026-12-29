@@ -3,19 +3,16 @@ name: film-crew
 description: "Turn a one-line AI video idea into a shot list and per-shot, model-ready prompts via a film crew (director, DP, gaffer, editor, script supervisor). Also fixes failing video prompts and diagnoses bad clips before a reroll. Works with Wan, LTX, Kling, Veo, Seedance, Hailuo, Runway."
 category: media
 risk: safe
-source: "HEOJUNFO/ai-film-crew/tree/533f61be2741c10932c6c86e47777cac9ffe3fe4/skills/film-crew"
+source: "https://github.com/HEOJUNFO/ai-film-crew/tree/533f61be2741c10932c6c86e47777cac9ffe3fe4/skills/film-crew"
 source_repo: HEOJUNFO/ai-film-crew
 source_type: official
 date_added: "2026-09-25"
 author: HEOJUNFO
 license: MIT
-license_source: "HEOJUNFO/ai-film-crew/blob/533f61be2741c10932c6c86e47777cac9ffe3fe4/LICENSE"
+license_source: "https://github.com/HEOJUNFO/ai-film-crew/blob/533f61be2741c10932c6c86e47777cac9ffe3fe4/LICENSE"
 tags: [video, text-to-video, shot-list, prompting, film]
 tools: [claude, codex, cursor, gemini]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Film Crew
 
@@ -134,9 +131,3 @@ models), but explain any term the user might not know in 3–5 words the first t
 ### Planning evidence and rights
 
 Crew roles are internal drafting perspectives, not proof that separate agents, filmmakers or model tests ran. Use user-authorized assets/likeness/voices and note missing rights/references; a real product can be planned from an approved specification without demanding an unnecessary personal photo. Inspect supplied media before claiming visual details. Model adapters, focal lengths, continuity words and one-action limits are heuristics; they cannot guarantee identity, physics, text or clip duration. Save to an unused path or update only an explicitly selected existing shot list. This skill does not authorize paid rerolls/uploads/publication.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/likeness/voices` — runtime or user-project path, created during use.

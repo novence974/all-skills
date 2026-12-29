@@ -24,7 +24,7 @@ Write more only when the user asks for it. A plan for code that doesn't exist ye
 - **"Record this decision" started a doc set.** With no GDD, add the decision where the project keeps notes; mode F says where.
 - **Asking for numbers that are already in the code.** Playtest tuning often lands in code before the docs. In modes C and D, read the diff first, and set `changed — code pending` only when the code really lacks the change.
 - **The agent stalls on questions.** Three rounds of interview, or a "where should the docs go?" stop. Use `docs/` (or the existing folder), name it in the handoff, and ask one round at most.
-- **A ticked criterion the test doesn't prove.** The test's name was trusted, not its assertions. Read the test body and tick only the proven part (proof annotations).
+- **A ticked criterion the test doesn't prove.** The test's name was trusted, not its assertions. Read the test body and tick only the proven part ([proof annotations](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/game-docs/references/doc-rules.md#proof-annotations)).
 - **Two docs disagree on a number.** It was copied. Each fact has one home; everything else links to it.
 - **Feature docs beside a spec tool.** If the project uses spec-kit (`specs/NNN-name/spec.md`) or Kiro specs (`.kiro/specs/<name>/`), those are the feature docs. Link them from the GDD index instead of writing `features/` copies.
 - **Links break after a rename.** Slugs never change once created; rename the feature's title, not its folder.
@@ -32,12 +32,12 @@ Write more only when the user asks for it. A plan for code that doesn't exist ye
 
 ## Resources
 
-- references/workflow-modes.md: the steps for modes A to F. Read only the section for the chosen mode.
-- references/doc-rules.md: one fact, one home; what counts as a feature; decision rows; proof annotations; testing pitfalls; writing rules. Read before writing or syncing any doc.
-- references/gdd-template.md: read when drafting a GDD (mode A) or migrating one (mode E).
-- references/feature-templates.md: read when creating a feature's `design.md`, `implementation.md` or `testing.md`.
-- references/architecture-template.md: read when shared code first needs an ARCHITECTURE.md.
-- `scripts/check_docs.py`: read-only checker (workflow step 4). `--help` lists its options and every issue code.
+- [references/workflow-modes.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/game-docs/references/workflow-modes.md): the steps for modes A to F. Read only the section for the chosen mode.
+- [references/doc-rules.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/game-docs/references/doc-rules.md): one fact, one home; what counts as a feature; decision rows; proof annotations; testing pitfalls; writing rules. Read before writing or syncing any doc.
+- [references/gdd-template.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/game-docs/references/gdd-template.md): read when drafting a GDD (mode A) or migrating one (mode E).
+- [references/feature-templates.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/game-docs/references/feature-templates.md): read when creating a feature's `design.md`, `implementation.md` or `testing.md`.
+- [references/architecture-template.md](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/game-docs/references/architecture-template.md): read when shared code first needs an ARCHITECTURE.md.
+- [`scripts/check_docs.py`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/workflows/game-docs/scripts/check_docs.py): read-only checker (workflow step 4). `--help` lists its options and every issue code.
 
 ## Related skills
 

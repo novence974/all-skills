@@ -3,19 +3,16 @@ name: givagent
 description: "Query live official error dictionaries, package supply-chain safety (OSV CVEs and OpenSSF Scorecard), LLM pricing, cloud infra status, clean Markdown docs, and verified developer gotchas via GivAgent keyless MCP."
 category: development
 risk: safe
-source: seankwon816/givagent-mcp
+source: https://github.com/seankwon816/givagent-mcp
 source_repo: seankwon816/givagent-mcp
 source_type: community
 upstream_commit: 74a545551d9f5545e7965d5a9d81f74cd1abf542
 license: MIT
-license_source: seankwon816/givagent-mcp/blob/74a545551d9f5545e7965d5a9d81f74cd1abf542/LICENSE
+license_source: https://github.com/seankwon816/givagent-mcp/blob/74a545551d9f5545e7965d5a9d81f74cd1abf542/LICENSE
 date_added: "2026-12-05"
 author: seankwon816
 tags: [mcp, diagnostics, supply-chain, llm-pricing, claude-code, codex, cursor, clean-docs]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # GivAgent MCP Skill
 

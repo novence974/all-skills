@@ -2,16 +2,13 @@
 name: expo-examples
 description: "Expo's official example projects — the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more)."
 risk: critical
-source: expo/skills/tree/main/plugins/expo/skills/expo-examples
+source: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-examples
 source_repo: expo/skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: expo/skills/blob/main/LICENSE
+license_source: https://github.com/expo/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Expo Examples
 ## When to Use
@@ -19,7 +16,7 @@ license_source: expo/skills/blob/main/LICENSE
 Look for a relevant project in Expo’s examples when integrating a specific library. Compare the example’s SDK and platform requirements with the target app.
 
 
-expo/examples is Expo's official library of ~70 **integration examples** — directories named `with-<library>` (e.g. `with-stripe`, `with-maps`), each built around **one** library or service. These are not full apps: they're **managed** projects (no `ios/`/`android/` dirs — native setup is via config plugins), and the typical one is a **single screen of ~100–200 lines**. Mine them for the canonical integration *pattern* — the dependency set, `app.json` config plugins, and minimal wiring Expo maintains against the current SDK — and adapt that into the user's app. Don't expect to lift an application architecture from them.
+[expo/examples](https://github.com/expo/examples) is Expo's official library of ~70 **integration examples** — directories named `with-<library>` (e.g. `with-stripe`, `with-maps`), each built around **one** library or service. These are not full apps: they're **managed** projects (no `ios/`/`android/` dirs — native setup is via config plugins), and the typical one is a **single screen of ~100–200 lines**. Mine them for the canonical integration *pattern* — the dependency set, `app.json` config plugins, and minimal wiring Expo maintains against the current SDK — and adapt that into the user's app. Don't expect to lift an application architecture from them.
 
 Reach for an example before hand-rolling an integration. (Kinds — full-stack, showcases, starters — are noted in `./references/catalog.md`.)
 
@@ -67,7 +64,7 @@ curl -s https://raw.githubusercontent.com/expo/examples/master/with-stripe/utils
 ```bash
 npx degit expo/examples/with-stripe /tmp/expo-ref/with-stripe   # clean copy, no git history
 # fallback without degit (sparse-checkout, no full ~64 MB clone):
-git clone --depth 1 --filter=blob:none --sparse expo/examples.git /tmp/expo-ref/examples \
+git clone --depth 1 --filter=blob:none --sparse https://github.com/expo/examples.git /tmp/expo-ref/examples \
   && (cd /tmp/expo-ref/examples && git sparse-checkout set with-stripe)
 ```
 
@@ -94,7 +91,7 @@ When the user already has an app, **add only what the example introduces; never 
 ## Gotchas
 
 - **Default branch is `master`,** not `main` (matters for raw URLs and sparse checkout).
-- **Single-click deploy.** Every example has a launch URL: `https://launch.expo.dev/?github=expo/examples/tree/master/<example>`.
+- **Single-click deploy.** Every example has a launch URL: `https://launch.expo.dev/?github=https://github.com/expo/examples/tree/master/<example>`.
 
 ## Related skills
 

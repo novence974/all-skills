@@ -8,17 +8,14 @@ source_type: community
 source_repo: imuratalpay/ghost-cursor
 author: Murat Alpay
 license: MIT
-license_source: imuratalpay/ghost-cursor/blob/9b20099d1cbad4872920502374c28ac5a7023a2f/LICENSE
+license_source: https://github.com/imuratalpay/ghost-cursor/blob/9b20099d1cbad4872920502374c28ac5a7023a2f/LICENSE
 date_added: "2026-11-24"
 disable-model-invocation: true
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # ghost-record
 
-Adapted from imuratalpay/ghost-cursor at `9b20099d1cbad4872920502374c28ac5a7023a2f`. See [LICENSE](LICENSE).
+Adapted from [imuratalpay/ghost-cursor](https://github.com/imuratalpay/ghost-cursor/tree/9b20099d1cbad4872920502374c28ac5a7023a2f/skills/ghost-record) at `9b20099d1cbad4872920502374c28ac5a7023a2f`. See [LICENSE](LICENSE).
 
 ## When to Use
 

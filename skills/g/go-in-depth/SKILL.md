@@ -6,12 +6,9 @@ source: self
 source_type: self
 date_added: "2026-07-07"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/4d1bba141bd1fb612479dfe22ef104b8a6862696/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/4d1bba141bd1fb612479dfe22ef104b8a6862696/LICENSE-CONTENT"
 license_attribution: "Original guide submitted by Prince-1652 in PR #786. Applies to original AAS prose. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Go In Depth
 

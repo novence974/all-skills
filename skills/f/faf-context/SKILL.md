@@ -2,16 +2,13 @@
 name: faf-context
 description: Get your project to 100% ✪ AI-readiness, fast — the AI auto-detects your stack and only asks for what it can't know (your goal and the human "why"). Least typing, maximum context. For time-conscious builders; feeds into faf-expert for depth.
 risk: critical
-source: Wolfe-Jam/faf-skills/tree/main/skills/faf-context
+source: https://github.com/Wolfe-Jam/faf-skills/tree/main/skills/faf-context
 source_repo: Wolfe-Jam/faf-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: Wolfe-Jam/faf-skills/blob/main/LICENSE
+license_source: https://github.com/Wolfe-Jam/faf-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # FAF Context — Give the AI What It Needs
 ## When to Use

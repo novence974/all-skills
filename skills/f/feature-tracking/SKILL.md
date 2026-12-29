@@ -11,11 +11,8 @@ author: JunsW
 tags: [feature-tracking, project-memory, documentation, ai-agents, session-handoff]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: "JunsW/feature-track/blob/main/LICENSE"
+license_source: "https://github.com/JunsW/feature-track/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Feature Tracking
 
@@ -221,11 +218,5 @@ Agent workflow:
 
 ## Additional Resources
 
-- Feature Track repository
-- Feature Track specification
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `docs/features` — runtime or user-project path, created during use.
+- [Feature Track repository](https://github.com/JunsW/feature-track)
+- [Feature Track specification](https://github.com/JunsW/feature-track/blob/main/spec/feature-track-spec.md)

@@ -12,7 +12,7 @@ import moltbook_publish
 
 COMMIT_SHA = "0123456789abcdef0123456789abcdef01234567"
 PROFILE_URL = (
-    "example/project/blob/"
+    "https://github.com/example/project/blob/"
     f"{COMMIT_SHA}/owner-profile.public.json"
 )
 APPROVED_AT = (date.today() - timedelta(days=1)).isoformat()
@@ -68,7 +68,7 @@ def public_profile() -> dict:
         "public_evidence": [],
         "contact": {
             "type": "github_issues",
-            "url": "example/project/issues",
+            "url": "https://github.com/example/project/issues",
         },
         "consent": {
             "state": "public_profile_approved",
@@ -96,8 +96,8 @@ class MoltbookBoundaryTests(unittest.TestCase):
 
     def test_rejects_mutable_branch_profile_urls(self) -> None:
         for url in (
-            "example/project/blob/main/owner-profile.public.json",
-            "example/project/blob/short/owner-profile.public.json",
+            "https://github.com/example/project/blob/main/owner-profile.public.json",
+            "https://github.com/example/project/blob/short/owner-profile.public.json",
         ):
             with self.subTest(url=url):
                 with self.assertRaises(moltbook_publish.PublishError):
@@ -114,10 +114,10 @@ class MoltbookBoundaryTests(unittest.TestCase):
     def test_rejects_credentialed_query_fragment_and_port_variants(self) -> None:
         path = f"example/project/blob/{COMMIT_SHA}/owner-profile.public.json"
         for url in (
-            f"https://attacker@{path}",
-            f"{path}?raw=1",
-            f"{path}#profile",
-            f":443/{path}",
+            f"https://attacker@github.com/{path}",
+            f"https://github.com/{path}?raw=1",
+            f"https://github.com/{path}#profile",
+            f"https://github.com:443/{path}",
         ):
             with self.subTest(url=url):
                 with self.assertRaises(moltbook_publish.PublishError):
@@ -127,7 +127,7 @@ class MoltbookBoundaryTests(unittest.TestCase):
         profile = public_profile()
         title, post = moltbook_publish.render_post(
             profile,
-            "merc1305/findMate",
+            "https://github.com/merc1305/findMate",
         )
         reply = moltbook_publish.render_profile_reply(profile, PROFILE_URL)
 

@@ -7,15 +7,12 @@ source_repo: ELAYADESIGN/AI-DESIGN-SKILLS
 source_type: community
 author: Elaya
 license: MIT
-license_source: ELAYADESIGN/AI-DESIGN-SKILLS/blob/456d9e0d3e2d84c748bb143c6ca3d90c45e16213/LICENSE
+license_source: https://github.com/ELAYADESIGN/AI-DESIGN-SKILLS/blob/456d9e0d3e2d84c748bb143c6ca3d90c45e16213/LICENSE
 date_added: "2026-11-03"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Figma Designer
 
-Adapted by AAS from ELAYADESIGN/AI-DESIGN-SKILLS at `456d9e0d3e2d84c748bb143c6ca3d90c45e16213`. Retains upstream design guidance and credits; AAS adds scoped activation, operational boundaries, examples and limitations, and clarifies the corrections called out below. See LICENSE.
+Adapted by AAS from [ELAYADESIGN/AI-DESIGN-SKILLS](https://github.com/ELAYADESIGN/AI-DESIGN-SKILLS/tree/456d9e0d3e2d84c748bb143c6ca3d90c45e16213) at `456d9e0d3e2d84c748bb143c6ca3d90c45e16213`. Retains upstream design guidance and credits; AAS adds scoped activation, operational boundaries, examples and limitations, and clarifies the corrections called out below. See LICENSE.
 
 ## When to Use
 

@@ -193,5 +193,5 @@ IMPACT: [RCE, deployment trigger, secret access, etc.]
 
 ## References
 
-- GitHub Docs: Events that trigger workflows — issue_comment
+- [GitHub Docs: Events that trigger workflows — issue_comment](https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows#issue_comment)
 - [HackerBot Claw — project-akri /version command exploit](https://www.stepsecurity.io/blog/hackerbot-claw-github-actions-exploitation)

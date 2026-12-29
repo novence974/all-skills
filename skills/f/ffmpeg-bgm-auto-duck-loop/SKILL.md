@@ -4,7 +4,7 @@ description: "Loop any short background music track to match voiceover duration 
 category: audio
 technologies: [aac, ffmpeg, ffprobe, wav]
 risk: critical
-source: rhinorescuejason-cpu/ai-video-agent-skills/tree/c107adc11f706711fafdbc393473787505cfa948/skills/ffmpeg-bgm-auto-duck-loop
+source: https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/tree/c107adc11f706711fafdbc393473787505cfa948/skills/ffmpeg-bgm-auto-duck-loop
 source_repo: rhinorescuejason-cpu/ai-video-agent-skills
 upstream_commit: c107adc11f706711fafdbc393473787505cfa948
 source_type: community
@@ -12,11 +12,8 @@ date_added: "2026-12-22"
 author: rhinorescuejason-cpu
 tags: [ffmpeg, ffprobe, audio-mixing, bgm, sidechaincompress, auto-ducking, lufs, voiceover, shorts]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/c107adc11f706711fafdbc393473787505cfa948/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/c107adc11f706711fafdbc393473787505cfa948/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # FFmpeg Seamless BGM Loop & Sidechain Auto-Ducking Skill
 
@@ -104,5 +101,5 @@ Confirm:
 
 ## Sources and Related Skills
 
-- Upstream MIT skill (pinned revision `c107adc11f706711fafdbc393473787505cfa948`): rhinorescuejason-cpu/ai-video-agent-skills/blob/c107adc11f706711fafdbc393473787505cfa948/skills/ffmpeg-bgm-auto-duck-loop/SKILL.md
-- Optional companion MCP server for loudness QC: rhinorescuejason-cpu/video-qc-mcp
+- Upstream MIT skill (pinned revision `c107adc11f706711fafdbc393473787505cfa948`): https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/c107adc11f706711fafdbc393473787505cfa948/skills/ffmpeg-bgm-auto-duck-loop/SKILL.md
+- Optional companion MCP server for loudness QC: https://github.com/rhinorescuejason-cpu/video-qc-mcp

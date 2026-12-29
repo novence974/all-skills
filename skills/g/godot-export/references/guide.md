@@ -63,7 +63,7 @@ func _ready() -> void:
 
 ## References
 
-- Read `references/presets-and-cli.md` for the `export_presets.cfg` layout, every useful CLI
+- Read [`references/presets-and-cli.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-export/references/presets-and-cli.md) for the `export_presets.cfg` layout, every useful CLI
   flag, feature tags, web, Android and Apple setup, PCK patches and DLC, and why PCK
   encryption needs custom templates.
 
@@ -85,8 +85,8 @@ their failure messages, since no templates were installed).
 - Web *Thread Support* is off by default since 4.3; web exports always use Compatibility.
 - 4.7 adds per-platform template downloads. Confidential export options have lived in
   `.godot/export_credentials.cfg` since at least 4.2.
-- Sources: Godot releases,
+- Sources: [Godot releases](https://github.com/godotengine/godot/releases),
   [Exporting projects](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html),
   [Exporting for the Web](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html),
   [Command line tutorial](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html),
-  main.cpp @ 4.7.2.
+  [main.cpp @ 4.7.2](https://github.com/godotengine/godot/blob/4.7.2-stable/main/main.cpp).

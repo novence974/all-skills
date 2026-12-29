@@ -1,5 +1,0 @@
-name: genre-stealth
-description: "Art direction for stealth-game spaces in Blender with shadow volumes, patrol-friendly layouts, and concealment materials."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

@@ -2,15 +2,12 @@
 name: ffuf-claude-skill
 description: "Web fuzzing with ffuf"
 risk: offensive
-source: "jthack/ffuf_claude_skill"
+source: "https://github.com/jthack/ffuf_claude_skill"
 date_added: "2026-02-27"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/e0bcf882d89316b924ed2416dd42eb4b1099ea53/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/e0bcf882d89316b924ed2416dd42eb4b1099ea53/LICENSE-CONTENT"
 license_attribution: "Original AAS prose in the revised guide, PR #1926. The original directory entry pointed to jthack/ffuf_claude_skill. Earlier material, software and supporting files are outside this declaration."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Ffuf Claude Skill
 

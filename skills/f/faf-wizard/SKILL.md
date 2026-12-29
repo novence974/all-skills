@@ -11,12 +11,9 @@ author: wolfejam
 tags: [faf, automation, project-setup, ai-context, productivity]
 tools: [claude, cursor, gemini, windsurf, any-ai]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/e6761845b12aeeacdbb7f615bc5b43f076136641/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/e6761845b12aeeacdbb7f615bc5b43f076136641/LICENSE-CONTENT"
 license_attribution: "Guide submitted by Wolfe-Jam in PR #477. Credited to wolfejam. This scope excludes the separate project or service. Applies to original written content. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # FAF Wizard - One-Click AI Intelligence
 
@@ -262,4 +259,4 @@ faf sync --target all --watch
 - Do not treat the output as a substitute for environment-specific validation, testing, or expert review.
 - Stop and ask for clarification if required inputs, permissions, safety boundaries, or success criteria are missing.
 
-Before generating or syncing, inspect existing `project.faf`, `CLAUDE.md`, `AGENTS.md` and other target instruction files. Preserve their user-authored rules, preview the diff and apply only scoped changes; `sync --target all` is not authorization to overwrite unrelated instructions. Never place credentials or confidential source in context files. Timing, adoption and accuracy figures above are upstream claims, not evidence established by this catalog. Upstream integration model.
+Before generating or syncing, inspect existing `project.faf`, `CLAUDE.md`, `AGENTS.md` and other target instruction files. Preserve their user-authored rules, preview the diff and apply only scoped changes; `sync --target all` is not authorization to overwrite unrelated instructions. Never place credentials or confidential source in context files. Timing, adoption and accuracy figures above are upstream claims, not evidence established by this catalog. [Upstream integration model](https://github.com/Wolfe-Jam/faf-skills#works-with-claudemd).

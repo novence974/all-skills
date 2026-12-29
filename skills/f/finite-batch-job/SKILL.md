@@ -8,12 +8,9 @@ source_type: self
 date_added: "2026-12-03"
 author: tonydzi
 license: MIT
-license_source: tonydzi/agent-plugins/blob/8f7fe524a56f32029987c43485208a4c67384c9a/LICENSE.md
+license_source: https://github.com/tonydzi/agent-plugins/blob/8f7fe524a56f32029987c43485208a4c67384c9a/LICENSE.md
 tags: [batch, queue, scheduled-job, rate-limits, automation]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Finite Batch Job
 
@@ -126,5 +123,5 @@ The skill creates a local SQLite file and one scheduler entry on the user's mach
 
 ## Sources and related skills
 
-- Original version: tonydzi/agent-plugins/tree/8f7fe524a56f32029987c43485208a4c67384c9a/plugins/finite-batch-job (same author, MIT).
+- Original version: https://github.com/tonydzi/agent-plugins/tree/8f7fe524a56f32029987c43485208a4c67384c9a/plugins/finite-batch-job (same author, MIT).
 - Related: `goal-loop`, `loop-library`, `resumable-implementation-contracts`, `orchestrate-batch-refactor`.

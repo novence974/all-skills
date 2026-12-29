@@ -83,10 +83,10 @@ func _physics_process(delta: float) -> void:
 
 ## References
 
-- Read `references/controller-recipes.md` for one-way platforms (including the 4.7
+- Read [`references/controller-recipes.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-2d-movement/references/controller-recipes.md) for one-way platforms (including the 4.7
   `one_way_collision_direction`), moving platforms, `move_and_collide()` bounces, acceleration
   ramps and the main `CharacterBody2D` properties.
-- `assets/test_character_controller.gd` is the headless behaviour test used in step 6.
+- [`assets/test_character_controller.gd`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-2d-movement/assets/test_character_controller.gd) is the headless behaviour test used in step 6.
 
 ## Related skills
 
@@ -106,6 +106,6 @@ Last verified: 2026-11-30 against the Godot 4.7.2 class reference and a 4.7.2 he
 - `CollisionShape2D`/`CollisionPolygon2D.one_way_collision_direction` is new in 4.7 (default
   `Vector2(0, 1)`); earlier versions always block from the shape's local up side.
 - `get_gravity()` on physics bodies exists since 4.3.
-- Sources: Godot releases,
+- Sources: [Godot releases](https://github.com/godotengine/godot/releases),
   [CharacterBody2D](https://docs.godotengine.org/en/stable/classes/class_characterbody2d.html),
   [Using CharacterBody2D](https://docs.godotengine.org/en/stable/tutorials/physics/using_character_body_2d.html).

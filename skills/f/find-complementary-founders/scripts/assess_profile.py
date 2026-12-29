@@ -119,8 +119,8 @@ def validate_url(value: object, field: str, *, contact: bool = False) -> str:
     if parsed.query or parsed.fragment:
         raise ProfileError(f"{field} must not contain a query string or fragment")
     if contact:
-        if parsed.hostname.lower() != "":
-            raise ProfileError(f"{field} must use ")
+        if parsed.hostname.lower() != "github.com":
+            raise ProfileError(f"{field} must use github.com")
         parts = [part for part in parsed.path.split("/") if part]
         if len(parts) < 3 or parts[2] not in {"issues", "discussions"}:
             raise ProfileError(

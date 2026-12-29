@@ -2,16 +2,13 @@
 name: frontend-observability
 description: "A portable, framework-agnostic field-side observability pattern for React or React Native integrations."
 risk: critical
-source: stareezy-1/frontend-architecture-skill/tree/main/skills/frontend-observability
+source: https://github.com/stareezy-1/frontend-architecture-skill/tree/main/skills/frontend-observability
 source_repo: stareezy-1/frontend-architecture-skill
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: stareezy-1/frontend-architecture-skill/blob/main/LICENSE
+license_source: https://github.com/stareezy-1/frontend-architecture-skill/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Frontend Observability (the field side)
 ## When to Use
@@ -453,9 +450,3 @@ This skill follows the Anthropic `SKILL.md` format and is portable across agents
 - Use this skill only when the task clearly matches its upstream source and local project context.
 - Verify commands, generated code, dependencies, credentials, and external service behavior before applying changes.
 - Do not treat examples as a substitute for environment-specific tests, security review, or user approval for destructive or costly actions.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/init` — executable script not bundled in this catalog entry.

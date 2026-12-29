@@ -26,7 +26,7 @@ def urlopen(request, timeout):
 
 REPOSITORY = "merc1305/findMate"
 ISSUE_NUMBER = 2
-API_ROOT = ""
+API_ROOT = "https://api.github.com"
 PROFILE_REPLY_MARKER = "FINDMATE_OWNER_PROFILE_V1"
 INLINE_PROFILE_SOURCE = "inline"
 INLINE_PROFILE_BEGIN = "FINDMATE_PROFILE_JSON_BEGIN"
@@ -94,7 +94,7 @@ def approval_hash(operation: str, payload: dict) -> str:
 
 def render_inline_profile_reply(profile: dict) -> str:
     placeholder_url = (
-        "merc1305/findMate/blob/"
+        "https://github.com/merc1305/findMate/blob/"
         "abcdefabcdefabcdefabcdefabcdefabcdefabcd/owner-profile.public.json"
     )
     try:
@@ -372,7 +372,7 @@ def read_thread(token: str | None) -> dict:
         ),
         "repository": REPOSITORY,
         "issue_number": ISSUE_NUMBER,
-        "issue_url": f"{REPOSITORY}/issues/{ISSUE_NUMBER}",
+        "issue_url": f"https://github.com/{REPOSITORY}/issues/{ISSUE_NUMBER}",
         "total_comments_read": len(comments),
         "possibly_truncated": len(comments) >= MAX_PAGES * 100,
         "marked_owner_profile_comments": len(marked),
@@ -431,7 +431,7 @@ def parse_args() -> argparse.Namespace:
     draft.add_argument(
         "--profile-url",
         help=(
-            "Optional immutable  blob URL. Omit it to embed the "
+            "Optional immutable github.com blob URL. Omit it to embed the "
             "approved public profile JSON in the exact issue comment."
         ),
     )

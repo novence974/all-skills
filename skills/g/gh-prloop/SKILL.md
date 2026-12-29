@@ -7,14 +7,11 @@ source: self
 source_type: self
 source_repo: 751836594/gh-prloop
 license: MIT
-license_source: 751836594/gh-prloop/blob/15d335c31e2c5e0e84fc904568630cbd64206e8f/LICENSE
+license_source: https://github.com/751836594/gh-prloop/blob/15d335c31e2c5e0e84fc904568630cbd64206e8f/LICENSE
 date_added: "2026-12-21"
 author: 751836594
 tags: [github, pull-requests, ci, code-review, gh-cli, triage]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # gh-prloop
 
@@ -30,7 +27,7 @@ tags: [github, pull-requests, ci, code-review, gh-cli, triage]
 
 ## Prerequisites
 
-- Requires `gh-prloop` (`v0.8.0+` recommended) installed via `gh extension install 751836594/gh-prloop`, `brew install 751836594/tap/gh-prloop`, or `go install 751836594/gh-prloop@latest`.
+- Requires `gh-prloop` (`v0.8.0+` recommended) installed via `gh extension install 751836594/gh-prloop`, `brew install 751836594/tap/gh-prloop`, or `go install github.com/751836594/gh-prloop@latest`.
 - Requires an existing authenticated GitHub session (`gh auth status`, `GH_TOKEN`, or `GITHUB_TOKEN`). Read commands call the GitHub GraphQL and REST APIs over the network and do not modify GitHub state.
 - Local state files under `~/.config/gh-prloop/` are written only on opt-in commands (`ack`, `init`, `--cache`, `--changes`).
 
@@ -93,7 +90,7 @@ Illustrative commands & expected result:
 
 ## Limitations
 
-- Works only with GitHub pull requests ( GraphQL/REST API); does not support GitLab or Bitbucket merge requests.
+- Works only with GitHub pull requests (GitHub.com GraphQL/REST API); does not support GitLab or Bitbucket merge requests.
 - `gh prloop ci --rerun-flakes` cannot re-run workflows on external repositories where the authenticated user lacks Actions write permission (returns HTTP 403 with direct links to the failing check runs).
 - Non-Actions external CI checks (such as CodeQL, Codecov, or Vercel) expose `CheckRun` annotations and `StatusContext` descriptions rather than downloadable raw job logs; when a check provides neither, classification falls back to `UNKNOWN` for manual review.
 
@@ -106,9 +103,9 @@ Illustrative commands & expected result:
 
 ## Sources and related skills
 
-- Upstream repository: 751836594/gh-prloop (MIT License)
-- Homebrew Tap: 751836594/homebrew-tap
-- Official skill source: skills/gh-prloop/SKILL.md
+- Upstream repository: [751836594/gh-prloop](https://github.com/751836594/gh-prloop) (MIT License)
+- Homebrew Tap: [751836594/homebrew-tap](https://github.com/751836594/homebrew-tap)
+- Official skill source: [skills/gh-prloop/SKILL.md](https://github.com/751836594/gh-prloop/blob/main/skills/gh-prloop/SKILL.md)
 - Related catalog skill: `iterate-pr` — automates the fix-push-wait loop until CI is green, where this skill only triages and diagnoses.
 - Related catalog skill: `address-github-comments` — applies fixes for review and issue comments on a PR, without gh-prloop's bot filtering, triage buckets or CI classification.
 - Related catalog skill: `github-actions-debugger` — digs into failing workflow runs and their logs, where this skill classifies PR-level CI failures and packs review context.

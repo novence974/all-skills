@@ -135,7 +135,7 @@ void Update() {
 
 ## References
 
-- `references/profiling-and-budgets.md`: read when you need a per-engine profiler walkthrough,
+- [`references/profiling-and-budgets.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/performance-optimization/references/profiling-and-budgets.md): read when you need a per-engine profiler walkthrough,
   the CPU-vs-GPU triage steps, a generic pool with prewarm and overflow policy, batching and
   instancing rules per engine, allocation rules for C# and GDScript, do-less techniques (LOD,
   culling, time-slicing) or starting asset budgets.

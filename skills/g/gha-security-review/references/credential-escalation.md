@@ -220,6 +220,6 @@ IMPACT: [Full blast radius]
 
 ## References
 
-- GitHub Docs: Automatic token authentication
-- GitHub Docs: Using fine-grained PATs
+- [GitHub Docs: Automatic token authentication](https://docs.github.com/en/actions/security-for-github-actions/security-guides/automatic-token-authentication)
+- [GitHub Docs: Using fine-grained PATs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
 - [HackerBot Claw — trivy PAT theft and full repo compromise](https://www.stepsecurity.io/blog/hackerbot-claw-github-actions-exploitation)

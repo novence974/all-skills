@@ -2,16 +2,13 @@
 name: gemini-api-cli
 description: "Use the gemini-api shell client to preview Gemini requests, analyze files, transcribe recordings, generate media and inspect managed agent runs."
 risk: critical
-source: google-gemini/gemini-skills/tree/bbd8ac6900c05d8abd9f83627a1b9b31b2248ec9/skills/gemini-api-cli
+source: https://github.com/google-gemini/gemini-skills/tree/bbd8ac6900c05d8abd9f83627a1b9b31b2248ec9/skills/gemini-api-cli
 source_repo: google-gemini/gemini-skills
 source_type: official
 license: Apache-2.0
-license_source: google-gemini/gemini-skills/blob/bbd8ac6900c05d8abd9f83627a1b9b31b2248ec9/LICENSE
+license_source: https://github.com/google-gemini/gemini-skills/blob/bbd8ac6900c05d8abd9f83627a1b9b31b2248ec9/LICENSE
 date_added: "2026-12-16"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Gemini API CLI
 
@@ -23,7 +20,7 @@ Choose this client for terminal and CI tasks such as turning a recording into su
 
 ## Prerequisites and safety
 
-Use a trusted, versioned Google CLI release. Inspect the installed command with `gemini-api --help` and check each subcommand before relying on its flags. Stop if the client is missing or incompatible.
+Use a trusted, versioned [Google CLI release](https://github.com/google-gemini/gemini-api-cli/releases). Inspect the installed command with `gemini-api --help` and check each subcommand before relying on its flags. Stop if the client is missing or incompatible.
 
 Live calls send prompts and attachments to Google, may create persistent resources and can incur charges. Confirm the project, data, cost limit and output location first. Use an approved secret store or injected environment variable. Check the masked source with `gemini-api whoami`. An exported GEMINI_API_KEY can override the keychain. Keep secrets out of command arguments, debug logs and transcripts.
 

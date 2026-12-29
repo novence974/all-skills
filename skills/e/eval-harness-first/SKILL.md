@@ -1,15 +1,7 @@
 ---
-name: "eval-harness-first"
-description: "Build the evaluation harness that gates every fine-tuning run — golden sets, per-failure-mode graders, judge calibration, and base-model baselines. Use when starting a fine-tuning effort, when converting traces into an eval set, or when calibrating a judge against human labels."
+name: eval-harness-first
+description: Build the evaluation harness that gates every fine-tuning run — golden sets, per-failure-mode graders, judge calibration, and base-model baselines. Use when starting a fine-tuning effort, when converting traces into an eval set, or when calibrating a judge against human labels.
 ---
-
-# Eval Harness First
-
-## Purpose
-
-Build the evaluation harness that gates every fine-tuning run — golden sets, per-failure-mode graders, judge calibration, and base-model baselines. Use when starting a fine-tuning effort, when converting traces into an eval set, or when calibrating a judge against human labels.
-
-## Method
 
 # Eval Harness First
 
@@ -215,13 +207,3 @@ the baseline that gates a checkpoint.
 - `references/judge-calibration.md` — the
   calibration protocol, including the all-
   deterministic N/A path.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `eval-harness-first` in plugin `llm-finetuning` of wshobson/agents (`plugins/llm-finetuning/skills/eval-harness-first/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

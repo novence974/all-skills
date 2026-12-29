@@ -3,7 +3,7 @@ name: goal-instruction-writer
 description: "Preview, draft, refine, or audit durable agent Goals with acceptance evidence, drift controls, proportional verification, and bounded waiting. Use for multi-stage work, not one-shot prompts."
 category: agent-orchestration
 risk: safe
-source: "wu736139669/goal-instruction-writer"
+source: "https://github.com/wu736139669/goal-instruction-writer"
 source_repo: wu736139669/goal-instruction-writer
 source_type: community
 date_added: "2026-10-18"
@@ -11,11 +11,8 @@ author: wu736139669
 tags: [goals, planning, drift-control, verification]
 tools: [codex]
 license: "MIT"
-license_source: "wu736139669/goal-instruction-writer/blob/1e5d106a2092c1ab8ab4f2f5836cf85167d1b3e7/LICENSE"
+license_source: "https://github.com/wu736139669/goal-instruction-writer/blob/1e5d106a2092c1ab8ab4f2f5836cf85167d1b3e7/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Goal Instruction Writer
 
@@ -271,7 +268,7 @@ and keep independently actionable documentation work moving.
 ```
 
 For worked contracts, read [the examples](references/examples.md). Public,
-English workflow cases
+English [workflow cases](https://github.com/wu736139669/goal-instruction-writer/blob/main/docs/cases/README.md)
 record the evidence and limits of the maintainer's use.
 
 ## Limitations
@@ -283,8 +280,8 @@ record the evidence and limits of the maintainer's use.
 
 ## Provenance
 
-Adapted from the MIT-licensed Goal Instruction Writer
-at commit 1e5d106.
+Adapted from the MIT-licensed [Goal Instruction Writer](https://github.com/wu736139669/goal-instruction-writer)
+at [commit 1e5d106](https://github.com/wu736139669/goal-instruction-writer/commit/1e5d106a2092c1ab8ab4f2f5836cf85167d1b3e7).
 The four bundled references and license retain the upstream bytes. Catalog
 metadata, explicit activation guidance, examples, and limitations adapt the
 entry to this library; the core Goal-writing contract is retained.

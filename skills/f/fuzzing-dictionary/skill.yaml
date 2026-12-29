@@ -1,5 +1,0 @@
-name: "fuzzing-dictionary"
-title: "Fuzzing Dictionaries"
-description: "Build format dictionaries that help fuzzers reach deep parser states."
-category: "Security"
-include_in_prompt: false

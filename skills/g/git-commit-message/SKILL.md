@@ -3,7 +3,7 @@ name: git-commit-message
 description: "Generates conventional-commit messages from staged changes: type prefix + English imperative subject (≤50 chars) + optional body explaining why. Use when the user asks to write, generate, or polish a git commit message."
 category: development
 risk: safe
-source: alapha888/agent-skills-en
+source: https://github.com/alapha888/agent-skills-en
 source_repo: alapha888/agent-skills-en
 source_type: community
 date_added: "2026-10-01"
@@ -11,11 +11,8 @@ author: alapha888
 tags: [git, commit-messages, conventional-commits]
 tools: [claude, cursor, gemini, codex]
 license: MIT
-license_source: alapha888/agent-skills-en/blob/main/LICENSE
+license_source: https://github.com/alapha888/agent-skills-en/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git Commit Message Generation
 

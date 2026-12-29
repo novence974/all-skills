@@ -114,7 +114,7 @@ assertion.
 
 ## References
 
-- Read `references/bodies-and-queries.md` when you need the body-type table, the full
+- Read [`references/bodies-and-queries.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-physics/references/bodies-and-queries.md) when you need the body-type table, the full
   RigidBody control API, shape queries (`intersect_shape`, `cast_motion`), RayCast node
   options, joints, one-way collision, or Area gravity/damping overrides.
 - Read the Godot docs page [Using Jolt Physics](https://docs.godotengine.org/en/stable/tutorials/physics/using_jolt_physics.html)
@@ -140,5 +140,5 @@ Last verified: 2026-11-30 against Godot 4.7.2-stable (released 2026-08-18).
 
 Sources: [Godot 4.6 release](https://godotengine.org/releases/4.6),
 [Upgrading from 4.6 to 4.7](https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.7.html),
-ProjectSettings @ 4.7.2-stable,
-Area2D @ 4.7.2-stable.
+[ProjectSettings @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/ProjectSettings.xml),
+[Area2D @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/Area2D.xml).

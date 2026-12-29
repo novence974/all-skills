@@ -107,7 +107,7 @@ retrigger, or two tweens fight and the node ends at the wrong scale.
 
 ## References
 
-- `references/feedback-recipes.md`: read when you need the easing cheat sheet, an eased pop for
+- [`references/feedback-recipes.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/game-feel/references/feedback-recipes.md): read when you need the easing cheat sheet, an eased pop for
   Unity without a tween package, flash, knockback, number-pop and particle recipes, or the
   per-engine binding summary (Godot, Unity, Phaser).
 

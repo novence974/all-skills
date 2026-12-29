@@ -105,7 +105,7 @@ func _on_health_changed(current: int, max_health: int) -> void:
 
 ## References
 
-- `references/layout-and-flow.md`: read for per-engine stretch and scale settings, safe-area
+- [`references/layout-and-flow.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/game-ui-ux/references/layout-and-flow.md): read for per-engine stretch and scale settings, safe-area
   maths, the full focus-trap and screen-stack code, diegetic vs world-space UI, accessibility
   details and localization-ready layout.
 

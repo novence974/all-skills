@@ -71,11 +71,11 @@ Compare `song_time()` against beat times; `audio-design` covers quantizing and p
 
 ## References
 
-- Read `references/buses-and-effects.md` for the layout file format, the full `AudioServer`
+- Read [`references/buses-and-effects.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-audio/references/buses-and-effects.md) for the layout file format, the full `AudioServer`
   API, the effect list, side-chain compression, `AudioStreamPolyphonic`,
   `AudioStreamInteractive` and friends, positional audio settings, and
   `AudioStreamGenerator`.
-- `assets/check_audio_buses.gd` is the headless bus check used in step 6.
+- [`assets/check_audio_buses.gd`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-audio/assets/check_audio_buses.gd) is the headless bus check used in step 6.
 
 ## Related skills
 
@@ -93,7 +93,7 @@ Last verified: 2026-11-11 against the Godot 4.7.2 class reference and a 4.7.2 he
 - `volume_linear` on players and `AudioServer.set_bus_volume_linear()` exist since 4.4.
 - Web exports use Sample playback (Web Audio API) by default since 4.3.
 - 4.7 changed `area_mask` on `AudioStreamPlayer2D`/`3D` to default 0 (GH-107679).
-- Sources: Godot releases,
+- Sources: [Godot releases](https://github.com/godotengine/godot/releases),
   [Upgrading to Godot 4.7](https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.7.html),
   [Audio buses](https://docs.godotengine.org/en/stable/tutorials/audio/audio_buses.html),
   [Exporting for the Web: audio playback](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html),

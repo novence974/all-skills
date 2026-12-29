@@ -1,17 +1,15 @@
 ---
 name: expo-cicd-workflows
 description: Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.
-risk: critical
-source: expo/skills/tree/main/plugins/expo/skills/expo-cicd-workflows
-source_repo: expo/skills
-source_type: official
-date_added: 2026-07-01
 license: MIT
-license_source: expo/skills/blob/main/LICENSE
+metadata:
+  aas-risk: critical
+  aas-source: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-cicd-workflows
+  aas-source-repo: expo/skills
+  aas-source-type: official
+  aas-date-added: '2026-07-01'
+  aas-license-source: https://github.com/expo/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # EAS Workflows Skill
 ## When to Use

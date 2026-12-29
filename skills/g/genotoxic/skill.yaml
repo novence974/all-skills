@@ -1,5 +1,0 @@
-name: "genotoxic"
-title: "Genotoxic Test Generation"
-description: "Generate adversarial test inputs targeting specific code paths (defensive testing)."
-category: "Security"
-include_in_prompt: false

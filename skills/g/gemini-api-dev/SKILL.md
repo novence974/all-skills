@@ -2,16 +2,13 @@
 name: gemini-api-dev
 description: "Use this skill when building applications with Gemini API hosted models, including Gemini and Gemma 4, working with multimodal content (text, images, audio, video), implementing function calling, using structured outputs, or needing current model specifications."
 risk: critical
-source: google-gemini/gemini-skills/tree/main/skills/gemini-api-dev
+source: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev
 source_repo: google-gemini/gemini-skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: google-gemini/gemini-skills/blob/main/LICENSE
+license_source: https://github.com/google-gemini/gemini-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Gemini API Development Skill
 ## When to Use

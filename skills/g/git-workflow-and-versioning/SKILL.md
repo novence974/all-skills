@@ -2,16 +2,13 @@
 name: git-workflow-and-versioning
 description: Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, or when you need to organize work across multiple parallel streams.
 risk: critical
-source: addyosmani/agent-skills/tree/main/skills/git-workflow-and-versioning
+source: https://github.com/addyosmani/agent-skills/tree/main/skills/git-workflow-and-versioning
 source_repo: addyosmani/agent-skills
 source_type: community
 date_added: 2026-07-01
 license: MIT
-license_source: addyosmani/agent-skills/blob/main/LICENSE
+license_source: https://github.com/addyosmani/agent-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git Workflow and Versioning
 

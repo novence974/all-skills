@@ -273,7 +273,7 @@ if entities:
 **Other Platforms:**
 1. Search: `[brand name] site:quora.com`
 2. Search: `[brand name] site:stackoverflow.com` (if technical brand)
-3. Search: `[brand name] site:` (if technical brand)
+3. Search: `[brand name] site:github.com` (if technical brand)
 4. Search: `[brand name] site:news.ycombinator.com` (Hacker News)
 5. Search: `"[brand name]"` broadly for news mentions (filter to last 6 months)
 6. Note: Presence/absence and quality of mentions on each platform

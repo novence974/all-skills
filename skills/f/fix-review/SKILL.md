@@ -2,15 +2,12 @@
 name: fix-review
 description: "Verify fix commits address audit findings without new bugs"
 risk: safe
-source: "trailofbits/skills/tree/main/plugins/fix-review"
+source: "https://github.com/trailofbits/skills/tree/main/plugins/fix-review"
 date_added: "2026-02-27"
 license: NOASSERTION
-license_source: "sickn33/agentic-awesome-skills/blob/dde0467e420523ac7225ebe25a85f95ee5f88d8a/skills/fix-review/SKILL.md"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/dde0467e420523ac7225ebe25a85f95ee5f88d8a/skills/fix-review/SKILL.md"
 license_attribution: "Source lead: trailofbits/skills. Trail of Bits lists CC-BY-SA-4.0 at c180c526d590700b7baa4822635003d5e6a008d2. Verify whether those terms apply to this distinct text."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Fix Review
 
@@ -61,7 +58,7 @@ Bind the review to the exact full head SHA, original finding and affected scope.
 
 ## Resources
 
-For more information, see the source repository.
+For more information, see the [source repository](https://github.com/trailofbits/skills/tree/main/plugins/fix-review).
 
 ## Example
 

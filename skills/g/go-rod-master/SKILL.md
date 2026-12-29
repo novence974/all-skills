@@ -2,15 +2,12 @@
 name: go-rod-master
 description: "Comprehensive guide for browser automation and web scraping with go-rod (Chrome DevTools Protocol) including stealth anti-bot-detection patterns."
 risk: critical
-source: "go-rod/rod"
+source: "https://github.com/go-rod/rod"
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/37349607aecb7e12c413cfc1ded6acd609ee1ffc/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/37349607aecb7e12c413cfc1ded6acd609ee1ffc/LICENSE"
 license_attribution: "Guide submitted by 8hrsk in PR #83. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Go-Rod Browser Automation Master
 

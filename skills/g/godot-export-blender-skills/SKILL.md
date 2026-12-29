@@ -1,89 +1,59 @@
 ---
-name: godot-export-blender-skills
-description: Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP.
-license: MIT
-metadata:
-  author: arjun988
-  version: "1.0.0"
-  domain: blender
-  role: specialist
-  triggers: Godot, Godot export, Godot GLTF, Godot GLB, Godot materials, Godot animation
-  related-skills: export-pipeline, lod-pipeline, collision-proxy, asset-optimization, materials
+name: "godot-export"
+description: "Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers."
+risk: "critical"
+source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-export/SKILL.md"
+source_repo: "gamedev-skills/awesome-gamedev-agent-skills"
+source_type: "community"
+date_added: "2026-12-13"
+license: "Apache-2.0"
+license_source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
 ---
 
-# Godot Export
-
-GLTF/GLB first. Clean nodes. Godot-friendly materials and animation.
+# Godot Export & Builds (4.x)
 
 ## When to Use
 
-- Shipping meshes/animations to Godot 4.x
-- GLB single-file props and characters
-- Simple collision companions
+Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers. Use on "No export template found", a blank web build, a SharedArrayBuffer error or files missing after export. Not for tests in CI (`godot-gdscript-headless-testing`), store uploads (`steam-publish`, `itch-publish`) or netcode (`godot-multiplayer`).
 
-## Pre-Flight
+## Limitations
 
-1. `asset-optimization` PASS
-2. Apply transforms; Y-up friendly hierarchy
-3. Materials metallic-roughness compatible
+Adapted 2026-12-13 from the [upstream guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-export/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-export). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals. Match the project’s engine version. Test the smallest playable case before integrating.
 
-## Format
+Turn a project into builds from export presets on the command line, then prove the build
+runs. Targets **Godot 4.7**; export templates must match the editor version exactly, so
+read `config/features` in `project.godot` and the CI's Godot version first.
 
-| Case | Format |
-|------|--------|
-| Default | GLB |
-| Editable sidecar textures | GLTF separate |
+## Workflow
 
-## Settings
+1. **Read `export_presets.cfg`.** Each `[preset.N]` has a `name` (what the CLI wants), a
+   `platform` and an `export_path`. If the file is missing, create presets in
+   *Project > Export* or ask the user to; avoid hand-writing a full preset from nothing.
+2. **Install matching templates** (*Editor > Manage Export Templates*, or unpack the
+   `.tpz` so its files land in the folder the error message names, for example
+   `~/.local/share/godot/export_templates/4.7.2.stable/` on Linux). `--export-pack` needs
+   none.
+3. **Export from the CLI**, from the project folder, into a folder that already exists:
+   `godot --headless --export-release "<preset name>" build/<platform>/<file>`.
+4. **Per platform:** Web needs COOP/COEP headers only when the preset's *Thread Support* is
+   on (off by default); Android needs SDK paths and a keystore; macOS needs signing and
+   notarization to pass Gatekeeper.
+5. **Verify before you finish:**
+   - The export command exits 0 and the output file exists. A non-zero exit always means
+     failure (missing template, unknown preset, unwritable path); the reason is in the log.
+   - Smoke-run the exported data without templates: `godot --headless --path <project> --export-pack "<preset>" build/game.pck`,
+     then `godot --headless --main-pack build/game.pck --quit-after 300 > run.log 2>&1` and
+     `grep -nE "SCRIPT ERROR|^ERROR:" run.log`. This catches files the preset's filters left
+     out and `res://` writes, because it loads only what was packed.
+   - For a Linux or server build, run the binary itself the same way:
+     `./build/linux/game.x86_64 --headless --quit-after 300`.
+   - Platforms you cannot run here (consoles, iOS, a signed macOS app, phones): ask the user
+     to launch the build on the device and report whether it starts, saves and loads.
 
-```
-Format: GLB
-+Y Up
-Apply Modifiers: ON (when final)
-Animation: include when needed
-```
+## Patterns
 
-## Hierarchy
+## Continue the workflow
 
-- Root empty or object named for scene root
-- Avoid deep useless empties
-- Keep collision meshes clearly named `COL_` / `UCX_` style
+Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
-## Materials
-
-- Principled BSDF → GLTF PBR
-- Pack images or keep relative paths consistent
-- Emission only where intended
-
-## Animation
-
-- NLA or actions exported as clips
-- Name actions `AN_[Clip]`
-- Root motion documented if used
-
-## Verify in Godot
-
-- [ ] Scale
-- [ ] Import materials
-- [ ] Animation libraries
-- [ ] Collision shapes
-
-## Constraints
-
-### MUST DO
-- Prefer GLB unless project says otherwise
-- Test import once
-- Keep naming consistent with `naming-conventions.md`
-
-### MUST NOT DO
-- Rely on Blender-only shader nodes that do not export
-
-## Reference Guide
-
-| Topic | Reference | Load When |
-|-------|-----------|----------|
-| Godot Checklist | `references/godot-checklist.md` | When needed |
-
-
----
-Source: arjun988/blender-skills (skill `godot-export`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.
+Gotchas · References · Related skills

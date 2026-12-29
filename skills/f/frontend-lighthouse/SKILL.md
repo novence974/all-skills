@@ -11,11 +11,8 @@ author: stareezy-1
 tags: [frontend, lighthouse, performance, core-web-vitals, ci]
 tools: [lighthouse, node, github-actions]
 license: "MIT"
-license_source: "stareezy-1/frontend-architecture-skill/blob/main/LICENSE"
+license_source: "https://github.com/stareezy-1/frontend-architecture-skill/blob/main/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Frontend Lighthouse (portable performance gate)
 

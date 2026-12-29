@@ -67,7 +67,7 @@ export const SITE_KEYWORDS = ["Jane Doe", "React", "TypeScript", "Engineer"];
 
 export const AUTHOR_NAME = "Jane Doe";
 export const AUTHOR_EMAIL = "jane@example.com";
-export const AUTHOR_GITHUB = "janedoe";
+export const AUTHOR_GITHUB = "https://github.com/janedoe";
 export const AUTHOR_LINKEDIN = "https://www.linkedin.com/in/janedoe/";
 
 export const OG_IMAGE_PATH = "/og-image.png"; // relative; canonicalized at use

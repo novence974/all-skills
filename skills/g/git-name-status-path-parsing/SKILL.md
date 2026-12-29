@@ -9,12 +9,9 @@ date_added: "2026-12-05"
 author: ShianMike
 tags: [git, tooling, ci, testing]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/1e2ac1f04d1c9a1b04d5e1b4ffa33ed82069636f/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1e2ac1f04d1c9a1b04d5e1b4ffa33ed82069636f/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #3149. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git Name-Status Path Parsing
 
@@ -66,4 +63,4 @@ Inspect real snapshots without updating refs or the working tree. The worked fix
 
 - [git diff name-status and NUL fields](https://git-scm.com/docs/git-diff)
 - [Git machine-readable diff format](https://git-scm.com/docs/diff-format)
-- Pre-release review covers broader change inspection.
+- [Pre-release review](https://github.com/sickn33/agentic-awesome-skills/blob/6c7b341823618ce04329bd675b5059e80235691e/skills/pre-release-review/SKILL.md) covers broader change inspection.

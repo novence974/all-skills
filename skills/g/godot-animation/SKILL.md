@@ -2,16 +2,13 @@
 name: "godot-animation"
 description: "Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test."
 risk: "safe"
-source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-animation/SKILL.md"
+source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-animation/SKILL.md"
 source_repo: "gamedev-skills/awesome-gamedev-agent-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "Apache-2.0"
-license_source: "gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
+license_source: "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Godot Animation (4.x)
 
@@ -21,7 +18,7 @@ Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, Animate
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Match the project’s engine version. Test the smallest playable case before integrating.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-animation/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-animation). Match the project’s engine version. Test the smallest playable case before integrating.
 
 Drive clips, blends and tweens the way Godot expects, then prove the names and states with a
 headless test. Targets **Godot 4.7**; check `config/features` in `project.godot` first.
@@ -46,7 +43,7 @@ headless test. Targets **Godot 4.7**; check `config/features` in `project.godot`
      `godot --headless --path <project> --quit-after 300 res://player.tscn > run.log 2>&1`, then
      `grep -nE "SCRIPT ERROR|^ERROR:" run.log`. "Animation not found", "No such node" (bad
      `travel()` target) and "started with no Tweeners" all land there.
-   - Copy `assets/test_animation_states.gd` to `res://tests/`, list the clip and state names
+   - Copy [`assets/test_animation_states.gd`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-animation/assets/test_animation_states.gd) to `res://tests/`, list the clip and state names
      the code uses, and run it with `godot --headless --path <project> --script res://tests/test_animation_states.gd`.
      Exit 0 means every clip exists, the tree is active and wired, and each state is
      reachable. CI wiring: `godot-gdscript-headless-testing`.
@@ -58,9 +55,3 @@ headless test. Targets **Godot 4.7**; check `config/features` in `project.godot`
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Patterns · Gotchas · References
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `assets/test_animation_states.gd` — file not bundled in this catalog entry.

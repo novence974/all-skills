@@ -3,7 +3,7 @@ name: fantasy-worlds
 description: Fantasy world-building art direction for Blender covering medieval, high fantasy, dark fantasy, and urban fantasy asset language.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -23,7 +23,3 @@ Medieval low-magic · High fantasy · Dark fantasy · Urban fantasy
 2. Silhouette heraldry readable
 3. Magic FX gated by `vfx-fx`
 4. Architecture matches tech level
-
-
----
-Source: arjun988/blender-skills (skill `fantasy-worlds`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

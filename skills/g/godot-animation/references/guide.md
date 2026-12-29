@@ -80,10 +80,10 @@ func pop_in(node: Control) -> void:
 
 ## References
 
-- Read `references/animation-tree-and-tween.md` for transitions and advance conditions, root
+- Read [`references/animation-tree-and-tween.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-animation/references/animation-tree-and-tween.md) for transitions and advance conditions, root
   motion, one-shot and blend-tree nodes, Call Method tracks, `SpriteFrames`, and the full
   Tween API including the 4.7 `tween_await()`.
-- `assets/test_animation_states.gd` is the headless test used in step 5.
+- [`assets/test_animation_states.gd`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-animation/assets/test_animation_states.gd) is the headless test used in step 5.
 
 ## Related skills
 
@@ -103,7 +103,7 @@ Last verified: 2026-11-30 against the Godot 4.7.2 class reference and a 4.7.2 he
   `offset_transform_*` properties.
 - `Control.pivot_offset_ratio` (Pattern 4) exists since 4.6; before that, set
   `pivot_offset = size / 2` after layout.
-- Sources: Godot releases,
+- Sources: [Godot releases](https://github.com/godotengine/godot/releases),
   [Godot 4.7 release page](https://godotengine.org/releases/4.7),
   [AnimationTree](https://docs.godotengine.org/en/stable/classes/class_animationtree.html),
   [Tween](https://docs.godotengine.org/en/stable/classes/class_tween.html).

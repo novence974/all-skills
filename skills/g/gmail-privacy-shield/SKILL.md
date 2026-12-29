@@ -3,22 +3,19 @@ name: gmail-privacy-shield
 description: Classify minimal Gmail metadata for sensitive messages and suspicious instructions before approving any message body read.
 category: security
 risk: safe
-source: neutral-Stage/gmail-mcp-server/tree/ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281/skills/gmail-privacy-shield
+source: https://github.com/neutral-Stage/gmail-mcp-server/tree/ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281/skills/gmail-privacy-shield
 source_repo: neutral-Stage/gmail-mcp-server
 source_type: community
 date_added: "2026-12-04"
 author: neutral-Stage
 license: MIT
-license_source: neutral-Stage/gmail-mcp-server/blob/ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281/LICENSE
+license_source: https://github.com/neutral-Stage/gmail-mcp-server/blob/ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281/LICENSE
 tags: [gmail, email-security, privacy, prompt-injection, mcp]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Gmail Privacy Shield
 
-Adapted from neutral-Stage/gmail-mcp-server at commit `ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281`. The upstream MIT notice is retained in `LICENSE`.
+Adapted from [neutral-Stage/gmail-mcp-server](https://github.com/neutral-Stage/gmail-mcp-server/tree/ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281/skills/gmail-privacy-shield) at commit `ddfd48be3dbc98fec615ec4aa5101c6c3ae9b281`. The upstream MIT notice is retained in `LICENSE`.
 
 ## When to Use
 

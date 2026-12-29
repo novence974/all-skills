@@ -61,7 +61,7 @@ REASON_MESSAGES = {
         "The linked or inline profile exceeds its safety limit."
     ),
     "profile_url_requires_immutable_github_blob": (
-        "The profile URL must be a  blob URL pinned to a full 40-character "
+        "The profile URL must be a github.com blob URL pinned to a full 40-character "
         "commit SHA."
     ),
     "profile_validation_failed": (
@@ -107,7 +107,7 @@ def immutable_raw_profile_url(profile_url: str) -> str:
         ) from exc
     if (
         parsed.scheme != "https"
-        or parsed.hostname != ""
+        or parsed.hostname != "github.com"
         or port is not None
         or parsed.username
         or parsed.password

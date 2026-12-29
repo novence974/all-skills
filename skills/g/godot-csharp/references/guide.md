@@ -120,7 +120,7 @@ gd.Connect("died", Callable.From(OnDied));
 
 ## References
 
-- Read `references/csharp-setup-and-interop.md` for `.csproj` details and NuGet, export
+- Read [`references/csharp-setup-and-interop.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-csharp/references/csharp-setup-and-interop.md) for `.csproj` details and NuGet, export
   attribute variants, `Godot.Collections` vs `System.Collections`, `await ToSignal(...)`,
   `[GlobalClass]` resources, a GDScript-to-C# API table, and per-platform export notes.
 
@@ -149,6 +149,6 @@ run for this check).
   [.NET support policy](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core),
   [C# signals](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/c_sharp_signals.html),
   [Cross-language scripting](https://docs.godotengine.org/en/stable/tutorials/scripting/cross_language_scripting.html),
-  ProjectGenerator.cs @ 4.7.2,
-  ExceptionUtils.cs @ 4.7.2,
-  Godot releases.
+  [ProjectGenerator.cs @ 4.7.2](https://github.com/godotengine/godot/blob/4.7.2-stable/modules/mono/editor/GodotTools/GodotTools.ProjectEditor/ProjectGenerator.cs),
+  [ExceptionUtils.cs @ 4.7.2](https://github.com/godotengine/godot/blob/4.7.2-stable/modules/mono/glue/GodotSharp/GodotSharp/Core/NativeInterop/ExceptionUtils.cs),
+  [Godot releases](https://github.com/godotengine/godot/releases).

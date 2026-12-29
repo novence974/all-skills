@@ -7,7 +7,7 @@
 package main
 
 import (
-    "playwright-community/playwright-go"
+    "github.com/playwright-community/playwright-go"
     "go.uber.org/zap"
 )
 

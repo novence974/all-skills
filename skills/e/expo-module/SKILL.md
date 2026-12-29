@@ -2,16 +2,13 @@
 name: expo-module
 description: "Guide for creating and writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, config plugins, lifecycle hooks, autolinking, and type system."
 risk: critical
-source: expo/skills/tree/main/plugins/expo/skills/expo-module
+source: https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-module
 source_repo: expo/skills
 source_type: official
 date_added: 2026-07-01
 license: MIT
-license_source: expo/skills/blob/main/LICENSE
+license_source: https://github.com/expo/skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Writing Expo Modules
 

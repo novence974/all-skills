@@ -10,11 +10,8 @@ date_added: "2026-12-21"
 author: rhinorescuejason-cpu
 tags: [ffmpeg, ffprobe, screen-recording, demo, zoom, lanczos, lufs, h264, vertical-video]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/c107adc11f706711fafdbc393473787505cfa948/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/c107adc11f706711fafdbc393473787505cfa948/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Screen Recording Demo Polish & Timed Zoom (FFmpeg) Skill
 

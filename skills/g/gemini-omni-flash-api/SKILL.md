@@ -2,16 +2,13 @@
 name: gemini-omni-flash-api
 description: "Use this skill for generative video editing, text-to-video, image-referenced video generation, and first-frame-to-video transition animations using the official google-genai SDK."
 risk: critical
-source: google-gemini/gemini-skills/tree/main/skills/gemini-omni-flash-api
+source: https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-omni-flash-api
 source_repo: google-gemini/gemini-skills
 source_type: official
 date_added: 2026-07-01
 license: Apache-2.0
-license_source: google-gemini/gemini-skills/blob/main/LICENSE
+license_source: https://github.com/google-gemini/gemini-skills/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Gemini Omni Flash Skill
 ## When to Use
@@ -49,7 +46,7 @@ These scripts upload media and prompts to Google and can incur API charges. Conf
 
 * **Interactions API**: All operations and state management for the Gemini Omni Flash model (`gemini-omni-flash-preview`) are handled via the [Interactions API](https://ai.google.dev/gemini-api/docs/interactions-overview).
 * **Files API**: Input media files (such as reference images and videos) must be uploaded via the [Files API](https://ai.google.dev/gemini-api/docs/interactions/files) first before being referenced in generations. The uploaded file URI and MIME type are then included in the `interactions.create` input parts array.
-* **Interactions API Skill Reference**: Platform-wide guidelines, current model specifications, and SDK usage rules for the Interactions API.
+* **[Interactions API Skill Reference](https://github.com/google-gemini/gemini-skills/blob/main/skills/gemini-interactions-api/SKILL.md)**: Platform-wide guidelines, current model specifications, and SDK usage rules for the Interactions API.
 
 ## Dependencies and Prerequisites
 

@@ -1,5 +1,0 @@
-name: "gh-cli"
-title: "Prefer gh CLI for GitHub"
-description: "Use the authenticated gh CLI instead of raw web fetches for GitHub data."
-category: "Development"
-include_in_prompt: false

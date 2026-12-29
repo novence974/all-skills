@@ -1,10 +1,10 @@
 # Upstream helpers for frontend-slides-frontend-slides
 
-The files listed below were recovered from zarazhangrui/frontend-slides at commit `9906a34d640d2111f724544cbc50f7f130569ae1`. The repository ID is `1143767804`.
+The files listed below were recovered from [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) at commit `9906a34d640d2111f724544cbc50f7f130569ae1`. The repository ID is `1143767804`.
 
 They retain the upstream **MIT** license reproduced in [UPSTREAM-LICENSE.txt](UPSTREAM-LICENSE.txt). This notice applies to the listed support files; it does not replace the license metadata of other catalog files. Preserve the upstream license and this attribution when redistributing them.
 
-License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/LICENSE
+License wording is unchanged; text-only trailing whitespace and EOF blank lines are normalized. Original license: https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/LICENSE
 
 | Local file | Original upstream path | Original Git blob SHA | Import changes |
 | --- | --- | --- | --- |

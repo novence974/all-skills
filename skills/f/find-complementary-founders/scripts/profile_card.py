@@ -14,7 +14,7 @@ import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-PROTOCOL_URL = "merc1305/findMate"
+PROTOCOL_URL = "https://github.com/merc1305/findMate"
 CARD_MARKER = "FINDMATE_OWNER_PROFILE_CARD_V1"
 
 STAGE_LABELS = {

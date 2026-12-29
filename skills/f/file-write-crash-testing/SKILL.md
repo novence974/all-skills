@@ -9,12 +9,9 @@ date_added: "2026-12-04"
 author: ShianMike
 tags: [atomic-writes, fault-injection, python, windows, data-integrity]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/19ff6a011c79b2b7771027a0de7143f43f3705bf/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/19ff6a011c79b2b7771027a0de7143f43f3705bf/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2821. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # File write crash testing
 
@@ -66,6 +63,6 @@ The fixture terminates only the child that it created and writes only synthetic 
 
 ## Related Skills and Documentation
 
-- Repository foundation for application state and migration patterns.
+- [Repository foundation](https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/repo-foundation/SKILL.md) for application state and migration patterns.
 - [Python os.replace](https://docs.python.org/3.11/library/os.html#os.replace) for same-filesystem replacement.
 - [Python os.fsync](https://docs.python.org/3.11/library/os.html#os.fsync) for file synchronization and buffered writes.

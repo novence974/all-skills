@@ -2,15 +2,12 @@
 name: fal-workflow
 description: "Generate workflow JSON files for chaining AI models"
 risk: critical
-source: "fal-ai-community/skills/blob/main/skills/claude.ai/fal-workflow/SKILL.md"
+source: "https://github.com/fal-ai-community/skills/blob/main/skills/claude.ai/fal-workflow/SKILL.md"
 date_added: "2026-02-27"
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/e0bcf882d89316b924ed2416dd42eb4b1099ea53/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/e0bcf882d89316b924ed2416dd42eb4b1099ea53/LICENSE-CONTENT"
 license_attribution: "Original AAS prose in the revised guide, PR #1926. The original directory entry pointed to fal-ai-community/skills. Earlier material, software and supporting files are outside this declaration."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Fal Workflow
 
@@ -44,7 +41,7 @@ Validate graph references and real model contracts before delivery. Drafting doe
 not authorize upload, execution or publication. Report schema validation and actual
 job execution separately; no “production-ready” guarantee.
 
-Current richer source: fal workflow.
+Current richer source: [fal workflow](https://github.com/fal-ai-community/skills/blob/main/skills/fal-workflow/SKILL.md).
 
 ## Example
 

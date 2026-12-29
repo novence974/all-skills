@@ -13,9 +13,6 @@ license_source: https://creativecommons.org/licenses/by-nc/4.0/
 tags: [thesis, research, statistics, academic-writing]
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # Experimental Thesis Supreme
 
 Maintainer and compilation author [sickn33](https://x.com/sickn33). See [SOURCES.md](SOURCES.md) for upstream credits and [LICENSE](LICENSE) for noncommercial distribution terms.

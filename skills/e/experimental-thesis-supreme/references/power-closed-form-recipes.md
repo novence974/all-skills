@@ -194,7 +194,7 @@ See `power-effect-sizes.md`.
 
 ## Current primary API/source references
 
-- statsmodels power source, v0.15.0: t, normal, ANOVA, chi-square and FTestPowerF2 contracts.
-- statsmodels proportion source, v0.15.0: h and proportion-z approximations.
-- Pingouin power source, v0.7.0: correlation approximation/direction.
+- [statsmodels power source, v0.15.0](https://github.com/statsmodels/statsmodels/blob/v0.15.0/statsmodels/stats/power.py): t, normal, ANOVA, chi-square and FTestPowerF2 contracts.
+- [statsmodels proportion source, v0.15.0](https://github.com/statsmodels/statsmodels/blob/v0.15.0/statsmodels/stats/proportion.py): h and proportion-z approximations.
+- [Pingouin power source, v0.7.0](https://github.com/raphaelvallat/pingouin/blob/v0.7.0/src/pingouin/power.py): correlation approximation/direction.
 - [SciPy binomtest](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html) and [noncentral F](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ncf.html).

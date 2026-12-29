@@ -3,7 +3,7 @@ name: genre-card-party-idle
 description: Art direction for card games, deck builders, party games, idle/incremental, educational, and rhythm game presentational spaces in Blender.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -14,7 +14,3 @@ metadata:
 # Genre: Card / Party / Idle / Rhythm / Edu
 
 Table clarity. Readable icons in 3D. Stages for UI. Low distraction backgrounds.
-
-
----
-Source: arjun988/blender-skills (skill `genre-card-party-idle`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.

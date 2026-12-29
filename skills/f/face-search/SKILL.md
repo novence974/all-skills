@@ -3,18 +3,15 @@ name: face-search
 description: "Find every photo a person appears in from one selfie with the SightRadar face search API. Use to index an event or gallery into a collection, then search it by selfie."
 category: media
 risk: critical
-source: sightradar-hq/sightradar-skills/blob/711136413431c2e337e1237980ec773cd1ca812e/skills/face-search/SKILL.md
+source: https://github.com/sightradar-hq/sightradar-skills/blob/711136413431c2e337e1237980ec773cd1ca812e/skills/face-search/SKILL.md
 source_repo: sightradar-hq/sightradar-skills
 source_type: official
 date_added: "2026-12-08"
 author: SightRadar Team
 tags: [face-search, face-recognition, photos, events, galleries, api]
 license: MIT
-license_source: sightradar-hq/sightradar-skills/blob/711136413431c2e337e1237980ec773cd1ca812e/LICENSE
+license_source: https://github.com/sightradar-hq/sightradar-skills/blob/711136413431c2e337e1237980ec773cd1ca812e/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Face search: find a person's photos from one selfie
 
@@ -151,13 +148,7 @@ for (const m of result.matches) console.log(m.photo_id, m.score);
 
 ## Sources and related skills
 
-- Source skill: sightradar-hq/sightradar-skills/blob/711136413431c2e337e1237980ec773cd1ca812e/skills/face-search/SKILL.md (MIT, `LICENSE` retained in this folder).
+- Source skill: https://github.com/sightradar-hq/sightradar-skills/blob/711136413431c2e337e1237980ec773cd1ca812e/skills/face-search/SKILL.md (MIT, `LICENSE` retained in this folder).
 - Documentation: https://sightradar.com/docs and https://sightradar.com/llms.txt
 - Related SightRadar skills in the source repository: `face-batch-indexing`, `face-data-deletion`, `face-compare`, `face-detect`.
 - Related here: `reverse-image-search`, `computer-vision-expert`.
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/find_person.py` — executable script not bundled in this catalog entry.

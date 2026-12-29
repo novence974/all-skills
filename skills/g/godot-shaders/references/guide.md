@@ -108,7 +108,7 @@ by smoke-running that scene (`--scene res://... --quit-after 10`) and grepping t
 
 ## References
 
-- Read `references/shading-language.md` when you need the built-ins per shader type,
+- Read [`references/shading-language.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-shaders/references/shading-language.md) when you need the built-ins per shader type,
   render-mode names, sampler filter/repeat qualifiers, `varying`, `vertex()`
   displacement, a custom `light()` function, 2D normal maps, or performance rules.
 
@@ -128,8 +128,8 @@ Last verified: 2026-11-30 against Godot 4.7.2-stable (released 2026-08-18).
 - The render modes and built-ins listed in the reference exist in 4.7.2's
   `shader_types.cpp`.
 
-Sources: dummy material_storage.cpp @ 4.7.2-stable,
-shader.cpp @ 4.7.2-stable,
-shader_types.cpp @ 4.7.2-stable,
+Sources: [dummy material_storage.cpp @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/servers/rendering/dummy/storage/material_storage.cpp),
+[shader.cpp @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/scene/resources/shader.cpp),
+[shader_types.cpp @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/servers/rendering/shader_types.cpp),
 [Shading language](https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/shading_language.html),
 [Upgrading from Godot 3 to 4](https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.html).

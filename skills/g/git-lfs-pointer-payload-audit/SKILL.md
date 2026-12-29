@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [git-lfs, integrity, release]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/879c4f2a7fa1fedccafe15409668235f516fc361/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/879c4f2a7fa1fedccafe15409668235f516fc361/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2707. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git LFS Pointer Payload Audit
 
@@ -61,6 +58,6 @@ Read approved stable local regular files only. Do not fetch, hydrate, invoke smu
 
 ## Sources and related skills
 
-- Git LFS v3.6.1 pointer format
-- mlops-engineer
-- unity-developer
+- [Git LFS v3.6.1 pointer format](https://github.com/git-lfs/git-lfs/blob/v3.6.1/docs/spec.md)
+- [mlops-engineer](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/mlops-engineer/SKILL.md)
+- [unity-developer](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/unity-developer/SKILL.md)

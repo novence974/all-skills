@@ -3,18 +3,15 @@ name: fda-crl-pai-cmc-readiness
 description: Benchmark FDA Pre-Approval Inspection (PAI) and CMC rejection risks against 467 official openFDA NDA and BLA Complete Response Letters to prepare QA, CMC, and MSAT teams before filing.
 category: general
 risk: safe
-source: opvia/gxp-agent-skills
+source: https://github.com/opvia/gxp-agent-skills
 source_repo: opvia/gxp-agent-skills
 source_type: official
 license: MIT
-license_source: opvia/gxp-agent-skills/blob/92235558ad64555d774d2fc77086982229d83c8e/LICENSE
+license_source: https://github.com/opvia/gxp-agent-skills/blob/92235558ad64555d774d2fc77086982229d83c8e/LICENSE
 date_added: '2026-12-10'
 author: opvia
 tags: [fda-crl, pai, cmc, bla, nda, gmp, pharma, regulatory]
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # FDA Complete Response Letters (CRL) & Pre-Approval Inspection (PAI) Readiness
 
@@ -63,7 +60,7 @@ Expected result: Summarizes recurring public openFDA BLA facility and sterility 
 ## Limitations
 
 - Reflects public openFDA transparency CRL disclosures as of the dataset's last update date; redacted proprietary CMC details and non-public FDA inspection reports (EIRs) are not included.
-- Live queries depend on read-only access to `https://seal.run/api/mcp` or offline CC0 datasets in `opvia/fda-gxp-datasets`. If offline, clearly state that live CRL counts were not queried.
+- Live queries depend on read-only access to `https://seal.run/api/mcp` or offline CC0 datasets in `https://github.com/opvia/fda-gxp-datasets`. If offline, clearly state that live CRL counts were not queried.
 
 ## Safety and side effects
 
@@ -72,9 +69,9 @@ Expected result: Summarizes recurring public openFDA BLA facility and sterility 
 
 ## Sources and related skills
 
-- Upstream skill repository (pinned commit `92235558ad64555d774d2fc77086982229d83c8e`, MIT): opvia/gxp-agent-skills
+- Upstream skill repository (pinned commit `92235558ad64555d774d2fc77086982229d83c8e`, MIT): https://github.com/opvia/gxp-agent-skills
 - Interactive FDA Complete Response Letter (CRL) Explorer: https://seal.run/tools/fda-crl-explorer
 - Interactive FDA Drug Master File (DMF) Explorer: https://seal.run/tools/fda-dmf-explorer
 - 2026 State of FDA GxP Enforcement Report & Warning Letters: https://seal.run/tools/fda-enforcement-report-2026
-- Seal GxP zero-auth MCP server (`io.github.opvia/seal-gxp`): https://seal.run/agents · opvia/seal-gxp-mcp
-- Open CC0 Regulatory Datasets (including `fda-complete-response-letters-2020-2026.csv`): opvia/fda-gxp-datasets
+- Seal GxP zero-auth MCP server (`io.github.opvia/seal-gxp`): https://seal.run/agents · https://github.com/opvia/seal-gxp-mcp
+- Open CC0 Regulatory Datasets (including `fda-complete-response-letters-2020-2026.csv`): https://github.com/opvia/fda-gxp-datasets

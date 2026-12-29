@@ -5,8 +5,8 @@ import (
 	"sync"
 	"time"
 
-	"go-rod/rod"
-	"go-rod/stealth"
+	"github.com/go-rod/rod"
+	"github.com/go-rod/stealth"
 )
 
 // concurrent_pages demonstrates using rod.PagePool for concurrent scraping

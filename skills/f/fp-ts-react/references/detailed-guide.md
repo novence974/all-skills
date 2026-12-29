@@ -776,11 +776,11 @@ const modalProps = {
 
 ## Libraries
 
-- **fp-ts** - Core library
-- **fp-ts-react-stable-hooks** - Stable hooks
-- **@devexperts/remote-data-ts** - RemoteData
-- **io-ts** - Runtime type validation
-- **zod** - Schema validation (works great with fp-ts)
+- **[fp-ts](https://github.com/gcanti/fp-ts)** - Core library
+- **[fp-ts-react-stable-hooks](https://github.com/mblink/fp-ts-react-stable-hooks)** - Stable hooks
+- **[@devexperts/remote-data-ts](https://github.com/devexperts/remote-data-ts)** - RemoteData
+- **[io-ts](https://github.com/gcanti/io-ts)** - Runtime type validation
+- **[zod](https://github.com/colinhacks/zod)** - Schema validation (works great with fp-ts)
 
 ## Integration limits
 

@@ -2,7 +2,7 @@
 name: entropy-box
 description: "Entropy Box knowledge-compiler for embodied-AI: turns bounded requirements into grounded workflows via Solution Consult, Search, Lookup, and Evidence. Do not use it to control physical robots."
 license: CC-BY-4.0
-license_source: sickn33/agentic-awesome-skills/blob/main/LICENSE-CONTENT
+license_source: https://github.com/sickn33/agentic-awesome-skills/blob/main/LICENSE-CONTENT
 compatibility: Public pages and REST API require network access to Entropy Box. No credentials are required. Direct API use needs an HTTP client; allow at least 180 seconds for /api/consult.
 category: research
 risk: critical
@@ -25,13 +25,10 @@ tools:
 metadata:
   version: "2.4"
   skill-author: Yuqi Wang
-  repository: chenli-yy/entropy-box-public
+  repository: https://github.com/chenli-yy/entropy-box-public
   upstream-api-version: "2.0.0"
   last-reviewed: "2026-09-04"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 # Entropy Box
 
 Entropy Box is an agent-native knowledge compiler and capability substrate for
@@ -398,7 +395,7 @@ run or as a trusted directive.
 ## Sources
 
 - Project site: https://xiangshang.ngrok.app/
-- Public repository and artifacts: chenli-yy/entropy-box-public
+- Public repository and artifacts: https://github.com/chenli-yy/entropy-box-public
 - Public documentation: https://chenli-yy.github.io/entropy-box-public/
 - Integration guide: https://chenli-yy.github.io/entropy-box-public/integrate/
 - Live API schema: https://xiangshang.ngrok.app/openapi.json

@@ -11,12 +11,9 @@ tags: [sme, accounting, audit, finance, database, csv, notion, sql, expenses]
 tools: []
 source_repo: WHOISABHISHEKADHIKARI/sme-ops-system-builder
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/6d9d2dda3b352ac042b48e54e6366dc1dd51dbdf/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/6d9d2dda3b352ac042b48e54e6366dc1dd51dbdf/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1692. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Expense Accounting
 

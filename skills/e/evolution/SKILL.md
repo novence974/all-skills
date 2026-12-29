@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-06"
 license: MIT
-license_source: "zhanghandong/makepad-skills/blob/187342353fd983ac24dc789645739f0e8d0766c6/LICENSE"
+license_source: "https://github.com/zhanghandong/makepad-skills/blob/187342353fd983ac24dc789645739f0e8d0766c6/LICENSE"
 license_attribution: "Adapted for AAS from Project Robius, zhanghandong/makepad-skills (skills/evolution/SKILL.md). Retain the original notice in LICENSE."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Makepad Skills Evolution
 
@@ -430,9 +427,9 @@ If yes to any, propose an evidence-backed update; perform it only within the use
 
 ## References
 
-- makepad-skills repository
-- Makepad documentation
-- Project Robius
+- [makepad-skills repository](https://github.com/ZhangHanDong/makepad-skills)
+- [Makepad documentation](https://github.com/makepad/makepad)
+- [Project Robius](https://github.com/project-robius)
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

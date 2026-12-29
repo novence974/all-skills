@@ -58,10 +58,10 @@ func flash() -> void:
 
 ## References
 
-- Read `references/annotations-and-typing.md` for the common `@export_*` variants, the
+- Read [`references/annotations-and-typing.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-gdscript/references/annotations-and-typing.md) for the common `@export_*` variants, the
   other annotations (`@tool`, `@icon`, `@rpc`, `@warning_ignore`, `@export_tool_button`,
   `@export_storage`, `@abstract`), typed collections, and the full lifecycle order.
-- `assets/check_scripts_compile.gd` is the compile check used in step 5.
+- [`assets/check_scripts_compile.gd`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-gdscript/assets/check_scripts_compile.gd) is the compile check used in step 5.
 
 ## Related skills
 
@@ -81,7 +81,7 @@ and a 4.7.2 headless run.
 - Typed dictionaries exist since 4.4; `@abstract` classes and methods since 4.5.
 - 4.7 behaviour changes: override return-type inheritance, and packed-array element writes
   no longer calling the property setter.
-- Sources: Godot releases,
+- Sources: [Godot releases](https://github.com/godotengine/godot/releases),
   [Upgrading to Godot 4.7](https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.7.html),
   [Static typing in GDScript](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/static_typing.html),
   [GDScript warning settings](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/warning_system.html).

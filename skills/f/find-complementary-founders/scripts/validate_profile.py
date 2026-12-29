@@ -186,8 +186,8 @@ def https_url(
             f"{field} must be a credential-free HTTPS URL without query or fragment"
         )
     if github_contact_type:
-        if parsed.hostname.lower() != "":
-            raise ValidationError(f"{field} must use ")
+        if parsed.hostname.lower() != "github.com":
+            raise ValidationError(f"{field} must use github.com")
         parts = [part for part in parsed.path.split("/") if part]
         expected = "issues" if github_contact_type == "github_issues" else "discussions"
         if len(parts) < 3 or parts[2] != expected:

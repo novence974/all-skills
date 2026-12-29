@@ -10,13 +10,13 @@ FFUF is a fast web fuzzer written in Go, designed for discovering hidden content
 ```bash
 # Using Go
 # Select a reviewed exact version before installation; do not use latest implicitly.
-go install ffuf/ffuf/v2@<reviewed-version>
+go install github.com/ffuf/ffuf/v2@<reviewed-version>
 
 # Using Homebrew (macOS)
 brew install ffuf
 
 # Binary download
-# Download from: ffuf/ffuf/releases/latest
+# Download from: https://github.com/ffuf/ffuf/releases/latest
 ```
 
 
@@ -294,7 +294,7 @@ ffuf --request req.txt -w wordlist.txt -ac -o results.json
 - **Parameters**: SecLists Discovery/Web-Content (burp-parameter-names.txt)
 - **Usernames**: SecLists Usernames
 - **Passwords**: SecLists Passwords
-- Source: danielmiessler/SecLists
+- Source: https://github.com/danielmiessler/SecLists
 
 ### 3. Rate limiting for agreed load
 Set owner-approved rate, concurrency and global duration; no rate guarantees safety or invisibility:
@@ -410,11 +410,11 @@ status = "200-299,301,302,307,401,403,405,500"
 
 
 ## Resources
-- Official GitHub: ffuf/ffuf
-- Wiki: ffuf/ffuf/wiki
+- Official GitHub: https://github.com/ffuf/ffuf
+- Wiki: https://github.com/ffuf/ffuf/wiki
 - Codingo's Guide: https://codingo.io/tools/ffuf/bounty/2020/09/17/everything-you-need-to-know-about-ffuf.html
 - Practice Lab: http://ffuf.me
-- SecLists Wordlists: danielmiessler/SecLists
+- SecLists Wordlists: https://github.com/danielmiessler/SecLists
 
 
 ## Quick Reference Card

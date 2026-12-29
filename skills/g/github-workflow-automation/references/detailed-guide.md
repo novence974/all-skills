@@ -445,7 +445,7 @@ jobs:
       - name: Setup Git
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
 
       - name: Rebase PR
         run: |
@@ -736,7 +736,7 @@ Dockerfile @org/devops-team
 
 ## Resources
 
-- Gemini CLI GitHub Action
-- GitHub Actions Documentation
-- GitHub REST API
-- CODEOWNERS Syntax
+- [Gemini CLI GitHub Action](https://github.com/google-github-actions/run-gemini-cli)
+- [GitHub Actions Documentation](https://docs.github.com/en/actions)
+- [GitHub REST API](https://docs.github.com/en/rest)
+- [CODEOWNERS Syntax](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)

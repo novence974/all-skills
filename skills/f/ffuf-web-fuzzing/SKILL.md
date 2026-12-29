@@ -5,12 +5,9 @@ risk: offensive
 source: community
 date_added: "2026-03-06"
 license: MIT
-license_source: "jthack/ffuf_claude_skill/blob/50fd4af4d8bd60cfc48fd84eda1720fbd718857d/README.md"
-license_attribution: "MIT applies to the upstream guide adapted for AAS from jthack/ffuf_claude_skill/blob/50fd4af4d8bd60cfc48fd84eda1720fbd718857d/ffuf-skill/SKILL.md. The original material is in references/detailed-guide.md. The README declares MIT. No separate license file was present in that revision. Verify notice requirements before redistribution. Later AAS prose has separate terms."
+license_source: "https://github.com/jthack/ffuf_claude_skill/blob/50fd4af4d8bd60cfc48fd84eda1720fbd718857d/README.md"
+license_attribution: "MIT applies to the upstream guide adapted for AAS from https://github.com/jthack/ffuf_claude_skill/blob/50fd4af4d8bd60cfc48fd84eda1720fbd718857d/ffuf-skill/SKILL.md. The original material is in references/detailed-guide.md. The README declares MIT. No separate license file was present in that revision. Verify notice requirements before redistribution. Later AAS prose has separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.

@@ -102,7 +102,7 @@ container) when the menu scrolls.
 
 ## References
 
-- Read `references/layout-and-theming.md` when you need the anchor/offset maths, every
+- Read [`references/layout-and-theming.md`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-ui-control/references/layout-and-theming.md) when you need the anchor/offset maths, every
   Container type, size-flag values, building a Theme and StyleBox in code, focus neighbour
   wiring, offset transforms, the built-in `VirtualJoystick`, or common Control signals.
 
@@ -123,8 +123,8 @@ Last verified: 2026-11-11 against Godot 4.7.2-stable (released 2026-08-18).
 - `--write-movie` with a `.png` path writes an image sequence; `--resolution` requests the
   window size.
 
-Sources: Control @ 4.7.2-stable,
-ProjectSettings @ 4.7.2-stable,
-main.cpp @ 4.7.2-stable,
+Sources: [Control @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/Control.xml),
+[ProjectSettings @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/doc/classes/ProjectSettings.xml),
+[main.cpp @ 4.7.2-stable](https://github.com/godotengine/godot/blob/4.7.2-stable/main/main.cpp),
 [Multiple resolutions](https://docs.godotengine.org/en/stable/tutorials/rendering/multiple_resolutions.html),
 [Godot 4.7 release](https://godotengine.org/releases/4.7).

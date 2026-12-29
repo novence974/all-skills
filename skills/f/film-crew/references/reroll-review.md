@@ -36,7 +36,7 @@ KEEP: lens, light, seed policy
 
 ## A worked example
 
-The upstream ai-film-crew repository shows ten generations of one prompt in its `assets/ten-rerolls.png`:
+The upstream [ai-film-crew repository](https://github.com/HEOJUNFO/ai-film-crew) shows ten generations of one prompt in its `assets/ten-rerolls.png`:
 *"A barista bumps a customer's elbow and a paper coffee cup slips and spills onto the café
 floor next to white sneakers, slow motion, handheld close-up, warm morning light."*
 

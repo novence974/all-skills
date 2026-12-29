@@ -1,20 +1,17 @@
 ---
 name: github-workflow-automation
-description: "Patterns for automating GitHub workflows with AI assistance, inspired by Gemini CLI and modern DevOps practices."
+description: "Patterns for automating GitHub workflows with AI assistance, inspired by [Gemini CLI](https://github.com/google-gemini/gemini-cli) and modern DevOps practices."
 risk: critical
 source: community
 date_added: "2026-02-27"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/f8eaf7bd504adf0012fd55c020a2cd9777213898/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/f8eaf7bd504adf0012fd55c020a2cd9777213898/LICENSE"
 license_attribution: "Guide contributed by AAS maintainers in f8eaf7bd504a. Original explanatory text only. The guide cites google-gemini/gemini-cli as inspiration. Examples, prompts and other cited material require separate review. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
 
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
-
 # 🔧 GitHub Workflow Automation
 
-> Patterns for automating GitHub workflows with AI assistance, inspired by Gemini CLI and modern DevOps practices.
+> Patterns for automating GitHub workflows with AI assistance, inspired by [Gemini CLI](https://github.com/google-gemini/gemini-cli) and modern DevOps practices.
 
 ## Detailed Guide
 

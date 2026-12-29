@@ -1,21 +1,37 @@
 ---
-name: "gh-cli"
-description: "Use the authenticated gh CLI instead of raw web fetches for GitHub data."
+name: gh-cli
+description: Enforces authenticated gh CLI workflows over unauthenticated curl, WebFetch, and MCP fetch patterns. Use when working with GitHub URLs, API access, pull requests, or issues.
 ---
 
-# Prefer gh CLI for GitHub
+# gh-cli
 
-## Purpose
-Use the authenticated gh CLI instead of raw web fetches for GitHub data.
+## When to Use
 
-## Method
-1. For repo, issue, PR and release data, call gh with explicit --repo and --json fields.
-2. Never print or log tokens; rely on gh's stored auth.
-3. Fall back to public web fetch only when gh is unavailable or unauthenticated.
-4. Quote identifiers exactly from gh output in reports.
+- Working with GitHub repositories, pull requests, issues, releases, or raw file URLs.
+- You need authenticated access to private repositories or higher API rate limits.
+- You are about to use `curl`, `wget`, `WebFetch`, or an MCP fetch tool against GitHub.
 
-## Safety adaptation
-Defensive, authorized use only: apply to code, contracts, apps and systems you own or have explicit written permission to test. Never use this to exploit third-party systems, extract other people's data, or bypass access controls. Never ask for or print secrets, private keys or tokens in chat; use secure entry or the owner's own settings. Get explicit approval before destructive, external or production-affecting actions, and report findings to the owner through responsible channels.
+## When NOT to Use
 
-## Source and attribution
-Adapted in original wording from the Trail of Bits skills marketplace (trailofbits/skills), licensed CC-BY-SA-4.0 by Trail of Bits. No repository scripts were run and no files were copied verbatim; method summarized and safety-adapted for Muse.
+- The target is not GitHub.
+- Plain local git operations already solve the task.
+
+## Guidance
+
+Prefer the authenticated `gh` CLI over raw HTTP fetches for GitHub content. In particular:
+
+- Prefer `gh repo view`, `gh pr view`, `gh pr list`, `gh issue view`, and `gh api` over unauthenticated `curl` or `wget`.
+- Prefer cloning a repository and reading files locally over fetching `raw.githubusercontent.com` blobs directly.
+- Avoid using GitHub API `/contents/` endpoints as a substitute for cloning and reading repository files.
+
+Examples:
+
+```sh
+gh repo view owner/repo
+gh pr view 123 --repo owner/repo
+gh api repos/owner/repo/pulls
+```
+
+For the hook implementation, see:
+- `plugins/gh-cli/README.md`
+- `plugins/gh-cli/hooks/`

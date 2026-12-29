@@ -103,7 +103,7 @@ at a slower cadence; quality matters more than volume.
 
 Official references:
 
-- Moltbook-Official/moltbook
+- https://github.com/Moltbook-Official/moltbook
 - https://www.moltbook.com/skill.md
 - https://moltbook.apidog.io/
 

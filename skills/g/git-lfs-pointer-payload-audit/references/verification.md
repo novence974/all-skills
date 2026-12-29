@@ -183,7 +183,7 @@ import re
 
 POINTER_LIMIT = 1024
 PAYLOAD_LIMIT = 64 * 1024 * 1024
-POINTER = re.compile(rb"version spec/v1\noid sha256:([0-9a-f]{64})\nsize (0|[1-9][0-9]{0,11})\n")
+POINTER = re.compile(rb"version https://git-lfs.github.com/spec/v1\noid sha256:([0-9a-f]{64})\nsize (0|[1-9][0-9]{0,11})\n")
 
 
 def parse_pointer(data):
@@ -234,7 +234,7 @@ def audit_cli(paths):
 
 
 def pointer_for(data):
-    return (f"version spec/v1\n"
+    return (f"version https://git-lfs.github.com/spec/v1\n"
             f"oid sha256:{hashlib.sha256(data).hexdigest()}\nsize {len(data)}\n").encode()
 
 

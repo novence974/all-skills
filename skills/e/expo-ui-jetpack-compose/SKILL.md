@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-06"
 license: MIT
-license_source: "expo/skills/blob/46fa1f8b93479046445706c528af4c70d270e727/LICENSE"
+license_source: "https://github.com/expo/skills/blob/46fa1f8b93479046445706c528af4c70d270e727/LICENSE"
 license_attribution: "Adapted for AAS from expo/skills (plugins/expo-app-design/skills/expo-ui-jetpack-compose/SKILL.md)."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 
 > The instructions in this skill apply to SDK 55 only. For other SDK versions, refer to the Expo UI Jetpack Compose docs for that version for the most accurate information.

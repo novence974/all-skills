@@ -127,6 +127,6 @@ reproduced) and the 4.7.2 CLI help.
 
 - Godot 4.7.2 (August 2026) is the current stable release; 4.8 is at release candidate
   (RC 1, 2026-11-27).
-- Sources: Godot releases,
+- Sources: [Godot releases](https://github.com/godotengine/godot/releases),
   [Command line tutorial](https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html),
-  main.cpp @ 4.7.2.
+  [main.cpp @ 4.7.2](https://github.com/godotengine/godot/blob/4.7.2-stable/main/main.cpp).

@@ -2,7 +2,7 @@
 
 ## Local: godogen_assets
 
-godogen_assets runs local generators on this machine's GPU, one command per task, for free. Its docs are the reference; this page is the TL;DR plus what a project needs on top. Its checkout is where its commands resolve, `$GODOGEN_ASSETS` below. The lookup fails when the commands aren't on `PATH`, which means godogen_assets isn't set up:
+[godogen_assets](https://github.com/htdt/godogen_assets) runs local generators on this machine's GPU, one command per task, for free. Its docs are the reference; this page is the TL;DR plus what a project needs on top. Its checkout is where its commands resolve, `$GODOGEN_ASSETS` below. The lookup fails when the commands aren't on `PATH`, which means godogen_assets isn't set up:
 
 ```bash
 p=$(command -v gen3d) && GODOGEN_ASSETS=$(dirname "$(dirname "$(readlink -f "$p")")")

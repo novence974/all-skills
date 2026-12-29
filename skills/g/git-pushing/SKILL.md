@@ -1,16 +1,14 @@
 ---
 name: git-pushing
-description: "Safely stage, commit, and push intended git changes with conventional commit messages. Use for ordinary non-release pushes when explicitly asked to push, save work remotely, or share a completed change."
-risk: critical
-source: community
-date_added: "2026-02-27"
+description: Safely stage, commit, and push intended git changes with conventional commit messages. Use for ordinary non-release pushes when explicitly asked to push, save work remotely, or share a completed change.
 license: Apache-2.0
-license_source: "mhattingpete/claude-skills-marketplace/blob/7a2818b5550d83ac4fa80f5f12fc94434e2c86b3/LICENSE"
-license_attribution: "Adapted for AAS from mhattingpete/claude-skills-marketplace (engineering-workflow-plugin/skills/git-pushing/SKILL.md). Modified documentation. Retain LICENSE. The local helper is a separate implementation."
+metadata:
+  aas-risk: critical
+  aas-source: community
+  aas-date-added: '2026-02-27'
+  aas-license-source: https://github.com/mhattingpete/claude-skills-marketplace/blob/7a2818b5550d83ac4fa80f5f12fc94434e2c86b3/LICENSE
+  aas-license-attribution: Adapted for AAS from mhattingpete/claude-skills-marketplace (engineering-workflow-plugin/skills/git-pushing/SKILL.md). Modified documentation. Retain LICENSE. The local helper is a separate implementation.
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git Push Workflow
 

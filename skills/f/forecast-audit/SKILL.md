@@ -1,15 +1,7 @@
 ---
-name: "forecast-audit"
-description: "Audit matched forecast backtests when changing the history window may change which origins get scored. Use when comparing forecast runs, backtest revisions, or forecast error reports after a data or history change."
+name: forecast-audit
+description: Audit matched forecast backtests when changing the history window may change which origins get scored. Use when comparing forecast runs, backtest revisions, or forecast error reports after a data or history change.
 ---
-
-# Forecast Audit
-
-## Purpose
-
-Audit matched forecast backtests when changing the history window may change which origins get scored. Use when comparing forecast runs, backtest revisions, or forecast error reports after a data or history change.
-
-## Method
 
 # Audit Forecast Backtests on Matched Cases
 
@@ -89,15 +81,4 @@ Expected output:
 
 The own-sample MAE drops from `3` to `2`, but only 2 of 3 eligible origins are shared. On those shared origins the paired MAE falls from `3` to `1.5`, a difference of `-1.5`. The horizon-7 key has a finite error only in the right run, so it is `rightOnly` and cannot contribute to the paired result.
 
-Source: adapted from the AION forecast-audit checklist (MIT), ztxtech/aion.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-- Backtest audits are analysis only, not financial advice or a recommendation to trade.
-
-## Source and attribution
-
-Adapted from the skill `forecast-audit` in plugin `quantitative-trading` of wshobson/agents (`plugins/quantitative-trading/skills/forecast-audit/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.
+Source: adapted from the AION forecast-audit checklist (MIT), https://github.com/ztxtech/aion.

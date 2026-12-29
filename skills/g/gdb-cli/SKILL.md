@@ -20,12 +20,9 @@ tools:
 - codex-cli
 - antigravity
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/5b68d29d5fffda0948a80f9534f444a190040b57/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/5b68d29d5fffda0948a80f9534f444a190040b57/LICENSE"
 license_attribution: "Guide submitted by Cerdore in PR #375. The MIT submission predates the change to the repository content license. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # GDB Debugging Assistant
 
@@ -54,7 +51,7 @@ A GDB debugging skill designed for AI agents. Combines **source code analysis** 
 pip install gdb-cli
 
 # Or from GitHub
-pip install git+Cerdore/gdb-cli.git
+pip install git+https://github.com/Cerdore/gdb-cli.git
 
 # Verify GDB has Python support
 gdb -nx -q -batch -ex "python print('OK')"
@@ -244,9 +241,9 @@ gdb-cli thread-apply -s b2c3d4 bt --all
 
 ## Links
 
-- **Repository**: Cerdore/gdb-cli
+- **Repository**: https://github.com/Cerdore/gdb-cli
 - **PyPI**: https://pypi.org/project/gdb-cli/
-- **Documentation**: Cerdore/gdb-cli#readme
+- **Documentation**: https://github.com/Cerdore/gdb-cli#readme
 
 ## Limitations
 - Use this skill only when the task clearly matches the scope described above.

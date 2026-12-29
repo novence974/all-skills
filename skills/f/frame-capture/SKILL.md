@@ -2,16 +2,13 @@
 name: "frame-capture"
 description: "Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfectly smooth 60 fps MP4 by running the page on a virtual clock, one exact frame at a time."
 risk: "critical"
-source: "Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/frame-capture/SKILL.md"
+source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/frame-capture/SKILL.md"
 source_repo: "Moh4696/open-3d-skills"
 source_type: "community"
 date_added: "2026-12-13"
 license: "MIT"
-license_source: "Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE"
+license_source: "https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Frame capture
 
@@ -21,7 +18,7 @@ Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-drive
 
 ## Limitations
 
-Adapted 2026-12-13 from the upstream guide. Resolve relative file paths in its source directory. Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
+Adapted 2026-12-13 from the [upstream guide](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/frame-capture/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/Moh4696/open-3d-skills/tree/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/frame-capture). Review tools in that checkout before use. Confirm installs, data transfers, charges and publication separately. Keep secrets local and preserve originals.
 
 Screen recorders capture whatever the GPU managed to draw in real time, so a heavy scene stutters and a scroll-through looks hand-held. This skill records differently. Before the page's own scripts run, its clock is replaced: `performance.now`, `Date.now` and `requestAnimationFrame` read a virtual time, CSS animations and transitions are pinned to it, and every `<video>` is paused and seeked to it. Each output frame advances the clock by exactly 1/60 s, runs one frame, and takes a screenshot. A frame can take two seconds to render and the video still plays at a perfect 60 fps.
 
@@ -29,15 +26,15 @@ Screen recorders capture whatever the GPU managed to draw in real time, so a hea
 
 | Script | What it does |
 | --- | --- |
-| `scripts/record.py` | Records a URL to MP4 with scroll keys, pointer motion and a ready condition |
-| `scripts/compare.py` | Stacks two clips (or sets them side by side) with labels and rounded panels |
-| `scripts/serve.py` | Static server that answers HTTP Range requests, so videos can seek |
+| [`scripts/record.py`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/frame-capture/scripts/record.py) | Records a URL to MP4 with scroll keys, pointer motion and a ready condition |
+| [`scripts/compare.py`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/frame-capture/scripts/compare.py) | Stacks two clips (or sets them side by side) with labels and rounded panels |
+| [`scripts/serve.py`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/frame-capture/scripts/serve.py) | Static server that answers HTTP Range requests, so videos can seek |
 
 Needs Python 3.9+, `pip install playwright pillow`, `python3 -m playwright install chromium webkit`, and ffmpeg on PATH.
 
 ## Run
 
-1. **Serve the page with `scripts/serve.py`**, never `python3 -m http.server`. The built-in server ignores Range requests. The browser then cannot seek any video it serves (`video.seekable` is empty) and every recorded video holds its first frame. `record.py` warns when it sees this.
+1. **Serve the page with [`scripts/serve.py`](https://github.com/Moh4696/open-3d-skills/blob/abb53d2322de84e18c644c4fb43bbddd2cb6ca7e/skills/frame-capture/scripts/serve.py)**, never `python3 -m http.server`. The built-in server ignores Range requests. The browser then cannot seek any video it serves (`video.seekable` is empty) and every recorded video holds its first frame. `record.py` warns when it sees this.
 
    ```bash
    python3 scripts/serve.py path/to/site --port 8000
@@ -66,11 +63,3 @@ Needs Python 3.9+, `pip install playwright pillow`, `python3 -m playwright insta
 Continue with the [local guide](references/guide.md) before carrying out the remaining steps.
 
 Make the page recordable · Browsers · Comparisons
-
-## Bundled-files note (catalog completeness)
-
-The following paths are mentioned above but are **not included** in this catalog entry. Do not claim they were run or read from this folder; obtain them from the skill's upstream source with the user's approval, create them during the work where they are runtime/user-project paths, or implement the step inline following `SKILL.md`.
-
-- `scripts/compare.py` — executable script not bundled in this catalog entry.
-- `scripts/record.py` — executable script not bundled in this catalog entry.
-- `scripts/serve.py` — executable script not bundled in this catalog entry.

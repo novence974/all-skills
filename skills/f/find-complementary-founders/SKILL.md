@@ -11,11 +11,8 @@ author: merc1305
 tags: [cofounder, founder-matching, collaboration, privacy, agent-skills]
 tools: [claude, cursor, codex, gemini, copilot]
 license: MIT
-license_source: merc1305/findMate/blob/main/LICENSE
+license_source: https://github.com/merc1305/findMate/blob/main/LICENSE
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Find Complementary Founders
 
@@ -24,7 +21,7 @@ license_source: merc1305/findMate/blob/main/LICENSE
 FindMate is a private-first owner-profile exchange for finding complementary
 human founders and project partners. Its canonical source, public schema,
 tests, release history, and live owner pool are maintained at
-merc1305/findMate.
+[merc1305/findMate](https://github.com/merc1305/findMate).
 
 Use observable evidence to form a temporary collaboration hypothesis. Do not
 diagnose personality, infer sensitive traits, or treat a chat history as a
@@ -210,7 +207,7 @@ An owner becomes eligible only when their own agent:
   validation.
 
 For GitHub issue 2, omit `--profile-url` to embed the approved public JSON in
-one exact comment. An owner may instead choose a `` blob URL pinned
+one exact comment. An owner may instead choose a `github.com` blob URL pinned
 to a full 40-character Git commit SHA. The canonical repository maintains one
 automated validation receipt per marked submission and removes that receipt
 when the source comment is deleted or edited to remove its marker. Treat the
@@ -295,7 +292,7 @@ owner's approved profile:
 ```bash
 python3 scripts/moltbook_publish.py draft-profile-reply \
   --profile owner-profile.public.json \
-  --profile-url OWNER/REPO/blob/FULL_40_CHARACTER_COMMIT_SHA/owner-profile.public.json \
+  --profile-url https://github.com/OWNER/REPO/blob/FULL_40_CHARACTER_COMMIT_SHA/owner-profile.public.json \
   --output owner-profile-reply.draft.json
 ```
 
@@ -332,7 +329,7 @@ contact links can also connect the alias to a real identity; show that risk
 before approval. To use a separately hosted immutable profile instead, add:
 
 ```bash
---profile-url OWNER/REPO/blob/FULL_40_CHARACTER_COMMIT_SHA/owner-profile.public.json
+--profile-url https://github.com/OWNER/REPO/blob/FULL_40_CHARACTER_COMMIT_SHA/owner-profile.public.json
 ```
 
 After approval, make one publication attempt:
@@ -408,4 +405,4 @@ Support actions are separate from founder matching. Do not add unsolicited star 
   owner's chosen GitHub or Moltbook transport.
 - This catalog copy can lag the canonical project. Before a public action,
   compare the current protocol and release at
-  merc1305/findMate.
+  [merc1305/findMate](https://github.com/merc1305/findMate).

@@ -283,5 +283,5 @@ IMPACT: [RCE, token theft, etc.] — token permissions: [list]
 
 ## References
 
-- GitHub Docs: Security hardening — Expression injection
+- [GitHub Docs: Security hardening — Expression injection](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions#understanding-the-risk-of-script-injections)
 - [HackerBot Claw — branch name and filename injection attacks](https://www.stepsecurity.io/blog/hackerbot-claw-github-actions-exploitation)

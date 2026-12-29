@@ -5,12 +5,9 @@ risk: critical
 source: community
 date_added: "2026-03-07"
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/blob/507aa4ac140721da659386cf49ca5abf7c4e8e05/LICENSE"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/507aa4ac140721da659386cf49ca5abf7c4e8e05/LICENSE"
 license_attribution: "Guide submitted by sx4im in PR #223. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git Hooks Automation
 
@@ -158,7 +155,7 @@ pip install pre-commit
 cat > .pre-commit-config.yaml << 'EOF'
 repos:
   # Built-in checks
-  - repo: pre-commit/pre-commit-hooks
+  - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.6.0
     hooks:
       - id: trailing-whitespace
@@ -171,13 +168,13 @@ repos:
       - id: detect-private-key
 
   # Python formatting
-  - repo: psf/black
+  - repo: https://github.com/psf/black
     rev: 24.4.2
     hooks:
       - id: black
 
   # Python linting
-  - repo: astral-sh/ruff-pre-commit
+  - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.4.4
     hooks:
       - id: ruff
@@ -185,13 +182,13 @@ repos:
       - id: ruff-format
 
   # Shell script linting
-  - repo: shellcheck-py/shellcheck-py
+  - repo: https://github.com/shellcheck-py/shellcheck-py
     rev: v0.10.0.1
     hooks:
       - id: shellcheck
 
   # Commit message format
-  - repo: compilerla/conventional-pre-commit
+  - repo: https://github.com/compilerla/conventional-pre-commit
     rev: v3.2.0
     hooks:
       - id: conventional-pre-commit

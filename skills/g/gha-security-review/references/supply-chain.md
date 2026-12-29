@@ -221,5 +221,5 @@ IMPACT: [RCE with workflow permissions, secret theft, etc.]
 
 ## References
 
-- GitHub Docs: Security hardening — Using third-party actions
+- [GitHub Docs: Security hardening — Using third-party actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions#using-third-party-actions)
 - [GitHub Blog: Four tips to keep your GitHub Actions workflows secure](https://github.blog/security/supply-chain-security/four-tips-to-keep-your-github-actions-workflows-secure/)

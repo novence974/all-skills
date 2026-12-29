@@ -9,12 +9,9 @@ date_added: "2026-12-02"
 author: Koushik-Katkam
 tags: [git, portability, release]
 license: CC-BY-4.0
-license_source: "sickn33/agentic-awesome-skills/blob/879c4f2a7fa1fedccafe15409668235f516fc361/LICENSE-CONTENT"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/879c4f2a7fa1fedccafe15409668235f516fc361/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #2707. Code and third-party material have separate terms."
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Git Tree Path Portability Audit
 
@@ -64,5 +61,5 @@ Read only the specified capture. Do not check out the tree to create the invento
 - [Git 2.56 ls-tree documentation](https://git-scm.com/docs/git-ls-tree/2.56.0)
 - [Windows naming conventions](https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file)
 - [Unicode Standard Annex 15](https://www.unicode.org/reports/tr15/tr15-57.html)
-- git-advanced-workflows
-- windows-agent-shell
+- [git-advanced-workflows](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/git-advanced-workflows/SKILL.md)
+- [windows-agent-shell](https://github.com/sickn33/agentic-awesome-skills/blob/00a4cf931d73804619de50f776cf406a85a77844/skills/windows-agent-shell/SKILL.md)

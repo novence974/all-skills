@@ -9,11 +9,8 @@ date_added: "2026-12-11"
 author: usernamap
 tags: [einvoicing, factur-x, peppol, xrechnung, en16931, sepa, vat, vies, europe, compliance]
 license: MIT
-license_source: "sickn33/agentic-awesome-skills/pull/3062"
+license_source: "https://github.com/sickn33/agentic-awesome-skills/pull/3062"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # European B2B E-Invoicing (EN 16931) & SEPA Compliance
 
@@ -137,16 +134,16 @@ Illustrative expected response: `valid: true`, `type: "be_ogm"`, `check_digits: 
 ## Sources and related skills
 
 - **Standards & Official Documentation**:
-  - CEN EN 16931 Validation Artefacts
+  - [CEN EN 16931 Validation Artefacts](https://github.com/ConnectingEurope/eInvoicing-EN16931)
   - [FNFE-MPE Factur-X 1.07 Specification](https://fnfe-mpe.org/factur-x/)
-  - [KoSIT XRechnung 3.0 Specification](https://xeinkauf.de/xrechnung/) & KoSIT Validator
+  - [KoSIT XRechnung 3.0 Specification](https://xeinkauf.de/xrechnung/) & [KoSIT Validator](https://github.com/itplr-kosit/validator)
   - [Peppol BIS Billing 3.0 Specification](https://docs.peppol.eu/poacc/billing/3.0/)
   - [European Commission VIES](https://ec.europa.eu/taxation_customs/vies/)
   - [EPC ISO 20022 SEPA & EPC069-12 QR Standards](https://www.europeanpaymentscouncil.eu/)
 - **Self-Hosted Open-Source Tools**:
-  - akretion/factur-x (Python), ZUGFeRD/mustangproject (Java), horstoeko/zugferd (PHP), phax/peppol-commons (Java)
+  - [akretion/factur-x](https://github.com/akretion/factur-x) (Python), [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject) (Java), [horstoeko/zugferd](https://github.com/horstoeko/zugferd) (PHP), [phax/peppol-commons](https://github.com/phax/peppol-commons) (Java)
 - **Optional Hosted Stateless API & Remote MCP (Affiliation Disclosure)**:
-  - eu-b2b-compliance-mcp (`https://compliance.bltech.tech/mcp`, Official MCP Registry `tech.bltech/eu-b2b-compliance-api`) — **Affiliation disclosure**: maintained by the author of this skill (`usernamap` / BLTECH EI). Free Tier-0 sandbox requires no signup; paid plans start at 9 EUR/mo or 19 EUR prepaid pack. Completely optional; all rules in this skill can also be verified locally with the open-source tools listed above.
+  - [eu-b2b-compliance-mcp](https://github.com/usernamap/eu-b2b-compliance-mcp) (`https://compliance.bltech.tech/mcp`, Official MCP Registry `tech.bltech/eu-b2b-compliance-api`) — **Affiliation disclosure**: maintained by the author of this skill (`usernamap` / BLTECH EI). Free Tier-0 sandbox requires no signup; paid plans start at 9 EUR/mo or 19 EUR prepaid pack. Completely optional; all rules in this skill can also be verified locally with the open-source tools listed above.
 - **Related skills in this catalog**:
   - `billing-automation` (SaaS subscription billing, proration, and dunning)
   - `customs-trade-compliance` (customs tariffs, HS codes, and trade compliance)

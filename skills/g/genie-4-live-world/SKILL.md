@@ -2,16 +2,13 @@
 name: genie-4-live-world
 description: "Build or migrate interactive Genie 4 worlds using Live Interactions, scoped browser tokens, WebRTC or WebSocket, keyboard controls and explicit session shutdown."
 risk: critical
-source: google-gemini/gemini-skills/tree/bbd8ac6900c05d8abd9f83627a1b9b31b2248ec9/skills/genie-4-live-world
+source: https://github.com/google-gemini/gemini-skills/tree/bbd8ac6900c05d8abd9f83627a1b9b31b2248ec9/skills/genie-4-live-world
 source_repo: google-gemini/gemini-skills
 source_type: official
 license: Apache-2.0
-license_source: google-gemini/gemini-skills/blob/bbd8ac6900c05d8abd9f83627a1b9b31b2248ec9/LICENSE
+license_source: https://github.com/google-gemini/gemini-skills/blob/bbd8ac6900c05d8abd9f83627a1b9b31b2248ec9/LICENSE
 date_added: "2026-12-16"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # Genie 4 live worlds
 

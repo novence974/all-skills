@@ -5,9 +5,9 @@ import (
 	"net/http"
 	"time"
 
-	"go-rod/rod"
-	"go-rod/rod/lib/proto"
-	"go-rod/stealth"
+	"github.com/go-rod/rod"
+	"github.com/go-rod/rod/lib/proto"
+	"github.com/go-rod/stealth"
 )
 
 // request_hijacking demonstrates intercepting and modifying network requests

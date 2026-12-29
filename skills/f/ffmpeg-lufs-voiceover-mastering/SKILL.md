@@ -10,11 +10,8 @@ date_added: "2026-12-07"
 author: rhinorescuejason-cpu
 tags: [ffmpeg, audio, voiceover, lufs, youtube-shorts, podcast, mastering]
 license: "MIT"
-license_source: "rhinorescuejason-cpu/ai-video-agent-skills/blob/b3e59a6e4fba5992d669a5094f8948c20512a44d/LICENSE"
+license_source: "https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/b3e59a6e4fba5992d669a5094f8948c20512a44d/LICENSE"
 ---
-
-> **Safety adaptation (local install):** Use credentials only through approved secure connection flows; never ask for, print, or exfiltrate secrets, cookies, private keys, or `.env` contents. Do not bypass permissions, approvals, authentication, or safeguards. Destructive or external actions require the user's explicit authorization for that exact action. Where this skill conflicts with these rules, these rules prevail.
-
 
 # FFmpeg -14 LUFS Voiceover & BGM Ducking Mastering
 
@@ -117,6 +114,6 @@ Illustrative expected result:
 
 ## Sources and related skills
 
-- Upstream MIT repository (pinned revision `b3e59a6e4fba5992d669a5094f8948c20512a44d`): rhinorescuejason-cpu/ai-video-agent-skills
+- Upstream MIT repository (pinned revision `b3e59a6e4fba5992d669a5094f8948c20512a44d`): [rhinorescuejason-cpu/ai-video-agent-skills](https://github.com/rhinorescuejason-cpu/ai-video-agent-skills/blob/b3e59a6e4fba5992d669a5094f8948c20512a44d/skills/ffmpeg-lufs-voiceover-mastering/SKILL.md)
 - Companion documentation & free creator tools: [ShortsCutAI — FFmpeg -14 LUFS Voiceover Mastering](https://shortscutai.com/skills/ffmpeg-lufs-voiceover-mastering.html)
 - FFmpeg official filters documentation: [FFmpeg loudnorm & sidechaincompress](https://ffmpeg.org/ffmpeg-filters.html)

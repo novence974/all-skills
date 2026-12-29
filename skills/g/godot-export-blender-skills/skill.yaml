@@ -1,5 +1,0 @@
-name: godot-export-blender-skills
-description: "Godot-specific Blender export favoring GLTF/GLB with correct scale, materials, animation clips, and collision shapes via MCP."
-include_in_prompt: false
-source: arjun988/blender-skills
-license: MIT

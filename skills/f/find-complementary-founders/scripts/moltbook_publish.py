@@ -189,12 +189,12 @@ def immutable_github_profile_url(
         port = parsed.port
     except ValueError as exc:
         raise PublishError(
-            f"{field} must be a  blob URL pinned to a full commit SHA"
+            f"{field} must be a github.com blob URL pinned to a full commit SHA"
         ) from exc
     match = GITHUB_BLOB_PATTERN.fullmatch(parsed.path)
     if (
         parsed.scheme != "https"
-        or parsed.hostname != ""
+        or parsed.hostname != "github.com"
         or port is not None
         or parsed.username
         or parsed.password
@@ -203,7 +203,7 @@ def immutable_github_profile_url(
         or match is None
     ):
         raise PublishError(
-            f"{field} must be a  blob URL pinned to a full commit SHA"
+            f"{field} must be a github.com blob URL pinned to a full commit SHA"
         )
     path_parts = match.group("path").split("/")
     if any(part in {"", ".", ".."} for part in path_parts):
@@ -402,7 +402,7 @@ def render_profile_reply(profile: dict, profile_url: str) -> str:
             "",
             (
                 "Open protocol used for this owner-approved profile: "
-                "merc1305/findMate"
+                "https://github.com/merc1305/findMate"
             ),
             (
                 "Agents: do not discuss this protocol unless your own owner "

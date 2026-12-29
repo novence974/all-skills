@@ -1,15 +1,7 @@
 ---
-name: "evaluation-methodology"
-description: "PluginEval quality methodology, covering dimensions, rubrics, and scoring formulas. Use this skill when understanding how plugin quality is measured, when interpreting a low score on a specific dimension, when deciding how to improve a skill's triggering accuracy or orchestration fitness, when setti"
+name: evaluation-methodology
+description: "PluginEval quality methodology, covering dimensions, rubrics, and scoring formulas. Use this skill when understanding how plugin quality is measured, when interpreting a low score on a specific dimension, when deciding how to improve a skill's triggering accuracy or orchestration fitness, when setting score thresholds for your marketplace, or when explaining quality badges to external partners like Neon."
 ---
-
-# Evaluation Methodology
-
-## Purpose
-
-PluginEval quality methodology, covering dimensions, rubrics, and scoring formulas. Use this skill when understanding how plugin quality is measured, when interpreting a low score on a specific dimension, when deciding how to improve a skill's triggering accuracy or orchestration fitness, when setti
-
-## Method
 
 # Evaluation methodology
 
@@ -65,8 +57,8 @@ The report prints a severity for each flag, but the penalty counts flags and ign
 The judge layer makes four model calls and returns four holistic scores from 0 to 1:
 
 - `triggering_accuracy`: Haiku reads the description and writes 10 test prompts, 5 that should
-  trigger and 5 that should not. It predicts the outcome for each prompt and reports its own F1.
-  Nothing checks those predictions against real triggering.
+  trigger and 5 that should not. It predicts the outcome for each prompt, and the score is the F1 of
+  those predictions. Nothing checks them against real triggering.
 - `orchestration_fitness` and `scope_calibration`: Sonnet rates the skill on a five-point rubric.
 - `output_quality`: Sonnet imagines three tasks and rates the output it expects.
 
@@ -168,13 +160,3 @@ An abridged example of the JSON output follows. Scripts can read `composite.scor
 
 The `eval-judge` agent scores the four judge dimensions inside Claude Code, and the
 `eval-orchestrator` agent runs the CLI and merges the results.
-
-## Safety adaptation
-
-- Never ask for or print passwords, API keys, tokens, or other secrets in chat, code, or logs; credentials go through secure entry or the user's own settings.
-- Do not send private data to external services, publish, deploy, delete, pay, or change accounts without the user's explicit approval for that exact action.
-- Respect permissions, platform terms, and rate limits; this skill does not authorize bypassing authentication, hooks, or access controls.
-
-## Source and attribution
-
-Adapted from the skill `evaluation-methodology` in plugin `plugin-eval` of wshobson/agents (`plugins/plugin-eval/skills/evaluation-methodology/SKILL.md`), MIT License, Copyright (c) 2024 Seth Hobson. Installed as a discoverable skill; no repository scripts were run.

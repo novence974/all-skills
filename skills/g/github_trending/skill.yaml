@@ -1,5 +1,0 @@
-name: "github_trending"
-title: "GitHub Trending Discovery"
-description: "Fetch and summarise GitHub trending repositories/developers by language and period, with dedupe against already-known projects. Use for discovering popular new repos."
-category: "Data"
-include_in_prompt: false

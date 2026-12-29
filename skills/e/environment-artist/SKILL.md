@@ -3,7 +3,7 @@ name: environment-artist
 description: AAA environment art for modular kits, buildings, terrain, vegetation, architecture, and scene composition. Use for game-optimized environments, storytelling through space, and modular asset pipelines in Blender via MCP.
 license: MIT
 metadata:
-  author: arjun988
+  author: https://github.com/arjun988
   version: "1.0.0"
   domain: blender
   role: specialist
@@ -158,7 +158,3 @@ Use geometry nodes for scatter; see geometry-nodes skill.
 | lowpoly-style | Large flat shapes; minimal modules |
 | stylized-style | Exaggerated proportions; bold colors |
 | realistic-style | High detail hero; scanned textures |
-
-
----
-Source: arjun988/blender-skills (skill `environment-artist`), MIT License © blender-skills contributors. Installed in full at Hamad's request 2026-12-24.
