@@ -43,9 +43,18 @@ function walk(dir, base = dir, out = []) {
   }
   return out;
 }
-const data = JSON.parse(readFileSync("site/data.json", "utf8"));
-const skills = data.map(x => ({ name: x[0], letter: x[1], title: x[2], desc: x[3] }))
-  .slice(OFFSET, OFFSET + LIMIT);
+const treeData = JSON.parse(readFileSync("skills-tree-data.json", "utf8"));
+if (!Array.isArray(treeData.branches)) throw new Error("skills-tree-data.json is missing its branches array");
+const allSkills = treeData.branches.flatMap(branch => {
+  if (!Array.isArray(branch.skills)) throw new Error(`Invalid skills list for branch ${branch.name}`);
+  return branch.skills.map(skill => ({
+    name: skill.name,
+    letter: branch.name,
+    title: skill.title,
+    desc: skill.description,
+  }));
+});
+const skills = allSkills.slice(OFFSET, OFFSET + LIMIT);
 console.log(`${skills.length} skills (offset ${OFFSET})${DRY ? " [dry-run]" : ""}`);
 let done = 0, failed = 0;
 for (const [i, s] of skills.entries()) {

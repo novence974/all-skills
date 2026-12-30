@@ -27,20 +27,20 @@ function parseIndexRow(line, lineNumber) {
   }
 
   const rank = Number(cells[0]);
-  const link = cells[1].match(/^\[([^\]]+)\]\((skills\/(?:0-9|[a-z])\/([^/]+)\/EXPLANATION-ar\.md)\)$/);
-  const indexedSupportingFiles = Number(cells[4]);
-  if (!Number.isInteger(rank) || !link || !Number.isInteger(indexedSupportingFiles)) {
+  const link = cells[1].match(/^\[([^\]]+)\]\((skills\/(?:0-9|[a-z])\/([^/]+)\/SKILL\.md)\)$/);
+  const indexedFiles = Number(cells[4]);
+  if (!Number.isInteger(rank) || !link || !Number.isInteger(indexedFiles) || indexedFiles < 1) {
     throw new Error(`INDEX.md:${lineNumber}: unsupported skill row`);
   }
 
   return {
     rank,
     name: link[1],
-    relativeExplanationPath: link[2],
+    relativeSkillPath: link[2],
     folderName: link[3],
     title: cells[2],
     description: cells[3],
-    indexedSupportingFiles,
+    indexedFiles,
   };
 }
 
@@ -55,23 +55,23 @@ export function buildData(root = defaultRoot) {
   const rows = [];
   for (let index = 0; index < lines.length; index += 1) {
     const line = lines[index];
-    if (!line.startsWith('| ') || !line.includes('/EXPLANATION-ar.md)')) continue;
+    if (!line.startsWith('| ') || !line.includes('/SKILL.md)')) continue;
     rows.push(parseIndexRow(line, index + 1));
   }
 
   const seenPaths = new Set();
   const skills = rows.map((row) => {
-    const explanationAbsolutePath = path.resolve(root, row.relativeExplanationPath);
-    const skillDirectory = path.dirname(explanationAbsolutePath);
+    const skillAbsolutePath = path.resolve(root, row.relativeSkillPath);
+    const skillDirectory = path.dirname(skillAbsolutePath);
     const skillFolderRelative = path.relative(root, skillDirectory).split(path.sep).join('/');
     const branch = skillFolderRelative.split('/')[1];
     const skillName = skillFolderRelative.split('/')[2];
 
-    if (skillName !== row.folderName || skillName !== row.name || !explanationAbsolutePath.startsWith(`${root}${path.sep}`)) {
+    if (skillName !== row.folderName || skillName !== row.name || !skillAbsolutePath.startsWith(`${root}${path.sep}`)) {
       throw new Error(`INDEX.md row ${row.rank} does not match its skill path.`);
     }
-    if (!fs.existsSync(explanationAbsolutePath)) {
-      throw new Error(`Missing indexed explanation: ${row.relativeExplanationPath}`);
+    if (!fs.existsSync(skillAbsolutePath) || !fs.statSync(skillAbsolutePath).isFile()) {
+      throw new Error(`Missing indexed skill file: ${row.relativeSkillPath}`);
     }
     if (seenPaths.has(skillFolderRelative)) {
       throw new Error(`Duplicate skill folder in INDEX.md: ${skillFolderRelative}`);
@@ -83,8 +83,8 @@ export function buildData(root = defaultRoot) {
     if (!relativeFiles.includes('SKILL.md')) {
       throw new Error(`Missing SKILL.md in ${skillFolderRelative}`);
     }
-    if (!relativeFiles.includes('EXPLANATION-ar.md')) {
-      throw new Error(`Missing EXPLANATION-ar.md in ${skillFolderRelative}`);
+    if (files.length !== row.indexedFiles) {
+      throw new Error(`INDEX.md row ${row.rank} lists ${row.indexedFiles} files for ${skillFolderRelative}, found ${files.length}.`);
     }
 
     return {
@@ -94,7 +94,7 @@ export function buildData(root = defaultRoot) {
       path: skillFolderRelative,
       title: row.title,
       description: row.description,
-      indexedSupportingFiles: row.indexedSupportingFiles,
+      indexedFiles: row.indexedFiles,
       actualFiles: files.length,
       files,
     };
