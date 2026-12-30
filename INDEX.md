@@ -951,7 +951,7 @@
 | 945 | [clients-accounts](skills/c/clients-accounts/SKILL.md) | Clients & Accounts | Client and account register: contacts, billing address, tax ID and basis, payment terms, invoice totals, amounts paid and outstanding balance. Use for account tracking. | 1 |
 | 946 | [climate_tech_advisor](skills/c/climate_tech_advisor/SKILL.md) | Climate Tech Advisor | Strategic advisory for climate-tech founders on carbon markets, GHG accounting, climate regulation, and funding. Use when scoping a climate-tech idea or picking a category, or mentioning climate, carbon, GHG, ESG, IRA, DOE, or net-zero. | 10 |
 | 947 | [cline-delegate](skills/c/cline-delegate/SKILL.md) | Cline Delegate | Delegate coding tasks to the Cline CLI (`cline`) only when the user explicitly | 5 |
-| 948 | [cline-pilot](skills/c/cline-pilot/SKILL.md) | Cline Pilot — 代用户调度 Cline 的"领航员" | >- | 13 |
+| 948 | [cline-pilot](skills/c/cline-pilot/SKILL.md) | Cline Pilot — 代用户调度 Cline 的"领航员" | >- | 10 |
 | 949 | [clinical_research](skills/c/clinical_research/SKILL.md) | Clinical Research | Clinical study operations: computes sample size and power for simple parallel designs, audits a protocol outline against ICH E6 sections, and tests whether a site network can hit an enrolment target. Use when planning a study, checking a draft protocol before ethics or sponsor review, or diagnosing  | 20 |
 | 950 | [clone_ui_verification](skills/c/clone_ui_verification/SKILL.md) | Clone UI Verification | Clone UI Verification | 3 |
 | 951 | [cloro-mcp](skills/c/cloro-mcp/SKILL.md) | cloro MCP | Get Google and Bing results with the AI Overview, and ChatGPT, Google AI Mode, Bing AI Mode, Gemini and Meta AI answers with their cited sources, through cloro's hosted MCP server. Use when the user chooses cloro. | 1 |
