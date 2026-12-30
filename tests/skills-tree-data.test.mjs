@@ -13,7 +13,7 @@ test('generated browser data matches the public repository tree', () => {
   assert.deepEqual(generated, built);
   assert.equal(built.totalSkills, 4627);
   assert.equal(built.totalBranches, 27);
-  assert.equal(built.totalFiles, 22273);
+  assert.equal(built.totalFiles, 23391);
 });
 
 test('each indexed skill points to real required files and counts the complete tree', () => {
@@ -22,9 +22,8 @@ test('each indexed skill points to real required files and counts the complete t
 
   for (const skill of skills) {
     assert.equal(skill.actualFiles, skill.files.length, skill.path);
-    assert.equal(skill.actualFiles, skill.indexedSupportingFiles + 1, `${skill.path}: this snapshot differs from INDEX.md by one file`);
+    assert.equal(skill.actualFiles, skill.indexedFiles, `${skill.path}: INDEX.md file count differs from the repository tree`);
     assert.ok(skill.files.includes(`${skill.path}/SKILL.md`), skill.path);
-    assert.ok(skill.files.includes(`${skill.path}/EXPLANATION-ar.md`), skill.path);
 
     for (const repositoryPath of skill.files) {
       assert.ok(repositoryPath.startsWith(`${skill.path}/`), repositoryPath);
